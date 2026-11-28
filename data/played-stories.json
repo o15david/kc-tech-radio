@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T20:35:59.690Z",
- "lastSyncBucket": 997720,
- "lastSyncCarryInSeconds": 52.40000000000009,
+ "updatedAt": "2026-11-28T21:20:14.939Z",
+ "lastSyncBucket": 997721,
+ "lastSyncCarryInSeconds": 105.60000000000014,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -48614,6 +48614,236 @@
    "key": "https://agfundernews.com/?p=58813",
    "firstQueuedAtMs": 1795896000000,
    "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337060",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/drivers-facing-several-charges-after-allegedly-racing-more-than-115-mph-interstate/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "6b0b23b226893f5707e918eb",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.engadget.com/2326046/infinity-vision-vs-imax-whats-the-difference-comparison/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230343",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://lobste.rs/s/vx6ovd",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192857",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249230",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://thehill.com/?p=6246240",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/science/south-african-citizen-scientists-uncover-hidden-urban-world-with-hotels-for-solitary-bees",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326577/disadvantages-hub-motors-overcome-widespread-ev-adoption/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797232",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/woman-accused-intentionally-killing-her-husband-thanksgiving-authorities-say/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249246",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "6ae8eabfd6c81a0501ef14c1",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://tinysfo.com/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://fortune.com/?p=4652261&showAdminBar=true",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4457673",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165593",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4457734",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045324",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413159",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "6afc9cfb93b196caa4660960",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.engadget.com/2326036/steam-deck-price-comparison-2022-vs-2026/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.jalopnik.com/2328266/spacex-next-generation-starship-bigger/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045450",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133355",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "news714999657",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752407",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133204",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413176",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084232",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/28/apples-15-inch-macbook-air-m5-is-still-discounted-to-1199-for-cyber-monday?utm_source=rss",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.engadget.com/2326024/android-auto-navigation-apps-could-be-using-not-google-maps/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://fortune.com/?p=4652244&showAdminBar=true",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326575/road-sign-fatigue-causing-drivers-to-ignore-rules/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://lobste.rs/s/8slbeg",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.engadget.com/2326026/adjust-samsung-phone-display-settings/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6751589",
+   "firstQueuedAtMs": 1795897800000,
+   "playedAtMs": 1795897800000
   }
  ]
 }
