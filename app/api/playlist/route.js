@@ -2,7 +2,7 @@ import { NextResponse, after } from 'next/server';
 import { readFile } from 'node:fs/promises';
 import { getNewsPool, kickBodyEnrichment } from '../../../lib/ingest';
 import { getKansasCityWeather } from '../../../lib/weather';
-import { getPlayedMap } from '../../../lib/played';
+import { getPlayedStore } from '../../../lib/played';
 import { buildPlaylist, computeTimeline, BUCKET_MS, TIME_ZONE } from '../../../lib/format';
 import { warmSegmentAudio } from '../../../lib/tts';
 
@@ -130,16 +130,16 @@ export async function GET() {
   // Fallback: the full live build (cold pool fetch + timeline
   // replay). Correct, but slow on a cold instance; the two layers
   // above exist so a listener almost never waits on it.
-  const [pool, weather, playedMap] = await Promise.all([
+  const [pool, weather, playedStore] = await Promise.all([
     getNewsPool(),
     getKansasCityWeather(),
-    getPlayedMap(),
+    getPlayedStore(),
   ]);
   // Social callers removed (David, Nov 24, 2026): the station no
   // longer airs caller segments, so the playlist is built with an
   // empty caller list and the queue is exactly the just-news queue.
   const socialItems = [];
-  const built = buildPlaylist(pool, weather, Date.now(), socialItems, playedMap);
+  const built = buildPlaylist(pool, weather, Date.now(), socialItems, playedStore);
   const {
     generatedAt,
     segments,
