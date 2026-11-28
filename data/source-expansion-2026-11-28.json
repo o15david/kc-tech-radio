@@ -1,0 +1,1044 @@
+{
+  "note": "KC Tech Radio source expansion pass 2, Nov 28, 2026 (David's Nov 21, 2026 directive: find more sources, not mainstream, and harvest more when fresh stories run short; the no-repeats pool was running a deficit of roughly 240 stories/day). Every add below was verified live on Nov 28, 2026 with the station's own parser (lib/rss.js): HTTP 200, parses, current items with usable title/link/date, English-dominant. Rates are stories/day estimated from the feed window (items / span of dated items, 25-item ingest cap applied), the same method as the Nov 21 pass. Adds are merged into lib/feeds.js in this pass. Measurement fell on the Saturday of Thanksgiving week: weekday and university publishers were dark over the holiday, so six borderline adds carry flags instead of rejections, following the Nov 21 precedent of flagged adds watched on the health endpoint. No Kansas City metro feed verified: every remaining metro outlet probed has no working public RSS, the same result as both Nov 19 passes; the gains nearest the metro are the state ring (Wichita, Topeka, Lawrence, Joplin, Springfield, St. Louis) and the regional ring.",
+  "generatedAt": "2026-11-28T19:33:04.638Z",
+  "adds": [
+    {
+      "name": "Latent Space",
+      "url": "https://www.latent.space/feed",
+      "category": "ai",
+      "ratePerDay": 1.3
+    },
+    {
+      "name": "ChinaTalk",
+      "url": "https://www.chinatalk.media/feed",
+      "category": "ai",
+      "ratePerDay": 0.8,
+      "flags": "Flagged add: newest item 4.4 days old at measure; a weekly-class newsletter cadence."
+    },
+    {
+      "name": "Exponential View",
+      "url": "https://www.exponentialview.co/feed",
+      "category": "ai",
+      "ratePerDay": 0.6
+    },
+    {
+      "name": "Understanding AI",
+      "url": "https://www.understandingai.org/feed",
+      "category": "ai",
+      "ratePerDay": 0.2
+    },
+    {
+      "name": "GEN News",
+      "url": "https://www.genengnews.com/feed/",
+      "category": "business",
+      "ratePerDay": 5.2
+    },
+    {
+      "name": "Utility Dive",
+      "url": "https://www.utilitydive.com/feeds/news/",
+      "category": "business",
+      "ratePerDay": 5
+    },
+    {
+      "name": "Via Satellite",
+      "url": "https://www.satellitetoday.com/feed/",
+      "category": "business",
+      "ratePerDay": 4.9
+    },
+    {
+      "name": "National Hog Farmer",
+      "url": "https://www.nationalhogfarmer.com/rss.xml",
+      "category": "business",
+      "ratePerDay": 4.9
+    },
+    {
+      "name": "Feedstuffs",
+      "url": "https://www.feedstuffs.com/rss.xml",
+      "category": "business",
+      "ratePerDay": 3.2
+    },
+    {
+      "name": "Payload Space",
+      "url": "https://payloadspace.com/feed/",
+      "category": "business",
+      "ratePerDay": 1.5
+    },
+    {
+      "name": "Newcomer",
+      "url": "https://www.newcomer.co/feed",
+      "category": "business",
+      "ratePerDay": 0.6
+    },
+    {
+      "name": "Not Boring",
+      "url": "https://www.notboring.co/feed",
+      "category": "business",
+      "ratePerDay": 0.2
+    },
+    {
+      "name": "Japan Times",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "category": "global",
+      "ratePerDay": 25,
+      "flags": "Rate is the 25-item cap: the whole capped window spans under a day."
+    },
+    {
+      "name": "RNZ News",
+      "url": "https://www.rnz.co.nz/rss/news.xml",
+      "category": "global",
+      "ratePerDay": 25,
+      "flags": "Rate is the 25-item cap: the whole capped window spans under a day."
+    },
+    {
+      "name": "ABC News Australia",
+      "url": "https://www.abc.net.au/news/feed/51120/rss.xml",
+      "category": "global",
+      "ratePerDay": 25,
+      "flags": "Rate is the 25-item cap: the whole capped window spans under a day."
+    },
+    {
+      "name": "Semafor",
+      "url": "https://www.semafor.com/rss.xml",
+      "category": "national",
+      "ratePerDay": 23.2,
+      "flags": "High-volume national wire: 233 items in the feed window; the 25-item ingest cap bounds its pool share."
+    },
+    {
+      "name": "Reason",
+      "url": "https://reason.com/feed/",
+      "category": "national",
+      "ratePerDay": 9.6
+    },
+    {
+      "name": "The Atlantic",
+      "url": "https://www.theatlantic.com/feed/all/",
+      "category": "national",
+      "ratePerDay": 7.9
+    },
+    {
+      "name": "The Free Press",
+      "url": "https://www.thefp.com/feed",
+      "category": "national",
+      "ratePerDay": 5
+    },
+    {
+      "name": "The Dispatch",
+      "url": "https://thedispatch.com/feed/",
+      "category": "national",
+      "ratePerDay": 3.5
+    },
+    {
+      "name": "ProPublica",
+      "url": "https://www.propublica.org/feeds/propublica/main",
+      "category": "national",
+      "ratePerDay": 2.9
+    },
+    {
+      "name": "Politico",
+      "url": "https://rss.politico.com/politics-news.xml",
+      "category": "national",
+      "ratePerDay": 2.9,
+      "flags": "The rss.politico.com politics wire is the working endpoint."
+    },
+    {
+      "name": "Government Executive",
+      "url": "https://www.govexec.com/rss/all/",
+      "category": "national",
+      "ratePerDay": 2.9
+    },
+    {
+      "name": "THV11 Little Rock",
+      "url": "https://www.thv11.com/feeds/syndication/rss/news",
+      "category": "regional",
+      "ratePerDay": 20.6
+    },
+    {
+      "name": "KETV Omaha",
+      "url": "https://www.ketv.com/topstories-rss",
+      "category": "regional",
+      "ratePerDay": 20,
+      "flags": "Local-station wire: metro reporting mixed with national wire copy, the class accepted for the KC TV wires on Nov 19; topic guard and entity budget apply."
+    },
+    {
+      "name": "KOCO Oklahoma City",
+      "url": "https://www.koco.com/topstories-rss",
+      "category": "regional",
+      "ratePerDay": 20,
+      "flags": "Same Hearst local-station wire class as KETV Omaha."
+    },
+    {
+      "name": "KCCI Des Moines",
+      "url": "https://www.kcci.com/topstories-rss",
+      "category": "regional",
+      "ratePerDay": 20,
+      "flags": "Same Hearst local-station wire class as KETV Omaha."
+    },
+    {
+      "name": "KMTV Omaha",
+      "url": "https://www.3newsnow.com/news.rss",
+      "category": "regional",
+      "ratePerDay": 19.7
+    },
+    {
+      "name": "KJRH Tulsa",
+      "url": "https://www.kjrh.com/news.rss",
+      "category": "regional",
+      "ratePerDay": 14.1
+    },
+    {
+      "name": "KOSU Oklahoma",
+      "url": "https://www.kosu.org/news.rss",
+      "category": "regional",
+      "ratePerDay": 12,
+      "flags": "The /news.rss wire mixes Oklahoma news with NPR national program items (Fresh Air, Wait Wait), the same public-radio wire class as the KCUR feed."
+    },
+    {
+      "name": "KARK Little Rock",
+      "url": "https://www.kark.com/feed/",
+      "category": "regional",
+      "ratePerDay": 10.4
+    },
+    {
+      "name": "WHO 13 Des Moines",
+      "url": "https://who13.com/feed/",
+      "category": "regional",
+      "ratePerDay": 10
+    },
+    {
+      "name": "KNWA Northwest Arkansas",
+      "url": "https://www.nwahomepage.com/feed/",
+      "category": "regional",
+      "ratePerDay": 8.1
+    },
+    {
+      "name": "KFOR Oklahoma City",
+      "url": "https://kfor.com/feed/",
+      "category": "regional",
+      "ratePerDay": 5.7
+    },
+    {
+      "name": "Michigan Public",
+      "url": "https://www.michiganpublic.org/news.rss",
+      "category": "regional",
+      "ratePerDay": 4.6
+    },
+    {
+      "name": "Arkansas Times",
+      "url": "https://arktimes.com/feed/",
+      "category": "regional",
+      "ratePerDay": 4.5
+    },
+    {
+      "name": "Wisconsin Public Radio",
+      "url": "https://www.wpr.org/rss",
+      "category": "regional",
+      "ratePerDay": 4,
+      "flags": "The /rss endpoint is the working one; /rss.xml 404s."
+    },
+    {
+      "name": "Talk Business & Politics",
+      "url": "https://talkbusiness.net/feed/",
+      "category": "regional",
+      "ratePerDay": 2.9
+    },
+    {
+      "name": "Iowa Public Radio",
+      "url": "https://www.iowapublicradio.org/news.rss",
+      "category": "regional",
+      "ratePerDay": 2.5
+    },
+    {
+      "name": "NonDoc",
+      "url": "https://nondoc.com/feed/",
+      "category": "regional",
+      "ratePerDay": 1.1
+    },
+    {
+      "name": "Oklahoma City Free Press",
+      "url": "https://www.freepressokc.com/feed/",
+      "category": "regional",
+      "ratePerDay": 0.9
+    },
+    {
+      "name": "Popular Science",
+      "url": "https://www.popsci.com/feed/",
+      "category": "science",
+      "ratePerDay": 12.3
+    },
+    {
+      "name": "The Conversation US",
+      "url": "https://theconversation.com/us/articles.atom",
+      "category": "science",
+      "ratePerDay": 12.3
+    },
+    {
+      "name": "Astronomy Magazine",
+      "url": "https://www.astronomy.com/feed/",
+      "category": "science",
+      "ratePerDay": 4.5
+    },
+    {
+      "name": "New Scientist",
+      "url": "https://www.newscientist.com/feed/home/",
+      "category": "science",
+      "ratePerDay": 3.8,
+      "flags": "Headline wire; some linked stories are paywalled at the article page, where the body extractor falls back to the summary."
+    },
+    {
+      "name": "KFF Health News",
+      "url": "https://kffhealthnews.org/feed/",
+      "category": "science",
+      "ratePerDay": 2.2
+    },
+    {
+      "name": "Nebraska Today",
+      "url": "https://news.unl.edu/feed/",
+      "category": "science",
+      "ratePerDay": 2
+    },
+    {
+      "name": "Missouri S&T News",
+      "url": "https://news.mst.edu/feed/",
+      "category": "science",
+      "ratePerDay": 1.4,
+      "flags": "Flagged add: newest item 5.1 days old at measure; university closed for Thanksgiving week."
+    },
+    {
+      "name": "Berkeley News",
+      "url": "https://news.berkeley.edu/feed/",
+      "category": "science",
+      "ratePerDay": 1.4,
+      "flags": "Flagged add: newest item 4.9 days old at measure; university closed for Thanksgiving week."
+    },
+    {
+      "name": "Harvard Gazette",
+      "url": "https://news.harvard.edu/gazette/feed/",
+      "category": "science",
+      "ratePerDay": 1.3
+    },
+    {
+      "name": "NOAA News",
+      "url": "https://www.noaa.gov/news/rss.xml",
+      "category": "science",
+      "ratePerDay": 0.5,
+      "flags": "Slow agency cadence: newest item 4 days old at measure."
+    },
+    {
+      "name": "Iowa State News",
+      "url": "https://www.news.iastate.edu/rss.xml",
+      "category": "science",
+      "ratePerDay": 0.4,
+      "flags": "Flagged add: newest item 4.3 days old at measure; university closed for Thanksgiving week. The /rss.xml endpoint is the working one; /feed/ 404s."
+    },
+    {
+      "name": "KSN Wichita",
+      "url": "https://www.ksn.com/feed/",
+      "category": "state",
+      "ratePerDay": 19.3
+    },
+    {
+      "name": "Four States Homepage",
+      "url": "https://www.fourstateshomepage.com/feed/",
+      "category": "state",
+      "ratePerDay": 10
+    },
+    {
+      "name": "KSNT Topeka",
+      "url": "https://www.ksnt.com/feed/",
+      "category": "state",
+      "ratePerDay": 9.6
+    },
+    {
+      "name": "The Lawrence Times",
+      "url": "https://lawrencekstimes.com/feed/",
+      "category": "state",
+      "ratePerDay": 4.5
+    },
+    {
+      "name": "St. Louis Magazine",
+      "url": "https://www.stlmag.com/feed/",
+      "category": "state",
+      "ratePerDay": 4.5
+    },
+    {
+      "name": "OzarksFirst",
+      "url": "https://www.ozarksfirst.com/feed/",
+      "category": "state",
+      "ratePerDay": 4.5
+    },
+    {
+      "name": "KSMU Springfield",
+      "url": "https://www.ksmu.org/news.rss",
+      "category": "state",
+      "ratePerDay": 3.8
+    },
+    {
+      "name": "St. Louis Public Radio",
+      "url": "https://www.stlpr.org/news.rss",
+      "category": "state",
+      "ratePerDay": 3.2,
+      "flags": "Unlocked by the /news.rss pattern after three earlier passes found only 404s; the state ring gains the St. Louis NPR newsroom."
+    },
+    {
+      "name": "Sunflower State Journal",
+      "url": "https://sunflowerstatejournal.com/feed/",
+      "category": "state",
+      "ratePerDay": 2,
+      "flags": "Newest item exactly 4 days old at measure; a weekday Kansas politics wire dark over the Thanksgiving holiday."
+    },
+    {
+      "name": "KMUW Wichita",
+      "url": "https://www.kmuw.org/news.rss",
+      "category": "state",
+      "ratePerDay": 1.9
+    },
+    {
+      "name": "Missouri Times",
+      "url": "https://themissouritimes.com/feed/",
+      "category": "state",
+      "ratePerDay": 0.8,
+      "flags": "Flagged add: newest item 5.1 days old at measure (Thanksgiving week); small Missouri politics paper, 0.8/day."
+    },
+    {
+      "name": "Techmeme",
+      "url": "https://www.techmeme.com/feed.xml",
+      "category": "tech",
+      "ratePerDay": 15,
+      "flags": "Aggregator wire: items are headlines linking straight to the source story, the Hacker News class; no summaries, full-depth body extraction covers it."
+    },
+    {
+      "name": "CyberScoop",
+      "url": "https://cyberscoop.com/feed/",
+      "category": "tech",
+      "ratePerDay": 4.8
+    },
+    {
+      "name": "Breaking Defense",
+      "url": "https://breakingdefense.com/feed/",
+      "category": "tech",
+      "ratePerDay": 4.7
+    },
+    {
+      "name": "Defense News",
+      "url": "https://www.defensenews.com/arc/outboundfeeds/rss/",
+      "category": "tech",
+      "ratePerDay": 4.6
+    },
+    {
+      "name": "Nextgov",
+      "url": "https://www.nextgov.com/rss/all/",
+      "category": "tech",
+      "ratePerDay": 4.1
+    },
+    {
+      "name": "Route Fifty",
+      "url": "https://www.route-fifty.com/rss/all/",
+      "category": "tech",
+      "ratePerDay": 3.1,
+      "flags": "Flagged add: measured Sat Nov 28 (Thanksgiving week), newest item 4.1 days old; a weekday government wire dark over the holiday. Watched on the health endpoint."
+    },
+    {
+      "name": "ZDNet",
+      "url": "https://www.zdnet.com/news/rss.xml",
+      "category": "tech",
+      "ratePerDay": 2.6
+    },
+    {
+      "name": "Computerworld",
+      "url": "https://www.computerworld.com/feed/",
+      "category": "tech",
+      "ratePerDay": 2.5
+    },
+    {
+      "name": "InfoWorld",
+      "url": "https://www.infoworld.com/feed/",
+      "category": "tech",
+      "ratePerDay": 2.5
+    },
+    {
+      "name": "FedScoop",
+      "url": "https://fedscoop.com/feed/",
+      "category": "tech",
+      "ratePerDay": 2.1
+    },
+    {
+      "name": "The Robot Report",
+      "url": "https://www.therobotreport.com/feed/",
+      "category": "tech",
+      "ratePerDay": 1.7
+    },
+    {
+      "name": "StateScoop",
+      "url": "https://statescoop.com/feed/",
+      "category": "tech",
+      "ratePerDay": 1.3
+    },
+    {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/feeds/feed.rss",
+      "category": "tech",
+      "ratePerDay": 1.1,
+      "flags": "The /feeds/feed.rss endpoint is the working one; /feed 404s."
+    },
+    {
+      "name": "The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/feed",
+      "category": "tech",
+      "ratePerDay": 0.5,
+      "flags": "Tech-industry analysis newsletter (hiring, org, and market coverage), not a tutorial source; the feed carries the free posts."
+    },
+    {
+      "name": "Chips and Cheese",
+      "url": "https://chipsandcheese.com/feed/",
+      "category": "tech",
+      "ratePerDay": 0.2
+    }
+  ],
+  "rejects": [
+    {
+      "name": "AI Business",
+      "url": "https://aibusiness.com/rss.xml",
+      "category": "ai",
+      "reason": "Stale: newest item about 16 days old on /rss.xml, and /feed/ produced no parseable wire."
+    },
+    {
+      "name": "AI Snake Oil",
+      "url": "https://aisnakeoil.substack.com/feed",
+      "category": "ai",
+      "reason": "Newest item about 5 days old and the dated window spans years (rate rounds to 0/day); a monthly-class academic newsletter."
+    },
+    {
+      "name": "Apple Machine Learning",
+      "url": "https://machinelearning.apple.com/rss.xml",
+      "category": "ai",
+      "reason": "Burst publisher: newest journal item about 9 days old at measure."
+    },
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/feed.xml",
+      "category": "ai",
+      "reason": "Newest item about 19 days old; a research-lab blog cadence too sparse for the wire."
+    },
+    {
+      "name": "Ben's Bites",
+      "url": "https://www.bensbites.co/feed",
+      "category": "ai",
+      "reason": "bensbites.co/feed returns 0 items; bensbites.com/feed parses but its newest item is about 4 days old at 0.3/day, stale for a daily newsletter."
+    },
+    {
+      "name": "Epoch AI",
+      "url": "https://epoch.ai/rss.xml",
+      "category": "ai",
+      "reason": "https://epoch.ai/rss.xml returned HTTP 404; https://epoch.ai/feed returned HTTP 404."
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "category": "ai",
+      "reason": "Sparse and stale at measure: newest item about 11 days old, 0.4/day."
+    },
+    {
+      "name": "One Useful Thing",
+      "url": "https://www.oneusefulthing.org/feed",
+      "category": "ai",
+      "reason": "Newest item about 19 days old at measure; a weekly-class newsletter in a publishing pause."
+    },
+    {
+      "name": "SMOL AI News",
+      "url": "https://news.smol.ai/rss.xml",
+      "category": "ai",
+      "reason": "RSS frozen: 716 items in the window but the newest is about 81 days old, though the digest still publishes daily on its site."
+    },
+    {
+      "name": "Synced Review",
+      "url": "https://syncedreview.com/feed/",
+      "category": "ai",
+      "reason": "Feed frozen: newest item about 471 days old."
+    },
+    {
+      "name": "Unite.AI",
+      "url": "https://www.unite.ai/feed/",
+      "category": "ai",
+      "reason": "https://www.unite.ai/feed/ returned HTTP 520."
+    },
+    {
+      "name": "AgWeb",
+      "url": "https://www.agweb.com/rss",
+      "category": "business",
+      "reason": "https://www.agweb.com/rss returned HTTP 403."
+    },
+    {
+      "name": "BioSpace",
+      "url": "https://www.biospace.com/rss.xml",
+      "category": "business",
+      "reason": "https://www.biospace.com/rss.xml returned HTTP 404; https://www.biospace.com/feed returned HTTP 404."
+    },
+    {
+      "name": "Successful Farming",
+      "url": "https://www.agriculture.com/rss.xml",
+      "category": "business",
+      "reason": "https://www.agriculture.com/rss.xml returned HTTP 402; https://www.agriculture.com/feed returned HTTP 402."
+    },
+    {
+      "name": "Euronews",
+      "url": "https://www.euronews.com/rss?level=theme&name=news",
+      "category": "global",
+      "reason": "https://www.euronews.com/rss?level=theme&name=news failed (fetch failed)."
+    },
+    {
+      "name": "RFI English",
+      "url": "https://www.rfi.fr/en/rss",
+      "category": "global",
+      "reason": "https://www.rfi.fr/en/rss failed (fetch failed)."
+    },
+    {
+      "name": "KC Inno",
+      "url": "https://www.americaninno.com/kc/feed/",
+      "category": "local",
+      "reason": "HTTP 403 (bot wall) from this network; the American City Business Journals wall, same as the KC Business Journal."
+    },
+    {
+      "name": "Lee's Summit Tribune",
+      "url": "https://lstribune.com/feed/",
+      "category": "local",
+      "reason": "Connection fails from this network, the same result as Nov 19."
+    },
+    {
+      "name": "Liberty Tribune",
+      "url": "https://www.libertytribune.com/rss/",
+      "category": "local",
+      "reason": "HTTP 200 but 0 items parsed on /rss/ and /feed/."
+    },
+    {
+      "name": "Northeast News KC",
+      "url": "https://northeastnews.net/feed/",
+      "category": "local",
+      "reason": "404 at northeastnews.net/feed/; no public RSS found (the Nov 19 pass 404d on other hosts)."
+    },
+    {
+      "name": "Platte County Citizen",
+      "url": "https://www.plattecountycitizen.com/feed/",
+      "category": "local",
+      "reason": "https://www.plattecountycitizen.com/feed/ returned HTTP 404."
+    },
+    {
+      "name": "Shawnee Mission Post",
+      "url": "https://shawneemissionpost.com/feed/",
+      "category": "local",
+      "reason": "Connection fails from this network, the same result as both Nov 19 passes."
+    },
+    {
+      "name": "The Call KC",
+      "url": "https://kansascitycall.com/feed/",
+      "category": "local",
+      "reason": "HTTP 200 but 0 items parsed, the same result as Nov 21."
+    },
+    {
+      "name": "Thinking Bigger",
+      "url": "https://thinkingbiggerbusiness.com/feed/",
+      "category": "local",
+      "reason": "Connection fails from this network, the same result as Nov 19."
+    },
+    {
+      "name": "UMKC News",
+      "url": "https://info.umkc.edu/news/feed/",
+      "category": "local",
+      "reason": "404 on info.umkc.edu/news/feed/, www.umkc.edu/news/feed/, and info.umkc.edu/feed/; no working public RSS found. Worth a future endpoint hunt: it is the hometown university."
+    },
+    {
+      "name": "Christian Science Monitor",
+      "url": "https://www.csmonitor.com/rss",
+      "category": "national",
+      "reason": "https://www.csmonitor.com/rss returned HTTP 200 with 0 items parsed."
+    },
+    {
+      "name": "NOTUS",
+      "url": "https://www.notus.org/feed",
+      "category": "national",
+      "reason": "https://www.notus.org/feed returned HTTP 404."
+    },
+    {
+      "name": "Arkansas Business",
+      "url": "https://www.arkansasbusiness.com/feed/",
+      "category": "regional",
+      "reason": "HTTP 403 (bot wall) from this network."
+    },
+    {
+      "name": "Arkansas Democrat-Gazette",
+      "url": "https://www.arkansasonline.com/rss/",
+      "category": "regional",
+      "reason": "https://www.arkansasonline.com/rss/ returned HTTP 404; https://www.arkansasonline.com/feed/ returned HTTP 404."
+    },
+    {
+      "name": "Brownfield Ag News",
+      "url": "https://www.brownfieldagnews.com/feed/",
+      "category": "regional",
+      "reason": "HTTP 403 (bot wall) from this network. A working endpoint would make this a strong Midwest farm wire in a future pass."
+    },
+    {
+      "name": "Clay & Milk",
+      "url": "https://clayandmilk.com/feed/",
+      "category": "regional",
+      "reason": "Dead: newest item about 3.6 years old; the Iowa tech newsroom has been dormant since 2023."
+    },
+    {
+      "name": "Energy News Network Midwest",
+      "url": "https://energynews.us/midwest/feed/",
+      "category": "regional",
+      "reason": "HTTP 200 but 0 items parsed at /midwest/feed/ and /feed/, the same result as the Nov 21 pass."
+    },
+    {
+      "name": "Harvest Public Media",
+      "url": "https://www.harvestpublicmedia.org/rss",
+      "category": "regional",
+      "reason": "https://www.harvestpublicmedia.org/rss returned HTTP 404; https://www.harvestpublicmedia.org/feed/ returned HTTP 404."
+    },
+    {
+      "name": "InForum",
+      "url": "https://www.inforum.com/rss",
+      "category": "regional",
+      "reason": "https://www.inforum.com/rss returned HTTP 404."
+    },
+    {
+      "name": "KAIT Jonesboro",
+      "url": "https://www.kait8.com/rss/",
+      "category": "regional",
+      "reason": "404 at /rss/; same Gray platform class as KWCH."
+    },
+    {
+      "name": "KATV Little Rock",
+      "url": "https://katv.com/feed",
+      "category": "regional",
+      "reason": "404 at /feed; same Sinclair platform class as KRCG."
+    },
+    {
+      "name": "MPR News",
+      "url": "https://www.mprnews.org/rss.xml",
+      "category": "regional",
+      "reason": "404 on /rss.xml, /rss, and /news.rss; no working public RSS found."
+    },
+    {
+      "name": "Nebraska Public Media",
+      "url": "https://nebraskapublicmedia.org/rss.xml",
+      "category": "regional",
+      "reason": "404 on /rss.xml, /en/rss.xml, and /news.rss; no working public RSS found."
+    },
+    {
+      "name": "Ohio Valley ReSource",
+      "url": "https://ohiovalleyresource.org/feed/",
+      "category": "regional",
+      "reason": "Feed returns a single stale item (newest about 409 days old); the wire is broken at this endpoint."
+    },
+    {
+      "name": "The Frontier",
+      "url": "https://www.readfrontier.org/feed/",
+      "category": "regional",
+      "reason": "Feed is a frozen archive: newest item about 3 years old, though the Oklahoma nonprofit still publishes on its redesigned site."
+    },
+    {
+      "name": "The Gazette Cedar Rapids",
+      "url": "https://www.thegazette.com/rss/",
+      "category": "regional",
+      "reason": "https://www.thegazette.com/rss/ returned HTTP 404; https://www.thegazette.com/feed/ returned HTTP 404."
+    },
+    {
+      "name": "Tulsa World",
+      "url": "https://tulsaworld.com/rss/",
+      "category": "regional",
+      "reason": "https://tulsaworld.com/rss/ returned HTTP 404."
+    },
+    {
+      "name": "WBEZ Chicago",
+      "url": "https://www.wbez.org/rss.xml",
+      "category": "regional",
+      "reason": "404 on /rss.xml, /feed, and /news.rss; no working public RSS found, the same result as Nov 19."
+    },
+    {
+      "name": "WGEM Quincy",
+      "url": "https://www.wgem.com/rss/",
+      "category": "regional",
+      "reason": "404 at /rss/; same Gray platform class as KWCH."
+    },
+    {
+      "name": "Argonne National Laboratory",
+      "url": "https://www.anl.gov/feed",
+      "category": "science",
+      "reason": "https://www.anl.gov/feed returned HTTP 403."
+    },
+    {
+      "name": "Chemistry World",
+      "url": "https://www.chemistryworld.com/rss",
+      "category": "science",
+      "reason": "https://www.chemistryworld.com/rss returned HTTP 200 with 0 items parsed."
+    },
+    {
+      "name": "Cosmos Magazine",
+      "url": "https://cosmosmagazine.com/feed/",
+      "category": "science",
+      "reason": "HTTP 403 (bot wall) from this network."
+    },
+    {
+      "name": "Discover Magazine",
+      "url": "https://www.discovermagazine.com/feed",
+      "category": "science",
+      "reason": "https://www.discovermagazine.com/feed returned HTTP 404; https://www.discovermagazine.com/rss.xml returned HTTP 404."
+    },
+    {
+      "name": "IFLScience",
+      "url": "https://www.iflscience.com/rss.xml",
+      "category": "science",
+      "reason": "HTTP 403 (bot wall) from this network on both endpoints."
+    },
+    {
+      "name": "Iowa Now",
+      "url": "https://now.uiowa.edu/feed/",
+      "category": "science",
+      "reason": "https://now.uiowa.edu/feed/ returned HTTP 404."
+    },
+    {
+      "name": "K-State News",
+      "url": "https://www.k-state.edu/media/newsreleases/rss.xml",
+      "category": "science",
+      "reason": "404 on the media/newsreleases RSS endpoints tried; no working public RSS found."
+    },
+    {
+      "name": "KU News",
+      "url": "https://news.ku.edu/rss.xml",
+      "category": "science",
+      "reason": "news.ku.edu/rss.xml returns HTTP 200 with 0 items; /rss 404s (and /feed/ 404d in the Nov 21 pass). Worth a future endpoint hunt."
+    },
+    {
+      "name": "Missouri State University News",
+      "url": "https://news.missouristate.edu/feed/",
+      "category": "science",
+      "reason": "Stale at measure: newest item about 11 days old, 0.4/day."
+    },
+    {
+      "name": "Oklahoma State News",
+      "url": "https://news.okstate.edu/feed/",
+      "category": "science",
+      "reason": "https://news.okstate.edu/feed/ returned HTTP 403."
+    },
+    {
+      "name": "Saint Louis University News",
+      "url": "https://www.slu.edu/news/feed",
+      "category": "science",
+      "reason": "404 at the tested endpoint; no working public RSS found."
+    },
+    {
+      "name": "Scientific American",
+      "url": "https://www.scientificamerican.com/feed/",
+      "category": "science",
+      "reason": "404 at /feed/; the magazine no longer offers a public RSS wire."
+    },
+    {
+      "name": "Sky & Telescope",
+      "url": "https://skyandtelescope.org/feed/",
+      "category": "science",
+      "reason": "HTTP 403 (bot wall) from this network."
+    },
+    {
+      "name": "Stanford News",
+      "url": "https://news.stanford.edu/feed/",
+      "category": "science",
+      "reason": "HTTP 403 (bot wall) from this network."
+    },
+    {
+      "name": "Stowers Institute",
+      "url": "https://www.stowers.org/rss.xml",
+      "category": "science",
+      "reason": "404 at /rss.xml as well as the /feed/ tried Nov 21; KC biomedical institute, worth a future endpoint hunt."
+    },
+    {
+      "name": "The Scientist",
+      "url": "https://www.the-scientist.com/rss/feed.xml",
+      "category": "science",
+      "reason": "https://www.the-scientist.com/rss/feed.xml returned HTTP 404; https://www.the-scientist.com/feed returned HTTP 404."
+    },
+    {
+      "name": "University of Arkansas News",
+      "url": "https://news.uark.edu/feed/",
+      "category": "science",
+      "reason": "https://news.uark.edu/feed/ returned HTTP 200 with 0 items parsed."
+    },
+    {
+      "name": "USGS News",
+      "url": "https://www.usgs.gov/news/rss.xml",
+      "category": "science",
+      "reason": "https://www.usgs.gov/news/rss.xml returned HTTP 404."
+    },
+    {
+      "name": "ABC 17 News",
+      "url": "https://abc17news.com/feed/",
+      "category": "state",
+      "reason": "Parses at high volume (25/day cap) but 56% of titles are Spanish-language wire copy: the feed mixes the English and Spanish AP wires. Fails the English-dominant rule."
+    },
+    {
+      "name": "Emporia Gazette",
+      "url": "https://www.emporiagazette.com/rss/",
+      "category": "state",
+      "reason": "HTTP 429 (rate/bot wall) from this network on both endpoints."
+    },
+    {
+      "name": "Joplin Globe",
+      "url": "https://www.joplinglobe.com/rss/",
+      "category": "state",
+      "reason": "https://www.joplinglobe.com/rss/ returned HTTP 404."
+    },
+    {
+      "name": "KAKE Wichita",
+      "url": "https://www.kake.com/feed/",
+      "category": "state",
+      "reason": "https://www.kake.com/feed/ returned HTTP 404."
+    },
+    {
+      "name": "Kansas Public Radio",
+      "url": "https://kansaspublicradio.org/rss.xml",
+      "category": "state",
+      "reason": "404 on /rss.xml, /feed, and the /news.rss pattern that unlocked the other public-radio stations; no working public RSS found."
+    },
+    {
+      "name": "KBIA Columbia",
+      "url": "https://www.kbia.org/rss.xml",
+      "category": "state",
+      "reason": "The /news.rss wire parses but is a stale highlights feed: newest item about 11 days old, 0.3/day, though the station publishes daily."
+    },
+    {
+      "name": "KFVS Cape Girardeau",
+      "url": "https://www.kfvs12.com/rss/",
+      "category": "state",
+      "reason": "404 at /rss/; same Gray platform class as KWCH."
+    },
+    {
+      "name": "KHQA Hannibal",
+      "url": "https://khqa.com/feed",
+      "category": "state",
+      "reason": "404 at /feed; same Sinclair platform class as KRCG."
+    },
+    {
+      "name": "KOMU Columbia",
+      "url": "https://www.komu.com/feed/",
+      "category": "state",
+      "reason": "HTTP 429 (rate/bot wall) from this network on both endpoints."
+    },
+    {
+      "name": "KRCG Jefferson City",
+      "url": "https://krcgtv.com/feed",
+      "category": "state",
+      "reason": "404 at /feed; the Sinclair station platform exposes no working public RSS at the endpoints tried."
+    },
+    {
+      "name": "KWCH Wichita",
+      "url": "https://www.kwch.com/rss/",
+      "category": "state",
+      "reason": "404 on /rss/, /rss, and /rss.xml; the Gray station platform exposes no working public RSS at the endpoints tried."
+    },
+    {
+      "name": "Lawrence Journal-World",
+      "url": "https://www2.ljworld.com/rss/headlines/",
+      "category": "state",
+      "reason": "HTTP 403 (bot wall) from this network."
+    },
+    {
+      "name": "Manhattan Mercury",
+      "url": "https://themercury.com/feed/",
+      "category": "state",
+      "reason": "HTTP 429 (rate/bot wall) from this network; the /rss/ fallback 404s."
+    },
+    {
+      "name": "Missouri Business Alert",
+      "url": "https://www.missouribusinessalert.com/feed/",
+      "category": "state",
+      "reason": "404 on /feed/, the same result as Nov 19 (www and bare hosts)."
+    },
+    {
+      "name": "News-Press Now",
+      "url": "https://www.newspressnow.com/feed/",
+      "category": "state",
+      "reason": "https://www.newspressnow.com/feed/ returned HTTP 404."
+    },
+    {
+      "name": "Springfield Business Journal",
+      "url": "https://sbj.net/feed/",
+      "category": "state",
+      "reason": "https://sbj.net/feed/ returned HTTP 404."
+    },
+    {
+      "name": "Wichita State News",
+      "url": "https://www.wichita.edu/about/wsunews/rss.xml",
+      "category": "state",
+      "reason": "404 at the tested endpoint; no working public RSS found."
+    },
+    {
+      "name": "Asianometry",
+      "url": "https://www.asianometry.com/feed",
+      "category": "tech",
+      "reason": "The asianometry.com/feed window is a frozen archive (newest about 677 days old) and the Substack mirror returns the same archive."
+    },
+    {
+      "name": "GovTech",
+      "url": "https://www.govtech.com/feed/",
+      "category": "tech",
+      "reason": "https://www.govtech.com/feed/ returned HTTP 404."
+    },
+    {
+      "name": "More Than Moore",
+      "url": "https://morethanmoore.substack.com/feed",
+      "category": "tech",
+      "reason": "Newest item about 11 days old, 0.1/day; too sparse."
+    },
+    {
+      "name": "NASASpaceflight",
+      "url": "https://www.nasaspaceflight.com/feed/",
+      "category": "tech",
+      "reason": "HTTP 403 (bot wall) from this network."
+    },
+    {
+      "name": "VentureBeat",
+      "url": "https://venturebeat.com/feed/",
+      "category": "tech",
+      "reason": "https://venturebeat.com/feed/ returned HTTP 429."
+    }
+  ],
+  "projection": {
+    "addedStoriesPerDay": 499.4,
+    "addedFeeds": 78,
+    "addedByCategory": {
+      "state": {
+        "feeds": 11,
+        "ratePerDay": 64.1
+      },
+      "science": {
+        "feeds": 11,
+        "ratePerDay": 42.1
+      },
+      "regional": {
+        "feeds": 18,
+        "ratePerDay": 181.1
+      },
+      "tech": {
+        "feeds": 15,
+        "ratePerDay": 50.8
+      },
+      "ai": {
+        "feeds": 4,
+        "ratePerDay": 2.9
+      },
+      "business": {
+        "feeds": 8,
+        "ratePerDay": 25.5
+      },
+      "national": {
+        "feeds": 8,
+        "ratePerDay": 57.9
+      },
+      "global": {
+        "feeds": 3,
+        "ratePerDay": 75
+      }
+    },
+    "baselineProjectedStoriesPerDay": 1152.8,
+    "projectedTotalStoriesPerDay": 1652.2,
+    "method": "Baseline is the Nov 21 pass's projected total inflow (1152.8 stories/day gross, before headline dedupe and the topic guard). Pass 2 adds were measured in one session (Sat Nov 28, 2026) with lib/rss.js parseFeed and the 25-item ingest cap, rate = dated items / span between oldest and newest dated item (windows under a day count at their item count, which is why the three global wires sit at the 25/day cap). Weekend-plus-holiday measurement understates weekday publishers (state, regional, and university wires), so the state and regional figures are likely conservative. Pool inflow is gross, before dedupe and the topic guard."
+  }
+}
