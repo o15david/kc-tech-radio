@@ -1,17 +1,17 @@
 import { NextResponse } from 'next/server';
 import { getNewsPool, countByCategory } from '../../../lib/ingest';
 import { getKansasCityWeather } from '../../../lib/weather';
-import { getPlayedMap } from '../../../lib/played';
+import { getPlayedStore } from '../../../lib/played';
 import { buildPlaylist } from '../../../lib/format';
 import { warmSegmentAudio } from '../../../lib/tts';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
-  const [pool, weather, playedMap] = await Promise.all([
+  const [pool, weather, playedStore] = await Promise.all([
     getNewsPool(),
     getKansasCityWeather(),
-    getPlayedMap(),
+    getPlayedStore(),
   ]);
   // Social callers removed (David, Nov 24, 2026): health builds the
   // queue with an empty caller list, same as the playlist route.
@@ -20,7 +20,7 @@ export async function GET() {
     weather,
     Date.now(),
     [],
-    playedMap
+    playedStore
   );
   // Health checks build the queue anyway; use the pass to warm the
   // audio cache for the queue's head too (fire-and-forget, deduped
