@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T21:54:32.528Z",
- "lastSyncBucket": 997722,
- "lastSyncCarryInSeconds": 85.80000000000018,
+ "updatedAt": "2026-11-28T22:08:14.978Z",
+ "lastSyncBucket": 997723,
+ "lastSyncCarryInSeconds": 23.000000000000227,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -49239,6 +49239,386 @@
    "key": "q997722-45-story-171t2gm",
    "firstQueuedAtMs": 1795901229000,
    "playedAtMs": 1795901229000
+  },
+  {
+   "key": "74554874",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213037",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "a5fa8f0e-8c88-11e2-b06b-024c619f5c3d",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.engadget.com/2326056/icloud-security-settings-most-important-use/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://trost.co/venndetta/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2329184/classic-coupes-that-look-bizarre-strange-odd/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.kshb.com/news/crime/suspect-hospitalized-placed-in-custody-after-being-shot-in-police-pursuit",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326157/toyota-models-grmn-treatment-reader-answers/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "6b0b1919fab9687ee32a3031",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "108560366",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326775/beware-of-invisible-cows-hawaii-weird-road-signs/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/dilin-jones-career-high-184-yards-two-scores-lift-lsu-past-arkansas/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326570/people-drive-exotics-luxury-sports-cars-more-attractive-study/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337990",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "news715007883",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2327931/flock-cameras-contracts-state-specific-provisions/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796985",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://thehill.com/?p=6246273",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084216",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=163640",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2329413/1966-shelby-mustang-gt350-18000-miles-289-hi-po-v8-4-speed-manual-transmission/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://9to5google.com/?p=740945",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.earth.com/science/what-keeps-a-womans-egg-cells-viable-for-decades-scientists-uncover-a-clue-to-reproductive-aging/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/arizona-father-arrested-toddler-sons-thanksgiving-day-drowning-rcna611696",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326474/best-compact-suvs-consumer-reports-ranked-interior-space/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "news714142227",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.thefp.com/p/why-i-bought-my-kids-an-atlas",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6751608",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337970",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213019",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1070788",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129131",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/quitting-smoking-with-e-cigarettes-may-depend-on-one-overlooked-factor/",
+   "firstQueuedAtMs": 1795901400000,
+   "playedAtMs": 1795901400000
+  },
+  {
+   "key": "q997723-2-story-163hmb7",
+   "firstQueuedAtMs": 1795901415000,
+   "playedAtMs": 1795901415000
+  },
+  {
+   "key": "q997723-3-story-1w10spn",
+   "firstQueuedAtMs": 1795901434000,
+   "playedAtMs": 1795901434000
+  },
+  {
+   "key": "q997723-4-story-6k8ar6",
+   "firstQueuedAtMs": 1795901454000,
+   "playedAtMs": 1795901454000
+  },
+  {
+   "key": "q997723-5-story-vw18tl",
+   "firstQueuedAtMs": 1795901575000,
+   "playedAtMs": 1795901575000
+  },
+  {
+   "key": "q997723-6-story-z8m2s0",
+   "firstQueuedAtMs": 1795901584000,
+   "playedAtMs": 1795901584000
+  },
+  {
+   "key": "q997723-7-story-1ywhdc6",
+   "firstQueuedAtMs": 1795901599000,
+   "playedAtMs": 1795901599000
+  },
+  {
+   "key": "q997723-8-story-1dxoz0l",
+   "firstQueuedAtMs": 1795901615000,
+   "playedAtMs": 1795901615000
+  },
+  {
+   "key": "q997723-9-story-1x3y06s",
+   "firstQueuedAtMs": 1795901622000,
+   "playedAtMs": 1795901622000
+  },
+  {
+   "key": "q997723-10-story-1ho2f48",
+   "firstQueuedAtMs": 1795901640000,
+   "playedAtMs": 1795901640000
+  },
+  {
+   "key": "q997723-11-story-1pru8iz",
+   "firstQueuedAtMs": 1795901682000,
+   "playedAtMs": 1795901682000
+  },
+  {
+   "key": "q997723-12-story-19dcrdg",
+   "firstQueuedAtMs": 1795901697000,
+   "playedAtMs": 1795901697000
+  },
+  {
+   "key": "q997723-13-story-j931by",
+   "firstQueuedAtMs": 1795901715000,
+   "playedAtMs": 1795901715000
+  },
+  {
+   "key": "q997723-14-story-1y89z0e",
+   "firstQueuedAtMs": 1795901810000,
+   "playedAtMs": 1795901810000
+  },
+  {
+   "key": "q997723-15-story-1g5kjsz",
+   "firstQueuedAtMs": 1795901833000,
+   "playedAtMs": 1795901833000
+  },
+  {
+   "key": "q997723-16-story-3926jc",
+   "firstQueuedAtMs": 1795901864000,
+   "playedAtMs": 1795901864000
+  },
+  {
+   "key": "q997723-17-story-gej4qp",
+   "firstQueuedAtMs": 1795901883000,
+   "playedAtMs": 1795901883000
+  },
+  {
+   "key": "q997723-18-story-8911gu",
+   "firstQueuedAtMs": 1795902002000,
+   "playedAtMs": 1795902002000
+  },
+  {
+   "key": "q997723-19-story-1gca7ki",
+   "firstQueuedAtMs": 1795902025000,
+   "playedAtMs": 1795902025000
+  },
+  {
+   "key": "q997723-20-story-1oiiu7y",
+   "firstQueuedAtMs": 1795902051000,
+   "playedAtMs": 1795902051000
+  },
+  {
+   "key": "q997723-21-story-c61lt7",
+   "firstQueuedAtMs": 1795902071000,
+   "playedAtMs": 1795902071000
+  },
+  {
+   "key": "q997723-22-story-10yp9ul",
+   "firstQueuedAtMs": 1795902196000,
+   "playedAtMs": 1795902196000
+  },
+  {
+   "key": "q997723-23-story-1wbgud3",
+   "firstQueuedAtMs": 1795902217000,
+   "playedAtMs": 1795902217000
+  },
+  {
+   "key": "q997723-24-story-1q10b23",
+   "firstQueuedAtMs": 1795902332000,
+   "playedAtMs": 1795902332000
+  },
+  {
+   "key": "q997723-25-story-cjddam",
+   "firstQueuedAtMs": 1795902344000,
+   "playedAtMs": 1795902344000
+  },
+  {
+   "key": "q997723-26-story-15ml67g",
+   "firstQueuedAtMs": 1795902364000,
+   "playedAtMs": 1795902364000
+  },
+  {
+   "key": "q997723-27-story-3i4h6f",
+   "firstQueuedAtMs": 1795902392000,
+   "playedAtMs": 1795902392000
+  },
+  {
+   "key": "q997723-28-story-1p7rx9o",
+   "firstQueuedAtMs": 1795902507000,
+   "playedAtMs": 1795902507000
+  },
+  {
+   "key": "q997723-29-story-1a80cag",
+   "firstQueuedAtMs": 1795902527000,
+   "playedAtMs": 1795902527000
+  },
+  {
+   "key": "q997723-30-story-dnyf9c",
+   "firstQueuedAtMs": 1795902550000,
+   "playedAtMs": 1795902550000
+  },
+  {
+   "key": "q997723-32-story-4bozt2",
+   "firstQueuedAtMs": 1795902667000,
+   "playedAtMs": 1795902667000
+  },
+  {
+   "key": "q997723-33-story-1tlig93",
+   "firstQueuedAtMs": 1795902684000,
+   "playedAtMs": 1795902684000
+  },
+  {
+   "key": "q997723-34-story-1ohh42",
+   "firstQueuedAtMs": 1795902717000,
+   "playedAtMs": 1795902717000
+  },
+  {
+   "key": "q997723-35-story-1yvhh2q",
+   "firstQueuedAtMs": 1795902828000,
+   "playedAtMs": 1795902828000
+  },
+  {
+   "key": "q997723-36-story-20x5hp",
+   "firstQueuedAtMs": 1795902848000,
+   "playedAtMs": 1795902848000
+  },
+  {
+   "key": "q997723-37-story-1yzi0gu",
+   "firstQueuedAtMs": 1795902859000,
+   "playedAtMs": 1795902859000
+  },
+  {
+   "key": "q997723-38-story-171t2gm",
+   "firstQueuedAtMs": 1795902880000,
+   "playedAtMs": 1795902880000
+  },
+  {
+   "key": "q997723-39-story-nl9u24",
+   "firstQueuedAtMs": 1795902997000,
+   "playedAtMs": 1795902997000
+  },
+  {
+   "key": "q997723-40-story-1xg6dg6",
+   "firstQueuedAtMs": 1795903016000,
+   "playedAtMs": 1795903016000
+  },
+  {
+   "key": "q997723-41-story-1tnux0p",
+   "firstQueuedAtMs": 1795903026000,
+   "playedAtMs": 1795903026000
   }
  ]
 }
