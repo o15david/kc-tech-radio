@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T23:20:37.489Z",
- "lastSyncBucket": 997725,
- "lastSyncCarryInSeconds": 71.40000000000032,
+ "updatedAt": "2026-11-28T23:35:46.258Z",
+ "lastSyncBucket": 997726,
+ "lastSyncCarryInSeconds": 16.600000000000364,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -50284,6 +50284,376 @@
    "key": "q997725-39-story-1lra3y6",
    "firstQueuedAtMs": 1795906746000,
    "playedAtMs": 1795906746000
+  },
+  {
+   "key": "https://www.inc.com/matthew-allyn/goose-island-bourbon-county-stout-survived-34-years-secret-isnt-reinvention/91442313",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/son-accused-killing-father-after-argument-during-thanksgiving-dinner-reports-say/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/no-21-liberty-beats-missouri-state-clinch-its-second-outright-conference-usa-championship/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://thehill.com/?p=6246307",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.earth.com/science/factory-smoke-was-blamed-for-rickets-outbreaks-during-the-industrial-revolution-but-volcanoes-may-have-also-played-a-role/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.earth.com/science/researchers-made-a-soft-robot-arm-that-grips-objects-using-photosynthesis-instead-of-electricity/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "74555100",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://github.com/Zabaca/peat",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://en.zona.media/article/2026/11/23/rosstat_leaked",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://lobste.rs/s/xkvuyy",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://archive95.net/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/how-much-time-in-nature-does-it-really-take-to-improve-mental-health/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/us/travel-worries-thanksgiving-weekend.html",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796030",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133345",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.earth.com/animals/drones-could-help-protect-wildlife-but-photographs-may-miss-serious-health-problems/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326455/oldsmobile-sold-b09-442-police-package-civilians-cops-alike/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/27/2026/kenyas-chinese-solar-imports-surge-amid-diesel-volatility",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084152",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/philippines-suspends-pork-imports-for-60-days",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.earth.com/science/protein-fibers-linked-to-alzheimers-are-also-found-in-semen-but-why-are-they-there/",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165580",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/27/2026/senegal-speaker-urges-early-elections-deepening-rift-between-parliament-and-president",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797172",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084160",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/27/2026/cost-is-key-in-africas-ai-rollout",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://www.techmeme.com/261128/p6#a261128p6",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/28/amazons-149-airpods-pro-3-deal-has-been-extended-to-cyber-monday?utm_source=rss",
+   "firstQueuedAtMs": 1795906800000,
+   "playedAtMs": 1795906800000
+  },
+  {
+   "key": "q997726-2-story-1kkza2f",
+   "firstQueuedAtMs": 1795906814000,
+   "playedAtMs": 1795906814000
+  },
+  {
+   "key": "q997726-3-story-69pd5u",
+   "firstQueuedAtMs": 1795906927000,
+   "playedAtMs": 1795906927000
+  },
+  {
+   "key": "q997726-4-story-aqy771",
+   "firstQueuedAtMs": 1795906943000,
+   "playedAtMs": 1795906943000
+  },
+  {
+   "key": "q997726-5-story-1hv6goc",
+   "firstQueuedAtMs": 1795906953000,
+   "playedAtMs": 1795906953000
+  },
+  {
+   "key": "q997726-6-story-n63rh2",
+   "firstQueuedAtMs": 1795906973000,
+   "playedAtMs": 1795906973000
+  },
+  {
+   "key": "q997726-7-story-1pw4vfb",
+   "firstQueuedAtMs": 1795906986000,
+   "playedAtMs": 1795906986000
+  },
+  {
+   "key": "q997726-8-story-zayrhg",
+   "firstQueuedAtMs": 1795907003000,
+   "playedAtMs": 1795907003000
+  },
+  {
+   "key": "q997726-9-story-1nclnm8",
+   "firstQueuedAtMs": 1795907124000,
+   "playedAtMs": 1795907124000
+  },
+  {
+   "key": "q997726-10-story-2zpi3i",
+   "firstQueuedAtMs": 1795907138000,
+   "playedAtMs": 1795907138000
+  },
+  {
+   "key": "q997726-11-story-4blub3",
+   "firstQueuedAtMs": 1795907253000,
+   "playedAtMs": 1795907253000
+  },
+  {
+   "key": "q997726-12-story-1uato88",
+   "firstQueuedAtMs": 1795907269000,
+   "playedAtMs": 1795907269000
+  },
+  {
+   "key": "q997726-13-story-rbqo8y",
+   "firstQueuedAtMs": 1795907281000,
+   "playedAtMs": 1795907281000
+  },
+  {
+   "key": "q997726-14-story-qzqsk4",
+   "firstQueuedAtMs": 1795907300000,
+   "playedAtMs": 1795907300000
+  },
+  {
+   "key": "q997726-15-story-p8giea",
+   "firstQueuedAtMs": 1795907415000,
+   "playedAtMs": 1795907415000
+  },
+  {
+   "key": "q997726-16-story-1n9aum0",
+   "firstQueuedAtMs": 1795907428000,
+   "playedAtMs": 1795907428000
+  },
+  {
+   "key": "q997726-17-story-1lra3y6",
+   "firstQueuedAtMs": 1795907437000,
+   "playedAtMs": 1795907437000
+  },
+  {
+   "key": "q997726-18-story-1xx4c33",
+   "firstQueuedAtMs": 1795907456000,
+   "playedAtMs": 1795907456000
+  },
+  {
+   "key": "q997726-19-story-zwmqll",
+   "firstQueuedAtMs": 1795907530000,
+   "playedAtMs": 1795907530000
+  },
+  {
+   "key": "q997726-20-story-12amyv2",
+   "firstQueuedAtMs": 1795907542000,
+   "playedAtMs": 1795907542000
+  },
+  {
+   "key": "q997726-21-story-1i8vbrt",
+   "firstQueuedAtMs": 1795907652000,
+   "playedAtMs": 1795907652000
+  },
+  {
+   "key": "q997726-22-story-zdhr7x",
+   "firstQueuedAtMs": 1795907667000,
+   "playedAtMs": 1795907667000
+  },
+  {
+   "key": "q997726-23-story-1jhcr12",
+   "firstQueuedAtMs": 1795907684000,
+   "playedAtMs": 1795907684000
+  },
+  {
+   "key": "q997726-24-story-nmadmp",
+   "firstQueuedAtMs": 1795907810000,
+   "playedAtMs": 1795907810000
+  },
+  {
+   "key": "q997726-25-story-1v4gfp7",
+   "firstQueuedAtMs": 1795907837000,
+   "playedAtMs": 1795907837000
+  },
+  {
+   "key": "q997726-26-story-14095q",
+   "firstQueuedAtMs": 1795907853000,
+   "playedAtMs": 1795907853000
+  },
+  {
+   "key": "q997726-27-story-fwee9o",
+   "firstQueuedAtMs": 1795907871000,
+   "playedAtMs": 1795907871000
+  },
+  {
+   "key": "q997726-28-story-jv3yxx",
+   "firstQueuedAtMs": 1795907905000,
+   "playedAtMs": 1795907905000
+  },
+  {
+   "key": "q997726-29-story-t5jwo6",
+   "firstQueuedAtMs": 1795907924000,
+   "playedAtMs": 1795907924000
+  },
+  {
+   "key": "q997726-31-story-hmroqt",
+   "firstQueuedAtMs": 1795907982000,
+   "playedAtMs": 1795907982000
+  },
+  {
+   "key": "q997726-32-story-1fabxfz",
+   "firstQueuedAtMs": 1795908055000,
+   "playedAtMs": 1795908055000
+  },
+  {
+   "key": "q997726-33-story-ey16bb",
+   "firstQueuedAtMs": 1795908070000,
+   "playedAtMs": 1795908070000
+  },
+  {
+   "key": "q997726-34-story-17314wm",
+   "firstQueuedAtMs": 1795908083000,
+   "playedAtMs": 1795908083000
+  },
+  {
+   "key": "q997726-35-story-tbos33",
+   "firstQueuedAtMs": 1795908098000,
+   "playedAtMs": 1795908098000
+  },
+  {
+   "key": "q997726-36-story-12q34z3",
+   "firstQueuedAtMs": 1795908115000,
+   "playedAtMs": 1795908115000
+  },
+  {
+   "key": "q997726-37-story-105icsu",
+   "firstQueuedAtMs": 1795908134000,
+   "playedAtMs": 1795908134000
+  },
+  {
+   "key": "q997726-38-story-z0nyl",
+   "firstQueuedAtMs": 1795908148000,
+   "playedAtMs": 1795908148000
+  },
+  {
+   "key": "q997726-39-story-pti28g",
+   "firstQueuedAtMs": 1795908174000,
+   "playedAtMs": 1795908174000
+  },
+  {
+   "key": "q997726-40-story-1svrbur",
+   "firstQueuedAtMs": 1795908195000,
+   "playedAtMs": 1795908195000
+  },
+  {
+   "key": "q997726-41-story-7nym5a",
+   "firstQueuedAtMs": 1795908307000,
+   "playedAtMs": 1795908307000
+  },
+  {
+   "key": "q997726-42-story-hmyo5",
+   "firstQueuedAtMs": 1795908321000,
+   "playedAtMs": 1795908321000
+  },
+  {
+   "key": "q997726-43-story-ps6tlj",
+   "firstQueuedAtMs": 1795908398000,
+   "playedAtMs": 1795908398000
+  },
+  {
+   "key": "q997726-44-story-1snmr8v",
+   "firstQueuedAtMs": 1795908409000,
+   "playedAtMs": 1795908409000
+  },
+  {
+   "key": "q997726-45-story-17wt9j9",
+   "firstQueuedAtMs": 1795908423000,
+   "playedAtMs": 1795908423000
+  },
+  {
+   "key": "q997726-46-story-ncnygc",
+   "firstQueuedAtMs": 1795908440000,
+   "playedAtMs": 1795908440000
+  },
+  {
+   "key": "q997726-47-story-1fhwd30",
+   "firstQueuedAtMs": 1795908467000,
+   "playedAtMs": 1795908467000
   }
  ]
 }
