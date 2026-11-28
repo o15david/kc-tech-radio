@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T19:20:20.027Z",
- "lastSyncBucket": 997717,
- "lastSyncCarryInSeconds": 0,
+ "updatedAt": "2026-11-28T19:35:19.647Z",
+ "lastSyncBucket": 997718,
+ "lastSyncCarryInSeconds": 19,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -48304,6 +48304,281 @@
    "key": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
    "firstQueuedAtMs": 1795890600000,
    "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248810",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4457489",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249593",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.stlmag.com/uncategorized/best-toy-stores-in-st-louis/",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3194486",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/court-grants-final-approval-to-7b-roundup-class-settlement",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796038",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58321",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.stlpr.org/news-briefs/2026-11-28/snow-storm-damage-shuts-down-tower-grove-park",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58313",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58309",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689600",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58287",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58290",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58277",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/the-808-ranch-names-grant-sardella-director-of-cattle-operations",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58268",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/wwe-wrestler-bronson-reed-dead-38/",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58247",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.kosu.org/u-s-news/2026-11-28/linguist-finds-oldest-louisiana-creole-recordings-offering-hope-to-save-the-language",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "bb163dee-be5a-4c85-93bf-307a099125fd",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "df5651f2-81c8-41ea-8c97-b123775759f4",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://kcsoccerjournal.com/?p=8787",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.wpr.org/?p=502224",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://kfor.com/?p=3565881",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/rollins-issues-statement-after-lead-detonation-in-iowa",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "bcfa0307-c10f-4702-b42f-701494822e00",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689554",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "aa418afa-c917-4fbe-b1ca-f0081cc285ab",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "9ace2823-5a4d-4326-994c-bfbeadcafa9b",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249376",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "5e938db4-76da-4535-974e-9df71817fbcf",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "ca75df89-6a9d-44d2-bdc2-889342dd945d",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.iowapublicradio.org/environment/2026-11-23/university-iowa-researchers-environmental-monitoring-lead-detonation-army",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689592",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3212783",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689472",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "ea9dc1a8-bb5d-4c81-b5ef-798a30a3a3be",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://spectrum.ieee.org/fighting-back-against-deep-fakes",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249329",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8301993",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3212708",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "3eb6baaa-8d92-42fc-9635-b58ccc9d0ae6",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "4866763c-2281-4e40-a291-455ee5dd8505",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "34605ac2-7465-4a67-94c7-a4e532f63b91",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "93d67375-24d0-4314-8077-f2fa9bc94e78",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://southdakotasearchlight.com/?post_type=republished&p=26188",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689565",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249332",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "ffd210bd-9fd8-4271-a5ce-81f61b9c29fa",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "71b39766-6614-434f-8d38-db6e23ca68e0",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "00be103e-5635-430a-9d86-f5b066a219e8",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3212703",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "8a97e7e8-3fc9-415c-b744-1320535b1e02",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
+  },
+  {
+   "key": "2c3e4419-05d4-4466-8792-efa8f75467a8",
+   "firstQueuedAtMs": 1795892400000,
+   "playedAtMs": 1795892400000
   }
  ]
 }
