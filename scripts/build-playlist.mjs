@@ -86,3 +86,43 @@ console.log(
     `queueSeconds=${payload.queueSeconds} neverAired=${payload.neverAiredStories} ` +
     `poolNeverAired=${payload.poolNeverAired} servicePadSeconds=${payload.servicePadSeconds}`
 );
+
+// PLAYING IMMEDIATELY (David, Nov 28, 2026): a fast playlist is only
+// half of "audio starts right away when a listener clicks play". The
+// player joins at the on-air segment, so that segment's MP3 (and the
+// run of segments behind it) must already exist before anyone
+// clicks. /api/audio answers with year-long immutable cache headers,
+// so rendering a segment once here puts it in the Vercel CDN for
+// every listener. Warm the window around the live position: the
+// on-air segment, the one before it, and the next dozen. Static-file
+// segments (jingles, Jukebox tracks) need no render and are skipped.
+const SITE_ORIGIN = 'https://kc-tech-radio.vercel.app';
+const onAirIndex =
+  built.timeline && built.timeline.onAir ? built.timeline.onAir.index : 0;
+const warmFrom = Math.max(0, onAirIndex - 1);
+const warmTo = Math.min(payload.segments.length, onAirIndex + 13);
+const warmUrls = payload.segments
+  .slice(warmFrom, warmTo)
+  .map((s) => s.audioUrl)
+  .filter((u) => typeof u === 'string' && u.startsWith('/api/audio'))
+  .map((u) => SITE_ORIGIN + u);
+let warmed = 0;
+let warmFailed = 0;
+for (let i = 0; i < warmUrls.length; i += 4) {
+  const wave = warmUrls.slice(i, i + 4);
+  const results = await Promise.allSettled(
+    wave.map((u) =>
+      fetch(u, { signal: AbortSignal.timeout(45000) }).then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.arrayBuffer();
+      })
+    )
+  );
+  for (const r of results) {
+    if (r.status === 'fulfilled') warmed += 1;
+    else warmFailed += 1;
+  }
+}
+console.log(
+  `audio warmed: ${warmed} segments around live position (index ${onAirIndex}), ${warmFailed} failed`
+);
