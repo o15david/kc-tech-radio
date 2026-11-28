@@ -39,9 +39,7 @@ const { parsePlayedStoreDoc } = await import('../lib/played.js');
 const repoRoot = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const storePath = path.join(repoRoot, 'data', 'played-stories.json');
 const outPath = path.join(repoRoot, 'data', 'playlist.json');
-
-const now = Date.now();
-const bucket = Math.floor(now / BUCKET_MS);
+const nextOutPath = path.join(repoRoot, 'data', 'playlist-next.json');
 
 let playedStore = { map: new Map(), lastSyncBucket: null, lastSyncCarryInSeconds: null };
 try {
@@ -52,33 +50,39 @@ try {
 }
 
 const [pool, weather] = await Promise.all([getNewsPool(), getKansasCityWeather()]);
-const built = buildPlaylist(pool, weather, now, [], playedStore);
 
-const payload = {
-  station: 'KC Tech Radio',
-  timeZone: TIME_ZONE,
-  bucket,
-  generatedAt: built.generatedAt,
-  queueSeconds: built.queueSeconds,
-  bufferSeconds: built.bufferSeconds,
-  bufferMinutes: Math.round((built.bufferSeconds / 60) * 10) / 10,
-  callerCount: built.callerCount,
-  topicGuardSkipped: built.topicGuardSkipped,
-  entityBudgetSkipped: built.entityBudgetSkipped,
-  expiredStories: built.expiredStories,
-  expiredPerformances: built.expiredPerformances,
-  ageCappedStories: built.ageCappedStories,
-  neverAiredStories: built.neverAiredStories,
-  recycledStories: built.recycledStories,
-  poolNeverAired: built.poolNeverAired,
-  poolRecycled: built.poolRecycled,
-  playedExcludedStories: built.playedExcludedStories,
-  playedStoreSize: built.playedStoreSize,
-  servicePadSeconds: built.servicePadSeconds,
-  timeline: built.timeline,
-  mix: built.mix,
-  segments: built.segments,
-};
+function toPayload(built, forBucket) {
+  return {
+    station: 'KC Tech Radio',
+    timeZone: TIME_ZONE,
+    bucket: forBucket,
+    generatedAt: built.generatedAt,
+    queueSeconds: built.queueSeconds,
+    bufferSeconds: built.bufferSeconds,
+    bufferMinutes: Math.round((built.bufferSeconds / 60) * 10) / 10,
+    callerCount: built.callerCount,
+    topicGuardSkipped: built.topicGuardSkipped,
+    entityBudgetSkipped: built.entityBudgetSkipped,
+    expiredStories: built.expiredStories,
+    expiredPerformances: built.expiredPerformances,
+    ageCappedStories: built.ageCappedStories,
+    neverAiredStories: built.neverAiredStories,
+    recycledStories: built.recycledStories,
+    poolNeverAired: built.poolNeverAired,
+    poolRecycled: built.poolRecycled,
+    playedExcludedStories: built.playedExcludedStories,
+    playedStoreSize: built.playedStoreSize,
+    servicePadSeconds: built.servicePadSeconds,
+    timeline: built.timeline,
+    mix: built.mix,
+    segments: built.segments,
+  };
+}
+
+const now = Date.now();
+const bucket = Math.floor(now / BUCKET_MS);
+const built = buildPlaylist(pool, weather, now, [], playedStore);
+const payload = toPayload(built, bucket);
 
 await writeFile(outPath, JSON.stringify(payload, null, 2) + '\n', 'utf8');
 console.log(
@@ -86,6 +90,29 @@ console.log(
     `queueSeconds=${payload.queueSeconds} neverAired=${payload.neverAiredStories} ` +
     `poolNeverAired=${payload.poolNeverAired} servicePadSeconds=${payload.servicePadSeconds}`
 );
+
+// NEXT BUCKET PREBUILD (Nov 28, 2026, stage two): at a bucket
+// rollover, every server instance used to live-build its own queue
+// from its own pool snapshot for the first minutes of the bucket, so
+// listeners briefly heard divergent broadcasts and the displayed
+// up-next could differ from what played. Building the next bucket
+// during the current one removes that window: the exclusion walk
+// models the current bucket's consumption, so the next queue starts
+// where this one ends. The pool snapshot is from build time; stories
+// published later in the current bucket land in later queues.
+try {
+  const nextBucket = bucket + 1;
+  const nextBuilt = buildPlaylist(pool, weather, nextBucket * BUCKET_MS, [], playedStore);
+  const nextPayload = toPayload(nextBuilt, nextBucket);
+  await writeFile(nextOutPath, JSON.stringify(nextPayload, null, 2) + '\n', 'utf8');
+  console.log(
+    `playlist-next built: bucket=${nextBucket} segments=${nextPayload.segments.length} ` +
+      `queueSeconds=${nextPayload.queueSeconds} neverAired=${nextPayload.neverAiredStories} ` +
+      `poolNeverAired=${nextPayload.poolNeverAired} servicePadSeconds=${nextPayload.servicePadSeconds}`
+  );
+} catch (err) {
+  console.log(`playlist-next build failed (current bucket unaffected): ${err && err.message ? err.message : err}`);
+}
 
 // PLAYING IMMEDIATELY (David, Nov 28, 2026): a fast playlist is only
 // half of "audio starts right away when a listener clicks play". The
