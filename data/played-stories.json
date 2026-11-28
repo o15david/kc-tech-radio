@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T20:20:15.362Z",
- "lastSyncBucket": 997719,
- "lastSyncCarryInSeconds": 94.20000000000005,
+ "updatedAt": "2026-11-28T20:35:59.690Z",
+ "lastSyncBucket": 997720,
+ "lastSyncCarryInSeconds": 52.40000000000009,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -48449,6 +48449,171 @@
    "key": "https://www.theverge.com/?p=1042303",
    "firstQueuedAtMs": 1795894200000,
    "playedAtMs": 1795894200000
+  },
+  {
+   "key": "https://www.paymentsdive.com/news/federal-reserve-president-faster-payments-fednow/875321/",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/baby-boom-14-nurses-same-cardiac-unit-were-pregnant-2026/",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249589",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "1d51828b-ef4f-4449-b538-e1c60e331717",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.northernpublicradio.org/wnij-news/2026-11-27/how-to-tell-when-students-are-ready-for-thanksgiving-break-teachers-lounge-radio-show",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6131936",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://littlevillagemag.com/?p=543448",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3212984",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://thehill.com/?p=6246229",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://urbanmilwaukee.com/?p=1240576",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "791126c0-454c-4f85-87f0-4c3817d27288",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://kentuckylantern.com/?p=43369",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "d96f10b4-b414-479a-a4a9-eb29df4f8210",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "74554796",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://corridorbusiness.com/?p=136723",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://kcsoccerjournal.com/?p=8824",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://reason.com/?p=8406565",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "78622b71-2b45-4e20-9602-c7eeddee274e",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://urbanmilwaukee.com/?p=1243097",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "5dc128aa-cf63-4a8c-a3d9-1311b784d4ad",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/iowa-delegation-builds-ag-trade-ties-in-japan-south-korea",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.wyso.org/news/2026-11-23/tribal-firm-with-dayton-footprint-lands-34m-contract-with-nasa",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.wglt.org/business-and-economy/2026-11-23/state-farm-innovation-executive-helps-launch-new-startups-from-a-legacy-company",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://chicagoreader.com/?p=11076972",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "f35439b8-c3cb-433c-81ab-b4563f3dbd68",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/fareway-announces-internal-promotions-csuite-executives/875458/",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://news.illinois.edu/?p=39455",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605716",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://themaneater.com/?p=138171",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://chicagoreader.com/?p=11076871",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
+  },
+  {
+   "key": "https://agfundernews.com/?p=58813",
+   "firstQueuedAtMs": 1795896000000,
+   "playedAtMs": 1795896000000
   }
  ]
 }
