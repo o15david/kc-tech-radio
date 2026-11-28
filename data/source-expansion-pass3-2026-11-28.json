@@ -1,0 +1,1690 @@
+{
+ "note": "KC Tech Radio source expansion pass 3, Nov 28, 2026 (David's authorization: expand the sources or whatever is needed to keep the parameters and keep the news rolling in). Every add was verified live on Nov 28, 2026 with the station's own parser (lib/rss.js): HTTP 200, parses, current items with usable title/link/date, English-dominant. Rates are stories/day estimated from the feed window (dated items / span between oldest and newest dated item, 50-item ingest cap applied, windows under a day counted at their item count), the same method as passes 1 and 2; itemsInLast7Days is recorded alongside so bursty and batch-posting feeds can be spotted. Measurement again fell on the Saturday of Thanksgiving week, so weekday publishers (the sixteen Industry Dive wires, university newsrooms, public radio newsrooms) are understated and eight adds carry flags instead of rejections, following the earlier passes' precedent. Headline results: two working Kansas City metro wires the earlier passes missed (Courier-Tribune of Liberty and The Examiner of Independence), the Tegna syndication pattern (KSDK St. Louis, KARE 11), sixteen Industry Dive trade wires, and depth across Midwest public radio, nonprofit newsrooms, alt-weeklies, and student papers. No national adds and one global add, keeping the mainstream wire outermost. No AI-desk add verified: the AI candidates were how-to class, stale, or bot-walled (see rejects).",
+ "generatedAt": "2026-11-28T20:30:00.000Z",
+ "adds": [
+  {
+   "name": "Courier-Tribune",
+   "url": "https://www.mycouriertribune.com/feed/",
+   "category": "local",
+   "storiesPerDay": 4.7,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2.1,
+   "newestItemAgeDays": 1.1,
+   "notes": "Liberty, Smithville, and Kearney news; a working Kansas City metro wire the earlier passes missed."
+  },
+  {
+   "name": "The Examiner",
+   "url": "https://www.examiner.net/feed/",
+   "category": "local",
+   "storiesPerDay": 10,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 0.8,
+   "newestItemAgeDays": 0.1,
+   "notes": "Independence and Blue Springs daily; the second working metro wire found this pass."
+  },
+  {
+   "name": "KSDK St. Louis",
+   "url": "https://www.ksdk.com/feeds/syndication/rss/news",
+   "category": "state",
+   "storiesPerDay": 18.3,
+   "itemsInLast7Days": 40,
+   "itemsInWindow": 40,
+   "windowSpanDays": 2.2,
+   "newestItemAgeDays": 0,
+   "notes": "Tegna NBC affiliate for St. Louis; the Tegna syndication pattern also unlocked KARE 11. Some shared Tegna national copy rides along, as with the other TV wires."
+  },
+  {
+   "name": "High Plains Public Radio",
+   "url": "https://www.hppr.org/news.rss",
+   "category": "state",
+   "storiesPerDay": 5.4,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1.9,
+   "newestItemAgeDays": 0.3,
+   "notes": "Western Kansas public radio (Garden City); the /news.rss pattern again."
+  },
+  {
+   "name": "KRCU Cape Girardeau",
+   "url": "https://www.krcu.org/news.rss",
+   "category": "state",
+   "storiesPerDay": 0.9,
+   "itemsInLast7Days": 4,
+   "itemsInWindow": 10,
+   "windowSpanDays": 11.2,
+   "newestItemAgeDays": 3.6,
+   "notes": "FLAGGED, thin: 0.9/day and newest item 3.6 days old at measure, but the only Cape Girardeau / Southeast Missouri voice in the state ring; watch on the health endpoint."
+  },
+  {
+   "name": "The Maneater",
+   "url": "https://themaneater.com/feed/",
+   "category": "state",
+   "storiesPerDay": 1.4,
+   "itemsInLast7Days": 9,
+   "itemsInWindow": 10,
+   "windowSpanDays": 6.9,
+   "newestItemAgeDays": 0.2,
+   "notes": "University of Missouri student newspaper, Columbia; news and campus coverage with sports mixed in."
+  },
+  {
+   "name": "Kansas State Collegian",
+   "url": "https://kstatecollegian.com/feed/",
+   "category": "state",
+   "storiesPerDay": 2.5,
+   "itemsInLast7Days": 5,
+   "itemsInWindow": 5,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 1.1,
+   "notes": "FLAGGED: Kansas State student newspaper; the sampled window was sports-heavy on the Farmageddon rivalry weekend, news runs on weekdays."
+  },
+  {
+   "name": "KARE 11 Minneapolis",
+   "url": "https://www.kare11.com/feeds/syndication/rss/news",
+   "category": "regional",
+   "storiesPerDay": 19,
+   "itemsInLast7Days": 40,
+   "itemsInWindow": 40,
+   "windowSpanDays": 2.1,
+   "newestItemAgeDays": 0,
+   "notes": "Tegna syndication pattern; Minneapolis-St. Paul NBC affiliate wire."
+  },
+  {
+   "name": "WCPO Cincinnati",
+   "url": "https://www.wcpo.com/news.rss",
+   "category": "regional",
+   "storiesPerDay": 23.3,
+   "itemsInLast7Days": 30,
+   "itemsInWindow": 30,
+   "windowSpanDays": 1.3,
+   "newestItemAgeDays": 0,
+   "notes": "Scripps pattern (the KJRH/KMTV pattern); Cincinnati ABC affiliate wire."
+  },
+  {
+   "name": "WREG Memphis",
+   "url": "https://wreg.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 9,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 20,
+   "windowSpanDays": 2.2,
+   "newestItemAgeDays": 0.7,
+   "notes": "Nexstar pattern; Memphis CBS affiliate wire."
+  },
+  {
+   "name": "KCAU Sioux City",
+   "url": "https://www.kcau9.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 10.3,
+   "itemsInLast7Days": 24,
+   "itemsInWindow": 24,
+   "windowSpanDays": 2.3,
+   "newestItemAgeDays": 0.6,
+   "notes": "Nexstar pattern; Sioux City ABC affiliate wire."
+  },
+  {
+   "name": "KELO Sioux Falls",
+   "url": "https://www.keloland.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 10,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 0.9,
+   "newestItemAgeDays": 0.1,
+   "notes": "Nexstar pattern; Sioux Falls wire. Sub-day window, rate counted at the window per the pass 2 convention."
+  },
+  {
+   "name": "WISN Milwaukee",
+   "url": "https://www.wisn.com/topstories-rss",
+   "category": "regional",
+   "storiesPerDay": 20,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 20,
+   "windowSpanDays": 0.3,
+   "newestItemAgeDays": 0,
+   "notes": "Hearst pattern; Milwaukee ABC affiliate wire. Sub-day window, rate counted at the window per the pass 2 convention."
+  },
+  {
+   "name": "KUAF Fayetteville",
+   "url": "https://www.kuaf.com/news.rss",
+   "category": "regional",
+   "storiesPerDay": 5,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 3,
+   "notes": "FLAGGED: Northwest Arkansas public radio; newest item 3 days old at measure (holiday weekend), window rate healthy."
+  },
+  {
+   "name": "WGLT Bloomington",
+   "url": "https://www.wglt.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 2.9,
+   "itemsInLast7Days": 12,
+   "itemsInWindow": 12,
+   "windowSpanDays": 4.2,
+   "newestItemAgeDays": 0.9,
+   "notes": "Illinois State University public radio, Bloomington-Normal."
+  },
+  {
+   "name": "WNIJ Northern Illinois",
+   "url": "https://www.wnij.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 2.7,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 3.7,
+   "newestItemAgeDays": 1.2,
+   "notes": "Northern Public Radio, DeKalb / Rockford."
+  },
+  {
+   "name": "WVIK Quad Cities",
+   "url": "https://www.wvik.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 1.4,
+   "itemsInLast7Days": 9,
+   "itemsInWindow": 10,
+   "windowSpanDays": 7,
+   "newestItemAgeDays": 0.4,
+   "notes": "Quad Cities public radio, Rock Island."
+  },
+  {
+   "name": "WOSU Columbus",
+   "url": "https://www.wosu.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 10,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1,
+   "newestItemAgeDays": 3,
+   "notes": "FLAGGED: Columbus public media; newest item 3 days old at measure (holiday weekend), 10 items in the window day."
+  },
+  {
+   "name": "WKAR East Lansing",
+   "url": "https://www.wkar.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 8,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1.3,
+   "newestItemAgeDays": 2.9,
+   "notes": "FLAGGED: Michigan State public media; newest item 2.9 days old at measure (holiday weekend)."
+  },
+  {
+   "name": "Louisville Public Media",
+   "url": "https://www.lpm.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 3.2,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 3.1,
+   "newestItemAgeDays": 0.1,
+   "notes": "Louisville public media (WFPL) newsroom, Kentucky."
+  },
+  {
+   "name": "WDET Detroit",
+   "url": "https://www.wdet.org/feed/",
+   "category": "regional",
+   "storiesPerDay": 3,
+   "itemsInLast7Days": 17,
+   "itemsInWindow": 50,
+   "windowSpanDays": 16.8,
+   "newestItemAgeDays": 1.2,
+   "notes": "Detroit public radio; /news.rss 404s, the WordPress /feed/ wire works."
+  },
+  {
+   "name": "WCMU Public Radio",
+   "url": "https://www.wcmu.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 3.4,
+   "itemsInLast7Days": 6,
+   "itemsInWindow": 6,
+   "windowSpanDays": 1.8,
+   "newestItemAgeDays": 1.2,
+   "notes": "Central Michigan University public radio, Mount Pleasant."
+  },
+  {
+   "name": "WVPE South Bend",
+   "url": "https://www.wvpe.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 2.6,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 3.8,
+   "newestItemAgeDays": 1.1,
+   "notes": "South Bend / Elkhart public radio."
+  },
+  {
+   "name": "WYSO Yellow Springs",
+   "url": "https://www.wyso.org/news.rss",
+   "category": "regional",
+   "storiesPerDay": 1.5,
+   "itemsInLast7Days": 7,
+   "itemsInWindow": 10,
+   "windowSpanDays": 6.6,
+   "newestItemAgeDays": 2.3,
+   "notes": "Dayton-area public radio, Yellow Springs, Ohio."
+  },
+  {
+   "name": "Kentucky Lantern",
+   "url": "https://kentuckylantern.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 3.6,
+   "itemsInLast7Days": 18,
+   "itemsInWindow": 100,
+   "windowSpanDays": 14.1,
+   "newestItemAgeDays": 2.3,
+   "notes": "States Newsroom nonprofit statehouse wire for Kentucky, the one family outlet in the near region not already carried."
+  },
+  {
+   "name": "Tennessee Lookout",
+   "url": "https://tennesseelookout.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 4.5,
+   "itemsInLast7Days": 23,
+   "itemsInWindow": 100,
+   "windowSpanDays": 11,
+   "newestItemAgeDays": 1.4,
+   "notes": "States Newsroom nonprofit statehouse wire for Tennessee."
+  },
+  {
+   "name": "Iowa Starting Line",
+   "url": "https://iowastartingline.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 1.9,
+   "itemsInLast7Days": 4,
+   "itemsInWindow": 10,
+   "windowSpanDays": 5.2,
+   "newestItemAgeDays": 4.1,
+   "notes": "FLAGGED: independent Iowa news site; newest item 4.1 days old at measure (holiday week)."
+  },
+  {
+   "name": "Urban Milwaukee",
+   "url": "https://urbanmilwaukee.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 12.4,
+   "itemsInLast7Days": 50,
+   "itemsInWindow": 60,
+   "windowSpanDays": 4,
+   "newestItemAgeDays": 0.1,
+   "notes": "Independent Milwaukee city news site; high-volume city hall and development coverage."
+  },
+  {
+   "name": "Mirror Indy",
+   "url": "https://mirrorindy.org/feed/",
+   "category": "regional",
+   "storiesPerDay": 5.3,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1.9,
+   "newestItemAgeDays": 3,
+   "notes": "Nonprofit Indianapolis newsroom (Free Press Indiana)."
+  },
+  {
+   "name": "Signal Cleveland",
+   "url": "https://signalcleveland.org/feed/",
+   "category": "regional",
+   "storiesPerDay": 5,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 3.6,
+   "notes": "Nonprofit Cleveland newsroom; sampled window includes a Cleveland hospitals adopting AI scribes story, squarely in the station lens."
+  },
+  {
+   "name": "Chicago Reader",
+   "url": "https://www.chicagoreader.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 3.6,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 100,
+   "windowSpanDays": 13.9,
+   "newestItemAgeDays": 1.3,
+   "notes": "Chicago alt-weekly; arts and city coverage."
+  },
+  {
+   "name": "Daily Memphian",
+   "url": "https://dailymemphian.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 20,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 20,
+   "windowSpanDays": 0.9,
+   "newestItemAgeDays": 0,
+   "notes": "Nonprofit Memphis daily; high-volume metro wire."
+  },
+  {
+   "name": "Memphis Flyer",
+   "url": "https://www.memphisflyer.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 3.1,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 3.3,
+   "newestItemAgeDays": 0.2,
+   "notes": "Memphis alt-weekly; the feed mixes civic coverage (a West Tennessee data-center megasite story in the window) with Grizzlies recaps."
+  },
+  {
+   "name": "Little Village",
+   "url": "https://littlevillagemag.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 2.2,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 18,
+   "windowSpanDays": 8.3,
+   "newestItemAgeDays": 2.9,
+   "notes": "Iowa City arts and news magazine."
+  },
+  {
+   "name": "Star Tribune",
+   "url": "https://www.startribune.com/rss/",
+   "category": "regional",
+   "storiesPerDay": 9.7,
+   "itemsInLast7Days": 13,
+   "itemsInWindow": 13,
+   "windowSpanDays": 1.3,
+   "newestItemAgeDays": 0,
+   "notes": "Minneapolis metro daily; the /rss/ wire works from this network."
+  },
+  {
+   "name": "Minnesota Daily",
+   "url": "https://mndaily.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 2.4,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 4.2,
+   "newestItemAgeDays": 0.6,
+   "notes": "University of Minnesota student newspaper."
+  },
+  {
+   "name": "Badger Herald",
+   "url": "https://badgerherald.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 5.5,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1.8,
+   "newestItemAgeDays": 2.2,
+   "notes": "University of Wisconsin student newspaper, Madison."
+  },
+  {
+   "name": "Illinois Times",
+   "url": "https://www.illinoistimes.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 10,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 0.5,
+   "newestItemAgeDays": 3,
+   "notes": "Springfield alt-weekly. Sub-day window, rate counted at the window per the pass 2 convention."
+  },
+  {
+   "name": "Indiana Citizen",
+   "url": "https://indianacitizen.org/feed/",
+   "category": "regional",
+   "storiesPerDay": 5.1,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 1.2,
+   "notes": "Nonprofit Indiana statehouse newsroom."
+  },
+  {
+   "name": "Cincinnati CityBeat",
+   "url": "https://www.citybeat.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 3.6,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2.8,
+   "newestItemAgeDays": 0.4,
+   "notes": "Cincinnati alt-weekly."
+  },
+  {
+   "name": "The Reader Omaha",
+   "url": "https://thereader.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 1.4,
+   "itemsInLast7Days": 7,
+   "itemsInWindow": 10,
+   "windowSpanDays": 7,
+   "newestItemAgeDays": 1,
+   "notes": "Omaha alt-weekly."
+  },
+  {
+   "name": "Corridor Business Journal",
+   "url": "https://corridorbusiness.com/feed/",
+   "category": "regional",
+   "storiesPerDay": 9,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1.1,
+   "newestItemAgeDays": 3,
+   "notes": "Cedar Rapids / Iowa City business journal; some sports and opinion mixed into the window."
+  },
+  {
+   "name": "Illinois News Bureau",
+   "url": "https://news.illinois.edu/feed/",
+   "category": "science",
+   "storiesPerDay": 1,
+   "itemsInLast7Days": 2,
+   "itemsInWindow": 7,
+   "windowSpanDays": 7.3,
+   "newestItemAgeDays": 2.8,
+   "notes": "FLAGGED, thin over the holiday: flagship University of Illinois research wire; newest item 2.8 days old at measure."
+  },
+  {
+   "name": "Ohio State News",
+   "url": "https://news.osu.edu/feed/",
+   "category": "science",
+   "storiesPerDay": 1.1,
+   "itemsInLast7Days": 4,
+   "itemsInWindow": 25,
+   "windowSpanDays": 22.2,
+   "newestItemAgeDays": 3.1,
+   "notes": "Ohio State research newsroom; steady ~1/day across a 22-day window."
+  },
+  {
+   "name": "Purdue Newsroom",
+   "url": "https://www.purdue.edu/newsroom/feed/",
+   "category": "science",
+   "storiesPerDay": 1.1,
+   "itemsInLast7Days": 5,
+   "itemsInWindow": 10,
+   "windowSpanDays": 9.2,
+   "newestItemAgeDays": 3.1,
+   "notes": "FLAGGED: Purdue research wire; the /newsroom/rss.xml endpoint 404s, /newsroom/feed/ works; newest item 3.1 days old at measure."
+  },
+  {
+   "name": "UT Austin News",
+   "url": "https://news.utexas.edu/feed/",
+   "category": "science",
+   "storiesPerDay": 2,
+   "itemsInLast7Days": 9,
+   "itemsInWindow": 10,
+   "windowSpanDays": 4.9,
+   "newestItemAgeDays": 3.1,
+   "notes": "University of Texas research newsroom."
+  },
+  {
+   "name": "Northeastern News",
+   "url": "https://news.northeastern.edu/feed/",
+   "category": "science",
+   "storiesPerDay": 2.5,
+   "itemsInLast7Days": 13,
+   "itemsInWindow": 25,
+   "windowSpanDays": 9.9,
+   "newestItemAgeDays": 1,
+   "notes": "Northeastern University newsroom; campus-life items mixed with research coverage."
+  },
+  {
+   "name": "NASA Science",
+   "url": "https://science.nasa.gov/feed/",
+   "category": "science",
+   "storiesPerDay": 8,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1.3,
+   "newestItemAgeDays": 0.1,
+   "notes": "Deeper pull: the NASA Science desk, distinct from the roster NASA news-release wire (missions, APOD, science features)."
+  },
+  {
+   "name": "Mongabay",
+   "url": "https://news.mongabay.com/feed/",
+   "category": "science",
+   "storiesPerDay": 11.1,
+   "itemsInLast7Days": 32,
+   "itemsInWindow": 32,
+   "windowSpanDays": 2.9,
+   "newestItemAgeDays": 0.5,
+   "notes": "Nonprofit environmental newsroom; high-volume global environment and conservation wire."
+  },
+  {
+   "name": "Earth.com",
+   "url": "https://www.earth.com/feed/",
+   "category": "science",
+   "storiesPerDay": 20,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 20,
+   "windowSpanDays": 0.8,
+   "newestItemAgeDays": 0.1,
+   "notes": "High-volume science news site summarizing new studies; same class as the roster ScienceAlert and Daily Galaxy wires."
+  },
+  {
+   "name": "ScienceBlog",
+   "url": "https://scienceblog.com/feed/",
+   "category": "science",
+   "storiesPerDay": 3,
+   "itemsInLast7Days": 18,
+   "itemsInWindow": 20,
+   "windowSpanDays": 6.7,
+   "newestItemAgeDays": 0.5,
+   "notes": "Research-release aggregator with summaries; same class as the roster Futurity wire."
+  },
+  {
+   "name": "Big Think",
+   "url": "https://bigthink.com/feed/",
+   "category": "science",
+   "storiesPerDay": 3.3,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 3.1,
+   "newestItemAgeDays": 1.2,
+   "notes": "Science and ideas magazine; Ask Ethan astrophysics column in the window."
+  },
+  {
+   "name": "CIO Dive",
+   "url": "https://www.ciodive.com/feeds/news/",
+   "category": "tech",
+   "storiesPerDay": 3.1,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 3.3,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive trade wire for enterprise IT leadership. Weekday publisher measured on a holiday Saturday; rate is conservative."
+  },
+  {
+   "name": "Cybersecurity Dive",
+   "url": "https://www.cybersecuritydive.com/feeds/news/",
+   "category": "tech",
+   "storiesPerDay": 2.2,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 4.5,
+   "newestItemAgeDays": 0.9,
+   "notes": "Industry Dive trade wire for security. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Smart Cities Dive",
+   "url": "https://www.smartcitiesdive.com/feeds/news/",
+   "category": "tech",
+   "storiesPerDay": 2,
+   "itemsInLast7Days": 8,
+   "itemsInWindow": 10,
+   "windowSpanDays": 5,
+   "newestItemAgeDays": 3.2,
+   "notes": "Industry Dive trade wire for civic technology and city innovation. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "9to5Mac",
+   "url": "https://9to5mac.com/feed/",
+   "category": "tech",
+   "storiesPerDay": 21.7,
+   "itemsInLast7Days": 50,
+   "itemsInWindow": 100,
+   "windowSpanDays": 2.3,
+   "newestItemAgeDays": 0,
+   "notes": "Apple news wire, high volume. Deal posts mix with news and spike on shopping weekends (measured on Black Friday weekend); the news wire underneath is the value."
+  },
+  {
+   "name": "MacRumors",
+   "url": "https://feeds.macrumors.com/MacRumors-All",
+   "category": "tech",
+   "storiesPerDay": 11.5,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 20,
+   "windowSpanDays": 1.7,
+   "newestItemAgeDays": 0.2,
+   "notes": "Apple news wire; some price-drop posts mixed with news, inflated by the shopping weekend."
+  },
+  {
+   "name": "9to5Google",
+   "url": "https://9to5google.com/feed/",
+   "category": "tech",
+   "storiesPerDay": 16.6,
+   "itemsInLast7Days": 50,
+   "itemsInWindow": 100,
+   "windowSpanDays": 3,
+   "newestItemAgeDays": 0.1,
+   "notes": "Google and Android news wire, high volume; deal posts mix with news and features, inflated by the shopping weekend."
+  },
+  {
+   "name": "AppleInsider",
+   "url": "https://appleinsider.com/rss/news/",
+   "category": "tech",
+   "storiesPerDay": 9.6,
+   "itemsInLast7Days": 50,
+   "itemsInWindow": 50,
+   "windowSpanDays": 5.2,
+   "newestItemAgeDays": 0,
+   "notes": "Apple news wire."
+  },
+  {
+   "name": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/feeds/all",
+   "category": "tech",
+   "storiesPerDay": 42.8,
+   "itemsInLast7Days": 50,
+   "itemsInWindow": 50,
+   "windowSpanDays": 1.2,
+   "newestItemAgeDays": 0.1,
+   "notes": "PC hardware newsroom (RAM pricing, AI racks, silicon in the window); deal posts are a minority of the sampled window even on Black Friday weekend. Highest measured rate in the pass."
+  },
+  {
+   "name": "The Next Web",
+   "url": "https://thenextweb.com/feed",
+   "category": "tech",
+   "storiesPerDay": 10,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 0.9,
+   "newestItemAgeDays": 0.3,
+   "notes": "European tech news wire."
+  },
+  {
+   "name": "Interesting Engineering",
+   "url": "https://interestingengineering.com/feed",
+   "category": "tech",
+   "storiesPerDay": 10,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 0.1,
+   "newestItemAgeDays": 0.1,
+   "notes": "Engineering and technology news site, fast wire. Sub-day window, rate counted at the window per the pass 2 convention."
+  },
+  {
+   "name": "Defense One",
+   "url": "https://www.defenseone.com/rss/all/",
+   "category": "tech",
+   "storiesPerDay": 2.6,
+   "itemsInLast7Days": 5,
+   "itemsInWindow": 23,
+   "windowSpanDays": 8.9,
+   "newestItemAgeDays": 3.2,
+   "notes": "Defense policy and technology; sibling of the roster Nextgov and Government Executive wires, same /rss/all/ pattern."
+  },
+  {
+   "name": "Federal News Network",
+   "url": "https://federalnewsnetwork.com/feed/",
+   "category": "tech",
+   "storiesPerDay": 6.6,
+   "itemsInLast7Days": 15,
+   "itemsInWindow": 15,
+   "windowSpanDays": 2.3,
+   "newestItemAgeDays": 0.9,
+   "notes": "Federal technology and workforce news; an Air Force cloud breach story led the window, shared DNA with the roster gov-tech wires."
+  },
+  {
+   "name": "The War Zone",
+   "url": "https://www.twz.com/feed",
+   "category": "tech",
+   "storiesPerDay": 3.4,
+   "itemsInLast7Days": 19,
+   "itemsInWindow": 34,
+   "windowSpanDays": 10,
+   "newestItemAgeDays": 0.1,
+   "notes": "Defense technology news (TWZ)."
+  },
+  {
+   "name": "The Drive",
+   "url": "https://www.thedrive.com/feed",
+   "category": "tech",
+   "storiesPerDay": 13.6,
+   "itemsInLast7Days": 17,
+   "itemsInWindow": 17,
+   "windowSpanDays": 1.3,
+   "newestItemAgeDays": 0,
+   "notes": "Automotive news wire."
+  },
+  {
+   "name": "Jalopnik",
+   "url": "https://jalopnik.com/rss",
+   "category": "tech",
+   "storiesPerDay": 9.9,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 20,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 0,
+   "notes": "Automotive news wire."
+  },
+  {
+   "name": "Light Reading",
+   "url": "https://www.lightreading.com/rss.xml",
+   "category": "tech",
+   "storiesPerDay": 5.1,
+   "itemsInLast7Days": 29,
+   "itemsInWindow": 50,
+   "windowSpanDays": 9.7,
+   "newestItemAgeDays": 1.3,
+   "notes": "Telecom industry trade wire."
+  },
+  {
+   "name": "NPR Technology",
+   "url": "https://feeds.npr.org/1019/rss.xml",
+   "category": "tech",
+   "storiesPerDay": 2,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 4.9,
+   "newestItemAgeDays": 0.3,
+   "notes": "Deeper pull: the NPR technology desk (feed 1019), distinct from the roster NPR main headlines wire."
+  },
+  {
+   "name": "InsideEVs",
+   "url": "https://insideevs.com/rss/news/all/",
+   "category": "tech",
+   "storiesPerDay": 5.1,
+   "itemsInLast7Days": 20,
+   "itemsInWindow": 20,
+   "windowSpanDays": 3.9,
+   "newestItemAgeDays": 0.3,
+   "notes": "EV news wire (Motor1 network); the /rss/news/ endpoint 404s, /rss/news/all/ works."
+  },
+  {
+   "name": "C4ISRNET",
+   "url": "https://www.c4isrnet.com/arc/outboundfeeds/rss/",
+   "category": "tech",
+   "storiesPerDay": 1.5,
+   "itemsInLast7Days": 9,
+   "itemsInWindow": 10,
+   "windowSpanDays": 6.9,
+   "newestItemAgeDays": 1.2,
+   "notes": "Military technology wire; same Arc pattern as the roster Defense News wire."
+  },
+  {
+   "name": "Air & Space Forces Magazine",
+   "url": "https://www.airandspaceforces.com/feed/",
+   "category": "tech",
+   "storiesPerDay": 4.6,
+   "itemsInLast7Days": 9,
+   "itemsInWindow": 9,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 2.9,
+   "notes": "Air and space force trade magazine wire."
+  },
+  {
+   "name": "Supply Chain Dive",
+   "url": "https://www.supplychaindive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 4.7,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2.1,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive logistics wire; Kansas City is a logistics hub, so this desk is local-adjacent. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Manufacturing Dive",
+   "url": "https://www.manufacturingdive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 4.6,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2.2,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive manufacturing wire; a Deere earnings story in the window. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 4.9,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 3.2,
+   "notes": "Industry Dive health business wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Retail Dive",
+   "url": "https://www.retaildive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 2.3,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 4.3,
+   "newestItemAgeDays": 0.1,
+   "notes": "Industry Dive retail wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Food Dive",
+   "url": "https://www.fooddive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 4.9,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive food industry wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Construction Dive",
+   "url": "https://www.constructiondive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 4.8,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2.1,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive construction wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Higher Ed Dive",
+   "url": "https://www.highereddive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 2.1,
+   "itemsInLast7Days": 8,
+   "itemsInWindow": 10,
+   "windowSpanDays": 4.8,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive higher education business wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Banking Dive",
+   "url": "https://www.bankingdive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 4.8,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2.1,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive banking wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Payments Dive",
+   "url": "https://www.paymentsdive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 4.4,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2.3,
+   "newestItemAgeDays": 3.2,
+   "notes": "Industry Dive payments wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Transport Dive",
+   "url": "https://www.transportdive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 1.7,
+   "itemsInLast7Days": 6,
+   "itemsInWindow": 10,
+   "windowSpanDays": 5.9,
+   "newestItemAgeDays": 3.2,
+   "notes": "Industry Dive trucking and transport wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "HR Dive",
+   "url": "https://www.hrdive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 5.3,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 1.9,
+   "newestItemAgeDays": 3.1,
+   "notes": "Industry Dive workforce wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Restaurant Dive",
+   "url": "https://www.restaurantdive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 2,
+   "itemsInLast7Days": 9,
+   "itemsInWindow": 10,
+   "windowSpanDays": 4.9,
+   "newestItemAgeDays": 3.2,
+   "notes": "Industry Dive restaurant industry wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "Grocery Dive",
+   "url": "https://www.grocerydive.com/feeds/news/",
+   "category": "business",
+   "storiesPerDay": 5,
+   "itemsInLast7Days": 10,
+   "itemsInWindow": 10,
+   "windowSpanDays": 2,
+   "newestItemAgeDays": 3.2,
+   "notes": "Industry Dive grocery wire. Weekday publisher; rate conservative."
+  },
+  {
+   "name": "QSR Magazine",
+   "url": "https://www.qsrmagazine.com/feed",
+   "category": "business",
+   "storiesPerDay": 14.6,
+   "itemsInLast7Days": 25,
+   "itemsInWindow": 25,
+   "windowSpanDays": 1.7,
+   "newestItemAgeDays": 3.3,
+   "notes": "FLAGGED: quick-service restaurant trade magazine; posts in batches, so the span rate overstates the daily pace (25 items in the last 7 days is the steadier read)."
+  },
+  {
+   "name": "AgFunder News",
+   "url": "https://agfundernews.com/feed/",
+   "category": "business",
+   "storiesPerDay": 1.6,
+   "itemsInLast7Days": 8,
+   "itemsInWindow": 50,
+   "windowSpanDays": 32.2,
+   "newestItemAgeDays": 1.5,
+   "notes": "Agtech and foodtech startup news; Cargill innovation coverage in the window, Midwest-relevant startup desk."
+  },
+  {
+   "name": "Global Voices",
+   "url": "https://globalvoices.org/feed/",
+   "category": "global",
+   "storiesPerDay": 1.6,
+   "itemsInLast7Days": 8,
+   "itemsInWindow": 15,
+   "windowSpanDays": 9.4,
+   "newestItemAgeDays": 0.5,
+   "notes": "The one global add: independent citizen-media nonprofit, not a mainstream wire, consistent with the outermost ring staying independent."
+  }
+ ],
+ "rejects": [
+  {
+   "name": "WRTV Indianapolis",
+   "url": "https://www.wrtv.com/news.rss",
+   "reason": "404 on the Scripps /news.rss pattern and on theindychannel.com/news.rss; no working public RSS found."
+  },
+  {
+   "name": "KOAM Joplin",
+   "url": "https://www.koamnewsnow.com/feed/",
+   "reason": "HTTP 200 but 0 items parsed at /feed/; /rss 404s."
+  },
+  {
+   "name": "KRPS Pittsburg",
+   "url": "https://www.krps.org/news.rss",
+   "reason": "404 on /news.rss and /feed/; no working public RSS found."
+  },
+  {
+   "name": "KGOU Oklahoma",
+   "url": "https://www.kgou.org/news.rss",
+   "reason": "404 on /news.rss and /feed/; no working public RSS found."
+  },
+  {
+   "name": "WCBU Peoria",
+   "url": "https://www.wcbu.org/news.rss",
+   "reason": "Feed is a stale archive: newest item about 5.6 years old."
+  },
+  {
+   "name": "WFYI Indianapolis",
+   "url": "https://www.wfyi.org/news.rss",
+   "reason": "HTTP 200 but 0 items parsed on /news.rss and /feed/."
+  },
+  {
+   "name": "WBAA Purdue",
+   "url": "https://www.wbaa.org/news.rss",
+   "reason": "Stale: newest item about 41 days old, 0.2/day."
+  },
+  {
+   "name": "WVXU Cincinnati",
+   "url": "https://www.wvxu.org/news.rss",
+   "reason": "The wire carries only national NPR program promos (Fresh Air, Wait Wait), no local news."
+  },
+  {
+   "name": "WBOI Fort Wayne",
+   "url": "https://www.wboi.org/news.rss",
+   "reason": "Sampled window dominated by national NPR program promos; the headline rate is a burst artifact (10 items in the last 7 days)."
+  },
+  {
+   "name": "SDPB News",
+   "url": "https://www.sdpb.org/news.rss",
+   "reason": "0 items at /news.rss; /rss 404s."
+  },
+  {
+   "name": "Prairie Public",
+   "url": "https://www.prairiepublic.org/news.rss",
+   "reason": "404 on /news.rss and /feed/."
+  },
+  {
+   "name": "KBIA Columbia",
+   "url": "https://www.kbia.org/news.rss",
+   "reason": "Re-probed: still the stale highlights wire from pass 2, newest item 11.3 days old, 0.3/day."
+  },
+  {
+   "name": "WSIU Carbondale",
+   "url": "https://www.wsiu.org/news.rss",
+   "reason": "HTTP 200 but 0 items parsed."
+  },
+  {
+   "name": "WGVU Grand Rapids",
+   "url": "https://www.wgvu.org/news.rss",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "WNIN Evansville",
+   "url": "https://www.wnin.org/news.rss",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "KASU Jonesboro",
+   "url": "https://www.kasu.org/news.rss",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "UALR Public Radio",
+   "url": "https://www.ualrpublicradio.org/news.rss",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Tri States Public Radio",
+   "url": "https://www.tspr.org/news.rss",
+   "reason": "Frozen archive: newest item about 4.9 years old."
+  },
+  {
+   "name": "Radio Kansas",
+   "url": "https://www.radiokansas.org/news.rss",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "KXCV Maryville",
+   "url": "https://www.kxcv.org/news.rss",
+   "reason": "Thin and stale at measure: 0.7/day, newest item 5.4 days old."
+  },
+  {
+   "name": "KOPN Columbia",
+   "url": "https://kopn.org/feed/",
+   "reason": "HTTP 202 (bot challenge) from this network."
+  },
+  {
+   "name": "KCUR Politics",
+   "url": "https://www.kcur.org/politics.rss",
+   "reason": "404: KCUR exposes no section feed at this pattern; the main /news.rss wire is already carried. Deeper-pull attempt only."
+  },
+  {
+   "name": "St. Louis Public Radio Politics",
+   "url": "https://www.stlpr.org/politics.rss",
+   "reason": "404: no section feed at this pattern; the main /news.rss wire is already carried. Deeper-pull attempt only."
+  },
+  {
+   "name": "KKFI Kansas City",
+   "url": "https://kkfi.org/feed/",
+   "reason": "Program listings (weekly jazz calendars), not a news wire; 0.1/day."
+  },
+  {
+   "name": "Food Business News",
+   "url": "https://www.foodbusinessnews.net/rss",
+   "reason": "0 items parsed at /rss and /rss.xml, though the Sosland (Kansas City) food trade wire would fit well. Worth a future endpoint hunt."
+  },
+  {
+   "name": "MEAT+POULTRY",
+   "url": "https://www.meatpoultry.com/rss",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Baking & Snack",
+   "url": "https://www.bakingandsnack.com/rss",
+   "reason": "404 at /rss and /rss.xml."
+  },
+  {
+   "name": "WATT AgNet",
+   "url": "https://www.wattagnet.com/rss",
+   "reason": "Thin and stale-leaning: 0.3/day, one item in the last 7 days."
+  },
+  {
+   "name": "Pet Food Industry",
+   "url": "https://www.petfoodindustry.com/rss",
+   "reason": "Bursty: 10 dated items span 5.7 days but only 2 arrived in the last 7 days (effective ~0.3/day)."
+  },
+  {
+   "name": "Sherwood News",
+   "url": "https://sherwood.news/feed/",
+   "reason": "404 at /feed/ and /rss."
+  },
+  {
+   "name": "Quartz",
+   "url": "https://qz.com/feed",
+   "reason": "HTTP 200 but 0 items parsed."
+  },
+  {
+   "name": "Franchise Times",
+   "url": "https://www.franchisetimes.com/feed/",
+   "reason": "404 at /feed/ and /rss."
+  },
+  {
+   "name": "Twin Cities Business",
+   "url": "https://tcbmag.com/feed/",
+   "reason": "Thin: 0.8/day, 3 items in the last 7 days; monthly magazine pace."
+  },
+  {
+   "name": "Indianapolis Business Journal",
+   "url": "https://www.ibj.com/feed/",
+   "reason": "Feed is a frozen archive: newest item about 4.7 years old."
+  },
+  {
+   "name": "Des Moines Business Record",
+   "url": "https://businessrecord.com/feed/",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Ingram's Kansas City",
+   "url": "https://ingrams.com/feed/",
+   "reason": "HTTP 403 (bot wall) from this network; a shame, it is the hometown business magazine."
+  },
+  {
+   "name": "ENR",
+   "url": "https://www.enr.com/rss",
+   "reason": "0 items at /rss; /rss/all 404s."
+  },
+  {
+   "name": "Supermarket News",
+   "url": "https://www.supermarketnews.com/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Nation's Restaurant News",
+   "url": "https://www.nrn.com/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "MiBiz",
+   "url": "https://mibiz.com/feed/",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Crain's Detroit Business",
+   "url": "https://www.crainsdetroit.com/rss",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Columbia Business Times",
+   "url": "https://columbiabusinesstimes.com/feed/",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Latitude Media",
+   "url": "https://www.latitudemedia.com/feed/",
+   "reason": "HTTP 403 (bot wall) from this network; the energy-transition trade wire would fit the business desk."
+  },
+  {
+   "name": "UChicago News",
+   "url": "https://news.uchicago.edu/rss.xml",
+   "reason": "404 at /rss.xml and /rss."
+  },
+  {
+   "name": "Northwestern News",
+   "url": "https://news.northwestern.edu/rss.xml",
+   "reason": "404 at /rss.xml and /feed/."
+  },
+  {
+   "name": "University of Michigan News",
+   "url": "https://news.umich.edu/feed/",
+   "reason": "Stale: newest item 26.2 days old at measure."
+  },
+  {
+   "name": "Michigan State Today",
+   "url": "https://msutoday.msu.edu/feed/",
+   "reason": "404 at /feed/ and /rss.xml."
+  },
+  {
+   "name": "Indiana University News",
+   "url": "https://news.iu.edu/feed/",
+   "reason": "404 at /feed/; /rss.xml returns HTTP 200 with 0 items."
+  },
+  {
+   "name": "Notre Dame News",
+   "url": "https://news.nd.edu/feed/",
+   "reason": "404 at /feed/ and /rss.xml."
+  },
+  {
+   "name": "Cornell Chronicle",
+   "url": "https://news.cornell.edu/feed/",
+   "reason": "404 at /feed/ and /rss.xml."
+  },
+  {
+   "name": "Caltech News",
+   "url": "https://www.caltech.edu/feed/",
+   "reason": "404 at /feed/ and /rss.xml."
+  },
+  {
+   "name": "Princeton News",
+   "url": "https://www.princeton.edu/feed/",
+   "reason": "Thin campus-PR wire: 0.5/day, appointments and speaker announcements."
+  },
+  {
+   "name": "Yale News",
+   "url": "https://news.yale.edu/feed/",
+   "reason": "404 at /feed/ and /rss.xml."
+  },
+  {
+   "name": "Duke Today",
+   "url": "https://today.duke.edu/feed/",
+   "reason": "404 at /feed/ and /rss.xml."
+  },
+  {
+   "name": "Johns Hopkins Hub",
+   "url": "https://hub.jhu.edu/feed/",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Carnegie Mellon News",
+   "url": "https://www.cmu.edu/news/feed/",
+   "reason": "404 at /news/feed/; /news/rss.xml returns HTTP 200 with 0 items."
+  },
+  {
+   "name": "Georgia Tech News",
+   "url": "https://news.gatech.edu/feed/",
+   "reason": "404 at /feed/; /rss.xml parses at 0.8/day but the window is campus PR (regents, presidents)."
+  },
+  {
+   "name": "Rice News",
+   "url": "https://news.rice.edu/feed/",
+   "reason": "HTTP 406 from this network."
+  },
+  {
+   "name": "ASU News",
+   "url": "https://news.asu.edu/feed",
+   "reason": "404 at /feed and /rss.xml."
+  },
+  {
+   "name": "University of Washington News",
+   "url": "https://www.washington.edu/news/feed/",
+   "reason": "Thin: 0.5/day."
+  },
+  {
+   "name": "UCLA Newsroom",
+   "url": "https://newsroom.ucla.edu/feed/",
+   "reason": "404 at /feed/; /rss returns HTTP 200 with 0 items."
+  },
+  {
+   "name": "Columbia News",
+   "url": "https://news.columbia.edu/feed/",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Woods Hole Oceanographic",
+   "url": "https://www.whoi.edu/feed/",
+   "reason": "Thin: 0.6/day."
+  },
+  {
+   "name": "MBARI News",
+   "url": "https://www.mbari.org/feed/",
+   "reason": "Thin: 0.5/day."
+  },
+  {
+   "name": "Scripps Institution News",
+   "url": "https://scripps.ucsd.edu/feed/",
+   "reason": "404 at /feed/; the /news/feed alternate is stale (newest item 15.9 days old, 0.3/day)."
+  },
+  {
+   "name": "UCAR News",
+   "url": "https://news.ucar.edu/feed/",
+   "reason": "404 at /feed/; the /rss.xml alternate carries a broken date archive."
+  },
+  {
+   "name": "JPL News",
+   "url": "https://www.jpl.nasa.gov/feeds/news",
+   "reason": "Effectively thin: 100 items span 190 days, 2 in the last 7 days. The roster NASA wires cover the desk."
+  },
+  {
+   "name": "AAAS Science News",
+   "url": "https://www.science.org/rss/news_current.xml",
+   "reason": "Items parse but carry no dates, so the pool cannot place them in time."
+  },
+  {
+   "name": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/rss/latest/",
+   "reason": "404 at /rss/latest/; /feed/ returns HTTP 403."
+  },
+  {
+   "name": "Hakai Magazine",
+   "url": "https://hakaimagazine.com/feed/",
+   "reason": "Frozen: newest item about 701 days old; the magazine has wound down."
+  },
+  {
+   "name": "Ensia",
+   "url": "https://ensia.com/feed/",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "New Atlas",
+   "url": "https://newatlas.com/feed/",
+   "reason": "404 at /feed/ and /rss.xml."
+  },
+  {
+   "name": "Brookhaven National Lab",
+   "url": "https://www.bnl.gov/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Oak Ridge National Lab",
+   "url": "https://www.ornl.gov/feed",
+   "reason": "HTTP 200 but 0 items parsed."
+  },
+  {
+   "name": "Los Alamos National Lab",
+   "url": "https://www.lanl.gov/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Sandia National Labs",
+   "url": "https://www.sandia.gov/feed",
+   "reason": "Fetch fails from this network."
+  },
+  {
+   "name": "National Renewable Energy Lab",
+   "url": "https://www.nrel.gov/feed",
+   "reason": "Fetch fails from this network."
+  },
+  {
+   "name": "Pacific Northwest National Lab",
+   "url": "https://www.pnnl.gov/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Idaho National Lab",
+   "url": "https://inl.gov/feed/",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Planetary Society",
+   "url": "https://www.planetary.org/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "SETI Institute",
+   "url": "https://www.seti.org/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "bioGraphic",
+   "url": "https://www.biographic.com/feed",
+   "reason": "Thin and stale at measure: 0.3/day, newest item 9.6 days old."
+  },
+  {
+   "name": "Audubon",
+   "url": "https://www.audubon.org/rss",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "High Country News",
+   "url": "https://www.hcn.org/feed/",
+   "reason": "Thin: 0.9/day by span, 2 items in the last 7 days; also a Western rather than Midwest lens."
+  },
+  {
+   "name": "Yale Environment 360",
+   "url": "https://e360.yale.edu/feed",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Anthropocene Magazine",
+   "url": "https://www.anthropocenemagazine.org/feed/",
+   "reason": "HTTP 202 (bot challenge) from this network."
+  },
+  {
+   "name": "Sapiens",
+   "url": "https://www.sapiens.org/feed/",
+   "reason": "Frozen at measure: newest item about 347 days old."
+  },
+  {
+   "name": "DeSmog",
+   "url": "https://www.desmog.com/feed/",
+   "reason": "Thin: 0.7/day."
+  },
+  {
+   "name": "Carbon Brief",
+   "url": "https://www.carbonbrief.org/feed/",
+   "reason": "Thin at measure: 0.6/day by span, 5 items in the last 7 days. High-quality climate science journalism; the pace, not the fit, is the problem."
+  },
+  {
+   "name": "Wisconsin News",
+   "url": "https://news.wisc.edu/feed/",
+   "reason": "Thin recent pace (3 items in the last 7 days) and the window mixes research with rankings PR and sports."
+  },
+  {
+   "name": "NPR Science",
+   "url": "https://feeds.npr.org/1007/rss.xml",
+   "reason": "Thin: 0.8/day by span, 4 items in the last 7 days; the science band is already the deepest in the roster. Deeper-pull attempt only."
+  },
+  {
+   "name": "AI News",
+   "url": "https://www.artificialintelligence-news.com/feed/",
+   "reason": "HTTP 202 (bot challenge), 0 items parsed."
+  },
+  {
+   "name": "Hugging Face Blog",
+   "url": "https://huggingface.co/blog/feed.xml",
+   "reason": "Community and vendor blog leaning tutorial (the how-to class); about 1/day of usable news among 919 window items."
+  },
+  {
+   "name": "KDnuggets",
+   "url": "https://www.kdnuggets.com/feed",
+   "reason": "How-to and listicle class (sampled titles are tutorials and list posts), the dev.to class the station excludes."
+  },
+  {
+   "name": "Ahead of AI",
+   "url": "https://magazine.sebastianraschka.com/feed",
+   "reason": "Stale at measure: newest item 13.3 days old; a monthly-class research newsletter."
+  },
+  {
+   "name": "O'Reilly Radar",
+   "url": "https://www.oreilly.com/radar/feed",
+   "reason": "Thin recent pace: 3 items in the last 7 days (~0.4/day) despite a 1.1/day span rate."
+  },
+  {
+   "name": "Android Authority",
+   "url": "https://www.androidauthority.com/feed/",
+   "reason": "Deal-post firehose: all 5 sampled titles are price drops, at a measured 41/day. Affiliate shopping content, not a news wire in practice."
+  },
+  {
+   "name": "Android Police",
+   "url": "https://www.androidpolice.com/feed/",
+   "reason": "How-to class: sampled titles are first-person tutorials and comparisons."
+  },
+  {
+   "name": "PC Gamer",
+   "url": "https://www.pcgamer.com/rss/",
+   "reason": "Guide, listicle, and deal content dominates the sampled window; gaming news already arrives via the general tech wires."
+  },
+  {
+   "name": "MeriTalk",
+   "url": "https://www.meritalk.com/feed/",
+   "reason": "Feed window is archive-ordered: 135 items span 603 days, 1 in the last 7 days; unusable as a daily wire."
+  },
+  {
+   "name": "The Markup",
+   "url": "https://themarkup.org/feed",
+   "reason": "404 at /feed and /rss."
+  },
+  {
+   "name": "InsideEVs (primary endpoint)",
+   "url": "https://insideevs.com/rss/news/",
+   "reason": "404 here; the outlet was ADDED via /rss/news/all/ (see adds)."
+  },
+  {
+   "name": "SDxCentral",
+   "url": "https://www.sdxcentral.com/feed",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Lawfare",
+   "url": "https://www.lawfaremedia.org/feed",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Singularity Hub",
+   "url": "https://singularityhub.com/feed/",
+   "reason": "0 items at /feed/; the FeedBurner mirror parses at 0.8/day, thin for a weekly features magazine."
+  },
+  {
+   "name": "Columbia Missourian",
+   "url": "https://www.columbiamissourian.com/feed/",
+   "reason": "404 at /feed/ and /rss."
+  },
+  {
+   "name": "University Daily Kansan",
+   "url": "https://www.kansan.com/feed/",
+   "reason": "HTTP 429 (rate/bot wall) from this network."
+  },
+  {
+   "name": "Riverfront Times",
+   "url": "https://www.riverfronttimes.com/feed/",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "The TRiiBE",
+   "url": "https://thetriibe.com/feed/",
+   "reason": "HTTP 202 (bot challenge) from this network."
+  },
+  {
+   "name": "Indianapolis Recorder",
+   "url": "https://indianapolisrecorder.com/feed/",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "Oklahoma Gazette",
+   "url": "https://www.oklahomagazette.com/feed/",
+   "reason": "0 items at /feed/; /rss 404s."
+  },
+  {
+   "name": "Milwaukee Journal Sentinel",
+   "url": "https://www.jsonline.com/rss",
+   "reason": "HTTP 402 from this network (the Gannett response class, same as Successful Farming in pass 2)."
+  },
+  {
+   "name": "Des Moines Register",
+   "url": "https://www.desmoinesregister.com/rss",
+   "reason": "HTTP 402 (Gannett class)."
+  },
+  {
+   "name": "Indianapolis Star",
+   "url": "https://www.indystar.com/rss",
+   "reason": "HTTP 402 (Gannett class)."
+  },
+  {
+   "name": "Springfield News-Leader",
+   "url": "https://www.news-leader.com/rss",
+   "reason": "HTTP 402 (Gannett class)."
+  },
+  {
+   "name": "Columbia Daily Tribune",
+   "url": "https://www.columbiatribune.com/rss",
+   "reason": "HTTP 402 (Gannett class)."
+  },
+  {
+   "name": "St. Louis Post-Dispatch",
+   "url": "https://www.stltoday.com/feed/",
+   "reason": "HTTP 429 (rate/bot wall) from this network (Lee Enterprises)."
+  },
+  {
+   "name": "Lincoln Journal Star",
+   "url": "https://journalstar.com/feed/",
+   "reason": "HTTP 429 (Lee Enterprises class)."
+  },
+  {
+   "name": "Capital Times",
+   "url": "https://captimes.com/feed/",
+   "reason": "HTTP 429 from this network."
+  },
+  {
+   "name": "Omaha World-Herald",
+   "url": "https://omaha.com/feed/",
+   "reason": "404 at the tested endpoint (Lee Enterprises)."
+  },
+  {
+   "name": "Wisconsin State Journal",
+   "url": "https://madison.com/feed/",
+   "reason": "404 at the tested endpoint (Lee Enterprises)."
+  },
+  {
+   "name": "Isthmus Madison",
+   "url": "https://isthmus.com/feed/",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Shepherd Express",
+   "url": "https://shepherdexpress.com/feed/",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "WTTW Chicago",
+   "url": "https://www.wttw.com/feed",
+   "reason": "HTTP 403 (bot wall) from this network."
+  },
+  {
+   "name": "NUVO Indianapolis",
+   "url": "https://www.nuvo.net/feed/",
+   "reason": "HTTP 429 from this network."
+  },
+  {
+   "name": "Duluth News Tribune",
+   "url": "https://www.duluthnewstribune.com/rss",
+   "reason": "404 at the tested endpoint (Forum Communications class, same as the InForum result in pass 2)."
+  },
+  {
+   "name": "Grand Forks Herald",
+   "url": "https://www.grandforksherald.com/rss",
+   "reason": "404 at the tested endpoint (Forum Communications class)."
+  },
+  {
+   "name": "The Land Cleveland",
+   "url": "https://thelandcle.org/feed/",
+   "reason": "Thin: 0.9/day."
+  },
+  {
+   "name": "TulsaPeople",
+   "url": "https://www.tulsapeople.com/feed/",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Heise Online English",
+   "url": "https://www.heise.de/en/rss",
+   "reason": "404 at the tested endpoint."
+  },
+  {
+   "name": "Interlochen Public Radio",
+   "url": "https://www.interlochenpublicradio.org/news.rss",
+   "reason": "Thin: 0.8/day."
+  },
+  {
+   "name": "South Side Weekly",
+   "url": "https://southsideweekly.com/feed/",
+   "reason": "Thin and stale at measure: 0.7/day, newest item 8.2 days old."
+  },
+  {
+   "name": "MLK50 Memphis",
+   "url": "https://mlk50.com/feed/",
+   "reason": "Thin: 0.5/day."
+  },
+  {
+   "name": "UMKC News",
+   "url": "https://www.umkc.edu/news/rss.xml",
+   "reason": "404 at /news/rss.xml and info.umkc.edu/news/rss.xml, on top of the endpoints tried in pass 2. The hometown university still exposes no working public RSS."
+  },
+  {
+   "name": "Stowers Institute",
+   "url": "https://www.stowers.org/feed",
+   "reason": "404 at /feed, on top of the /rss.xml tried in pass 2. The Kansas City biomedical institute still exposes no working public RSS."
+  }
+ ],
+ "projection": {
+  "addedStoriesPerDay": 593.1,
+  "addedFeeds": 88,
+  "addedByCategory": {
+   "local": {
+    "feeds": 2,
+    "ratePerDay": 14.7
+   },
+   "state": {
+    "feeds": 5,
+    "ratePerDay": 28.5
+   },
+   "regional": {
+    "feeds": 35,
+    "ratePerDay": 243.6
+   },
+   "science": {
+    "feeds": 10,
+    "ratePerDay": 53.1
+   },
+   "tech": {
+    "feeds": 20,
+    "ratePerDay": 183.9
+   },
+   "business": {
+    "feeds": 15,
+    "ratePerDay": 67.7
+   },
+   "global": {
+    "feeds": 1,
+    "ratePerDay": 1.6
+   }
+  },
+  "baselineProjectedStoriesPerDay": 1652.2,
+  "projectedTotalStoriesPerDay": 2245.3,
+  "rosterBefore": 235,
+  "rosterAfter": 323,
+  "method": "Baseline is the pass 2 projection (1,652.2 stories/day gross, before headline dedupe and the topic guard). Pass 3 adds were measured in one session (Sat Nov 28, 2026) with lib/rss.js parseFeed and the 50-item ingest cap, rate = dated items / span between oldest and newest dated item (windows under a day count at their item count). Holiday-weekend measurement understates weekday publishers, so the trade, university, and public radio figures are likely conservative. Pool inflow is gross, before dedupe and the topic guard. Burn at the corrected recording rate is about 1,300 stories/day, so the projected margin after pass 3 is roughly +900 stories/day gross."
+ }
+}
