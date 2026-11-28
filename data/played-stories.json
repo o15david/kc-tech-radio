@@ -1,8 +1,8 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T18:20:19.916Z",
- "lastSyncBucket": 997715,
+ "updatedAt": "2026-11-28T18:35:21.173Z",
+ "lastSyncBucket": 997716,
  "lastSyncCarryInSeconds": 0,
  "entries": [
   {
@@ -48099,6 +48099,116 @@
    "key": "https://www.aljazeera.com/?t=1795880124",
    "firstQueuedAtMs": 1795887000000,
    "playedAtMs": 1795887000000
+  },
+  {
+   "key": "6b0af463a6a6ad9f095adfca",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/small-business-saturday-encourages-you-shop-local/",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1044906",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=315990",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.inc.com/christophercason/what-t-mobile-learned-at-the-las-vegas-grand-prix-could-save-your-next-product-launch/91442133",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://hackaday.com/?p=1430888",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/5-magnitude-earthquake-hits-california-usgs-says-no-immediate-reports-rcna611686",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.engadget.com/2326013/nvidia-first-gpu-reason-iconic/",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://ryo.lu/journal/the-race-is-not-inevitable",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://1984.hosting/",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=217866",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://thehill.com/?p=6246114",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/chris-bosh-home-texas-burns-massive-fire-rcna611679",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/really-special-trooper-shares-thanksgiving-meal-with-man-seen-walking-alone-rain/",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://thehill.com/?p=6242022",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "852aabb8-a11f-4db1-9280-74e5ad702944",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=959461",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1795887877",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1795883093",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "74554550",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.kshb.com/life/money/moneymaxxing-explained-5-ways-to-make-the-most-of-your-money",
+   "firstQueuedAtMs": 1795888800000,
+   "playedAtMs": 1795888800000
   }
  ]
 }
