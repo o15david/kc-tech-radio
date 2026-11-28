@@ -215,6 +215,86 @@ for (let b = fromBucket; b < currentBucket; b++) {
   }
 }
 
+// SERVED-SNAPSHOT RECORDING (Nov 28, 2026, stage two). The walk
+// above models each bucket from a pool snapshot taken minutes
+// before the bucket aired; the queue production actually served
+// can differ slightly (a different instance's snapshot, a live
+// build during a precompute gap). To close that gap, each run
+// snapshots the playlist production is serving for the CURRENT
+// bucket into a local sidecar file; once that bucket has fully
+// elapsed, a later run records the snapshot's content segments
+// (same window rule as the modeled pass: a segment counts only
+// when it STARTS inside the bucket's aired window) as a union on
+// top of the walk. The walk remains the fallback for any bucket
+// without a snapshot. The sidecar is local bookkeeping only; it
+// is never committed. The rate guard below still runs on the
+// merged result, so a bad snapshot cannot silently inflate a day.
+const snapshotPath = path.join(repoRoot, 'data', 'served-snapshot.json');
+let servedAdded = 0;
+try {
+  const snap = JSON.parse(await readFile(snapshotPath, 'utf8'));
+  if (
+    snap &&
+    Number.isInteger(snap.bucket) &&
+    snap.bucket >= fromBucket &&
+    snap.bucket < currentBucket &&
+    Array.isArray(snap.segments)
+  ) {
+    const bucketStart = snap.bucket * BUCKET_MS;
+    const windowSeconds = BUCKET_MS / 1000 - (carryInByBucket.get(snap.bucket) || 0);
+    let offset = 0;
+    for (const seg of snap.segments) {
+      const startsInWindow = offset < windowSeconds;
+      const segStartMs = bucketStart + Math.round(offset * 1000);
+      offset += seg.estSeconds || 0;
+      if (!startsInWindow) continue;
+      let key = null;
+      if (seg.kind === 'story' && typeof seg.id === 'string') key = seg.id;
+      if (seg.kind === 'track' && seg.audioUrl) key = TRACK_PLAYED_PREFIX + seg.audioUrl;
+      if (seg.kind === 'producers-desk') {
+        const idx = PRODUCERS_DESK.indexOf(seg.script);
+        if (idx >= 0) key = DESK_PLAYED_PREFIX + idx;
+      }
+      if (key && !byKey.has(key)) {
+        byKey.set(key, { key, firstQueuedAtMs: segStartMs, playedAtMs: segStartMs });
+        servedAdded += 1;
+      }
+    }
+    console.log(
+      `played-store sync: served snapshot for bucket ${snap.bucket} recorded (+${servedAdded} entries the walk had not modeled)`
+    );
+  }
+} catch {
+  // No snapshot yet (first run) or unreadable: the walk's record
+  // stands on its own, as it has since Nov 22.
+}
+try {
+  const res = await fetch('https://kc-tech-radio.vercel.app/api/playlist', {
+    signal: AbortSignal.timeout(30000),
+  });
+  if (res.ok) {
+    const served = await res.json();
+    if (served && served.bucket === currentBucket && Array.isArray(served.segments)) {
+      const snapDoc = {
+        bucket: served.bucket,
+        generatedAt: served.generatedAt || null,
+        fetchedAt: new Date(nowMs).toISOString(),
+        segments: served.segments.map((s) => ({
+          kind: s.kind,
+          id: s.id,
+          audioUrl: s.audioUrl || null,
+          script: s.kind === 'producers-desk' ? s.script : undefined,
+          estSeconds: s.estSeconds || 0,
+        })),
+      };
+      await writeFile(snapshotPath, JSON.stringify(snapDoc) + '\n');
+    }
+  }
+} catch {
+  // Snapshot fetch is best-effort; a failed fetch never blocks
+  // the sync, and any older snapshot stays for the next run.
+}
+
 const doc = {
   version: 1,
   epochMs: existingDoc.epochMs ?? null,
@@ -291,6 +371,6 @@ await writeFile(storePath, JSON.stringify(doc, null, 1) + '\n');
 }
 console.log(
   `played-store sync: pool=${storyItems.length} recorded buckets ${fromBucket}..${currentBucket - 1} ` +
-  `store entries=${doc.entries.length} (+${added} stories, +${segAdded} content segments this run)` +
+  `store entries=${doc.entries.length} (+${added} stories, +${segAdded} content segments this run, +${servedAdded} from the served snapshot)` +
   (rederiveStories ? ` [story entries re-derived from the corrected replay: ${replayAired} stories]` : '')
 );
