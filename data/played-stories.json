@@ -1,8 +1,8 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T18:50:23.763Z",
- "lastSyncBucket": 997716,
+ "updatedAt": "2026-11-28T19:05:09.779Z",
+ "lastSyncBucket": 997717,
  "lastSyncCarryInSeconds": 0,
  "entries": [
   {
@@ -48209,6 +48209,101 @@
    "key": "https://www.kshb.com/life/money/moneymaxxing-explained-5-ways-to-make-the-most-of-your-money",
    "firstQueuedAtMs": 1795888800000,
    "playedAtMs": 1795888800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045337",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/shooting-involving-officer-under-investigation-independence-police-say/",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://thehill.com/?p=6245399",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://lobste.rs/s/lxwds4",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43406",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.engadget.com/2326022/how-to-eject-stuck-disc-from-ps5/",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.inc.com/jason-aten/openais-countersuit-reveals-the-1-thing-apple-is-most-afraid-of/91443558",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://fortune.com/?p=4652234&showAdminBar=true",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix/",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.engadget.com/2317549/how-scammers-get-your-email-address/",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/macys-thanksgiving-day-parade-pays-tribute-fiona-hippo-with-blue-hippo-balloon/",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://ianbarber.blog/2026/11/24/ml-compiler-eng-your-job-is-np-hard/",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "97389790-d938-4153-bf53-cd9ddbaf1f5c",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://abcnews.com/US/magnitude-50-earthquake-reported-west-manhattan-beach-california/story?id=138501975",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://abcnews.com/US/feds-find-levels-lead-drinking-water-after-iowa/story?id=138500795",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1795885764",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
+  },
+  {
+   "key": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "firstQueuedAtMs": 1795890600000,
+   "playedAtMs": 1795890600000
   }
  ]
 }
