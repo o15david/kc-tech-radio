@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T22:51:06.852Z",
- "lastSyncBucket": 997724,
- "lastSyncCarryInSeconds": 53.20000000000027,
+ "updatedAt": "2026-11-28T23:05:44.727Z",
+ "lastSyncBucket": 997725,
+ "lastSyncCarryInSeconds": 71.40000000000032,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -49954,6 +49954,336 @@
    "key": "q997724-42-story-it7crb",
    "firstQueuedAtMs": 1795904934000,
    "playedAtMs": 1795904934000
+  },
+  {
+   "key": "https://www.earth.com/science/nearly-a-mile-under-the-pacific-off-oregon-a-startup-turned-the-heat-of-an-undersea-volcano-into-electricity/",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "74554629",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213017",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://thehill.com/?p=6246287",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=217885",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/soil-may-be-hiding-a-valuable-supply-of-nutrients-that-farmers-are-overlooking/",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34622",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1077876",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "6ab0d9b1-d83d-438a-878f-c5585160c859",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.earth.com/climate/clean-energy-comes-with-an-environmental-cost-that-is-often-overlooked/",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://abcnews.com/US/potential-weather-trouble-spots-affect-holiday-return-travel/story?id=138503641",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "0035ebba-a382-4a12-a3ef-308af506ab40",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/volunteering-may-not-benefit-your-mental-health-in-the-way-you-expect/",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/im-so-grateful-10-week-old-puppy-alerts-owner-gas-leak-thanksgiving-evening/",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "68e6d73f-eea0-412e-b82a-368d44f82a17",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://pippin.chat",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/farming-business-management/nyc-startup-wins-1m-prize-for-barn-microbiome-analysis",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337874",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689599",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "3b5db7a7-900d-4bc5-b846-c12844496a6c",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337959",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "d12b6658-3aec-491f-8e52-1f8d84b0bda0",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689594",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.earth.com/science/human-vision-has-a-surprising-advantage-when-we-move-backward/",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3212645",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/27/2026/borrowing-rise-offers-economic-boost-according-to-african-union",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337580",
+   "firstQueuedAtMs": 1795905000000,
+   "playedAtMs": 1795905000000
+  },
+  {
+   "key": "q997725-2-story-aavcoc",
+   "firstQueuedAtMs": 1795905012000,
+   "playedAtMs": 1795905012000
+  },
+  {
+   "key": "q997725-3-story-1prm6zk",
+   "firstQueuedAtMs": 1795905044000,
+   "playedAtMs": 1795905044000
+  },
+  {
+   "key": "q997725-4-story-fptqa2",
+   "firstQueuedAtMs": 1795905157000,
+   "playedAtMs": 1795905157000
+  },
+  {
+   "key": "q997725-5-story-14glj15",
+   "firstQueuedAtMs": 1795905173000,
+   "playedAtMs": 1795905173000
+  },
+  {
+   "key": "q997725-6-story-185f345",
+   "firstQueuedAtMs": 1795905201000,
+   "playedAtMs": 1795905201000
+  },
+  {
+   "key": "q997725-7-story-1yvhh2q",
+   "firstQueuedAtMs": 1795905313000,
+   "playedAtMs": 1795905313000
+  },
+  {
+   "key": "q997725-8-story-1zcn1m",
+   "firstQueuedAtMs": 1795905333000,
+   "playedAtMs": 1795905333000
+  },
+  {
+   "key": "q997725-9-story-1ooq7fb",
+   "firstQueuedAtMs": 1795905348000,
+   "playedAtMs": 1795905348000
+  },
+  {
+   "key": "q997725-10-story-nl9u24",
+   "firstQueuedAtMs": 1795905455000,
+   "playedAtMs": 1795905455000
+  },
+  {
+   "key": "q997725-11-story-1j0him5",
+   "firstQueuedAtMs": 1795905474000,
+   "playedAtMs": 1795905474000
+  },
+  {
+   "key": "q997725-12-story-1jvtnxc",
+   "firstQueuedAtMs": 1795905575000,
+   "playedAtMs": 1795905575000
+  },
+  {
+   "key": "q997725-13-story-20x5hp",
+   "firstQueuedAtMs": 1795905589000,
+   "playedAtMs": 1795905589000
+  },
+  {
+   "key": "q997725-14-story-it7crb",
+   "firstQueuedAtMs": 1795905600000,
+   "playedAtMs": 1795905600000
+  },
+  {
+   "key": "q997725-15-story-12fr16c",
+   "firstQueuedAtMs": 1795905718000,
+   "playedAtMs": 1795905718000
+  },
+  {
+   "key": "q997725-16-story-1xg6dg6",
+   "firstQueuedAtMs": 1795905731000,
+   "playedAtMs": 1795905731000
+  },
+  {
+   "key": "q997725-17-story-6zqpdv",
+   "firstQueuedAtMs": 1795905741000,
+   "playedAtMs": 1795905741000
+  },
+  {
+   "key": "q997725-18-story-1ricg5x",
+   "firstQueuedAtMs": 1795905853000,
+   "playedAtMs": 1795905853000
+  },
+  {
+   "key": "q997725-19-story-12esiii",
+   "firstQueuedAtMs": 1795905876000,
+   "playedAtMs": 1795905876000
+  },
+  {
+   "key": "q997725-20-story-zayrhg",
+   "firstQueuedAtMs": 1795905890000,
+   "playedAtMs": 1795905890000
+  },
+  {
+   "key": "q997725-21-story-178qfny",
+   "firstQueuedAtMs": 1795906011000,
+   "playedAtMs": 1795906011000
+  },
+  {
+   "key": "q997725-22-story-2zpi3i",
+   "firstQueuedAtMs": 1795906037000,
+   "playedAtMs": 1795906037000
+  },
+  {
+   "key": "q997725-24-story-aqy771",
+   "firstQueuedAtMs": 1795906163000,
+   "playedAtMs": 1795906163000
+  },
+  {
+   "key": "q997725-25-story-69pd5u",
+   "firstQueuedAtMs": 1795906173000,
+   "playedAtMs": 1795906173000
+  },
+  {
+   "key": "q997725-26-story-rbqo8y",
+   "firstQueuedAtMs": 1795906189000,
+   "playedAtMs": 1795906189000
+  },
+  {
+   "key": "q997725-27-story-qzqsk4",
+   "firstQueuedAtMs": 1795906208000,
+   "playedAtMs": 1795906208000
+  },
+  {
+   "key": "q997725-28-story-1pw4vfb",
+   "firstQueuedAtMs": 1795906323000,
+   "playedAtMs": 1795906323000
+  },
+  {
+   "key": "q997725-29-story-1hv6goc",
+   "firstQueuedAtMs": 1795906340000,
+   "playedAtMs": 1795906340000
+  },
+  {
+   "key": "q997725-30-story-1xx4c33",
+   "firstQueuedAtMs": 1795906360000,
+   "playedAtMs": 1795906360000
+  },
+  {
+   "key": "q997725-31-story-1nclnm8",
+   "firstQueuedAtMs": 1795906434000,
+   "playedAtMs": 1795906434000
+  },
+  {
+   "key": "q997725-32-story-zwmqll",
+   "firstQueuedAtMs": 1795906448000,
+   "playedAtMs": 1795906448000
+  },
+  {
+   "key": "q997725-33-story-12amyv2",
+   "firstQueuedAtMs": 1795906460000,
+   "playedAtMs": 1795906460000
+  },
+  {
+   "key": "q997725-34-story-1uato88",
+   "firstQueuedAtMs": 1795906570000,
+   "playedAtMs": 1795906570000
+  },
+  {
+   "key": "q997725-35-story-4blub3",
+   "firstQueuedAtMs": 1795906582000,
+   "playedAtMs": 1795906582000
+  },
+  {
+   "key": "q997725-36-story-1jhcr12",
+   "firstQueuedAtMs": 1795906598000,
+   "playedAtMs": 1795906598000
+  },
+  {
+   "key": "q997725-37-story-p8giea",
+   "firstQueuedAtMs": 1795906724000,
+   "playedAtMs": 1795906724000
+  },
+  {
+   "key": "q997725-38-story-1n9aum0",
+   "firstQueuedAtMs": 1795906737000,
+   "playedAtMs": 1795906737000
+  },
+  {
+   "key": "q997725-39-story-1lra3y6",
+   "firstQueuedAtMs": 1795906746000,
+   "playedAtMs": 1795906746000
   }
  ]
 }
