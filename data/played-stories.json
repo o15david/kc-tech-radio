@@ -1,8 +1,8 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T17:50:11.605Z",
- "lastSyncBucket": 997714,
+ "updatedAt": "2026-11-28T18:05:14.033Z",
+ "lastSyncBucket": 997715,
  "lastSyncCarryInSeconds": 0,
  "entries": [
   {
@@ -47999,6 +47999,106 @@
    "key": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo#1",
    "firstQueuedAtMs": 1795885200000,
    "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://lobste.rs/s/vvfww6",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/fugitive-wanted-murder-arrested-us-canadian-border/",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://thehill.com/?p=6246105",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192854",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.engadget.com/2326006/apple-passwords-vs-google-password-manager-differences/",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "4GLRshM4CCkPhggnf2sns3",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.engadget.com/2326005/how-to-access-apple-tv-hidden-developer-menu/",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://ben3d.ca/blog/gta-6-graphics-rendering-what-we-know-so-far",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://socialhome.network/content/31594834",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://how-old-pinball-machines-work.mattmakai.com/",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "f6fa77c7-07ce-4e59-a268-d4326ed78242",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "211b7b51-d852-48d3-aeae-a6be1ae3f47e",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/man-japan-hospitalized-after-crash-involving-pedestrian-phelps-county/",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://abcnews.com/Politics/wireStory/ny-senate-leader-andrea-stewart-cousins-woman-role-138488279",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.scmp.com/news/world/middle-east/article/3376156/netanyahu-offers-rotate-israel-pm-role-eisenkot-let-rival-go-first",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1795880124",
+   "firstQueuedAtMs": 1795887000000,
+   "playedAtMs": 1795887000000
   }
  ]
 }
