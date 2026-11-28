@@ -1,8 +1,8 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T17:20:12.919Z",
- "lastSyncBucket": 997713,
+ "updatedAt": "2026-11-28T17:35:12.164Z",
+ "lastSyncBucket": 997714,
  "lastSyncCarryInSeconds": 0,
  "entries": [
   {
@@ -47819,6 +47819,186 @@
    "key": "https://news.un.org/en/story/2026/11/1168893",
    "firstQueuedAtMs": 1795883400000,
    "playedAtMs": 1795883400000
+  },
+  {
+   "key": "https://lobste.rs/s/k0bkyg",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/28/two-injured-after-pickup-crashes-into-creek-near-guilford/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/man-dies-lawrence-county-crash-involving-e-bike/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.inc.com/jason-aten/1password-got-hacked-and-somehow-managed-to-prove-its-point/91443546",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.engadget.com/2330042/nasa-is-sending-a-first-of-its-kind-space-crop-growing-system-to-the-iss/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1042667",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.engadget.com/2328180/whoop-alternatives-worth-considering-health-fitness-tracking/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.engadget.com/2326003/why-android-change-name-smart-lock-feature/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.engadget.com/2326001/buy-anker-gadgets-official-store-benefits-not-amazon/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164410",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "f5d2aa8c-e1e2-4dff-b133-d3e0005d99ce",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=163622",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/27/advanced-dna-technology-identifies-human-remains-found-ending-24-year-mystery/",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164385",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "770fb563-661c-4b26-820b-26f1c2dddcfa",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=163602",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://github.com/DanielXMoore/Civet",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43361",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/thanksgiving-travelers-face-weather-delays-150000-remain-power-rcna611675",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "8e6f53ce-e864-4344-9cd1-7e40d5fbcc3f",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "8178be67-d0c2-4523-93ee-f805bc417feb",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "1952d470-28cb-4f7a-817c-05bd8f462daa",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://thehill.com/?p=6244015",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://thehill.com/?p=6245553",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://thehill.com/?p=6241265",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "56e3606f-d265-41bf-ac49-cacee5a31879",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/nebraska-sen-deb-fischers-husband-died-suicide-spokesperson-says-rcna611591",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.dw.com/en/argentina-loses-bid-to-stop-falklands-oil-project-vows-to-continue/a-80086936?maca=en-rss-en-all-1573-rdf",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1795771387",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1795883876",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1795884679",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.bbc.co.uk/news/articles/cm752q30q5leo#0",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o#1",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
+  },
+  {
+   "key": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo#1",
+   "firstQueuedAtMs": 1795885200000,
+   "playedAtMs": 1795885200000
   }
  ]
 }
