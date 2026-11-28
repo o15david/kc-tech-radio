@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-28T22:20:40.617Z",
- "lastSyncBucket": 997723,
- "lastSyncCarryInSeconds": 23.000000000000227,
+ "updatedAt": "2026-11-28T22:38:38.054Z",
+ "lastSyncBucket": 997724,
+ "lastSyncCarryInSeconds": 53.20000000000027,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -49619,6 +49619,341 @@
    "key": "q997723-41-story-1tnux0p",
    "firstQueuedAtMs": 1795903026000,
    "playedAtMs": 1795903026000
+  },
+  {
+   "key": "https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=128926",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192861",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=786450",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.stlpr.org/health-science-environment/2026-11-28/ameren-chipping-away-at-resolving-snow-storm-related-power-outages",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2328560/ponytailed-man-denver-throws-eggs-at-30-waymos-no-criminal-charges/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://fortune.com/?p=4652042&showAdminBar=true",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://fortune.com/?p=4652265&showAdminBar=true",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://balltoss.comma.ai/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084256",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.techmeme.com/261128/p8#a261128p8",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://9to5google.com/?p=739575",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337550",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/voters-delivered-a-rebuke-but-trump-is-sticking-to-his-agenda",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.earth.com/climate/antarcticas-ozone-hole-has-grown-to-one-of-its-largest-sizes-in-decades/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.techmeme.com/261128/p7#a261128p7",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337912",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=337484",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413160",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/a-disease-that-affects-the-lungs-may-also-be-quietly-changing-the-brain/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://thehill.com/?p=6243752",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326467/what-chinese-car-designers-say-will-sell-in-america/",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/livestock-management/research-reveals-pathway-for-jev-to-reach-u-s-swine-herds",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797191",
+   "firstQueuedAtMs": 1795903200000,
+   "playedAtMs": 1795903200000
+  },
+  {
+   "key": "q997724-2-story-vhaals",
+   "firstQueuedAtMs": 1795903214000,
+   "playedAtMs": 1795903214000
+  },
+  {
+   "key": "q997724-3-story-1prm6zk",
+   "firstQueuedAtMs": 1795903236000,
+   "playedAtMs": 1795903236000
+  },
+  {
+   "key": "q997724-4-story-1yvhh2q",
+   "firstQueuedAtMs": 1795903349000,
+   "playedAtMs": 1795903349000
+  },
+  {
+   "key": "q997724-5-story-1035r3j",
+   "firstQueuedAtMs": 1795903369000,
+   "playedAtMs": 1795903369000
+  },
+  {
+   "key": "q997724-6-story-1tbxy6s",
+   "firstQueuedAtMs": 1795903380000,
+   "playedAtMs": 1795903380000
+  },
+  {
+   "key": "q997724-7-story-nl9u24",
+   "firstQueuedAtMs": 1795903490000,
+   "playedAtMs": 1795903490000
+  },
+  {
+   "key": "q997724-8-story-z4vun9",
+   "firstQueuedAtMs": 1795903509000,
+   "playedAtMs": 1795903509000
+  },
+  {
+   "key": "q997724-9-story-z57ojd",
+   "firstQueuedAtMs": 1795903621000,
+   "playedAtMs": 1795903621000
+  },
+  {
+   "key": "q997724-10-story-1jvtnxc",
+   "firstQueuedAtMs": 1795903650000,
+   "playedAtMs": 1795903650000
+  },
+  {
+   "key": "q997724-11-story-1qrp8ne",
+   "firstQueuedAtMs": 1795903664000,
+   "playedAtMs": 1795903664000
+  },
+  {
+   "key": "q997724-12-story-smpr2k",
+   "firstQueuedAtMs": 1795903669000,
+   "playedAtMs": 1795903669000
+  },
+  {
+   "key": "q997724-13-story-1yzi0gu",
+   "firstQueuedAtMs": 1795903699000,
+   "playedAtMs": 1795903699000
+  },
+  {
+   "key": "q997724-14-story-171t2gm",
+   "firstQueuedAtMs": 1795903720000,
+   "playedAtMs": 1795903720000
+  },
+  {
+   "key": "q997724-15-story-12fr16c",
+   "firstQueuedAtMs": 1795903837000,
+   "playedAtMs": 1795903837000
+  },
+  {
+   "key": "q997724-16-story-1ricg5x",
+   "firstQueuedAtMs": 1795903850000,
+   "playedAtMs": 1795903850000
+  },
+  {
+   "key": "q997724-17-story-1tnux0p",
+   "firstQueuedAtMs": 1795903873000,
+   "playedAtMs": 1795903873000
+  },
+  {
+   "key": "q997724-18-story-20x5hp",
+   "firstQueuedAtMs": 1795903981000,
+   "playedAtMs": 1795903981000
+  },
+  {
+   "key": "q997724-19-story-1g19uj4",
+   "firstQueuedAtMs": 1795903992000,
+   "playedAtMs": 1795903992000
+  },
+  {
+   "key": "q997724-20-story-178qfny",
+   "firstQueuedAtMs": 1795904025000,
+   "playedAtMs": 1795904025000
+  },
+  {
+   "key": "q997724-21-story-e8ir8w",
+   "firstQueuedAtMs": 1795904051000,
+   "playedAtMs": 1795904051000
+  },
+  {
+   "key": "q997724-22-story-1xg6dg6",
+   "firstQueuedAtMs": 1795904163000,
+   "playedAtMs": 1795904163000
+  },
+  {
+   "key": "q997724-23-story-1gjlds4",
+   "firstQueuedAtMs": 1795904173000,
+   "playedAtMs": 1795904173000
+  },
+  {
+   "key": "q997724-24-story-69pd5u",
+   "firstQueuedAtMs": 1795904270000,
+   "playedAtMs": 1795904270000
+  },
+  {
+   "key": "q997724-25-story-12esiii",
+   "firstQueuedAtMs": 1795904286000,
+   "playedAtMs": 1795904286000
+  },
+  {
+   "key": "q997724-26-story-i0cjlc",
+   "firstQueuedAtMs": 1795904300000,
+   "playedAtMs": 1795904300000
+  },
+  {
+   "key": "q997724-27-story-165u0xy",
+   "firstQueuedAtMs": 1795904315000,
+   "playedAtMs": 1795904315000
+  },
+  {
+   "key": "q997724-29-story-1hv6goc",
+   "firstQueuedAtMs": 1795904454000,
+   "playedAtMs": 1795904454000
+  },
+  {
+   "key": "q997724-30-story-1vrc29q",
+   "firstQueuedAtMs": 1795904474000,
+   "playedAtMs": 1795904474000
+  },
+  {
+   "key": "q997724-31-story-aqy771",
+   "firstQueuedAtMs": 1795904489000,
+   "playedAtMs": 1795904489000
+  },
+  {
+   "key": "q997724-32-story-1oshrep",
+   "firstQueuedAtMs": 1795904499000,
+   "playedAtMs": 1795904499000
+  },
+  {
+   "key": "q997724-33-story-1nclnm8",
+   "firstQueuedAtMs": 1795904620000,
+   "playedAtMs": 1795904620000
+  },
+  {
+   "key": "q997724-34-story-4blub3",
+   "firstQueuedAtMs": 1795904634000,
+   "playedAtMs": 1795904634000
+  },
+  {
+   "key": "q997724-35-story-1pw4vfb",
+   "firstQueuedAtMs": 1795904650000,
+   "playedAtMs": 1795904650000
+  },
+  {
+   "key": "q997724-36-story-1zcn1m",
+   "firstQueuedAtMs": 1795904667000,
+   "playedAtMs": 1795904667000
+  },
+  {
+   "key": "q997724-37-story-1ooq7fb",
+   "firstQueuedAtMs": 1795904682000,
+   "playedAtMs": 1795904682000
+  },
+  {
+   "key": "q997724-38-story-p8giea",
+   "firstQueuedAtMs": 1795904789000,
+   "playedAtMs": 1795904789000
+  },
+  {
+   "key": "q997724-39-story-1j0him5",
+   "firstQueuedAtMs": 1795904802000,
+   "playedAtMs": 1795904802000
+  },
+  {
+   "key": "q997724-40-story-1lra3y6",
+   "firstQueuedAtMs": 1795904903000,
+   "playedAtMs": 1795904903000
+  },
+  {
+   "key": "q997724-41-story-1uato88",
+   "firstQueuedAtMs": 1795904922000,
+   "playedAtMs": 1795904922000
+  },
+  {
+   "key": "q997724-42-story-it7crb",
+   "firstQueuedAtMs": 1795904934000,
+   "playedAtMs": 1795904934000
   }
  ]
 }
