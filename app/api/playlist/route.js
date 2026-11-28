@@ -195,6 +195,11 @@ export async function GET() {
   const payload = {
     station: 'KC Tech Radio',
     timeZone: TIME_ZONE,
+    // The bucket this queue belongs to, matching the precomputed
+    // payload's field: consumers (the watchdog's currency check,
+    // the sync's served-snapshot recorder) key on it, and a live
+    // build must not look bucketless next to a precomputed one.
+    bucket,
     generatedAt,
     queueSeconds,
     bufferSeconds,
