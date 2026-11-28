@@ -31,17 +31,31 @@ export const maxDuration = 60;
 // cache keeps repeat requests on one instance instant.
 // ============================================================================
 
-const PLAYLIST_URL =
-  'https://raw.githubusercontent.com/o15david/kc-tech-radio/main/data/playlist.json';
+const PLAYLIST_BASE_URL =
+  'https://raw.githubusercontent.com/o15david/kc-tech-radio/main/data/';
 const PLAYLIST_FETCH_TIMEOUT_MS = 8000;
+// playlist.json holds the current bucket's build; playlist-next.json
+// holds the NEXT bucket's build, made during the current bucket
+// (stage two, Nov 28, 2026) so a rollover never waits on a live
+// build or diverges per instance.
+const PLAYLIST_FILES = ['playlist.json', 'playlist-next.json'];
 
-const playlistFileCache =
-  globalThis.__kctrPlaylistFileCache ||
-  (globalThis.__kctrPlaylistFileCache = { fetchedAt: 0, doc: null, inFlight: null });
+const playlistFileCaches =
+  globalThis.__kctrPlaylistFileCaches ||
+  (globalThis.__kctrPlaylistFileCaches = new Map());
 
-async function readLocalPlaylist() {
+function fileCacheFor(name) {
+  let cache = playlistFileCaches.get(name);
+  if (!cache) {
+    cache = { fetchedAt: 0, doc: null, inFlight: null };
+    playlistFileCaches.set(name, cache);
+  }
+  return cache;
+}
+
+async function readLocalPlaylist(name) {
   try {
-    const raw = await readFile(new URL('../../../data/playlist.json', import.meta.url), 'utf8');
+    const raw = await readFile(new URL(`../../../data/${name}`, import.meta.url), 'utf8');
     const doc = JSON.parse(raw);
     return doc && Array.isArray(doc.segments) ? doc : null;
   } catch {
@@ -49,9 +63,9 @@ async function readLocalPlaylist() {
   }
 }
 
-async function fetchRemotePlaylist() {
+async function fetchRemotePlaylist(name) {
   try {
-    const res = await fetch(PLAYLIST_URL, {
+    const res = await fetch(PLAYLIST_BASE_URL + name, {
       headers: { 'User-Agent': 'KC Tech Radio playlist (https://kc-tech-radio.vercel.app)', Accept: 'application/json, */*' },
       signal: AbortSignal.timeout(PLAYLIST_FETCH_TIMEOUT_MS),
       cache: 'no-store',
@@ -64,14 +78,15 @@ async function fetchRemotePlaylist() {
   }
 }
 
-async function getPrecomputedPlaylist() {
+async function getPlaylistFile(name) {
+  const cache = fileCacheFor(name);
   const now = Date.now();
-  if (playlistFileCache.fetchedAt && now - playlistFileCache.fetchedAt < 60 * 1000) {
-    return playlistFileCache.doc;
+  if (cache.fetchedAt && now - cache.fetchedAt < 60 * 1000) {
+    return cache.doc;
   }
-  if (!playlistFileCache.inFlight) {
-    playlistFileCache.inFlight = (async () => {
-      const [remote, local] = await Promise.all([fetchRemotePlaylist(), readLocalPlaylist()]);
+  if (!cache.inFlight) {
+    cache.inFlight = (async () => {
+      const [remote, local] = await Promise.all([fetchRemotePlaylist(name), readLocalPlaylist(name)]);
       // Prefer whichever copy names the newer bucket; on a tie the
       // remote copy wins (it is the one the pipeline just pushed).
       const pick =
@@ -80,15 +95,30 @@ async function getPrecomputedPlaylist() {
             ? local
             : remote
           : remote || local;
-      playlistFileCache.doc = pick;
-      playlistFileCache.fetchedAt = Date.now();
+      cache.doc = pick;
+      cache.fetchedAt = Date.now();
       return pick;
     })().finally(() => {
-      playlistFileCache.inFlight = null;
+      cache.inFlight = null;
     });
   }
-  if (playlistFileCache.fetchedAt) return playlistFileCache.doc; // serve stale
-  return playlistFileCache.inFlight;
+  if (cache.fetchedAt) return cache.doc; // serve stale
+  return cache.inFlight;
+}
+
+// Returns the precomputed doc naming the requested bucket when any
+// file has it; otherwise the freshest doc available (the caller's
+// bucket check then falls through to the live build, as before).
+async function getPrecomputedPlaylist(wantBucket) {
+  const docs = [];
+  for (const name of PLAYLIST_FILES) {
+    const doc = await getPlaylistFile(name);
+    if (doc) docs.push(doc);
+  }
+  if (!docs.length) return null;
+  const match = docs.find((d) => d.bucket === wantBucket);
+  if (match) return match;
+  return docs.reduce((a, b) => ((b.bucket || 0) > (a.bucket || 0) ? b : a));
 }
 
 const buildCache =
@@ -110,8 +140,9 @@ export async function GET() {
   const now = Date.now();
   const bucket = Math.floor(now / BUCKET_MS);
 
-  // Fast path: the precomputed queue for this exact bucket.
-  const precomputed = await getPrecomputedPlaylist();
+  // Fast path: the precomputed queue for this exact bucket (the
+  // current bucket's file, or last bucket's next-bucket prebuild).
+  const precomputed = await getPrecomputedPlaylist(bucket);
   if (precomputed && precomputed.bucket === bucket && precomputed.segments.length) {
     return respond(
       { ...precomputed, timeline: computeTimeline(precomputed.segments, now) },
