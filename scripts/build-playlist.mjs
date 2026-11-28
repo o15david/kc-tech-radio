@@ -34,7 +34,7 @@ import { fileURLToPath } from 'node:url';
 const { getNewsPool } = await import('../lib/ingest.js');
 const { getKansasCityWeather } = await import('../lib/weather.js');
 const { buildPlaylist, BUCKET_MS, TIME_ZONE } = await import('../lib/format.js');
-const { parsePlayedStore } = await import('../lib/played.js');
+const { parsePlayedStoreDoc } = await import('../lib/played.js');
 
 const repoRoot = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const storePath = path.join(repoRoot, 'data', 'played-stories.json');
@@ -43,16 +43,16 @@ const outPath = path.join(repoRoot, 'data', 'playlist.json');
 const now = Date.now();
 const bucket = Math.floor(now / BUCKET_MS);
 
-let playedMap = new Map();
+let playedStore = { map: new Map(), lastSyncBucket: null, lastSyncCarryInSeconds: null };
 try {
-  playedMap = parsePlayedStore(JSON.parse(await readFile(storePath, 'utf8')));
+  playedStore = parsePlayedStoreDoc(JSON.parse(await readFile(storePath, 'utf8')));
 } catch {
   // No local store: the timeline replay inside buildPlaylist still
-  // protects the queue; the build proceeds with an empty map.
+  // protects the queue; the build proceeds with an empty record.
 }
 
 const [pool, weather] = await Promise.all([getNewsPool(), getKansasCityWeather()]);
-const built = buildPlaylist(pool, weather, now, [], playedMap);
+const built = buildPlaylist(pool, weather, now, [], playedStore);
 
 const payload = {
   station: 'KC Tech Radio',
