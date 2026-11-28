@@ -262,6 +262,33 @@ if (raw) {
   }
 }
 await writeFile(storePath, JSON.stringify(doc, null, 1) + '\n');
+// RATE GUARD (Nov 28, 2026 audit): recorded stories per complete
+// UTC day can never exceed what airtime allows. The ceiling uses
+// the same measured constants as the walk calibration in
+// lib/format.js (story share 0.944 of airtime, mean real story
+// duration 46.4s): floor(86400 * 0.944 / 46.4) = 1,757. A day over
+// the ceiling means the marking is running ahead of the broadcast
+// again; shout in the run output so the scheduled report surfaces
+// it the same day instead of the queue running dry a week later.
+{
+  const DAY_CAP = Math.floor((86400 * 0.944) / 46.4);
+  const todayKey = new Date().toISOString().slice(0, 10);
+  const epochDayKey = new Date(STATION_EPOCH_MS).toISOString().slice(0, 10);
+  const perDay = new Map();
+  for (const e of doc.entries) {
+    if (e.key.startsWith(TRACK_PLAYED_PREFIX) || e.key.startsWith(DESK_PLAYED_PREFIX)) continue;
+    const d = new Date(e.playedAtMs).toISOString().slice(0, 10);
+    perDay.set(d, (perDay.get(d) || 0) + 1);
+  }
+  for (const [day, count] of [...perDay.entries()].sort()) {
+    if (day === todayKey || day === epochDayKey) continue;
+    if (count > DAY_CAP) {
+      console.error(
+        `played-store sync: RATE GUARD: ${count} stories recorded on ${day}, above the airtime ceiling of ${DAY_CAP}/day; marking is outrunning the broadcast, investigate before the pool drains`
+      );
+    }
+  }
+}
 console.log(
   `played-store sync: pool=${storyItems.length} recorded buckets ${fromBucket}..${currentBucket - 1} ` +
   `store entries=${doc.entries.length} (+${added} stories, +${segAdded} content segments this run)` +
