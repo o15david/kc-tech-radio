@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T15:20:28.794Z",
- "lastSyncBucket": 997757,
- "lastSyncCarryInSeconds": 2.8000000000017735,
+ "updatedAt": "2026-11-29T15:35:34.111Z",
+ "lastSyncBucket": 997758,
+ "lastSyncCarryInSeconds": 73.00000000000182,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -61514,6 +61514,286 @@
    "key": "q997757-43-story-19lj6mx",
    "firstQueuedAtMs": 1795964341000,
    "playedAtMs": 1795964341000
+  },
+  {
+   "key": "74556588",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64226",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "74556758",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://electrek.co/?p=496767",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/217863/chiefs-mailbag-how-kenneth-walker-and-emmett-johnson-split-work",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://lobste.rs/s/xth3j8",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://www.earth.com/science/for-bacteria-death-may-be-the-beginning-of-something-entirely-unexpected/",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "087ba1a3-ad92-4ffc-b747-7a64a7280ef0",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338191",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "50cb237d-9b58-4f7a-8aab-85b9a1ebcad1",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=2613963",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431071",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "news714218066",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://www.engadget.com/2326100/new-macbook-pro-first-things-to-do/",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://fortune.com/?p=4649994&showAdminBar=true",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://www.stlpr.org/health-science-environment/2026-11-25/what-to-know-about-thanksgiving-snow-predictions-for-st-louis",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://fortune.com/?p=4650012&showAdminBar=true",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "43097954-0e09-4bbc-b7f3-3c8b007f4259",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://fortune.com/?p=4651445&showAdminBar=true",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://www.earth.com/science/how-the-brain-manages-emotions-may-be-more-complicated-than-scientists-thought/",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "c4fd0873-de32-4ba0-ac70-42a75b56bffc",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164504",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "108560382",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164488",
+   "firstQueuedAtMs": 1795964400000,
+   "playedAtMs": 1795964400000
+  },
+  {
+   "key": "q997758-2-story-1kx8w9y",
+   "firstQueuedAtMs": 1795964412000,
+   "playedAtMs": 1795964412000
+  },
+  {
+   "key": "q997758-3-story-l03wu0",
+   "firstQueuedAtMs": 1795964509000,
+   "playedAtMs": 1795964509000
+  },
+  {
+   "key": "q997758-4-story-1utdp9q",
+   "firstQueuedAtMs": 1795964626000,
+   "playedAtMs": 1795964626000
+  },
+  {
+   "key": "q997758-5-story-1sfc4wc",
+   "firstQueuedAtMs": 1795964720000,
+   "playedAtMs": 1795964720000
+  },
+  {
+   "key": "q997758-6-story-1vzj2oz",
+   "firstQueuedAtMs": 1795964740000,
+   "playedAtMs": 1795964740000
+  },
+  {
+   "key": "q997758-7-story-pkmfy7",
+   "firstQueuedAtMs": 1795964765000,
+   "playedAtMs": 1795964765000
+  },
+  {
+   "key": "q997758-8-story-kl9664",
+   "firstQueuedAtMs": 1795964797000,
+   "playedAtMs": 1795964797000
+  },
+  {
+   "key": "q997758-9-story-1nttwxo",
+   "firstQueuedAtMs": 1795964815000,
+   "playedAtMs": 1795964815000
+  },
+  {
+   "key": "q997758-10-story-1sqpy38",
+   "firstQueuedAtMs": 1795964934000,
+   "playedAtMs": 1795964934000
+  },
+  {
+   "key": "q997758-11-story-1j93v95",
+   "firstQueuedAtMs": 1795964959000,
+   "playedAtMs": 1795964959000
+  },
+  {
+   "key": "q997758-12-story-10gwwq4",
+   "firstQueuedAtMs": 1795965064000,
+   "playedAtMs": 1795965064000
+  },
+  {
+   "key": "q997758-13-story-rvjsx6",
+   "firstQueuedAtMs": 1795965082000,
+   "playedAtMs": 1795965082000
+  },
+  {
+   "key": "q997758-14-story-8jxban",
+   "firstQueuedAtMs": 1795965180000,
+   "playedAtMs": 1795965180000
+  },
+  {
+   "key": "q997758-15-story-1qydz85",
+   "firstQueuedAtMs": 1795965292000,
+   "playedAtMs": 1795965292000
+  },
+  {
+   "key": "q997758-16-story-czns3l",
+   "firstQueuedAtMs": 1795965310000,
+   "playedAtMs": 1795965310000
+  },
+  {
+   "key": "q997758-17-story-8u02hl",
+   "firstQueuedAtMs": 1795965419000,
+   "playedAtMs": 1795965419000
+  },
+  {
+   "key": "q997758-19-story-1sqyr35",
+   "firstQueuedAtMs": 1795965556000,
+   "playedAtMs": 1795965556000
+  },
+  {
+   "key": "q997758-20-story-1h13lq",
+   "firstQueuedAtMs": 1795965682000,
+   "playedAtMs": 1795965682000
+  },
+  {
+   "key": "q997758-21-story-r6vu46",
+   "firstQueuedAtMs": 1795965687000,
+   "playedAtMs": 1795965687000
+  },
+  {
+   "key": "q997758-22-story-1vharax",
+   "firstQueuedAtMs": 1795965697000,
+   "playedAtMs": 1795965697000
+  },
+  {
+   "key": "q997758-23-story-ejck7r",
+   "firstQueuedAtMs": 1795965741000,
+   "playedAtMs": 1795965741000
+  },
+  {
+   "key": "q997758-24-story-nlnu6w",
+   "firstQueuedAtMs": 1795965802000,
+   "playedAtMs": 1795965802000
+  },
+  {
+   "key": "q997758-25-story-e9j9iq",
+   "firstQueuedAtMs": 1795965830000,
+   "playedAtMs": 1795965830000
+  },
+  {
+   "key": "q997758-26-story-3ynndr",
+   "firstQueuedAtMs": 1795965858000,
+   "playedAtMs": 1795965858000
+  },
+  {
+   "key": "q997758-27-story-12523ih",
+   "firstQueuedAtMs": 1795965875000,
+   "playedAtMs": 1795965875000
+  },
+  {
+   "key": "q997758-28-story-12dr0fk",
+   "firstQueuedAtMs": 1795965902000,
+   "playedAtMs": 1795965902000
+  },
+  {
+   "key": "q997758-29-story-1or6ws5",
+   "firstQueuedAtMs": 1795965918000,
+   "playedAtMs": 1795965918000
+  },
+  {
+   "key": "q997758-30-story-i92gpy",
+   "firstQueuedAtMs": 1795966017000,
+   "playedAtMs": 1795966017000
+  },
+  {
+   "key": "q997758-31-story-1vs9v6c",
+   "firstQueuedAtMs": 1795966057000,
+   "playedAtMs": 1795966057000
+  },
+  {
+   "key": "q997758-32-story-p11ojs",
+   "firstQueuedAtMs": 1795966093000,
+   "playedAtMs": 1795966093000
+  },
+  {
+   "key": "q997758-33-story-19nfr9j",
+   "firstQueuedAtMs": 1795966190000,
+   "playedAtMs": 1795966190000
   }
  ]
 }
