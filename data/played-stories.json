@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T18:50:26.386Z",
- "lastSyncBucket": 997764,
- "lastSyncCarryInSeconds": 2.200000000002092,
+ "updatedAt": "2026-11-29T19:05:35.223Z",
+ "lastSyncBucket": 997765,
+ "lastSyncCarryInSeconds": 15.400000000002137,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -64064,6 +64064,316 @@
    "key": "q997764-43-story-1oz7qoo",
    "firstQueuedAtMs": 1795976919000,
    "playedAtMs": 1795976919000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302662",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249774",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230341",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "p9AZEaDZtUprTe7bZ2tXdK",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "f661b682-eaff-419d-9ca2-1be3a3442fdd",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.earth.com/animals/measuring-just-a-few-millimeters-copula-lucentia-is-only-the-second-box-jellyfish-species-ever-documented-in-the-mediterranean/",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3212975",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p12#a261129p12",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91740",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.rockmnation.com/165657/study-hall-mizzou-78-evansville-67",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "74557501",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://lobste.rs/s/jdzzdn",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.engadget.com/2326411/googlebook-settings-to-change-after-setup/",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.earth.com/animals/gorillas-show-impressive-form-of-cooperation/",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "9e29233f-4eca-497a-be87-0d4da0d47db3",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://lobste.rs/s/4mt9fz",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.futurity.org/?p=3355542",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192891",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://lobste.rs/s/xqkenq",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045627",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "c8523e7a-d959-4e48-be48-28df77810c3c",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797269",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.futurity.org/?p=3355222",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p11#a261129p11",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.earth.com/animals/a-puppet-beetle-trapped-in-amber-for-53-million-years-is-named-after-twenty-one-pilots/",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/new-california-insurance-commissioner-has-a-bold-plan-for-state-run-wildfire-insurance",
+   "firstQueuedAtMs": 1795977000000,
+   "playedAtMs": 1795977000000
+  },
+  {
+   "key": "q997765-2-story-1hd936t",
+   "firstQueuedAtMs": 1795977012000,
+   "playedAtMs": 1795977012000
+  },
+  {
+   "key": "q997765-3-story-197s6af",
+   "firstQueuedAtMs": 1795977128000,
+   "playedAtMs": 1795977128000
+  },
+  {
+   "key": "q997765-4-story-13ceij0",
+   "firstQueuedAtMs": 1795977148000,
+   "playedAtMs": 1795977148000
+  },
+  {
+   "key": "q997765-5-story-7itag2",
+   "firstQueuedAtMs": 1795977177000,
+   "playedAtMs": 1795977177000
+  },
+  {
+   "key": "q997765-6-story-8py0ps",
+   "firstQueuedAtMs": 1795977189000,
+   "playedAtMs": 1795977189000
+  },
+  {
+   "key": "q997765-7-story-1nupry5",
+   "firstQueuedAtMs": 1795977198000,
+   "playedAtMs": 1795977198000
+  },
+  {
+   "key": "q997765-8-story-1ia740n",
+   "firstQueuedAtMs": 1795977203000,
+   "playedAtMs": 1795977203000
+  },
+  {
+   "key": "q997765-9-story-18q7x9v",
+   "firstQueuedAtMs": 1795977335000,
+   "playedAtMs": 1795977335000
+  },
+  {
+   "key": "q997765-10-story-2e1w09",
+   "firstQueuedAtMs": 1795977363000,
+   "playedAtMs": 1795977363000
+  },
+  {
+   "key": "q997765-11-story-1ren4m4",
+   "firstQueuedAtMs": 1795977368000,
+   "playedAtMs": 1795977368000
+  },
+  {
+   "key": "q997765-12-story-nwpt9i",
+   "firstQueuedAtMs": 1795977394000,
+   "playedAtMs": 1795977394000
+  },
+  {
+   "key": "q997765-13-story-wtin9o",
+   "firstQueuedAtMs": 1795977493000,
+   "playedAtMs": 1795977493000
+  },
+  {
+   "key": "q997765-14-story-1o5k5dx",
+   "firstQueuedAtMs": 1795977521000,
+   "playedAtMs": 1795977521000
+  },
+  {
+   "key": "q997765-15-story-zlixuv",
+   "firstQueuedAtMs": 1795977533000,
+   "playedAtMs": 1795977533000
+  },
+  {
+   "key": "q997765-16-story-1r0ifbc",
+   "firstQueuedAtMs": 1795977652000,
+   "playedAtMs": 1795977652000
+  },
+  {
+   "key": "q997765-17-story-1rxvfxt",
+   "firstQueuedAtMs": 1795977670000,
+   "playedAtMs": 1795977670000
+  },
+  {
+   "key": "q997765-18-story-ct7k9w",
+   "firstQueuedAtMs": 1795977685000,
+   "playedAtMs": 1795977685000
+  },
+  {
+   "key": "q997765-19-story-4r1vh7",
+   "firstQueuedAtMs": 1795977804000,
+   "playedAtMs": 1795977804000
+  },
+  {
+   "key": "q997765-20-story-1rx56bi",
+   "firstQueuedAtMs": 1795977816000,
+   "playedAtMs": 1795977816000
+  },
+  {
+   "key": "q997765-21-story-15rhgwc",
+   "firstQueuedAtMs": 1795977840000,
+   "playedAtMs": 1795977840000
+  },
+  {
+   "key": "q997765-22-story-1gael7t",
+   "firstQueuedAtMs": 1795977955000,
+   "playedAtMs": 1795977955000
+  },
+  {
+   "key": "q997765-23-story-j6bkct",
+   "firstQueuedAtMs": 1795977975000,
+   "playedAtMs": 1795977975000
+  },
+  {
+   "key": "q997765-24-story-8msdr8",
+   "firstQueuedAtMs": 1795977988000,
+   "playedAtMs": 1795977988000
+  },
+  {
+   "key": "q997765-25-story-4z1c5e",
+   "firstQueuedAtMs": 1795978114000,
+   "playedAtMs": 1795978114000
+  },
+  {
+   "key": "q997765-26-story-1c895h0",
+   "firstQueuedAtMs": 1795978137000,
+   "playedAtMs": 1795978137000
+  },
+  {
+   "key": "q997765-28-story-u43pva",
+   "firstQueuedAtMs": 1795978170000,
+   "playedAtMs": 1795978170000
+  },
+  {
+   "key": "q997765-29-story-cjrkso",
+   "firstQueuedAtMs": 1795978283000,
+   "playedAtMs": 1795978283000
+  },
+  {
+   "key": "q997765-30-story-13pet2o",
+   "firstQueuedAtMs": 1795978309000,
+   "playedAtMs": 1795978309000
+  },
+  {
+   "key": "q997765-31-story-tnjioq",
+   "firstQueuedAtMs": 1795978327000,
+   "playedAtMs": 1795978327000
+  },
+  {
+   "key": "q997765-32-story-s9li7v",
+   "firstQueuedAtMs": 1795978354000,
+   "playedAtMs": 1795978354000
+  },
+  {
+   "key": "q997765-33-story-1w1gok8",
+   "firstQueuedAtMs": 1795978378000,
+   "playedAtMs": 1795978378000
+  },
+  {
+   "key": "q997765-34-story-1a58shf",
+   "firstQueuedAtMs": 1795978500000,
+   "playedAtMs": 1795978500000
+  },
+  {
+   "key": "q997765-35-story-1qmvjco",
+   "firstQueuedAtMs": 1795978618000,
+   "playedAtMs": 1795978618000
+  },
+  {
+   "key": "q997765-36-story-1t336i2",
+   "firstQueuedAtMs": 1795978634000,
+   "playedAtMs": 1795978634000
+  },
+  {
+   "key": "q997765-37-story-qgefv0",
+   "firstQueuedAtMs": 1795978751000,
+   "playedAtMs": 1795978751000
   }
  ]
 }
