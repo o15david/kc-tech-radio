@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T10:20:30.993Z",
- "lastSyncBucket": 997747,
- "lastSyncCarryInSeconds": 115.80000000000132,
+ "updatedAt": "2026-11-29T10:35:25.202Z",
+ "lastSyncBucket": 997748,
+ "lastSyncCarryInSeconds": 9.000000000001364,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -57904,6 +57904,371 @@
    "key": "q997747-37-story-kdgxfo",
    "firstQueuedAtMs": 1795946369000,
    "playedAtMs": 1795946369000
+  },
+  {
+   "key": "https://dailymemphian.com/article/68759",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/toddler-drowns-pool-thanksgiving-after-father-falls-asleep-police-say/",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3247820",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.thefp.com/p/how-im-using-ai-to-save-the-churches-of-europe",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248064",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://lobste.rs/s/djbdzx",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=315956",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "Evb32hvgmV6qguktUw8QFZ",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://reason.com/?p=8412928",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "74556182",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43350",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3247850",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5312337",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689572",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.ksmu.org/show/astro-brief/2026-11-26/astro-brief-eddy",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129035",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338120",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/25/2026/us-proposes-sweeping-new-tariffs-on-china-others",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.stlpr.org/news-briefs/2026-11-26/thousands-st-louis-region-thanksgiving-day-without-power-ameren-snow",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/technology/ai-dating-chatgpt-claude.html",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://fortune.com/?p=4651554&showAdminBar=true",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/24/2026/gaza-group-to-air-defund-israel-ad-during-snl",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "http://telecom.csail.mit.edu/judy-sammel.html",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796506",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/25/2026/the-dopamine-hit-in-markets-from-jensen-huangs-comeback-has-already-faded",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337008",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796918",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322070",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689579",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/25/2026/anthropic-stock-tumble-shows-ipo-gamesmanship",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "urn:latent-space:post:post_da868ce2-6565-4f67-8686-e33c78bee319",
+   "firstQueuedAtMs": 1795946400000,
+   "playedAtMs": 1795946400000
+  },
+  {
+   "key": "q997748-2-story-17wd1c",
+   "firstQueuedAtMs": 1795946412000,
+   "playedAtMs": 1795946412000
+  },
+  {
+   "key": "q997748-3-story-8hkphb",
+   "firstQueuedAtMs": 1795946431000,
+   "playedAtMs": 1795946431000
+  },
+  {
+   "key": "q997748-4-story-1sitgt5",
+   "firstQueuedAtMs": 1795946450000,
+   "playedAtMs": 1795946450000
+  },
+  {
+   "key": "q997748-5-story-120xokz",
+   "firstQueuedAtMs": 1795946468000,
+   "playedAtMs": 1795946468000
+  },
+  {
+   "key": "q997748-6-story-rtbf56",
+   "firstQueuedAtMs": 1795946486000,
+   "playedAtMs": 1795946486000
+  },
+  {
+   "key": "q997748-7-story-2zjela",
+   "firstQueuedAtMs": 1795946593000,
+   "playedAtMs": 1795946593000
+  },
+  {
+   "key": "q997748-8-story-164ua5v",
+   "firstQueuedAtMs": 1795946620000,
+   "playedAtMs": 1795946620000
+  },
+  {
+   "key": "q997748-9-story-1tdt15w",
+   "firstQueuedAtMs": 1795946636000,
+   "playedAtMs": 1795946636000
+  },
+  {
+   "key": "q997748-10-story-1cds1sg",
+   "firstQueuedAtMs": 1795946758000,
+   "playedAtMs": 1795946758000
+  },
+  {
+   "key": "q997748-11-story-16mda8w",
+   "firstQueuedAtMs": 1795946767000,
+   "playedAtMs": 1795946767000
+  },
+  {
+   "key": "q997748-12-story-sgr3qe",
+   "firstQueuedAtMs": 1795946791000,
+   "playedAtMs": 1795946791000
+  },
+  {
+   "key": "q997748-13-story-c80t8j",
+   "firstQueuedAtMs": 1795946804000,
+   "playedAtMs": 1795946804000
+  },
+  {
+   "key": "q997748-14-story-yike8y",
+   "firstQueuedAtMs": 1795946928000,
+   "playedAtMs": 1795946928000
+  },
+  {
+   "key": "q997748-15-story-m1wkll",
+   "firstQueuedAtMs": 1795946939000,
+   "playedAtMs": 1795946939000
+  },
+  {
+   "key": "q997748-16-story-ed0gl",
+   "firstQueuedAtMs": 1795946947000,
+   "playedAtMs": 1795946947000
+  },
+  {
+   "key": "q997748-17-story-j01d4o",
+   "firstQueuedAtMs": 1795946963000,
+   "playedAtMs": 1795946963000
+  },
+  {
+   "key": "q997748-18-story-74dfif",
+   "firstQueuedAtMs": 1795947062000,
+   "playedAtMs": 1795947062000
+  },
+  {
+   "key": "q997748-19-story-1sl8ls0",
+   "firstQueuedAtMs": 1795947075000,
+   "playedAtMs": 1795947075000
+  },
+  {
+   "key": "q997748-20-story-115s1ww",
+   "firstQueuedAtMs": 1795947192000,
+   "playedAtMs": 1795947192000
+  },
+  {
+   "key": "q997748-21-story-kdgxfo",
+   "firstQueuedAtMs": 1795947202000,
+   "playedAtMs": 1795947202000
+  },
+  {
+   "key": "q997748-22-story-1empcy9",
+   "firstQueuedAtMs": 1795947326000,
+   "playedAtMs": 1795947326000
+  },
+  {
+   "key": "q997748-23-story-95gli2",
+   "firstQueuedAtMs": 1795947341000,
+   "playedAtMs": 1795947341000
+  },
+  {
+   "key": "q997748-24-story-uunwqz",
+   "firstQueuedAtMs": 1795947361000,
+   "playedAtMs": 1795947361000
+  },
+  {
+   "key": "q997748-25-story-6hdnu5",
+   "firstQueuedAtMs": 1795947376000,
+   "playedAtMs": 1795947376000
+  },
+  {
+   "key": "q997748-26-story-77jdn9",
+   "firstQueuedAtMs": 1795947400000,
+   "playedAtMs": 1795947400000
+  },
+  {
+   "key": "q997748-27-story-13e0rib",
+   "firstQueuedAtMs": 1795947422000,
+   "playedAtMs": 1795947422000
+  },
+  {
+   "key": "q997748-28-story-1jaak86",
+   "firstQueuedAtMs": 1795947443000,
+   "playedAtMs": 1795947443000
+  },
+  {
+   "key": "q997748-29-story-10ghm3r",
+   "firstQueuedAtMs": 1795947521000,
+   "playedAtMs": 1795947521000
+  },
+  {
+   "key": "q997748-30-story-1uhn7sy",
+   "firstQueuedAtMs": 1795947536000,
+   "playedAtMs": 1795947536000
+  },
+  {
+   "key": "q997748-32-story-brdds2",
+   "firstQueuedAtMs": 1795947666000,
+   "playedAtMs": 1795947666000
+  },
+  {
+   "key": "q997748-33-story-73rbtb",
+   "firstQueuedAtMs": 1795947690000,
+   "playedAtMs": 1795947690000
+  },
+  {
+   "key": "q997748-34-story-tvs1cg",
+   "firstQueuedAtMs": 1795947809000,
+   "playedAtMs": 1795947809000
+  },
+  {
+   "key": "q997748-35-story-1ckxt9y",
+   "firstQueuedAtMs": 1795947821000,
+   "playedAtMs": 1795947821000
+  },
+  {
+   "key": "q997748-36-story-a7tbbx",
+   "firstQueuedAtMs": 1795947880000,
+   "playedAtMs": 1795947880000
+  },
+  {
+   "key": "q997748-37-story-1qrfa2a",
+   "firstQueuedAtMs": 1795947894000,
+   "playedAtMs": 1795947894000
+  },
+  {
+   "key": "q997748-38-story-lzq8r2",
+   "firstQueuedAtMs": 1795947908000,
+   "playedAtMs": 1795947908000
+  },
+  {
+   "key": "q997748-39-story-19lvjax",
+   "firstQueuedAtMs": 1795947925000,
+   "playedAtMs": 1795947925000
+  },
+  {
+   "key": "q997748-40-story-ldkylw",
+   "firstQueuedAtMs": 1795947994000,
+   "playedAtMs": 1795947994000
+  },
+  {
+   "key": "q997748-41-story-19bvxly",
+   "firstQueuedAtMs": 1795948020000,
+   "playedAtMs": 1795948020000
+  },
+  {
+   "key": "q997748-42-story-u70qz1",
+   "firstQueuedAtMs": 1795948052000,
+   "playedAtMs": 1795948052000
+  },
+  {
+   "key": "q997748-43-story-k0bskf",
+   "firstQueuedAtMs": 1795948078000,
+   "playedAtMs": 1795948078000
   }
  ]
 }
