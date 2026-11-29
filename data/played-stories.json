@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T08:20:42.943Z",
- "lastSyncBucket": 997743,
- "lastSyncCarryInSeconds": 87.00000000000114,
+ "updatedAt": "2026-11-29T08:37:32.179Z",
+ "lastSyncBucket": 997744,
+ "lastSyncCarryInSeconds": 1.2000000000011823,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -56559,6 +56559,326 @@
    "key": "q997743-53-story-1wmxki1",
    "firstQueuedAtMs": 1795939152000,
    "playedAtMs": 1795939152000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/man-accused-punching-bartender-after-she-slapped-him-part-hurricane-shot-order/",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413181",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "gwfUxPWhnFrtsWBLwCX6iB",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://abcnews.com/video/138497069/",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "CjYdBukmoPfSwntYWRwLqi",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://reason.com/?p=8413001",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6751934",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://9to5google.com/?p=738764",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://reason.com/?p=8413028",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337270",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/27/iphone-18-production-delay/",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://9to5google.com/?p=740651",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/son-accused-killing-father-after-argument-during-thanksgiving-dinner-reports-say/",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413097",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://9to5google.com/?p=739221",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083749",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://reason.com/?p=8413080",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://9to5google.com/?p=739684",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796757",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://reason.com/?p=8413020",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/im-so-grateful-10-week-old-puppy-alerts-owner-gas-leak-thanksgiving-evening/",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://insideevs.com/news/817033/audi-e-tron-battery-replacement-video/",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337271",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4253982/why-saps-second-10000-job-overhaul-in-two-years-matters-to-cios-2.html",
+   "firstQueuedAtMs": 1795939200000,
+   "playedAtMs": 1795939200000
+  },
+  {
+   "key": "q997744-2-story-1q40s1k",
+   "firstQueuedAtMs": 1795939214000,
+   "playedAtMs": 1795939214000
+  },
+  {
+   "key": "q997744-3-story-1x2l5bx",
+   "firstQueuedAtMs": 1795939341000,
+   "playedAtMs": 1795939341000
+  },
+  {
+   "key": "q997744-4-story-1yrlksu",
+   "firstQueuedAtMs": 1795939349000,
+   "playedAtMs": 1795939349000
+  },
+  {
+   "key": "q997744-5-story-1wmxki1",
+   "firstQueuedAtMs": 1795939375000,
+   "playedAtMs": 1795939375000
+  },
+  {
+   "key": "q997744-6-story-1s3j34h",
+   "firstQueuedAtMs": 1795939496000,
+   "playedAtMs": 1795939496000
+  },
+  {
+   "key": "q997744-7-story-14sx9kn",
+   "firstQueuedAtMs": 1795939606000,
+   "playedAtMs": 1795939606000
+  },
+  {
+   "key": "q997744-8-story-jtnfl",
+   "firstQueuedAtMs": 1795939623000,
+   "playedAtMs": 1795939623000
+  },
+  {
+   "key": "q997744-9-story-8l3e9i",
+   "firstQueuedAtMs": 1795939652000,
+   "playedAtMs": 1795939652000
+  },
+  {
+   "key": "q997744-10-story-wfcv5q",
+   "firstQueuedAtMs": 1795939751000,
+   "playedAtMs": 1795939751000
+  },
+  {
+   "key": "q997744-11-story-t6o4mx",
+   "firstQueuedAtMs": 1795939769000,
+   "playedAtMs": 1795939769000
+  },
+  {
+   "key": "q997744-12-story-1w8swpf",
+   "firstQueuedAtMs": 1795939794000,
+   "playedAtMs": 1795939794000
+  },
+  {
+   "key": "q997744-13-story-l261wm",
+   "firstQueuedAtMs": 1795939913000,
+   "playedAtMs": 1795939913000
+  },
+  {
+   "key": "q997744-14-story-10i2aub",
+   "firstQueuedAtMs": 1795939932000,
+   "playedAtMs": 1795939932000
+  },
+  {
+   "key": "q997744-15-story-9fpnoy",
+   "firstQueuedAtMs": 1795939949000,
+   "playedAtMs": 1795939949000
+  },
+  {
+   "key": "q997744-16-story-zn1qwz",
+   "firstQueuedAtMs": 1795940061000,
+   "playedAtMs": 1795940061000
+  },
+  {
+   "key": "q997744-17-story-z3nio",
+   "firstQueuedAtMs": 1795940077000,
+   "playedAtMs": 1795940077000
+  },
+  {
+   "key": "q997744-18-story-h7ecbe",
+   "firstQueuedAtMs": 1795940202000,
+   "playedAtMs": 1795940202000
+  },
+  {
+   "key": "q997744-19-story-1yz9pa",
+   "firstQueuedAtMs": 1795940215000,
+   "playedAtMs": 1795940215000
+  },
+  {
+   "key": "q997744-20-story-afcwlx",
+   "firstQueuedAtMs": 1795940231000,
+   "playedAtMs": 1795940231000
+  },
+  {
+   "key": "q997744-21-story-1jz41b3",
+   "firstQueuedAtMs": 1795940259000,
+   "playedAtMs": 1795940259000
+  },
+  {
+   "key": "q997744-23-story-h4qr43",
+   "firstQueuedAtMs": 1795940374000,
+   "playedAtMs": 1795940374000
+  },
+  {
+   "key": "q997744-24-story-1b83uop",
+   "firstQueuedAtMs": 1795940389000,
+   "playedAtMs": 1795940389000
+  },
+  {
+   "key": "q997744-25-story-n0fp98",
+   "firstQueuedAtMs": 1795940400000,
+   "playedAtMs": 1795940400000
+  },
+  {
+   "key": "q997744-26-story-jus6mx",
+   "firstQueuedAtMs": 1795940418000,
+   "playedAtMs": 1795940418000
+  },
+  {
+   "key": "q997744-27-story-1xz2b0r",
+   "firstQueuedAtMs": 1795940436000,
+   "playedAtMs": 1795940436000
+  },
+  {
+   "key": "q997744-28-story-1k40j0n",
+   "firstQueuedAtMs": 1795940450000,
+   "playedAtMs": 1795940450000
+  },
+  {
+   "key": "q997744-29-story-5svhgq",
+   "firstQueuedAtMs": 1795940556000,
+   "playedAtMs": 1795940556000
+  },
+  {
+   "key": "q997744-30-story-1mjjmea",
+   "firstQueuedAtMs": 1795940563000,
+   "playedAtMs": 1795940563000
+  },
+  {
+   "key": "q997744-31-story-imq5gi",
+   "firstQueuedAtMs": 1795940580000,
+   "playedAtMs": 1795940580000
+  },
+  {
+   "key": "q997744-32-story-sl622w",
+   "firstQueuedAtMs": 1795940665000,
+   "playedAtMs": 1795940665000
+  },
+  {
+   "key": "q997744-33-story-1kewtrs",
+   "firstQueuedAtMs": 1795940680000,
+   "playedAtMs": 1795940680000
+  },
+  {
+   "key": "q997744-34-story-1jr89wl",
+   "firstQueuedAtMs": 1795940696000,
+   "playedAtMs": 1795940696000
+  },
+  {
+   "key": "q997744-35-story-nuhnu4",
+   "firstQueuedAtMs": 1795940743000,
+   "playedAtMs": 1795940743000
+  },
+  {
+   "key": "q997744-36-story-14ddc2w",
+   "firstQueuedAtMs": 1795940760000,
+   "playedAtMs": 1795940760000
+  },
+  {
+   "key": "q997744-37-story-pud1cl",
+   "firstQueuedAtMs": 1795940774000,
+   "playedAtMs": 1795940774000
+  },
+  {
+   "key": "q997744-38-story-zjp13a",
+   "firstQueuedAtMs": 1795940827000,
+   "playedAtMs": 1795940827000
+  },
+  {
+   "key": "q997744-39-story-10uzz35",
+   "firstQueuedAtMs": 1795940853000,
+   "playedAtMs": 1795940853000
+  },
+  {
+   "key": "q997744-40-story-tum11b",
+   "firstQueuedAtMs": 1795940908000,
+   "playedAtMs": 1795940908000
   }
  ]
 }
