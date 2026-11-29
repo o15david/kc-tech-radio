@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T22:20:47.725Z",
- "lastSyncBucket": 997771,
- "lastSyncCarryInSeconds": 36.60000000000241,
+ "updatedAt": "2026-11-29T22:35:53.262Z",
+ "lastSyncBucket": 997772,
+ "lastSyncCarryInSeconds": 21.800000000002456,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -66434,6 +66434,311 @@
    "key": "q997771-34-story-f8hxfg",
    "firstQueuedAtMs": 1795989424000,
    "playedAtMs": 1795989424000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797290",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/3-killed-1-injured-colorado-mcdonalds-shooting-suspect-found-dead/",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p15#a261129p15",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43787",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/man-dies-after-shooting-kansas-city-bus-stop-police-investigate-homicide/",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.jalopnik.com/2327439/longest-stretch-flown-bush-pilot-punch-dickins-fokker-airplane/",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://electrek.co/?p=497070",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "TPAAG5KGZAIZ00",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://vedder.io/misc/end_of_robot_learning.html",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/25/nx-s1-6053216/how-to-talk-ai-around-the-thanksgiving-table",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/webster-county-health-unit-reports-first-measles-case/",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337132",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.twz.com/?p=6610974",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445576",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=217912",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445574",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.feedstuffs.com/policy/ustr-proposes-new-section-301-tariffs-on-14-countries",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.twz.com/?p=6610845",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://thehill.com/?p=6247415",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337127",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337046",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796737",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/25/best-video-transition-tools-in-2026---adobe-premiere-is-a-top-video-transition-tool-in-2026?utm_source=rss",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "https://www.twz.com/?p=6610807",
+   "firstQueuedAtMs": 1795989600000,
+   "playedAtMs": 1795989600000
+  },
+  {
+   "key": "q997772-2-story-1c3ytnl",
+   "firstQueuedAtMs": 1795989612000,
+   "playedAtMs": 1795989612000
+  },
+  {
+   "key": "q997772-3-story-bzp7wr",
+   "firstQueuedAtMs": 1795989640000,
+   "playedAtMs": 1795989640000
+  },
+  {
+   "key": "q997772-4-story-18kwfre",
+   "firstQueuedAtMs": 1795989739000,
+   "playedAtMs": 1795989739000
+  },
+  {
+   "key": "q997772-5-story-1vqq81j",
+   "firstQueuedAtMs": 1795989758000,
+   "playedAtMs": 1795989758000
+  },
+  {
+   "key": "q997772-6-story-kk9wcf",
+   "firstQueuedAtMs": 1795989774000,
+   "playedAtMs": 1795989774000
+  },
+  {
+   "key": "q997772-7-story-1wqwsla",
+   "firstQueuedAtMs": 1795989866000,
+   "playedAtMs": 1795989866000
+  },
+  {
+   "key": "q997772-8-story-1w6xl7c",
+   "firstQueuedAtMs": 1795989958000,
+   "playedAtMs": 1795989958000
+  },
+  {
+   "key": "q997772-9-story-bifc3m",
+   "firstQueuedAtMs": 1795990059000,
+   "playedAtMs": 1795990059000
+  },
+  {
+   "key": "q997772-10-story-dohd92",
+   "firstQueuedAtMs": 1795990072000,
+   "playedAtMs": 1795990072000
+  },
+  {
+   "key": "q997772-11-story-f8hxfg",
+   "firstQueuedAtMs": 1795990083000,
+   "playedAtMs": 1795990083000
+  },
+  {
+   "key": "q997772-12-story-e7chgy",
+   "firstQueuedAtMs": 1795990193000,
+   "playedAtMs": 1795990193000
+  },
+  {
+   "key": "q997772-13-story-ydj3a7",
+   "firstQueuedAtMs": 1795990220000,
+   "playedAtMs": 1795990220000
+  },
+  {
+   "key": "q997772-14-story-1sml7l3",
+   "firstQueuedAtMs": 1795990276000,
+   "playedAtMs": 1795990276000
+  },
+  {
+   "key": "q997772-15-story-6k7ro6",
+   "firstQueuedAtMs": 1795990304000,
+   "playedAtMs": 1795990304000
+  },
+  {
+   "key": "q997772-16-story-10hg9pe",
+   "firstQueuedAtMs": 1795990329000,
+   "playedAtMs": 1795990329000
+  },
+  {
+   "key": "q997772-17-story-8xqfs3",
+   "firstQueuedAtMs": 1795990441000,
+   "playedAtMs": 1795990441000
+  },
+  {
+   "key": "q997772-18-story-ctkbpk",
+   "firstQueuedAtMs": 1795990561000,
+   "playedAtMs": 1795990561000
+  },
+  {
+   "key": "q997772-19-story-1qydz85",
+   "firstQueuedAtMs": 1795990621000,
+   "playedAtMs": 1795990621000
+  },
+  {
+   "key": "q997772-20-story-1jr8ipa",
+   "firstQueuedAtMs": 1795990639000,
+   "playedAtMs": 1795990639000
+  },
+  {
+   "key": "q997772-22-story-1xdsrwn",
+   "firstQueuedAtMs": 1795990771000,
+   "playedAtMs": 1795990771000
+  },
+  {
+   "key": "q997772-23-story-1h13lq",
+   "firstQueuedAtMs": 1795990891000,
+   "playedAtMs": 1795990891000
+  },
+  {
+   "key": "q997772-24-story-1grqwa3",
+   "firstQueuedAtMs": 1795990896000,
+   "playedAtMs": 1795990896000
+  },
+  {
+   "key": "q997772-25-story-jqpkqi",
+   "firstQueuedAtMs": 1795990916000,
+   "playedAtMs": 1795990916000
+  },
+  {
+   "key": "q997772-26-story-r6vu46",
+   "firstQueuedAtMs": 1795990939000,
+   "playedAtMs": 1795990939000
+  },
+  {
+   "key": "q997772-27-story-1pgmpyo",
+   "firstQueuedAtMs": 1795990949000,
+   "playedAtMs": 1795990949000
+  },
+  {
+   "key": "q997772-28-story-1vsssf2",
+   "firstQueuedAtMs": 1795990995000,
+   "playedAtMs": 1795990995000
+  },
+  {
+   "key": "q997772-29-story-16j6f71",
+   "firstQueuedAtMs": 1795991085000,
+   "playedAtMs": 1795991085000
+  },
+  {
+   "key": "q997772-30-story-46kiwk",
+   "firstQueuedAtMs": 1795991111000,
+   "playedAtMs": 1795991111000
+  },
+  {
+   "key": "q997772-31-story-1cgfjh9",
+   "firstQueuedAtMs": 1795991220000,
+   "playedAtMs": 1795991220000
+  },
+  {
+   "key": "q997772-32-story-9qv74z",
+   "firstQueuedAtMs": 1795991238000,
+   "playedAtMs": 1795991238000
+  },
+  {
+   "key": "q997772-33-story-5qxcs5",
+   "firstQueuedAtMs": 1795991261000,
+   "playedAtMs": 1795991261000
+  },
+  {
+   "key": "q997772-34-story-14oujgx",
+   "firstQueuedAtMs": 1795991272000,
+   "playedAtMs": 1795991272000
+  },
+  {
+   "key": "q997772-35-story-1np37lz",
+   "firstQueuedAtMs": 1795991293000,
+   "playedAtMs": 1795991293000
+  },
+  {
+   "key": "q997772-36-story-1uvy82k",
+   "firstQueuedAtMs": 1795991311000,
+   "playedAtMs": 1795991311000
   }
  ]
 }
