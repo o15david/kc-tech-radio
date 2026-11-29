@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T19:50:23.072Z",
- "lastSyncBucket": 997766,
- "lastSyncCarryInSeconds": 32.60000000000218,
+ "updatedAt": "2026-11-29T20:05:59.060Z",
+ "lastSyncBucket": 997767,
+ "lastSyncCarryInSeconds": 25.80000000000223,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -64704,6 +64704,366 @@
    "key": "q997766-39-story-1o7x8sb",
    "firstQueuedAtMs": 1795980583000,
    "playedAtMs": 1795980583000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045951",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/week-ahead-washington-november-29/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "b11b4838-0169-49f1-a315-1a308480372a",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "947bf7f7-d847-4e1f-b39b-e96c0d476731",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3250313",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "zDBCurucqjmWCMqPQppttN",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/sparta-mo-park-temporarily-closed-after-apparent-lightning-strike/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "f40aff02-d4aa-4135-a072-d6f0633125d4",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://kcsoccerjournal.com/?p=8836",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552436&preview=true&preview_id=552436",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/hy-vee-expands-toys-tots-drive-all-midwest-stores/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796367",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://abcnews.com/Business/wireStory/tiny-caribbean-island-turns-bitcoin-tycoon-save-economy-138516882",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.engadget.com/2326588/mac-mini-good-for-local-ai/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p13#a261129p13",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.engadget.com/2326550/why-shouldnt-use-apple-airport-express/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961136",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.jalopnik.com/2328803/gas-powered-bmw-m3-neue-klasse-spy-shots/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.engadget.com/2326245/apple-tv-4k-movies-look-worse-setting-fix/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338159",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://fortune.com/?p=4652295&showAdminBar=true",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=image-article&p=1525939",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249115",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/openai-counter-sues-apple-over-trade-secret-theft?utm_source=rss",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://lisyarus.github.io/blog/posts/revisiting-importance-sampling.html",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "9803e85b-08ad-4065-a750-3015ec049493",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "https://science.nasa.gov/?p=1524256",
+   "firstQueuedAtMs": 1795980600000,
+   "playedAtMs": 1795980600000
+  },
+  {
+   "key": "q997767-2-story-10p3luk",
+   "firstQueuedAtMs": 1795980612000,
+   "playedAtMs": 1795980612000
+  },
+  {
+   "key": "q997767-3-story-1ymy5lq",
+   "firstQueuedAtMs": 1795980644000,
+   "playedAtMs": 1795980644000
+  },
+  {
+   "key": "q997767-4-story-bgk64e",
+   "firstQueuedAtMs": 1795980758000,
+   "playedAtMs": 1795980758000
+  },
+  {
+   "key": "q997767-5-story-7itag2",
+   "firstQueuedAtMs": 1795980773000,
+   "playedAtMs": 1795980773000
+  },
+  {
+   "key": "q997767-6-story-1kco0rv",
+   "firstQueuedAtMs": 1795980785000,
+   "playedAtMs": 1795980785000
+  },
+  {
+   "key": "q997767-7-story-10djqn4",
+   "firstQueuedAtMs": 1795980796000,
+   "playedAtMs": 1795980796000
+  },
+  {
+   "key": "q997767-8-story-14ef8mp",
+   "firstQueuedAtMs": 1795980815000,
+   "playedAtMs": 1795980815000
+  },
+  {
+   "key": "q997767-9-story-1coylka",
+   "firstQueuedAtMs": 1795980834000,
+   "playedAtMs": 1795980834000
+  },
+  {
+   "key": "q997767-10-story-1o5k5dx",
+   "firstQueuedAtMs": 1795980960000,
+   "playedAtMs": 1795980960000
+  },
+  {
+   "key": "q997767-11-story-l1md73",
+   "firstQueuedAtMs": 1795980972000,
+   "playedAtMs": 1795980972000
+  },
+  {
+   "key": "q997767-12-story-1r0ifbc",
+   "firstQueuedAtMs": 1795980990000,
+   "playedAtMs": 1795980990000
+  },
+  {
+   "key": "q997767-13-story-xhocuy",
+   "firstQueuedAtMs": 1795981008000,
+   "playedAtMs": 1795981008000
+  },
+  {
+   "key": "q997767-14-story-u43pva",
+   "firstQueuedAtMs": 1795981035000,
+   "playedAtMs": 1795981035000
+  },
+  {
+   "key": "q997767-15-story-4r1vh7",
+   "firstQueuedAtMs": 1795981148000,
+   "playedAtMs": 1795981148000
+  },
+  {
+   "key": "q997767-16-story-u2pg76",
+   "firstQueuedAtMs": 1795981160000,
+   "playedAtMs": 1795981160000
+  },
+  {
+   "key": "q997767-17-story-1rx56bi",
+   "firstQueuedAtMs": 1795981187000,
+   "playedAtMs": 1795981187000
+  },
+  {
+   "key": "q997767-18-story-1rxvfxt",
+   "firstQueuedAtMs": 1795981211000,
+   "playedAtMs": 1795981211000
+  },
+  {
+   "key": "q997767-19-story-169qmt2",
+   "firstQueuedAtMs": 1795981226000,
+   "playedAtMs": 1795981226000
+  },
+  {
+   "key": "q997767-20-story-tnjioq",
+   "firstQueuedAtMs": 1795981231000,
+   "playedAtMs": 1795981231000
+  },
+  {
+   "key": "q997767-21-story-s9li7v",
+   "firstQueuedAtMs": 1795981258000,
+   "playedAtMs": 1795981258000
+  },
+  {
+   "key": "q997767-22-story-1w1gok8",
+   "firstQueuedAtMs": 1795981282000,
+   "playedAtMs": 1795981282000
+  },
+  {
+   "key": "q997767-23-story-4z1c5e",
+   "firstQueuedAtMs": 1795981404000,
+   "playedAtMs": 1795981404000
+  },
+  {
+   "key": "q997767-24-story-1t336i2",
+   "firstQueuedAtMs": 1795981427000,
+   "playedAtMs": 1795981427000
+  },
+  {
+   "key": "q997767-25-story-1jp0y2z",
+   "firstQueuedAtMs": 1795981544000,
+   "playedAtMs": 1795981544000
+  },
+  {
+   "key": "q997767-26-story-cjrkso",
+   "firstQueuedAtMs": 1795981561000,
+   "playedAtMs": 1795981561000
+  },
+  {
+   "key": "q997767-27-story-qgefv0",
+   "firstQueuedAtMs": 1795981587000,
+   "playedAtMs": 1795981587000
+  },
+  {
+   "key": "q997767-28-story-1qmvjco",
+   "firstQueuedAtMs": 1795981705000,
+   "playedAtMs": 1795981705000
+  },
+  {
+   "key": "q997767-29-story-1de1pok",
+   "firstQueuedAtMs": 1795981721000,
+   "playedAtMs": 1795981721000
+  },
+  {
+   "key": "q997767-30-story-1a58shf",
+   "firstQueuedAtMs": 1795981737000,
+   "playedAtMs": 1795981737000
+  },
+  {
+   "key": "q997767-32-story-1q2g0pd",
+   "firstQueuedAtMs": 1795981867000,
+   "playedAtMs": 1795981867000
+  },
+  {
+   "key": "q997767-33-story-1bcurxr",
+   "firstQueuedAtMs": 1795981883000,
+   "playedAtMs": 1795981883000
+  },
+  {
+   "key": "q997767-34-story-161psrd",
+   "firstQueuedAtMs": 1795981894000,
+   "playedAtMs": 1795981894000
+  },
+  {
+   "key": "q997767-35-story-1o7x8sb",
+   "firstQueuedAtMs": 1795981920000,
+   "playedAtMs": 1795981920000
+  },
+  {
+   "key": "q997767-36-story-vxpy8f",
+   "firstQueuedAtMs": 1795981949000,
+   "playedAtMs": 1795981949000
+  },
+  {
+   "key": "q997767-37-story-1nz4t25",
+   "firstQueuedAtMs": 1795981980000,
+   "playedAtMs": 1795981980000
+  },
+  {
+   "key": "q997767-38-story-xe78uv",
+   "firstQueuedAtMs": 1795982087000,
+   "playedAtMs": 1795982087000
+  },
+  {
+   "key": "q997767-39-story-12mv49t",
+   "firstQueuedAtMs": 1795982112000,
+   "playedAtMs": 1795982112000
+  },
+  {
+   "key": "q997767-40-story-1mecqjm",
+   "firstQueuedAtMs": 1795982218000,
+   "playedAtMs": 1795982218000
+  },
+  {
+   "key": "q997767-41-story-oojqsm",
+   "firstQueuedAtMs": 1795982224000,
+   "playedAtMs": 1795982224000
+  },
+  {
+   "key": "q997767-42-story-j1keb8",
+   "firstQueuedAtMs": 1795982229000,
+   "playedAtMs": 1795982229000
+  },
+  {
+   "key": "q997767-43-story-ax9ox",
+   "firstQueuedAtMs": 1795982270000,
+   "playedAtMs": 1795982270000
+  },
+  {
+   "key": "q997767-44-story-bifc3m",
+   "firstQueuedAtMs": 1795982366000,
+   "playedAtMs": 1795982366000
   }
  ]
 }
