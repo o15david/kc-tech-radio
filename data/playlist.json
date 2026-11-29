@@ -2,7 +2,7 @@
   "station": "KC Tech Radio",
   "timeZone": "America/Chicago",
   "bucket": 997744,
-  "generatedAt": "2026-11-29T08:06:18.883Z",
+  "generatedAt": "2026-11-29T08:10:04.444Z",
   "queueSeconds": 13684.099999999999,
   "bufferSeconds": 13684.099999999999,
   "bufferMinutes": 228.1,
@@ -14,20 +14,20 @@
   "ageCappedStories": 0,
   "neverAiredStories": 289,
   "recycledStories": 0,
-  "poolNeverAired": 2567,
-  "poolRecycled": 3201,
-  "playedExcludedStories": 3201,
-  "playedStoreSize": 11210,
+  "poolNeverAired": 2566,
+  "poolRecycled": 3211,
+  "playedExcludedStories": 3211,
+  "playedStoreSize": 11311,
   "servicePadSeconds": 0,
   "timeline": {
     "epochMs": 1795327200000,
     "bucketStartMs": 1795939200000,
-    "liveOffsetSeconds": 378.9,
+    "liveOffsetSeconds": 604.4,
     "onAir": {
-      "index": 5,
-      "segmentId": "q997744-6-story-1s3j34h",
+      "index": 11,
+      "segmentId": "q997744-12-story-1w8swpf",
       "kind": "story",
-      "offsetSeconds": 82.9
+      "offsetSeconds": 10.4
     }
   },
   "mix": {
@@ -55,7 +55,7 @@
       "countPct": 15.6,
       "seconds": 1605,
       "airtimePct": 12.4,
-      "poolCandidates": 902,
+      "poolCandidates": 901,
       "shortfall": false
     },
     "outer": {
