@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T05:50:28.468Z",
- "lastSyncBucket": 997738,
- "lastSyncCarryInSeconds": 60.00000000000091,
+ "updatedAt": "2026-11-29T06:05:29.786Z",
+ "lastSyncBucket": 997739,
+ "lastSyncCarryInSeconds": 121.20000000000095,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -54649,6 +54649,346 @@
    "key": "https://www.qsrmagazine.com/?p=124902",
    "firstQueuedAtMs": 1795928400000,
    "playedAtMs": 1795928400000
+  },
+  {
+   "key": "27b34a91-ae42-4478-bb88-7e4dccbc370b",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20151",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689595",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "74555721",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p2#a261129p2",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p1#a261129p1",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=image-article&p=1523750",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689396",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://github.com/petabyt/clanker-rkqemu",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.exponentialview.co/p/ev-612",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=336752",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/what-to-watch-for-as-volatility-in-markets-spikes",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.techmeme.com/261128/p13#a261128p13",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/nvidias-credit-rating-the-ai-trades-collateral-is-at-risk",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326682/canards-for-daily-driver-dont-make-sense/",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752359",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083884",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796404",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "8c71346b-ff83-4f51-84ae-65ed86490272",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083147",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/dubai-islamic-bank-plans-to-buy-emirates-islamic-bank",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6751380",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248642",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248785",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/black-friday-nab-this-13-inch-macbook-air-with-m5-for-just-999?utm_source=rss",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/uae-commercial-interests-look-to-somaliland-due-to-strategic-position-in-middle-east-conflict",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129108",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083865",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://9to5google.com/?p=740686",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797057",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689550",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248787",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/27/gta-vi-on-apple-silicon-macs/",
+   "firstQueuedAtMs": 1795930200000,
+   "playedAtMs": 1795930200000
+  },
+  {
+   "key": "q997739-2-story-1q0hvoi",
+   "firstQueuedAtMs": 1795930212000,
+   "playedAtMs": 1795930212000
+  },
+  {
+   "key": "q997739-3-story-17x1yj7",
+   "firstQueuedAtMs": 1795930227000,
+   "playedAtMs": 1795930227000
+  },
+  {
+   "key": "q997739-4-story-1xq5z55",
+   "firstQueuedAtMs": 1795930339000,
+   "playedAtMs": 1795930339000
+  },
+  {
+   "key": "q997739-5-story-6fbl81",
+   "firstQueuedAtMs": 1795930354000,
+   "playedAtMs": 1795930354000
+  },
+  {
+   "key": "q997739-6-story-9wrtvx",
+   "firstQueuedAtMs": 1795930373000,
+   "playedAtMs": 1795930373000
+  },
+  {
+   "key": "q997739-7-story-m7v5x2",
+   "firstQueuedAtMs": 1795930474000,
+   "playedAtMs": 1795930474000
+  },
+  {
+   "key": "q997739-8-story-63wuv2",
+   "firstQueuedAtMs": 1795930596000,
+   "playedAtMs": 1795930596000
+  },
+  {
+   "key": "q997739-9-story-80pquf",
+   "firstQueuedAtMs": 1795930610000,
+   "playedAtMs": 1795930610000
+  },
+  {
+   "key": "q997739-10-story-15dzcqt",
+   "firstQueuedAtMs": 1795930730000,
+   "playedAtMs": 1795930730000
+  },
+  {
+   "key": "q997739-11-story-cwa9h0",
+   "firstQueuedAtMs": 1795930741000,
+   "playedAtMs": 1795930741000
+  },
+  {
+   "key": "q997739-12-story-vyadpd",
+   "firstQueuedAtMs": 1795930774000,
+   "playedAtMs": 1795930774000
+  },
+  {
+   "key": "q997739-13-story-u2ma16",
+   "firstQueuedAtMs": 1795930892000,
+   "playedAtMs": 1795930892000
+  },
+  {
+   "key": "q997739-14-story-ar4lxd",
+   "firstQueuedAtMs": 1795930907000,
+   "playedAtMs": 1795930907000
+  },
+  {
+   "key": "q997739-15-story-uyuoir",
+   "firstQueuedAtMs": 1795931031000,
+   "playedAtMs": 1795931031000
+  },
+  {
+   "key": "q997739-16-story-23cptr",
+   "firstQueuedAtMs": 1795931143000,
+   "playedAtMs": 1795931143000
+  },
+  {
+   "key": "q997739-17-story-48llis",
+   "firstQueuedAtMs": 1795931157000,
+   "playedAtMs": 1795931157000
+  },
+  {
+   "key": "q997739-18-story-1jw0999",
+   "firstQueuedAtMs": 1795931176000,
+   "playedAtMs": 1795931176000
+  },
+  {
+   "key": "q997739-19-story-1mlqu0o",
+   "firstQueuedAtMs": 1795931301000,
+   "playedAtMs": 1795931301000
+  },
+  {
+   "key": "q997739-20-story-191erb0",
+   "firstQueuedAtMs": 1795931313000,
+   "playedAtMs": 1795931313000
+  },
+  {
+   "key": "q997739-21-story-arq07m",
+   "firstQueuedAtMs": 1795931324000,
+   "playedAtMs": 1795931324000
+  },
+  {
+   "key": "q997739-23-story-13pjmw2",
+   "firstQueuedAtMs": 1795931465000,
+   "playedAtMs": 1795931465000
+  },
+  {
+   "key": "q997739-24-story-1dcu7re",
+   "firstQueuedAtMs": 1795931482000,
+   "playedAtMs": 1795931482000
+  },
+  {
+   "key": "q997739-25-story-8hm6pm",
+   "firstQueuedAtMs": 1795931493000,
+   "playedAtMs": 1795931493000
+  },
+  {
+   "key": "q997739-26-story-u2lzpz",
+   "firstQueuedAtMs": 1795931511000,
+   "playedAtMs": 1795931511000
+  },
+  {
+   "key": "q997739-27-story-1s3szy",
+   "firstQueuedAtMs": 1795931631000,
+   "playedAtMs": 1795931631000
+  },
+  {
+   "key": "q997739-28-story-135kfi4",
+   "firstQueuedAtMs": 1795931639000,
+   "playedAtMs": 1795931639000
+  },
+  {
+   "key": "q997739-29-story-genaxj",
+   "firstQueuedAtMs": 1795931652000,
+   "playedAtMs": 1795931652000
+  },
+  {
+   "key": "q997739-30-story-9tfg8",
+   "firstQueuedAtMs": 1795931771000,
+   "playedAtMs": 1795931771000
+  },
+  {
+   "key": "q997739-31-story-1gjjt4b",
+   "firstQueuedAtMs": 1795931785000,
+   "playedAtMs": 1795931785000
+  },
+  {
+   "key": "q997739-32-story-1si9f6r",
+   "firstQueuedAtMs": 1795931798000,
+   "playedAtMs": 1795931798000
+  },
+  {
+   "key": "q997739-33-story-a2kl2t",
+   "firstQueuedAtMs": 1795931887000,
+   "playedAtMs": 1795931887000
   }
  ]
 }
