@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T21:53:04.152Z",
- "lastSyncBucket": 997770,
- "lastSyncCarryInSeconds": 68.40000000000236,
+ "updatedAt": "2026-11-29T22:05:46.916Z",
+ "lastSyncBucket": 997771,
+ "lastSyncCarryInSeconds": 36.60000000000241,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -66099,6 +66099,341 @@
    "key": "q997770-35-story-1hh3t8g",
    "firstQueuedAtMs": 1795987679000,
    "playedAtMs": 1795987679000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/transportation/part-of-i-670-in-downtown-kansas-city-will-close-for-nearly-2-years-for-roy-blunt-luminary-park",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://themaneater.com/?p=138178",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/top-trump-economic-adviser-downplays-security-risk-of-huang-affair-as-nvidia-ceo-heads-to-d-c",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230905",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192900",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.engadget.com/2326748/ios-27-miniplayer-carplay-game-changer/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1046023",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "108560406",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.engadget.com/2326736/why-you-shouldnt-put-security-cameras-behind-window/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.os2museum.com/wp/a-completely-useless-instruction/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://9to5google.com/?p=740410",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=315398",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://thehill.com/?p=6247302",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6132652",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322185",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://abcnews.com/video/138514758/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "urn:latent-space:post:pod_ep_01a214b9-5541-758c-b9a3-1d85f48144ff",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6132574",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "urn:latent-space:post:post_b346515a-5480-4fa6-830e-a144eacab773",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "f143d52a-b91b-45d3-bf0a-3220b269e9a0",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://9to5google.com/?p=740240",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=321965",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249912",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/virbac-to-acquire-axiota-animal-health",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.defensenews.com/news/2026/11/25/carla-babb-named-head-of-content-for-military-times-and-defense-news/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.ksn.com/news/national-world/more-workout-powder-recalled-nationwide-over-dangerous-ingredient-fda-warns/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://abcnews.com/video/138512097/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://9to5google.com/?p=740407",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.ksn.com/hill-politics/supreme-court-gears-up-for-massive-fight-over-assault-weapons-bans/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283571",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.ksn.com/news/national-world/white-house-says-air-force-cyber-breach-did-not-affect-critical-operations/",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445579",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://thehill.com/?p=6246549",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52268",
+   "firstQueuedAtMs": 1795987800000,
+   "playedAtMs": 1795987800000
+  },
+  {
+   "key": "q997771-2-story-1vujl8t",
+   "firstQueuedAtMs": 1795987812000,
+   "playedAtMs": 1795987812000
+  },
+  {
+   "key": "q997771-3-story-fcalhk",
+   "firstQueuedAtMs": 1795987829000,
+   "playedAtMs": 1795987829000
+  },
+  {
+   "key": "q997771-4-story-1jgxic0",
+   "firstQueuedAtMs": 1795987841000,
+   "playedAtMs": 1795987841000
+  },
+  {
+   "key": "q997771-5-story-1lbcw7s",
+   "firstQueuedAtMs": 1795987847000,
+   "playedAtMs": 1795987847000
+  },
+  {
+   "key": "q997771-6-story-1dcyd8x",
+   "firstQueuedAtMs": 1795987868000,
+   "playedAtMs": 1795987868000
+  },
+  {
+   "key": "q997771-7-story-gg909g",
+   "firstQueuedAtMs": 1795987969000,
+   "playedAtMs": 1795987969000
+  },
+  {
+   "key": "q997771-8-story-1qmvjco",
+   "firstQueuedAtMs": 1795988062000,
+   "playedAtMs": 1795988062000
+  },
+  {
+   "key": "q997771-9-story-69xvyp",
+   "firstQueuedAtMs": 1795988078000,
+   "playedAtMs": 1795988078000
+  },
+  {
+   "key": "q997771-10-story-prqhm3",
+   "firstQueuedAtMs": 1795988093000,
+   "playedAtMs": 1795988093000
+  },
+  {
+   "key": "q997771-11-story-1nixy83",
+   "firstQueuedAtMs": 1795988205000,
+   "playedAtMs": 1795988205000
+  },
+  {
+   "key": "q997771-12-story-xe78uv",
+   "firstQueuedAtMs": 1795988264000,
+   "playedAtMs": 1795988264000
+  },
+  {
+   "key": "q997771-13-story-bo6z2w",
+   "firstQueuedAtMs": 1795988289000,
+   "playedAtMs": 1795988289000
+  },
+  {
+   "key": "q997771-14-story-1hh3t8g",
+   "firstQueuedAtMs": 1795988307000,
+   "playedAtMs": 1795988307000
+  },
+  {
+   "key": "q997771-15-story-16ni9df",
+   "firstQueuedAtMs": 1795988422000,
+   "playedAtMs": 1795988422000
+  },
+  {
+   "key": "q997771-16-story-19orxa2",
+   "firstQueuedAtMs": 1795988438000,
+   "playedAtMs": 1795988438000
+  },
+  {
+   "key": "q997771-17-story-bifc3m",
+   "firstQueuedAtMs": 1795988550000,
+   "playedAtMs": 1795988550000
+  },
+  {
+   "key": "q997771-18-story-6t034l",
+   "firstQueuedAtMs": 1795988563000,
+   "playedAtMs": 1795988563000
+  },
+  {
+   "key": "q997771-19-story-15k9okx",
+   "firstQueuedAtMs": 1795988574000,
+   "playedAtMs": 1795988574000
+  },
+  {
+   "key": "q997771-20-story-bzp7wr",
+   "firstQueuedAtMs": 1795988683000,
+   "playedAtMs": 1795988683000
+  },
+  {
+   "key": "q997771-21-story-nqucdw",
+   "firstQueuedAtMs": 1795988782000,
+   "playedAtMs": 1795988782000
+  },
+  {
+   "key": "q997771-22-story-u96i3m",
+   "firstQueuedAtMs": 1795988799000,
+   "playedAtMs": 1795988799000
+  },
+  {
+   "key": "q997771-23-story-e7chgy",
+   "firstQueuedAtMs": 1795988908000,
+   "playedAtMs": 1795988908000
+  },
+  {
+   "key": "q997771-24-story-1vcys4f",
+   "firstQueuedAtMs": 1795988935000,
+   "playedAtMs": 1795988935000
+  },
+  {
+   "key": "q997771-26-story-1kpf1wn",
+   "firstQueuedAtMs": 1795989075000,
+   "playedAtMs": 1795989075000
+  },
+  {
+   "key": "q997771-27-story-1u0mdjx",
+   "firstQueuedAtMs": 1795989089000,
+   "playedAtMs": 1795989089000
+  },
+  {
+   "key": "q997771-28-story-kk9wcf",
+   "firstQueuedAtMs": 1795989105000,
+   "playedAtMs": 1795989105000
+  },
+  {
+   "key": "q997771-29-story-1qydz85",
+   "firstQueuedAtMs": 1795989197000,
+   "playedAtMs": 1795989197000
+  },
+  {
+   "key": "q997771-30-story-1wqwsla",
+   "firstQueuedAtMs": 1795989215000,
+   "playedAtMs": 1795989215000
+  },
+  {
+   "key": "q997771-31-story-1w6xl7c",
+   "firstQueuedAtMs": 1795989307000,
+   "playedAtMs": 1795989307000
+  },
+  {
+   "key": "q997771-32-story-dohd92",
+   "firstQueuedAtMs": 1795989408000,
+   "playedAtMs": 1795989408000
+  },
+  {
+   "key": "q997771-33-story-1h13lq",
+   "firstQueuedAtMs": 1795989419000,
+   "playedAtMs": 1795989419000
+  },
+  {
+   "key": "q997771-34-story-f8hxfg",
+   "firstQueuedAtMs": 1795989424000,
+   "playedAtMs": 1795989424000
   }
  ]
 }
