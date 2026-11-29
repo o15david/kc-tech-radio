@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T01:50:36.199Z",
- "lastSyncBucket": 997730,
- "lastSyncCarryInSeconds": 91.40000000000055,
+ "updatedAt": "2026-11-29T02:05:48.127Z",
+ "lastSyncBucket": 997731,
+ "lastSyncCarryInSeconds": 63.60000000000059,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -52379,6 +52379,436 @@
    "key": "q997730-48-story-1vb0qej",
    "firstQueuedAtMs": 1795915682000,
    "playedAtMs": 1795915682000
+  },
+  {
+   "key": "74555574",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20146",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "9ea8d444-3331-42c5-844c-47c657777a10",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230902",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=386991",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "74555557",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4457800",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.inc.com/kevin-haynes/billy-evans-wants-elizabeth-holmes-freed-plea-centers-2-people-paying-price/91443570",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.techmeme.com/261127/p13#a261127p13",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=960766",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/best-black-friday-macbook-pro-deals-start-at-1749-with-up-to-500-off?utm_source=rss",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084044",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=321690",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "a52131b5-641d-456f-ad32-a1973b3d6ebf",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752471",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102001",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/headwinds-for-meat-substitutes",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.feedstuffs.com/grain-market-news/afternoon-market-recap",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752452",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "2a58747e-d2c7-4922-8c3f-e857255c6ce9",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6132759",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1077495",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://9to5toys.com/2026/11/27/google-play-black-friday-deals/",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/weather/rain-storm-southern-california.html",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://9to5google.com/?p=740825",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083974",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://9to5google.com/?p=740755",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "TheNextWeb=b7a856a92fded2fc325309b9877c2ab8",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://9to5google.com/?p=740720",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6747579",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20143",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133361",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752438",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413152",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "https://www.twz.com/?p=6611085",
+   "firstQueuedAtMs": 1795915800000,
+   "playedAtMs": 1795915800000
+  },
+  {
+   "key": "q997731-2-story-6oosuq",
+   "firstQueuedAtMs": 1795915812000,
+   "playedAtMs": 1795915812000
+  },
+  {
+   "key": "q997731-3-story-1dwmxx0",
+   "firstQueuedAtMs": 1795915823000,
+   "playedAtMs": 1795915823000
+  },
+  {
+   "key": "q997731-4-story-pti28g",
+   "firstQueuedAtMs": 1795915872000,
+   "playedAtMs": 1795915872000
+  },
+  {
+   "key": "q997731-5-story-1f6di6m",
+   "firstQueuedAtMs": 1795915893000,
+   "playedAtMs": 1795915893000
+  },
+  {
+   "key": "q997731-6-story-1e2ht9w",
+   "firstQueuedAtMs": 1795915905000,
+   "playedAtMs": 1795915905000
+  },
+  {
+   "key": "q997731-7-story-1kz6q1f",
+   "firstQueuedAtMs": 1795915940000,
+   "playedAtMs": 1795915940000
+  },
+  {
+   "key": "q997731-8-story-1vb0qej",
+   "firstQueuedAtMs": 1795915987000,
+   "playedAtMs": 1795915987000
+  },
+  {
+   "key": "q997731-9-story-ps6tlj",
+   "firstQueuedAtMs": 1795916057000,
+   "playedAtMs": 1795916057000
+  },
+  {
+   "key": "q997731-10-story-504swq",
+   "firstQueuedAtMs": 1795916068000,
+   "playedAtMs": 1795916068000
+  },
+  {
+   "key": "q997731-11-story-f766dr",
+   "firstQueuedAtMs": 1795916075000,
+   "playedAtMs": 1795916075000
+  },
+  {
+   "key": "q997731-12-story-1snmr8v",
+   "firstQueuedAtMs": 1795916121000,
+   "playedAtMs": 1795916121000
+  },
+  {
+   "key": "q997731-13-story-1866e3y",
+   "firstQueuedAtMs": 1795916135000,
+   "playedAtMs": 1795916135000
+  },
+  {
+   "key": "q997731-14-story-1yvzj6j",
+   "firstQueuedAtMs": 1795916252000,
+   "playedAtMs": 1795916252000
+  },
+  {
+   "key": "q997731-15-story-1w9kqrh",
+   "firstQueuedAtMs": 1795916265000,
+   "playedAtMs": 1795916265000
+  },
+  {
+   "key": "q997731-16-story-8sbozv",
+   "firstQueuedAtMs": 1795916281000,
+   "playedAtMs": 1795916281000
+  },
+  {
+   "key": "q997731-17-story-fdb6l9",
+   "firstQueuedAtMs": 1795916296000,
+   "playedAtMs": 1795916296000
+  },
+  {
+   "key": "q997731-18-story-3j4sko",
+   "firstQueuedAtMs": 1795916306000,
+   "playedAtMs": 1795916306000
+  },
+  {
+   "key": "q997731-19-story-3y0j4p",
+   "firstQueuedAtMs": 1795916316000,
+   "playedAtMs": 1795916316000
+  },
+  {
+   "key": "q997731-20-story-1f4hfzw",
+   "firstQueuedAtMs": 1795916417000,
+   "playedAtMs": 1795916417000
+  },
+  {
+   "key": "q997731-21-story-q6cv49",
+   "firstQueuedAtMs": 1795916431000,
+   "playedAtMs": 1795916431000
+  },
+  {
+   "key": "q997731-22-story-zxmfjr",
+   "firstQueuedAtMs": 1795916443000,
+   "playedAtMs": 1795916443000
+  },
+  {
+   "key": "q997731-23-story-1nw34yt",
+   "firstQueuedAtMs": 1795916459000,
+   "playedAtMs": 1795916459000
+  },
+  {
+   "key": "q997731-24-story-1utsu1f",
+   "firstQueuedAtMs": 1795916485000,
+   "playedAtMs": 1795916485000
+  },
+  {
+   "key": "q997731-25-story-7luku9",
+   "firstQueuedAtMs": 1795916535000,
+   "playedAtMs": 1795916535000
+  },
+  {
+   "key": "q997731-26-story-w3ks25",
+   "firstQueuedAtMs": 1795916577000,
+   "playedAtMs": 1795916577000
+  },
+  {
+   "key": "q997731-27-story-1tz97qw",
+   "firstQueuedAtMs": 1795916588000,
+   "playedAtMs": 1795916588000
+  },
+  {
+   "key": "q997731-28-story-5eqsmc",
+   "firstQueuedAtMs": 1795916605000,
+   "playedAtMs": 1795916605000
+  },
+  {
+   "key": "q997731-29-story-144iymm",
+   "firstQueuedAtMs": 1795916627000,
+   "playedAtMs": 1795916627000
+  },
+  {
+   "key": "q997731-30-story-pvrsij",
+   "firstQueuedAtMs": 1795916644000,
+   "playedAtMs": 1795916644000
+  },
+  {
+   "key": "q997731-31-story-1kufyfa",
+   "firstQueuedAtMs": 1795916663000,
+   "playedAtMs": 1795916663000
+  },
+  {
+   "key": "q997731-32-story-ztjbm",
+   "firstQueuedAtMs": 1795916690000,
+   "playedAtMs": 1795916690000
+  },
+  {
+   "key": "q997731-33-story-1w2dc1b",
+   "firstQueuedAtMs": 1795916753000,
+   "playedAtMs": 1795916753000
+  },
+  {
+   "key": "q997731-34-story-itq2kv",
+   "firstQueuedAtMs": 1795916770000,
+   "playedAtMs": 1795916770000
+  },
+  {
+   "key": "q997731-35-story-kak0xy",
+   "firstQueuedAtMs": 1795916888000,
+   "playedAtMs": 1795916888000
+  },
+  {
+   "key": "q997731-36-story-11d298d",
+   "firstQueuedAtMs": 1795916902000,
+   "playedAtMs": 1795916902000
+  },
+  {
+   "key": "q997731-37-story-1reopz2",
+   "firstQueuedAtMs": 1795916916000,
+   "playedAtMs": 1795916916000
+  },
+  {
+   "key": "q997731-38-story-1f6367",
+   "firstQueuedAtMs": 1795916926000,
+   "playedAtMs": 1795916926000
+  },
+  {
+   "key": "q997731-39-story-10qvylh",
+   "firstQueuedAtMs": 1795916942000,
+   "playedAtMs": 1795916942000
+  },
+  {
+   "key": "q997731-41-story-yuppib",
+   "firstQueuedAtMs": 1795917044000,
+   "playedAtMs": 1795917044000
+  },
+  {
+   "key": "q997731-42-story-yj0vp1",
+   "firstQueuedAtMs": 1795917060000,
+   "playedAtMs": 1795917060000
+  },
+  {
+   "key": "q997731-43-story-142xhx3",
+   "firstQueuedAtMs": 1795917078000,
+   "playedAtMs": 1795917078000
+  },
+  {
+   "key": "q997731-44-story-1qr7u2l",
+   "firstQueuedAtMs": 1795917200000,
+   "playedAtMs": 1795917200000
+  },
+  {
+   "key": "q997731-45-story-1jevp3k",
+   "firstQueuedAtMs": 1795917216000,
+   "playedAtMs": 1795917216000
+  },
+  {
+   "key": "q997731-46-story-1goef0h",
+   "firstQueuedAtMs": 1795917333000,
+   "playedAtMs": 1795917333000
+  },
+  {
+   "key": "q997731-47-story-1i94u61",
+   "firstQueuedAtMs": 1795917353000,
+   "playedAtMs": 1795917353000
+  },
+  {
+   "key": "q997731-48-story-1kp8e04",
+   "firstQueuedAtMs": 1795917373000,
+   "playedAtMs": 1795917373000
+  },
+  {
+   "key": "q997731-49-story-or8tv",
+   "firstQueuedAtMs": 1795917402000,
+   "playedAtMs": 1795917402000
+  },
+  {
+   "key": "q997731-50-story-15mkvhl",
+   "firstQueuedAtMs": 1795917424000,
+   "playedAtMs": 1795917424000
+  },
+  {
+   "key": "q997731-51-story-kl4r8j",
+   "firstQueuedAtMs": 1795917449000,
+   "playedAtMs": 1795917449000
+  },
+  {
+   "key": "q997731-52-story-2x96z9",
+   "firstQueuedAtMs": 1795917468000,
+   "playedAtMs": 1795917468000
   }
  ]
 }
