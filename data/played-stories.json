@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T17:50:49.597Z",
- "lastSyncBucket": 997762,
- "lastSyncCarryInSeconds": 90.800000000002,
+ "updatedAt": "2026-11-29T18:06:37.970Z",
+ "lastSyncBucket": 997763,
+ "lastSyncCarryInSeconds": 28.000000000002046,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -63259,6 +63259,466 @@
    "key": "q997762-44-story-gae5ue",
    "firstQueuedAtMs": 1795973329000,
    "playedAtMs": 1795973329000
+  },
+  {
+   "key": "74557261",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3195112",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4458262",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.kshb.com/sports/local-sports/kc-current/kc-current-fans-celebrate-holiday-tree-lighting-at-current-landing",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3185735",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "TP0VPQT96OSJ00",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://idw-online.de/en/news881452",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://lobste.rs/s/8wij3f",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.engadget.com/2326375/how-to-tell-usb-c-port-damaged/",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.inc.com/lucia-auerbach/alzheimers-drug-slowed-decline-by-38-percent-benefit-grew-over-time/91442327",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p10#a261129p10",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3191652",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.engadget.com/2326372/save-and-store-snapchat-memories-for-free/",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "e34d6128-c332-4f2d-8dc3-a57a74b5d72c",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://riccardobusetti.me/posts/why-i-like-working-on-hard-problems",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.constructionenquirer.com/2026/11/23/heavy-lift-drones-deliver-55-tonnes-of-solar-panels-to-live-site/",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43785",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210304",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "74557180",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.oliviali.me/freebiotics",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/m6-mac-mini-gets-120-black-friday-discount-at-amazon-bh?utm_source=rss",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/best-video-compression-software-in-2026---adobe-premiere-media-encoder-offers-top-video-compression-software?utm_source=rss",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796447",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210237",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.nbcnews.com/weather/storms/severe-weather-snarl-busiest-day-thanksgiving-travel-rcna611777",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-11-24/5-more-acres-where-the-battle-of-wilsons-creek-was-fought-will-be-preserved-forever",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://bigthink.com/series/conversations/rovelli-simulation-theory/",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/limited-edition-20th-anniversary-iphone-could-be-ceramic?utm_source=rss",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-11-24/local-concert-to-celebrate-50th-anniversary-of-the-last-waltz",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=794645",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "2e8c8218-a41a-4523-8a4a-2bc20a8e2679",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.krcu.org/news/2026-11-24/native-american-heritage-month-respecting-the-diversity-of-indigenous-history",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://insideevs.com/news/816892/tesla-fastest-selling-used-october/",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/feed/a-better-bushel-supporting-pig-health-from-the-start",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/ios-28-will-either-fix-notification-abuse-or-make-it-all-worse?utm_source=rss",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.lightreading.com/security/eurobites-bt-taps-anthropic-and-friends-to-offer-cyber-training-to-smes",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://themaneater.com/?p=138161",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://9to5google.com/?p=739852",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.lightreading.com/5g/ee-and-ericsson-enhance-london-5g-by-putting-ai-in-the-ran",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2600718-auto-draft/",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "1460798",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4253555/microsoft-sets-one-hour-recovery-goal-after-worst-ever-m365-outage.html",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://thehill.com/?p=6246646",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/apples-ipad-11-inch-dips-to-379-during-amazons-black-friday-sale?utm_source=rss",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/black-friday-m5-macbook-air-deals-drop-1tb-models-by-400?utm_source=rss",
+   "firstQueuedAtMs": 1795973400000,
+   "playedAtMs": 1795973400000
+  },
+  {
+   "key": "q997763-2-story-khwixu",
+   "firstQueuedAtMs": 1795973416000,
+   "playedAtMs": 1795973416000
+  },
+  {
+   "key": "q997763-3-story-m7g4ri",
+   "firstQueuedAtMs": 1795973449000,
+   "playedAtMs": 1795973449000
+  },
+  {
+   "key": "q997763-4-story-1jsfo42",
+   "firstQueuedAtMs": 1795973507000,
+   "playedAtMs": 1795973507000
+  },
+  {
+   "key": "q997763-5-story-1koi2p8",
+   "firstQueuedAtMs": 1795973527000,
+   "playedAtMs": 1795973527000
+  },
+  {
+   "key": "q997763-6-story-p7qs6u",
+   "firstQueuedAtMs": 1795973543000,
+   "playedAtMs": 1795973543000
+  },
+  {
+   "key": "q997763-7-story-6loghf",
+   "firstQueuedAtMs": 1795973561000,
+   "playedAtMs": 1795973561000
+  },
+  {
+   "key": "q997763-8-story-16lg9z9",
+   "firstQueuedAtMs": 1795973577000,
+   "playedAtMs": 1795973577000
+  },
+  {
+   "key": "q997763-9-story-i92gpy",
+   "firstQueuedAtMs": 1795973622000,
+   "playedAtMs": 1795973622000
+  },
+  {
+   "key": "q997763-10-story-1vs9v6c",
+   "firstQueuedAtMs": 1795973662000,
+   "playedAtMs": 1795973662000
+  },
+  {
+   "key": "q997763-11-story-p11ojs",
+   "firstQueuedAtMs": 1795973698000,
+   "playedAtMs": 1795973698000
+  },
+  {
+   "key": "q997763-12-story-1pgeyly",
+   "firstQueuedAtMs": 1795973795000,
+   "playedAtMs": 1795973795000
+  },
+  {
+   "key": "q997763-13-story-zffjt4",
+   "firstQueuedAtMs": 1795973815000,
+   "playedAtMs": 1795973815000
+  },
+  {
+   "key": "q997763-14-story-tuk4vk",
+   "firstQueuedAtMs": 1795973933000,
+   "playedAtMs": 1795973933000
+  },
+  {
+   "key": "q997763-15-story-1ct2b7f",
+   "firstQueuedAtMs": 1795973962000,
+   "playedAtMs": 1795973962000
+  },
+  {
+   "key": "q997763-16-story-1upxy3f",
+   "firstQueuedAtMs": 1795973991000,
+   "playedAtMs": 1795973991000
+  },
+  {
+   "key": "q997763-17-story-1gael7t",
+   "firstQueuedAtMs": 1795974047000,
+   "playedAtMs": 1795974047000
+  },
+  {
+   "key": "q997763-18-story-1eqrmrq",
+   "firstQueuedAtMs": 1795974067000,
+   "playedAtMs": 1795974067000
+  },
+  {
+   "key": "q997763-19-story-pmqkqh",
+   "firstQueuedAtMs": 1795974146000,
+   "playedAtMs": 1795974146000
+  },
+  {
+   "key": "q997763-20-story-ldi4ha",
+   "firstQueuedAtMs": 1795974163000,
+   "playedAtMs": 1795974163000
+  },
+  {
+   "key": "q997763-21-story-12k4eth",
+   "firstQueuedAtMs": 1795974180000,
+   "playedAtMs": 1795974180000
+  },
+  {
+   "key": "q997763-22-story-4hh0o5",
+   "firstQueuedAtMs": 1795974194000,
+   "playedAtMs": 1795974194000
+  },
+  {
+   "key": "q997763-23-story-2e1w09",
+   "firstQueuedAtMs": 1795974243000,
+   "playedAtMs": 1795974243000
+  },
+  {
+   "key": "q997763-24-story-nzxqxm",
+   "firstQueuedAtMs": 1795974248000,
+   "playedAtMs": 1795974248000
+  },
+  {
+   "key": "q997763-25-story-18xt262",
+   "firstQueuedAtMs": 1795974266000,
+   "playedAtMs": 1795974266000
+  },
+  {
+   "key": "q997763-26-story-w4jgbh",
+   "firstQueuedAtMs": 1795974283000,
+   "playedAtMs": 1795974283000
+  },
+  {
+   "key": "q997763-27-story-19lj6mx",
+   "firstQueuedAtMs": 1795974300000,
+   "playedAtMs": 1795974300000
+  },
+  {
+   "key": "q997763-28-story-1g1mq2f",
+   "firstQueuedAtMs": 1795974319000,
+   "playedAtMs": 1795974319000
+  },
+  {
+   "key": "q997763-29-story-fsjf0a",
+   "firstQueuedAtMs": 1795974339000,
+   "playedAtMs": 1795974339000
+  },
+  {
+   "key": "q997763-30-story-13pet2o",
+   "firstQueuedAtMs": 1795974352000,
+   "playedAtMs": 1795974352000
+  },
+  {
+   "key": "q997763-31-story-tnjioq",
+   "firstQueuedAtMs": 1795974370000,
+   "playedAtMs": 1795974370000
+  },
+  {
+   "key": "q997763-32-story-s9li7v",
+   "firstQueuedAtMs": 1795974397000,
+   "playedAtMs": 1795974397000
+  },
+  {
+   "key": "q997763-33-story-lz6bu4",
+   "firstQueuedAtMs": 1795974421000,
+   "playedAtMs": 1795974421000
+  },
+  {
+   "key": "q997763-34-story-24a17a",
+   "firstQueuedAtMs": 1795974524000,
+   "playedAtMs": 1795974524000
+  },
+  {
+   "key": "q997763-35-story-kkqzfp",
+   "firstQueuedAtMs": 1795974539000,
+   "playedAtMs": 1795974539000
+  },
+  {
+   "key": "q997763-36-story-xp1m3y",
+   "firstQueuedAtMs": 1795974554000,
+   "playedAtMs": 1795974554000
+  },
+  {
+   "key": "q997763-38-story-h8dsrv",
+   "firstQueuedAtMs": 1795974595000,
+   "playedAtMs": 1795974595000
+  },
+  {
+   "key": "q997763-39-story-1qmvjco",
+   "firstQueuedAtMs": 1795974632000,
+   "playedAtMs": 1795974632000
+  },
+  {
+   "key": "q997763-40-story-1w1gok8",
+   "firstQueuedAtMs": 1795974648000,
+   "playedAtMs": 1795974648000
+  },
+  {
+   "key": "q997763-41-story-g6rdo4",
+   "firstQueuedAtMs": 1795974770000,
+   "playedAtMs": 1795974770000
+  },
+  {
+   "key": "q997763-42-story-1t336i2",
+   "firstQueuedAtMs": 1795974882000,
+   "playedAtMs": 1795974882000
+  },
+  {
+   "key": "q997763-43-story-bifc3m",
+   "firstQueuedAtMs": 1795974999000,
+   "playedAtMs": 1795974999000
+  },
+  {
+   "key": "q997763-44-story-qgefv0",
+   "firstQueuedAtMs": 1795975012000,
+   "playedAtMs": 1795975012000
   }
  ]
 }
