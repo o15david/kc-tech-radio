@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T16:50:32.487Z",
- "lastSyncBucket": 997760,
- "lastSyncCarryInSeconds": 6.40000000000191,
+ "updatedAt": "2026-11-29T17:10:00.072Z",
+ "lastSyncBucket": 997761,
+ "lastSyncCarryInSeconds": 26.600000000001955,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -62514,6 +62514,376 @@
    "key": "q997760-47-story-lz6bu4",
    "firstQueuedAtMs": 1795969689000,
    "playedAtMs": 1795969689000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4458168",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/beach-town-buried-sand-following-powerful-noreaster-looks-like-hurricane-hit/",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://thehill.com/?p=6246559",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "74532137",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://www.engadget.com/2326110/how-to-block-bad-ads-android-phone/",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "iJakU6VHsPhrjBGd8qrYen",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/person-taken-into-custody-after-standoff-holden-home/",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605639",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://scienceblog.com/?p=606172",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "507c8fc3-616d-4d30-9540-e2bbdfec9dab",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://electrek.co/?p=496964",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "iAPs4QAnEbNLubJLbVqbJh",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "17819eff-0591-4a14-8790-423d02c0d7eb",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://www.engadget.com/2326315/how-much-build-pc-similar-standard-playstation-5/",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164512",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://fortune.com/?p=4652367&showAdminBar=true",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=128940",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "6b0c382165bb59363a69ee63",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797260",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "1f72fa9e-83f4-4047-bd04-c6e36f76559f",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=128937",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "news715154166",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://lobste.rs/s/i4igjb",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://www.earth.com/science/age-may-play-a-surprising-role-in-the-link-between-psychedelics-and-mental-health/",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210346",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "3ywZYFPSiJQ64fuxKtzS9P",
+   "firstQueuedAtMs": 1795969800000,
+   "playedAtMs": 1795969800000
+  },
+  {
+   "key": "q997761-2-story-1m0sdij",
+   "firstQueuedAtMs": 1795969815000,
+   "playedAtMs": 1795969815000
+  },
+  {
+   "key": "q997761-3-story-uao2uh",
+   "firstQueuedAtMs": 1795969931000,
+   "playedAtMs": 1795969931000
+  },
+  {
+   "key": "q997761-4-story-hwpfh7",
+   "firstQueuedAtMs": 1795969955000,
+   "playedAtMs": 1795969955000
+  },
+  {
+   "key": "q997761-5-story-1vfro3w",
+   "firstQueuedAtMs": 1795969977000,
+   "playedAtMs": 1795969977000
+  },
+  {
+   "key": "q997761-6-story-7wavic",
+   "firstQueuedAtMs": 1795969993000,
+   "playedAtMs": 1795969993000
+  },
+  {
+   "key": "q997761-7-story-jaqlg1",
+   "firstQueuedAtMs": 1795970104000,
+   "playedAtMs": 1795970104000
+  },
+  {
+   "key": "q997761-8-story-l1md73",
+   "firstQueuedAtMs": 1795970123000,
+   "playedAtMs": 1795970123000
+  },
+  {
+   "key": "q997761-9-story-13hpski",
+   "firstQueuedAtMs": 1795970141000,
+   "playedAtMs": 1795970141000
+  },
+  {
+   "key": "q997761-10-story-d94y88",
+   "firstQueuedAtMs": 1795970147000,
+   "playedAtMs": 1795970147000
+  },
+  {
+   "key": "q997761-11-story-1ycjaju",
+   "firstQueuedAtMs": 1795970166000,
+   "playedAtMs": 1795970166000
+  },
+  {
+   "key": "q997761-12-story-z1rjqf",
+   "firstQueuedAtMs": 1795970193000,
+   "playedAtMs": 1795970193000
+  },
+  {
+   "key": "q997761-13-story-c9exeb",
+   "firstQueuedAtMs": 1795970209000,
+   "playedAtMs": 1795970209000
+  },
+  {
+   "key": "q997761-14-story-16lg9z9",
+   "firstQueuedAtMs": 1795970214000,
+   "playedAtMs": 1795970214000
+  },
+  {
+   "key": "q997761-15-story-i92gpy",
+   "firstQueuedAtMs": 1795970259000,
+   "playedAtMs": 1795970259000
+  },
+  {
+   "key": "q997761-16-story-1vs9v6c",
+   "firstQueuedAtMs": 1795970299000,
+   "playedAtMs": 1795970299000
+  },
+  {
+   "key": "q997761-17-story-p11ojs",
+   "firstQueuedAtMs": 1795970335000,
+   "playedAtMs": 1795970335000
+  },
+  {
+   "key": "q997761-18-story-tuk4vk",
+   "firstQueuedAtMs": 1795970432000,
+   "playedAtMs": 1795970432000
+  },
+  {
+   "key": "q997761-19-story-i8uacr",
+   "firstQueuedAtMs": 1795970461000,
+   "playedAtMs": 1795970461000
+  },
+  {
+   "key": "q997761-20-story-zffjt4",
+   "firstQueuedAtMs": 1795970478000,
+   "playedAtMs": 1795970478000
+  },
+  {
+   "key": "q997761-21-story-pmqkqh",
+   "firstQueuedAtMs": 1795970596000,
+   "playedAtMs": 1795970596000
+  },
+  {
+   "key": "q997761-22-story-1ct2b7f",
+   "firstQueuedAtMs": 1795970613000,
+   "playedAtMs": 1795970613000
+  },
+  {
+   "key": "q997761-23-story-e7chgy",
+   "firstQueuedAtMs": 1795970642000,
+   "playedAtMs": 1795970642000
+  },
+  {
+   "key": "q997761-24-story-1upxy3f",
+   "firstQueuedAtMs": 1795970669000,
+   "playedAtMs": 1795970669000
+  },
+  {
+   "key": "q997761-25-story-2e1w09",
+   "firstQueuedAtMs": 1795970725000,
+   "playedAtMs": 1795970725000
+  },
+  {
+   "key": "q997761-26-story-1eqrmrq",
+   "firstQueuedAtMs": 1795970730000,
+   "playedAtMs": 1795970730000
+  },
+  {
+   "key": "q997761-27-story-w4jgbh",
+   "firstQueuedAtMs": 1795970809000,
+   "playedAtMs": 1795970809000
+  },
+  {
+   "key": "q997761-28-story-ldi4ha",
+   "firstQueuedAtMs": 1795970826000,
+   "playedAtMs": 1795970826000
+  },
+  {
+   "key": "q997761-29-story-12k4eth",
+   "firstQueuedAtMs": 1795970843000,
+   "playedAtMs": 1795970843000
+  },
+  {
+   "key": "q997761-30-story-4hh0o5",
+   "firstQueuedAtMs": 1795970857000,
+   "playedAtMs": 1795970857000
+  },
+  {
+   "key": "q997761-31-story-24a17a",
+   "firstQueuedAtMs": 1795970906000,
+   "playedAtMs": 1795970906000
+  },
+  {
+   "key": "q997761-32-story-nzxqxm",
+   "firstQueuedAtMs": 1795970921000,
+   "playedAtMs": 1795970921000
+  },
+  {
+   "key": "q997761-33-story-18xt262",
+   "firstQueuedAtMs": 1795970939000,
+   "playedAtMs": 1795970939000
+  },
+  {
+   "key": "q997761-34-story-19lj6mx",
+   "firstQueuedAtMs": 1795970956000,
+   "playedAtMs": 1795970956000
+  },
+  {
+   "key": "q997761-36-story-1g1mq2f",
+   "firstQueuedAtMs": 1795970987000,
+   "playedAtMs": 1795970987000
+  },
+  {
+   "key": "q997761-37-story-kkqzfp",
+   "firstQueuedAtMs": 1795971007000,
+   "playedAtMs": 1795971007000
+  },
+  {
+   "key": "q997761-38-story-fsjf0a",
+   "firstQueuedAtMs": 1795971022000,
+   "playedAtMs": 1795971022000
+  },
+  {
+   "key": "q997761-39-story-tnjioq",
+   "firstQueuedAtMs": 1795971035000,
+   "playedAtMs": 1795971035000
+  },
+  {
+   "key": "q997761-40-story-1sfc4wc",
+   "firstQueuedAtMs": 1795971062000,
+   "playedAtMs": 1795971062000
+  },
+  {
+   "key": "q997761-41-story-s9li7v",
+   "firstQueuedAtMs": 1795971082000,
+   "playedAtMs": 1795971082000
+  },
+  {
+   "key": "q997761-42-story-lz6bu4",
+   "firstQueuedAtMs": 1795971106000,
+   "playedAtMs": 1795971106000
+  },
+  {
+   "key": "q997761-43-story-g6rdo4",
+   "firstQueuedAtMs": 1795971209000,
+   "playedAtMs": 1795971209000
+  },
+  {
+   "key": "q997761-44-story-xp1m3y",
+   "firstQueuedAtMs": 1795971321000,
+   "playedAtMs": 1795971321000
+  },
+  {
+   "key": "q997761-45-story-h8dsrv",
+   "firstQueuedAtMs": 1795971350000,
+   "playedAtMs": 1795971350000
+  },
+  {
+   "key": "q997761-46-story-1w1gok8",
+   "firstQueuedAtMs": 1795971387000,
+   "playedAtMs": 1795971387000
+  },
+  {
+   "key": "q997761-47-story-1sqpy38",
+   "firstQueuedAtMs": 1795971509000,
+   "playedAtMs": 1795971509000
+  },
+  {
+   "key": "q997761-48-story-1t336i2",
+   "firstQueuedAtMs": 1795971534000,
+   "playedAtMs": 1795971534000
   }
  ]
 }
