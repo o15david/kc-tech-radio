@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T02:20:41.272Z",
- "lastSyncBucket": 997731,
- "lastSyncCarryInSeconds": 63.60000000000059,
+ "updatedAt": "2026-11-29T02:38:29.587Z",
+ "lastSyncBucket": 997732,
+ "lastSyncCarryInSeconds": 3.8000000000006366,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -52809,6 +52809,351 @@
    "key": "q997731-52-story-2x96z9",
    "firstQueuedAtMs": 1795917468000,
    "playedAtMs": 1795917468000
+  },
+  {
+   "key": "https://www.jalopnik.com/2327252/boeing-planes-high-demand-but-company-has-backlog/",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249793",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/the-outer-solar-system-may-have-provided-earths-core-carbon",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.earth.com/animals/how-long-and-deep-do-spiders-sleep-biologists-decided-to-find-out/",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165714",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338082",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "6b0b6d87098292e994b492cf",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.twz.com/?p=6611065",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752099",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/man-accused-punching-bartender-after-she-slapped-him-part-hurricane-shot-order/",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "b1528075-69f3-44af-90a7-73e6d3c8f781",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "TheNextWeb=0aed5f6d32bbc57993d43dda4c3c810b",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083993",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/black-friday-streaming-deals-deliver-disney-plus-hulu-for-499mo?utm_source=rss",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://9to5google.com/?p=701098",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/black-friday-iphone-deals-go-beyond-1200-off-with-free-apple-gear?utm_source=rss",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "831d4b6a-79ab-45af-a7cd-1ab45a469eed",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083933",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129035",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://9to5google.com/?p=740760",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796714",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.examiner.net/?p=128948",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://9to5google.com/?p=739995",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.nasa.gov/blogs/spacestation/2026/11/27/nasa-partners-preps-on-track-for-sunday-space-station-cargo-launch/",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/oklahoma-rallies-20-0-first-half-deficit-beat-no-24-missouri/",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "2645d00a-b128-4a7d-8ac7-1399a83611d2",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "TheNextWeb=426803d1d79908279d00bebaa4d6e180",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://9to5google.com/?p=736997",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083938",
+   "firstQueuedAtMs": 1795917600000,
+   "playedAtMs": 1795917600000
+  },
+  {
+   "key": "q997732-2-story-nxsnd9",
+   "firstQueuedAtMs": 1795917612000,
+   "playedAtMs": 1795917612000
+  },
+  {
+   "key": "q997732-3-story-1arzwag",
+   "firstQueuedAtMs": 1795917629000,
+   "playedAtMs": 1795917629000
+  },
+  {
+   "key": "q997732-4-story-12ccf4i",
+   "firstQueuedAtMs": 1795917643000,
+   "playedAtMs": 1795917643000
+  },
+  {
+   "key": "q997732-5-story-142xhx3",
+   "firstQueuedAtMs": 1795917666000,
+   "playedAtMs": 1795917666000
+  },
+  {
+   "key": "q997732-6-story-1781n3w",
+   "firstQueuedAtMs": 1795917788000,
+   "playedAtMs": 1795917788000
+  },
+  {
+   "key": "q997732-7-story-1jevp3k",
+   "firstQueuedAtMs": 1795917906000,
+   "playedAtMs": 1795917906000
+  },
+  {
+   "key": "q997732-8-story-1kp8e04",
+   "firstQueuedAtMs": 1795918023000,
+   "playedAtMs": 1795918023000
+  },
+  {
+   "key": "q997732-9-story-1yvzj6j",
+   "firstQueuedAtMs": 1795918052000,
+   "playedAtMs": 1795918052000
+  },
+  {
+   "key": "q997732-10-story-or8tv",
+   "firstQueuedAtMs": 1795918065000,
+   "playedAtMs": 1795918065000
+  },
+  {
+   "key": "q997732-11-story-1q6mxqy",
+   "firstQueuedAtMs": 1795918087000,
+   "playedAtMs": 1795918087000
+  },
+  {
+   "key": "q997732-12-story-15mkvhl",
+   "firstQueuedAtMs": 1795918134000,
+   "playedAtMs": 1795918134000
+  },
+  {
+   "key": "q997732-13-story-d2us7h",
+   "firstQueuedAtMs": 1795918159000,
+   "playedAtMs": 1795918159000
+  },
+  {
+   "key": "q997732-14-story-2x96z9",
+   "firstQueuedAtMs": 1795918208000,
+   "playedAtMs": 1795918208000
+  },
+  {
+   "key": "q997732-15-story-q6cv49",
+   "firstQueuedAtMs": 1795918250000,
+   "playedAtMs": 1795918250000
+  },
+  {
+   "key": "q997732-16-story-yaugk6",
+   "firstQueuedAtMs": 1795918262000,
+   "playedAtMs": 1795918262000
+  },
+  {
+   "key": "q997732-17-story-68ha3h",
+   "firstQueuedAtMs": 1795918280000,
+   "playedAtMs": 1795918280000
+  },
+  {
+   "key": "q997732-18-story-w3ks25",
+   "firstQueuedAtMs": 1795918399000,
+   "playedAtMs": 1795918399000
+  },
+  {
+   "key": "q997732-19-story-187ob4g",
+   "firstQueuedAtMs": 1795918410000,
+   "playedAtMs": 1795918410000
+  },
+  {
+   "key": "q997732-20-story-19u418n",
+   "firstQueuedAtMs": 1795918438000,
+   "playedAtMs": 1795918438000
+  },
+  {
+   "key": "q997732-21-story-1w2dc1b",
+   "firstQueuedAtMs": 1795918524000,
+   "playedAtMs": 1795918524000
+  },
+  {
+   "key": "q997732-22-story-1gh439a",
+   "firstQueuedAtMs": 1795918541000,
+   "playedAtMs": 1795918541000
+  },
+  {
+   "key": "q997732-23-story-h8c3gl",
+   "firstQueuedAtMs": 1795918567000,
+   "playedAtMs": 1795918567000
+  },
+  {
+   "key": "q997732-24-story-4b77g4",
+   "firstQueuedAtMs": 1795918583000,
+   "playedAtMs": 1795918583000
+  },
+  {
+   "key": "q997732-25-story-rckytg",
+   "firstQueuedAtMs": 1795918600000,
+   "playedAtMs": 1795918600000
+  },
+  {
+   "key": "q997732-26-story-1f2gzbi",
+   "firstQueuedAtMs": 1795918615000,
+   "playedAtMs": 1795918615000
+  },
+  {
+   "key": "q997732-27-story-1tmgkfo",
+   "firstQueuedAtMs": 1795918644000,
+   "playedAtMs": 1795918644000
+  },
+  {
+   "key": "q997732-29-story-1c1bk0m",
+   "firstQueuedAtMs": 1795918761000,
+   "playedAtMs": 1795918761000
+  },
+  {
+   "key": "q997732-30-story-1fkidqp",
+   "firstQueuedAtMs": 1795918879000,
+   "playedAtMs": 1795918879000
+  },
+  {
+   "key": "q997732-31-story-1reopz2",
+   "firstQueuedAtMs": 1795918907000,
+   "playedAtMs": 1795918907000
+  },
+  {
+   "key": "q997732-32-story-wuvlnu",
+   "firstQueuedAtMs": 1795918917000,
+   "playedAtMs": 1795918917000
+  },
+  {
+   "key": "q997732-33-story-yuppib",
+   "firstQueuedAtMs": 1795919025000,
+   "playedAtMs": 1795919025000
+  },
+  {
+   "key": "q997732-34-story-1ej35co",
+   "firstQueuedAtMs": 1795919041000,
+   "playedAtMs": 1795919041000
+  },
+  {
+   "key": "q997732-35-story-5ieex8",
+   "firstQueuedAtMs": 1795919056000,
+   "playedAtMs": 1795919056000
+  },
+  {
+   "key": "q997732-36-story-zkqcpd",
+   "firstQueuedAtMs": 1795919081000,
+   "playedAtMs": 1795919081000
+  },
+  {
+   "key": "q997732-37-story-1goef0h",
+   "firstQueuedAtMs": 1795919210000,
+   "playedAtMs": 1795919210000
+  },
+  {
+   "key": "q997732-38-story-1vyaivn",
+   "firstQueuedAtMs": 1795919230000,
+   "playedAtMs": 1795919230000
+  },
+  {
+   "key": "q997732-39-story-175lquf",
+   "firstQueuedAtMs": 1795919258000,
+   "playedAtMs": 1795919258000
+  },
+  {
+   "key": "q997732-40-story-1av5eb9",
+   "firstQueuedAtMs": 1795919289000,
+   "playedAtMs": 1795919289000
+  },
+  {
+   "key": "q997732-41-story-n5o8xy",
+   "firstQueuedAtMs": 1795919308000,
+   "playedAtMs": 1795919308000
+  },
+  {
+   "key": "q997732-42-story-37tidd",
+   "firstQueuedAtMs": 1795919327000,
+   "playedAtMs": 1795919327000
   }
  ]
 }
