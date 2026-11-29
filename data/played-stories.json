@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T04:20:47.218Z",
- "lastSyncBucket": 997735,
- "lastSyncCarryInSeconds": 113.40000000000077,
+ "updatedAt": "2026-11-29T05:36:38.197Z",
+ "lastSyncBucket": 997738,
+ "lastSyncCarryInSeconds": 60.00000000000091,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -54219,6 +54219,436 @@
    "key": "q997735-30-story-ar4lxd",
    "firstQueuedAtMs": 1795924720000,
    "playedAtMs": 1795924720000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64179",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "74555811",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/championship-cheers-holiday-lights-current-fans-keep-celebration-going/",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://lobste.rs/s/h1pcxa",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://github.com/dwmkerr/hacker-laws",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261126063328.htm",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128005831.htm",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/21/world/europe/spain-sanchez-interview-election-basketball.html",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261127203622.htm",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59227",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59240",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59251",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "1084d8bd-a5d0-4b55-b2ea-6b979c87b57c",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4457868",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59244",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4457801",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/crown-centers-100-foot-christmas-tree-lights-up-drawing-families-to-kansas-city",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124952",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64164",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59203",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://arxiv.org/abs/2611.00301",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/d41586-026-03382-8",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/d41586-026-03835-0",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/d41586-026-03333-3",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "e8a3fd3c-1b54-4197-8380-a16f797cff53",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/s41586-026-11339-0",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/s41586-026-11275-z",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/s41586-026-11301-0",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/s41586-026-11315-8",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/s41586-026-11353-2",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/s41586-026-11287-9",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nature.com/articles/s41586-026-11341-6",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/24/us/politics/nvidia-justice-department-todd-blanche.html",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "108558722",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84080",
+   "firstQueuedAtMs": 1795924800000,
+   "playedAtMs": 1795924800000
+  },
+  {
+   "key": "74555819",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "74555732",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64160",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "74555016",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://arstechnica.com/space/2026/11/half-of-nasas-aging-mars-fleet-knocked-offline-by-technical-issues/",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124950",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192058",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192009",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192038",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192047",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3191989",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "rJbfxriFDESMCKhJfw49xS",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124909",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124940",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124937",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33748",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/24/business/nvidia-alice-huang-china.html",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://abcnews.com/US/threat-finally-real-judge-rips-white-house-weaponization/story?id=138417990",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124934",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124931",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124928",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124926",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "CwapDWTaTdGZBtewkfUxX4",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "https://iowacapitaldispatch.com/?p=61433",
+   "firstQueuedAtMs": 1795926600000,
+   "playedAtMs": 1795926600000
+  },
+  {
+   "key": "0e1c35e0-0fa7-48d7-88c9-785b1638a6aa",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://minnesotareformer.com/?p=39994",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84109",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "a4Fo39eJG3VXL3T5Pt5RwR",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124920",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124918",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124916",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124912",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124913",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://iowacapitaldispatch.com/?p=61366",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124910",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124907",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.dw.com/en/how-permanent-crisis-fuels-an-appetite-for-radical-change/a-80076740?maca=en-rss-en-all-1573-rdf",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124905",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=124902",
+   "firstQueuedAtMs": 1795928400000,
+   "playedAtMs": 1795928400000
   }
  ]
 }
