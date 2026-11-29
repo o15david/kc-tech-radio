@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T13:50:30.347Z",
- "lastSyncBucket": 997754,
- "lastSyncCarryInSeconds": 50.20000000000164,
+ "updatedAt": "2026-11-29T14:05:40.548Z",
+ "lastSyncBucket": 997755,
+ "lastSyncCarryInSeconds": 110.40000000000168,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -60399,6 +60399,376 @@
    "key": "q997754-36-story-1r8iq9v",
    "firstQueuedAtMs": 1795958926000,
    "playedAtMs": 1795958926000
+  },
+  {
+   "key": "https://www.kcur.org/arts-life/2026-11-29/a-group-of-dads-came-together-to-counter-an-ad-for-divorce-at-the-st-louis-airport",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=321576",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1043287",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "74556373",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "WP-MKTW-0005371647",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://grist.org/?p=761546",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "74556567",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "74556468",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=167536//",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://9to5google.com/?p=740735",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/your-refrigerator-may-be-contributing-to-food-waste-without-you-realizing-it/",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://thehill.com/?p=6245867",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338194",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.axios.com/2026/11/29/jensen-huang-and-the-cult-of-the-founder",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2327279/sports-cars-better-ratings-than-mazda-miata-consumer-reports/",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "ixNmXFxSb9WUb86eDpBNG6",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "000001a2-142e-d8fb-a7b3-353e7f000001",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "qkjfifmCUBwSKun6sf9Cxc",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-11-25/are-you-hosting-thanksgiving-this-year-there-are-some-safety-tips-to-keep-in-mind",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128010154.htm",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261127203635.htm",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261127203633.htm",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://thehill.com/?p=6246380",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210686",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326699/aston-martin-twin-supercharged-v8/",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261127203631.htm",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164473",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164499",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=321627",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://danilafe.com/blog/verifiable_language/",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "https://www.earth.com/animals/teddy-bear-1902-theodore-roosevelt-bear-hunt-mississippi-holt-collier/",
+   "firstQueuedAtMs": 1795959000000,
+   "playedAtMs": 1795959000000
+  },
+  {
+   "key": "q997755-2-story-1u42sf",
+   "firstQueuedAtMs": 1795959016000,
+   "playedAtMs": 1795959016000
+  },
+  {
+   "key": "q997755-3-story-xnyai0",
+   "firstQueuedAtMs": 1795959041000,
+   "playedAtMs": 1795959041000
+  },
+  {
+   "key": "q997755-4-story-nv5ju9",
+   "firstQueuedAtMs": 1795959060000,
+   "playedAtMs": 1795959060000
+  },
+  {
+   "key": "q997755-5-story-1z0hsdy",
+   "firstQueuedAtMs": 1795959175000,
+   "playedAtMs": 1795959175000
+  },
+  {
+   "key": "q997755-6-story-dwjo2r",
+   "firstQueuedAtMs": 1795959191000,
+   "playedAtMs": 1795959191000
+  },
+  {
+   "key": "q997755-7-story-xm0o2f",
+   "firstQueuedAtMs": 1795959264000,
+   "playedAtMs": 1795959264000
+  },
+  {
+   "key": "q997755-8-story-19q1nnc",
+   "firstQueuedAtMs": 1795959294000,
+   "playedAtMs": 1795959294000
+  },
+  {
+   "key": "q997755-9-story-kh6hmi",
+   "firstQueuedAtMs": 1795959320000,
+   "playedAtMs": 1795959320000
+  },
+  {
+   "key": "q997755-10-story-uao8es",
+   "firstQueuedAtMs": 1795959348000,
+   "playedAtMs": 1795959348000
+  },
+  {
+   "key": "q997755-11-story-1hf4pnz",
+   "firstQueuedAtMs": 1795959378000,
+   "playedAtMs": 1795959378000
+  },
+  {
+   "key": "q997755-12-story-1ox9ekc",
+   "firstQueuedAtMs": 1795959389000,
+   "playedAtMs": 1795959389000
+  },
+  {
+   "key": "q997755-13-story-otrbsg",
+   "firstQueuedAtMs": 1795959486000,
+   "playedAtMs": 1795959486000
+  },
+  {
+   "key": "q997755-14-story-iuayry",
+   "firstQueuedAtMs": 1795959590000,
+   "playedAtMs": 1795959590000
+  },
+  {
+   "key": "q997755-15-story-1lhy20k",
+   "firstQueuedAtMs": 1795959596000,
+   "playedAtMs": 1795959596000
+  },
+  {
+   "key": "q997755-16-story-8ge3p2",
+   "firstQueuedAtMs": 1795959609000,
+   "playedAtMs": 1795959609000
+  },
+  {
+   "key": "q997755-17-story-1q8sb3f",
+   "firstQueuedAtMs": 1795959615000,
+   "playedAtMs": 1795959615000
+  },
+  {
+   "key": "q997755-18-story-1saw5vq",
+   "firstQueuedAtMs": 1795959737000,
+   "playedAtMs": 1795959737000
+  },
+  {
+   "key": "q997755-19-story-1r8iq9v",
+   "firstQueuedAtMs": 1795959762000,
+   "playedAtMs": 1795959762000
+  },
+  {
+   "key": "q997755-20-story-11uf3kn",
+   "firstQueuedAtMs": 1795959783000,
+   "playedAtMs": 1795959783000
+  },
+  {
+   "key": "q997755-21-story-kjb71w",
+   "firstQueuedAtMs": 1795959810000,
+   "playedAtMs": 1795959810000
+  },
+  {
+   "key": "q997755-22-story-w5i6zj",
+   "firstQueuedAtMs": 1795959837000,
+   "playedAtMs": 1795959837000
+  },
+  {
+   "key": "q997755-23-story-140mrse",
+   "firstQueuedAtMs": 1795959842000,
+   "playedAtMs": 1795959842000
+  },
+  {
+   "key": "q997755-24-story-1sqyr35",
+   "firstQueuedAtMs": 1795959847000,
+   "playedAtMs": 1795959847000
+  },
+  {
+   "key": "q997755-25-story-1vharax",
+   "firstQueuedAtMs": 1795959973000,
+   "playedAtMs": 1795959973000
+  },
+  {
+   "key": "q997755-26-story-14oo2g2",
+   "firstQueuedAtMs": 1795960017000,
+   "playedAtMs": 1795960017000
+  },
+  {
+   "key": "q997755-27-story-ejck7r",
+   "firstQueuedAtMs": 1795960032000,
+   "playedAtMs": 1795960032000
+  },
+  {
+   "key": "q997755-28-story-1wsn4ym",
+   "firstQueuedAtMs": 1795960093000,
+   "playedAtMs": 1795960093000
+  },
+  {
+   "key": "q997755-29-story-bmc27p",
+   "firstQueuedAtMs": 1795960107000,
+   "playedAtMs": 1795960107000
+  },
+  {
+   "key": "q997755-30-story-e9j9iq",
+   "firstQueuedAtMs": 1795960132000,
+   "playedAtMs": 1795960132000
+  },
+  {
+   "key": "q997755-32-story-3ynndr",
+   "firstQueuedAtMs": 1795960176000,
+   "playedAtMs": 1795960176000
+  },
+  {
+   "key": "q997755-33-story-12523ih",
+   "firstQueuedAtMs": 1795960193000,
+   "playedAtMs": 1795960193000
+  },
+  {
+   "key": "q997755-34-story-12dr0fk",
+   "firstQueuedAtMs": 1795960220000,
+   "playedAtMs": 1795960220000
+  },
+  {
+   "key": "q997755-35-story-1or6ws5",
+   "firstQueuedAtMs": 1795960236000,
+   "playedAtMs": 1795960236000
+  },
+  {
+   "key": "q997755-36-story-1n38i1f",
+   "firstQueuedAtMs": 1795960335000,
+   "playedAtMs": 1795960335000
+  },
+  {
+   "key": "q997755-37-story-7oclai",
+   "firstQueuedAtMs": 1795960353000,
+   "playedAtMs": 1795960353000
+  },
+  {
+   "key": "q997755-38-story-i92gpy",
+   "firstQueuedAtMs": 1795960451000,
+   "playedAtMs": 1795960451000
+  },
+  {
+   "key": "q997755-39-story-1vs9v6c",
+   "firstQueuedAtMs": 1795960491000,
+   "playedAtMs": 1795960491000
+  },
+  {
+   "key": "q997755-40-story-1ee9wke",
+   "firstQueuedAtMs": 1795960527000,
+   "playedAtMs": 1795960527000
+  },
+  {
+   "key": "q997755-41-story-p11ojs",
+   "firstQueuedAtMs": 1795960532000,
+   "playedAtMs": 1795960532000
+  },
+  {
+   "key": "q997755-42-story-1j8y7mt",
+   "firstQueuedAtMs": 1795960629000,
+   "playedAtMs": 1795960629000
+  },
+  {
+   "key": "q997755-43-story-gv4w3n",
+   "firstQueuedAtMs": 1795960646000,
+   "playedAtMs": 1795960646000
+  },
+  {
+   "key": "q997755-44-story-zffjt4",
+   "firstQueuedAtMs": 1795960660000,
+   "playedAtMs": 1795960660000
   }
  ]
 }
