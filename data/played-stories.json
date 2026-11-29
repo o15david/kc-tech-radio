@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T00:50:56.945Z",
- "lastSyncBucket": 997728,
- "lastSyncCarryInSeconds": 5.000000000000455,
+ "updatedAt": "2026-11-29T01:05:30.297Z",
+ "lastSyncBucket": 997729,
+ "lastSyncCarryInSeconds": 91.2000000000005,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -51569,6 +51569,391 @@
    "key": "q997728-51-story-o6uzw8",
    "firstQueuedAtMs": 1795912102000,
    "playedAtMs": 1795912102000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326694/relatively-fuel-sipping-supercars-thrill-you-good-mpg-gas-mileage/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/kansas-city-gift-market-gives-black-owned-businesses-boost/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165582",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://thehill.com/?p=6246347",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://lobste.rs/s/jmjpzz",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326629/ford-mustangs-that-are-used-performance-bargains/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://remy.wang/blog/lua-ql.html",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://blog.jsbarretto.com/post/understanding",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.earth.com/environment/one-of-earths-most-essential-resources-has-been-overlooked-by-international-law/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/scientists-discover-an-unexpected-connection-between-boredom-and-poor-sleep/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/dogs-join-holiday-shopping-fun-santa-paws-holiday-mart/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/opinion/min-jin-lee-nyt-175.html",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179580//",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://scienceblog.com/?p=606169",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://reason.com/?p=8406836",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/uptown-holiday-market-marks-8th-year-small-business-saturday/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4254145/1password-data-breach-included-some-customer-info-internal-source-code-2.html",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.thefp.com/p/could-the-allies-have-lost-world",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "urn:latent-space:post:post_e91b280a-b9b3-42b4-b3dc-8a8e7577f764",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.techmeme.com/261127/p17#a261127p17",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084129",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/28/last-call-for-amazons-599-macbook-neo-black-friday-deal?utm_source=rss",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249767",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.techmeme.com/261127/p16#a261127p16",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "1465857",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.thefp.com/p/an-activists-guide-to-stopping-the-apocalypse",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "74555194",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/first-alert-weather-cooler-wet-sunday-finish-weekend/",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "74555304",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797138",
+   "firstQueuedAtMs": 1795912200000,
+   "playedAtMs": 1795912200000
+  },
+  {
+   "key": "q997729-2-story-h3lfn",
+   "firstQueuedAtMs": 1795912215000,
+   "playedAtMs": 1795912215000
+  },
+  {
+   "key": "q997729-3-story-h5cn97",
+   "firstQueuedAtMs": 1795912229000,
+   "playedAtMs": 1795912229000
+  },
+  {
+   "key": "q997729-4-story-vw1xc0",
+   "firstQueuedAtMs": 1795912242000,
+   "playedAtMs": 1795912242000
+  },
+  {
+   "key": "q997729-5-story-33vdvz",
+   "firstQueuedAtMs": 1795912363000,
+   "playedAtMs": 1795912363000
+  },
+  {
+   "key": "q997729-6-story-1xhagq9",
+   "firstQueuedAtMs": 1795912375000,
+   "playedAtMs": 1795912375000
+  },
+  {
+   "key": "q997729-7-story-179vho9",
+   "firstQueuedAtMs": 1795912390000,
+   "playedAtMs": 1795912390000
+  },
+  {
+   "key": "q997729-8-story-edlj3c",
+   "firstQueuedAtMs": 1795912396000,
+   "playedAtMs": 1795912396000
+  },
+  {
+   "key": "q997729-9-story-1meyvho",
+   "firstQueuedAtMs": 1795912513000,
+   "playedAtMs": 1795912513000
+  },
+  {
+   "key": "q997729-10-story-rn4w3h",
+   "firstQueuedAtMs": 1795912519000,
+   "playedAtMs": 1795912519000
+  },
+  {
+   "key": "q997729-11-story-h1d3ys",
+   "firstQueuedAtMs": 1795912535000,
+   "playedAtMs": 1795912535000
+  },
+  {
+   "key": "q997729-12-story-tqysbo",
+   "firstQueuedAtMs": 1795912649000,
+   "playedAtMs": 1795912649000
+  },
+  {
+   "key": "q997729-13-story-7ft1g5",
+   "firstQueuedAtMs": 1795912672000,
+   "playedAtMs": 1795912672000
+  },
+  {
+   "key": "q997729-14-story-3q2nbr",
+   "firstQueuedAtMs": 1795912785000,
+   "playedAtMs": 1795912785000
+  },
+  {
+   "key": "q997729-15-story-21klbk",
+   "firstQueuedAtMs": 1795912806000,
+   "playedAtMs": 1795912806000
+  },
+  {
+   "key": "q997729-16-story-103ncyq",
+   "firstQueuedAtMs": 1795912919000,
+   "playedAtMs": 1795912919000
+  },
+  {
+   "key": "q997729-17-story-ixc7zf",
+   "firstQueuedAtMs": 1795913022000,
+   "playedAtMs": 1795913022000
+  },
+  {
+   "key": "q997729-18-story-dlqzcn",
+   "firstQueuedAtMs": 1795913043000,
+   "playedAtMs": 1795913043000
+  },
+  {
+   "key": "q997729-19-story-12eiw1w",
+   "firstQueuedAtMs": 1795913160000,
+   "playedAtMs": 1795913160000
+  },
+  {
+   "key": "q997729-20-story-10w661h",
+   "firstQueuedAtMs": 1795913203000,
+   "playedAtMs": 1795913203000
+  },
+  {
+   "key": "q997729-21-story-1ipcyht",
+   "firstQueuedAtMs": 1795913228000,
+   "playedAtMs": 1795913228000
+  },
+  {
+   "key": "q997729-22-story-5oyaml",
+   "firstQueuedAtMs": 1795913260000,
+   "playedAtMs": 1795913260000
+  },
+  {
+   "key": "q997729-23-story-fyv0cm",
+   "firstQueuedAtMs": 1795913295000,
+   "playedAtMs": 1795913295000
+  },
+  {
+   "key": "q997729-24-story-qgnjjv",
+   "firstQueuedAtMs": 1795913328000,
+   "playedAtMs": 1795913328000
+  },
+  {
+   "key": "q997729-26-story-ryhu67",
+   "firstQueuedAtMs": 1795913360000,
+   "playedAtMs": 1795913360000
+  },
+  {
+   "key": "q997729-27-story-193auj2",
+   "firstQueuedAtMs": 1795913421000,
+   "playedAtMs": 1795913421000
+  },
+  {
+   "key": "q997729-28-story-nv0vjw",
+   "firstQueuedAtMs": 1795913441000,
+   "playedAtMs": 1795913441000
+  },
+  {
+   "key": "q997729-29-story-pti28g",
+   "firstQueuedAtMs": 1795913574000,
+   "playedAtMs": 1795913574000
+  },
+  {
+   "key": "q997729-30-story-16lg9z9",
+   "firstQueuedAtMs": 1795913595000,
+   "playedAtMs": 1795913595000
+  },
+  {
+   "key": "q997729-31-story-bjd02c",
+   "firstQueuedAtMs": 1795913640000,
+   "playedAtMs": 1795913640000
+  },
+  {
+   "key": "q997729-32-story-ps6tlj",
+   "firstQueuedAtMs": 1795913675000,
+   "playedAtMs": 1795913675000
+  },
+  {
+   "key": "q997729-33-story-1s2ocm7",
+   "firstQueuedAtMs": 1795913686000,
+   "playedAtMs": 1795913686000
+  },
+  {
+   "key": "q997729-34-story-15lqyxc",
+   "firstQueuedAtMs": 1795913694000,
+   "playedAtMs": 1795913694000
+  },
+  {
+   "key": "q997729-35-story-j7uxhh",
+   "firstQueuedAtMs": 1795913742000,
+   "playedAtMs": 1795913742000
+  },
+  {
+   "key": "q997729-36-story-1wsny7k",
+   "firstQueuedAtMs": 1795913754000,
+   "playedAtMs": 1795913754000
+  },
+  {
+   "key": "q997729-37-story-1snmr8v",
+   "firstQueuedAtMs": 1795913771000,
+   "playedAtMs": 1795913771000
+  },
+  {
+   "key": "q997729-38-story-1ke9150",
+   "firstQueuedAtMs": 1795913785000,
+   "playedAtMs": 1795913785000
+  },
+  {
+   "key": "q997729-39-story-1w9kqrh",
+   "firstQueuedAtMs": 1795913801000,
+   "playedAtMs": 1795913801000
+  },
+  {
+   "key": "q997729-40-story-8bhrkc",
+   "firstQueuedAtMs": 1795913817000,
+   "playedAtMs": 1795913817000
+  },
+  {
+   "key": "q997729-41-story-ygfmqo",
+   "firstQueuedAtMs": 1795913836000,
+   "playedAtMs": 1795913836000
+  },
+  {
+   "key": "q997729-42-story-wdnk7r",
+   "firstQueuedAtMs": 1795913849000,
+   "playedAtMs": 1795913849000
+  },
+  {
+   "key": "q997729-43-story-9gbh7",
+   "firstQueuedAtMs": 1795913870000,
+   "playedAtMs": 1795913870000
+  },
+  {
+   "key": "q997729-44-story-1f4hfzw",
+   "firstQueuedAtMs": 1795913890000,
+   "playedAtMs": 1795913890000
+  },
+  {
+   "key": "q997729-45-story-uzrydm",
+   "firstQueuedAtMs": 1795913904000,
+   "playedAtMs": 1795913904000
+  },
+  {
+   "key": "q997729-46-story-1uinaj8",
+   "firstQueuedAtMs": 1795913938000,
+   "playedAtMs": 1795913938000
   }
  ]
 }
