@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T20:20:48.497Z",
- "lastSyncBucket": 997767,
- "lastSyncCarryInSeconds": 25.80000000000223,
+ "updatedAt": "2026-11-29T20:35:46.201Z",
+ "lastSyncBucket": 997768,
+ "lastSyncCarryInSeconds": 88.00000000000227,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -65064,6 +65064,386 @@
    "key": "q997767-44-story-bifc3m",
    "firstQueuedAtMs": 1795982366000,
    "playedAtMs": 1795982366000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045877",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3195259",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3250339",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192897",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://economy.fogpier.com/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.engadget.com/2326637/how-to-check-and-fix-playstation-network-connectivity/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045947",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.engadget.com/2326616/security-camera-vs-video-doorbell-home-needs-comparison/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://thehill.com/?p=6247266",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "108560392",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-11-24/nixa-police-department-celebrates-the-completion-of-its-new-headquarters",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://fortune.com/?p=4652398&showAdminBar=true",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.kmuw.org/news/2026-11-24/wichita-bond-oversight-committee-begins-its-work-heres-a-look-at-whos-on-it",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.earth.com/science/seashells-grow-into-remarkably-intricate-shapes-without-a-blueprint-but-how/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-11-24/renovations-are-underway-at-missouri-state-universitys-mcdonald-arena",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.earth.com/science/two-million-year-old-jaw-fossil-challenges-a-longstanding-theory-about-human-anatomy/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.ksmu.org/show/weekday-morning-newscast/2026-11-24/weekday-morning-newscast-tuesday-november-24",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://marmot.gaurav.zip/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337155",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337152",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.krcu.org/news/2026-11-23/illinois-officials-calling-for-transparency-in-armys-iowa-blast",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2600704-auto-draft/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://thehill.com/?p=6246573",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4251596/microsofts-aion-1-0-instruct-a-better-on-device-language-model-for-windows.html",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86666",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605814",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://themaneater.com/?p=138155",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://insideevs.com/news/816850/volvo-cars-humanoid-robots-training-factory/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.lightreading.com/regulatory-politics/donald-trump-s-misconduct-hurts-any-us-case-against-huawei",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://insideevs.com/news/816844/ionna-charging-price-discount-thanksgiving-2026/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/israels-netanyahu-and-eisenkot-met-to-discuss-forming-national-unity-government",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337090",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=336811",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/apple-watch-ultra-4-falls-to-best-64999-price-with-amazons-thanksgiving-deal?utm_source=rss",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "https://bigthink.com/starts-with-a-bang/5-what-ifs-change-cosmic-history/",
+   "firstQueuedAtMs": 1795982400000,
+   "playedAtMs": 1795982400000
+  },
+  {
+   "key": "q997768-2-story-hi8pwh",
+   "firstQueuedAtMs": 1795982412000,
+   "playedAtMs": 1795982412000
+  },
+  {
+   "key": "q997768-3-story-1rh07do",
+   "firstQueuedAtMs": 1795982455000,
+   "playedAtMs": 1795982455000
+  },
+  {
+   "key": "q997768-4-story-1o5k5dx",
+   "firstQueuedAtMs": 1795982470000,
+   "playedAtMs": 1795982470000
+  },
+  {
+   "key": "q997768-5-story-1p121ci",
+   "firstQueuedAtMs": 1795982482000,
+   "playedAtMs": 1795982482000
+  },
+  {
+   "key": "q997768-6-story-1pq2iem",
+   "firstQueuedAtMs": 1795982492000,
+   "playedAtMs": 1795982492000
+  },
+  {
+   "key": "q997768-7-story-1coylka",
+   "firstQueuedAtMs": 1795982509000,
+   "playedAtMs": 1795982509000
+  },
+  {
+   "key": "q997768-8-story-1r0ifbc",
+   "firstQueuedAtMs": 1795982635000,
+   "playedAtMs": 1795982635000
+  },
+  {
+   "key": "q997768-9-story-18q7x9v",
+   "firstQueuedAtMs": 1795982653000,
+   "playedAtMs": 1795982653000
+  },
+  {
+   "key": "q997768-10-story-4r1vh7",
+   "firstQueuedAtMs": 1795982681000,
+   "playedAtMs": 1795982681000
+  },
+  {
+   "key": "q997768-11-story-u43pva",
+   "firstQueuedAtMs": 1795982693000,
+   "playedAtMs": 1795982693000
+  },
+  {
+   "key": "q997768-12-story-1rx56bi",
+   "firstQueuedAtMs": 1795982806000,
+   "playedAtMs": 1795982806000
+  },
+  {
+   "key": "q997768-13-story-169qmt2",
+   "firstQueuedAtMs": 1795982830000,
+   "playedAtMs": 1795982830000
+  },
+  {
+   "key": "q997768-14-story-tnjioq",
+   "firstQueuedAtMs": 1795982835000,
+   "playedAtMs": 1795982835000
+  },
+  {
+   "key": "q997768-15-story-s9li7v",
+   "firstQueuedAtMs": 1795982862000,
+   "playedAtMs": 1795982862000
+  },
+  {
+   "key": "q997768-16-story-1w1gok8",
+   "firstQueuedAtMs": 1795982886000,
+   "playedAtMs": 1795982886000
+  },
+  {
+   "key": "q997768-17-story-4z1c5e",
+   "firstQueuedAtMs": 1795983008000,
+   "playedAtMs": 1795983008000
+  },
+  {
+   "key": "q997768-18-story-1rxvfxt",
+   "firstQueuedAtMs": 1795983031000,
+   "playedAtMs": 1795983031000
+  },
+  {
+   "key": "q997768-19-story-1t336i2",
+   "firstQueuedAtMs": 1795983046000,
+   "playedAtMs": 1795983046000
+  },
+  {
+   "key": "q997768-20-story-cjrkso",
+   "firstQueuedAtMs": 1795983163000,
+   "playedAtMs": 1795983163000
+  },
+  {
+   "key": "q997768-21-story-qgefv0",
+   "firstQueuedAtMs": 1795983189000,
+   "playedAtMs": 1795983189000
+  },
+  {
+   "key": "q997768-22-story-1gael7t",
+   "firstQueuedAtMs": 1795983307000,
+   "playedAtMs": 1795983307000
+  },
+  {
+   "key": "q997768-23-story-1a58shf",
+   "firstQueuedAtMs": 1795983327000,
+   "playedAtMs": 1795983327000
+  },
+  {
+   "key": "q997768-24-story-1de1pok",
+   "firstQueuedAtMs": 1795983445000,
+   "playedAtMs": 1795983445000
+  },
+  {
+   "key": "q997768-25-story-1q2g0pd",
+   "firstQueuedAtMs": 1795983461000,
+   "playedAtMs": 1795983461000
+  },
+  {
+   "key": "q997768-26-story-1bcurxr",
+   "firstQueuedAtMs": 1795983477000,
+   "playedAtMs": 1795983477000
+  },
+  {
+   "key": "q997768-27-story-161psrd",
+   "firstQueuedAtMs": 1795983488000,
+   "playedAtMs": 1795983488000
+  },
+  {
+   "key": "q997768-28-story-1o7x8sb",
+   "firstQueuedAtMs": 1795983514000,
+   "playedAtMs": 1795983514000
+  },
+  {
+   "key": "q997768-29-story-vxpy8f",
+   "firstQueuedAtMs": 1795983543000,
+   "playedAtMs": 1795983543000
+  },
+  {
+   "key": "q997768-31-story-1nz4t25",
+   "firstQueuedAtMs": 1795983590000,
+   "playedAtMs": 1795983590000
+  },
+  {
+   "key": "q997768-32-story-13pet2o",
+   "firstQueuedAtMs": 1795983697000,
+   "playedAtMs": 1795983697000
+  },
+  {
+   "key": "q997768-33-story-12mv49t",
+   "firstQueuedAtMs": 1795983715000,
+   "playedAtMs": 1795983715000
+  },
+  {
+   "key": "q997768-34-story-1mecqjm",
+   "firstQueuedAtMs": 1795983821000,
+   "playedAtMs": 1795983821000
+  },
+  {
+   "key": "q997768-35-story-oojqsm",
+   "firstQueuedAtMs": 1795983827000,
+   "playedAtMs": 1795983827000
+  },
+  {
+   "key": "q997768-36-story-j1keb8",
+   "firstQueuedAtMs": 1795983832000,
+   "playedAtMs": 1795983832000
+  },
+  {
+   "key": "q997768-37-story-ax9ox",
+   "firstQueuedAtMs": 1795983873000,
+   "playedAtMs": 1795983873000
+  },
+  {
+   "key": "q997768-38-story-1qmvjco",
+   "firstQueuedAtMs": 1795983969000,
+   "playedAtMs": 1795983969000
+  },
+  {
+   "key": "q997768-39-story-vet34k",
+   "firstQueuedAtMs": 1795983985000,
+   "playedAtMs": 1795983985000
+  },
+  {
+   "key": "q997768-40-story-xe78uv",
+   "firstQueuedAtMs": 1795984101000,
+   "playedAtMs": 1795984101000
+  },
+  {
+   "key": "q997768-41-story-1oz7qoo",
+   "firstQueuedAtMs": 1795984126000,
+   "playedAtMs": 1795984126000
   }
  ]
 }
