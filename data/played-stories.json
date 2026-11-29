@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T13:20:34.215Z",
- "lastSyncBucket": 997753,
- "lastSyncCarryInSeconds": 65.00000000000159,
+ "updatedAt": "2026-11-29T13:35:38.484Z",
+ "lastSyncBucket": 997754,
+ "lastSyncCarryInSeconds": 50.20000000000164,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -60089,6 +60089,316 @@
    "key": "q997753-40-story-1g1mq2f",
    "firstQueuedAtMs": 1795957107000,
    "playedAtMs": 1795957107000
+  },
+  {
+   "key": "https://www.kshb.com/obituaries/beach-boys-co-found-mike-love-dies-at-85",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.kshb.com/world/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-national-unity-government",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "6b4ff838-b612-446b-8808-cf291fb5f5cd",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.propublica.org/article/oregon-housing-council-andrea-bell-joshua-crites",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "891f4d4e-88e6-45a6-9c3e-300a00709cb9",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://9to5google.com/?p=740856",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://fortune.com/?p=4652107&showAdminBar=true",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210485",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "000001a2-113a-d48e-a1ef-333fde480000",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.engadget.com/2324756/ways-get-spotify-premium-free-cheap/",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.engadget.com/2326076/how-to-free-space-microsoft-onedrive-storage/",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://lobste.rs/s/rrfyeb",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "000001a2-0fb0-d8fb-a7b3-3fb863760000",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://fortune.com/?p=4652321&showAdminBar=true",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.kshb.com/world/4-dead-in-attacks-in-ukraine-russia-as-moscow-says-it-downed-1-000-drones",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=321691",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://fortune.com/?p=4652204&showAdminBar=true",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.thefp.com/p/confessions-of-a-former-prepper",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://lobste.rs/s/abzfxx",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "news714999692",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "108555306",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "108558772",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.propublica.org/article/ectopic-pregnancy-data-analysis",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://fortune.com/?p=4650324&showAdminBar=true",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/sunday-morning-showers-with-gusty-rest-weekend/",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://www.inc.com/lucia-auerbach/scientists-found-nasal-treatment-cognitive-decline-doesnt-remove-alzheimers-plaques/91442785",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://github.com/abedegno/borland-reborn",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "https://fortune.com/?p=4645087&showAdminBar=true",
+   "firstQueuedAtMs": 1795957200000,
+   "playedAtMs": 1795957200000
+  },
+  {
+   "key": "q997754-2-story-37733o",
+   "firstQueuedAtMs": 1795957215000,
+   "playedAtMs": 1795957215000
+  },
+  {
+   "key": "q997754-3-story-lu1u0z",
+   "firstQueuedAtMs": 1795957307000,
+   "playedAtMs": 1795957307000
+  },
+  {
+   "key": "q997754-4-story-13222q",
+   "firstQueuedAtMs": 1795957423000,
+   "playedAtMs": 1795957423000
+  },
+  {
+   "key": "q997754-5-story-1sb8c0",
+   "firstQueuedAtMs": 1795957451000,
+   "playedAtMs": 1795957451000
+  },
+  {
+   "key": "q997754-6-story-1b5d7t8",
+   "firstQueuedAtMs": 1795957471000,
+   "playedAtMs": 1795957471000
+  },
+  {
+   "key": "q997754-7-story-1eajixs",
+   "firstQueuedAtMs": 1795957507000,
+   "playedAtMs": 1795957507000
+  },
+  {
+   "key": "q997754-8-story-x905bm",
+   "firstQueuedAtMs": 1795957521000,
+   "playedAtMs": 1795957521000
+  },
+  {
+   "key": "q997754-9-story-1ox9ekc",
+   "firstQueuedAtMs": 1795957541000,
+   "playedAtMs": 1795957541000
+  },
+  {
+   "key": "q997754-10-story-60wy8b",
+   "firstQueuedAtMs": 1795957638000,
+   "playedAtMs": 1795957638000
+  },
+  {
+   "key": "q997754-11-story-16te0qz",
+   "firstQueuedAtMs": 1795957748000,
+   "playedAtMs": 1795957748000
+  },
+  {
+   "key": "q997754-12-story-otrbsg",
+   "firstQueuedAtMs": 1795957753000,
+   "playedAtMs": 1795957753000
+  },
+  {
+   "key": "q997754-13-story-qemvat",
+   "firstQueuedAtMs": 1795957857000,
+   "playedAtMs": 1795957857000
+  },
+  {
+   "key": "q997754-14-story-1q8sb3f",
+   "firstQueuedAtMs": 1795957872000,
+   "playedAtMs": 1795957872000
+  },
+  {
+   "key": "q997754-15-story-xnyai0",
+   "firstQueuedAtMs": 1795957994000,
+   "playedAtMs": 1795957994000
+  },
+  {
+   "key": "q997754-16-story-1sqyr35",
+   "firstQueuedAtMs": 1795958013000,
+   "playedAtMs": 1795958013000
+  },
+  {
+   "key": "q997754-17-story-1pomxxk",
+   "firstQueuedAtMs": 1795958139000,
+   "playedAtMs": 1795958139000
+  },
+  {
+   "key": "q997754-18-story-1vharax",
+   "firstQueuedAtMs": 1795958156000,
+   "playedAtMs": 1795958156000
+  },
+  {
+   "key": "q997754-19-story-ejck7r",
+   "firstQueuedAtMs": 1795958200000,
+   "playedAtMs": 1795958200000
+  },
+  {
+   "key": "q997754-20-story-1lstyfv",
+   "firstQueuedAtMs": 1795958261000,
+   "playedAtMs": 1795958261000
+  },
+  {
+   "key": "q997754-21-story-e9j9iq",
+   "firstQueuedAtMs": 1795958279000,
+   "playedAtMs": 1795958279000
+  },
+  {
+   "key": "q997754-22-story-3ynndr",
+   "firstQueuedAtMs": 1795958307000,
+   "playedAtMs": 1795958307000
+  },
+  {
+   "key": "q997754-23-story-12523ih",
+   "firstQueuedAtMs": 1795958324000,
+   "playedAtMs": 1795958324000
+  },
+  {
+   "key": "q997754-25-story-12dr0fk",
+   "firstQueuedAtMs": 1795958367000,
+   "playedAtMs": 1795958367000
+  },
+  {
+   "key": "q997754-26-story-1or6ws5",
+   "firstQueuedAtMs": 1795958383000,
+   "playedAtMs": 1795958383000
+  },
+  {
+   "key": "q997754-27-story-nv5ju9",
+   "firstQueuedAtMs": 1795958482000,
+   "playedAtMs": 1795958482000
+  },
+  {
+   "key": "q997754-28-story-i92gpy",
+   "firstQueuedAtMs": 1795958597000,
+   "playedAtMs": 1795958597000
+  },
+  {
+   "key": "q997754-29-story-iuayry",
+   "firstQueuedAtMs": 1795958637000,
+   "playedAtMs": 1795958637000
+  },
+  {
+   "key": "q997754-30-story-1vs9v6c",
+   "firstQueuedAtMs": 1795958643000,
+   "playedAtMs": 1795958643000
+  },
+  {
+   "key": "q997754-31-story-1ee9wke",
+   "firstQueuedAtMs": 1795958679000,
+   "playedAtMs": 1795958679000
+  },
+  {
+   "key": "q997754-32-story-p11ojs",
+   "firstQueuedAtMs": 1795958684000,
+   "playedAtMs": 1795958684000
+  },
+  {
+   "key": "q997754-33-story-1lhy20k",
+   "firstQueuedAtMs": 1795958781000,
+   "playedAtMs": 1795958781000
+  },
+  {
+   "key": "q997754-34-story-gv4w3n",
+   "firstQueuedAtMs": 1795958794000,
+   "playedAtMs": 1795958794000
+  },
+  {
+   "key": "q997754-35-story-zffjt4",
+   "firstQueuedAtMs": 1795958808000,
+   "playedAtMs": 1795958808000
+  },
+  {
+   "key": "q997754-36-story-1r8iq9v",
+   "firstQueuedAtMs": 1795958926000,
+   "playedAtMs": 1795958926000
   }
  ]
 }
