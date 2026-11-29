@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T20:50:33.387Z",
- "lastSyncBucket": 997768,
- "lastSyncCarryInSeconds": 88.00000000000227,
+ "updatedAt": "2026-11-29T21:05:36.020Z",
+ "lastSyncBucket": 997769,
+ "lastSyncCarryInSeconds": 49.20000000000232,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -65444,6 +65444,331 @@
    "key": "q997768-41-story-1oz7qoo",
    "firstQueuedAtMs": 1795984126000,
    "playedAtMs": 1795984126000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52296",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4431703",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2327432/british-sports-cars-simplify-add-lightness-ranked-smallest-to-largest/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.earth.com/animals/wild-elephants-face-a-hidden-threat-as-their-social-networks-unravel/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/the-international-criminal-court-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.engadget.com/2326731/how-to-use-gemini-app-apple-carplay/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326706/fuel-sipping-toyota-models-lots-of-family-room/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.nasa.gov/?post_type=press-release&p=1068427",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/fort-hood-mass-shooter-in-kck-court-monday-in-last-ditch-effort-to-delay-execution",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52310",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://jamestown.org/russias-war-transforms-ukraine-into-a-world-leading-military-producer/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://fortune.com/?p=4652388&showAdminBar=true",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.kshb.com/news/crime/man-dies-after-being-shot-at-bus-stop-in-downtown-kansas-city-missouri",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "h6iQi7edEyH5pZytLHYvw6",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://martincitytelegraph.com/?p=82155",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52300",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "news715003860",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.thefp.com/p/bbc-groupthink-israel-antisemitism-lucie-kon",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/cannabis-has-overtaken-alcohol-as-a-daily-habit-among-canadians-under-50/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://github.com/archiveteam/urls-grab",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2599276-auto-draft/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://thehill.com/?p=6247269",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://akkartik.name/post/straumli",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://themaneater.com/?p=138152",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://news.ncsu.edu/2026/11/why-single-event-burnout-happens/",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/thanksgiving-mac-mini-deals-knock-up-to-500-off-m4-pro-models?utm_source=rss",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796646",
+   "firstQueuedAtMs": 1795984200000,
+   "playedAtMs": 1795984200000
+  },
+  {
+   "key": "q997769-2-story-192mz0o",
+   "firstQueuedAtMs": 1795984217000,
+   "playedAtMs": 1795984217000
+  },
+  {
+   "key": "q997769-3-story-1bj6sya",
+   "firstQueuedAtMs": 1795984234000,
+   "playedAtMs": 1795984234000
+  },
+  {
+   "key": "q997769-4-story-1pi6hnv",
+   "firstQueuedAtMs": 1795984351000,
+   "playedAtMs": 1795984351000
+  },
+  {
+   "key": "q997769-5-story-1nnxgd0",
+   "firstQueuedAtMs": 1795984367000,
+   "playedAtMs": 1795984367000
+  },
+  {
+   "key": "q997769-6-story-aecz4p",
+   "firstQueuedAtMs": 1795984469000,
+   "playedAtMs": 1795984469000
+  },
+  {
+   "key": "q997769-7-story-12mv49t",
+   "firstQueuedAtMs": 1795984475000,
+   "playedAtMs": 1795984475000
+  },
+  {
+   "key": "q997769-8-story-13pet2o",
+   "firstQueuedAtMs": 1795984581000,
+   "playedAtMs": 1795984581000
+  },
+  {
+   "key": "q997769-9-story-1mecqjm",
+   "firstQueuedAtMs": 1795984599000,
+   "playedAtMs": 1795984599000
+  },
+  {
+   "key": "q997769-10-story-oojqsm",
+   "firstQueuedAtMs": 1795984605000,
+   "playedAtMs": 1795984605000
+  },
+  {
+   "key": "q997769-11-story-j1keb8",
+   "firstQueuedAtMs": 1795984610000,
+   "playedAtMs": 1795984610000
+  },
+  {
+   "key": "q997769-12-story-ax9ox",
+   "firstQueuedAtMs": 1795984651000,
+   "playedAtMs": 1795984651000
+  },
+  {
+   "key": "q997769-13-story-vet34k",
+   "firstQueuedAtMs": 1795984747000,
+   "playedAtMs": 1795984747000
+  },
+  {
+   "key": "q997769-14-story-1gael7t",
+   "firstQueuedAtMs": 1795984863000,
+   "playedAtMs": 1795984863000
+  },
+  {
+   "key": "q997769-15-story-1oz7qoo",
+   "firstQueuedAtMs": 1795984883000,
+   "playedAtMs": 1795984883000
+  },
+  {
+   "key": "q997769-16-story-1sipwet",
+   "firstQueuedAtMs": 1795984949000,
+   "playedAtMs": 1795984949000
+  },
+  {
+   "key": "q997769-17-story-o6ts3l",
+   "firstQueuedAtMs": 1795985009000,
+   "playedAtMs": 1795985009000
+  },
+  {
+   "key": "q997769-18-story-1qmvjco",
+   "firstQueuedAtMs": 1795985053000,
+   "playedAtMs": 1795985053000
+  },
+  {
+   "key": "q997769-19-story-1mfa0j0",
+   "firstQueuedAtMs": 1795985069000,
+   "playedAtMs": 1795985069000
+  },
+  {
+   "key": "q997769-20-story-19z94yq",
+   "firstQueuedAtMs": 1795985139000,
+   "playedAtMs": 1795985139000
+  },
+  {
+   "key": "q997769-21-story-1el5l2y",
+   "firstQueuedAtMs": 1795985250000,
+   "playedAtMs": 1795985250000
+  },
+  {
+   "key": "q997769-23-story-aq4ykq",
+   "firstQueuedAtMs": 1795985383000,
+   "playedAtMs": 1795985383000
+  },
+  {
+   "key": "q997769-24-story-xe78uv",
+   "firstQueuedAtMs": 1795985406000,
+   "playedAtMs": 1795985406000
+  },
+  {
+   "key": "q997769-25-story-1tf3sgq",
+   "firstQueuedAtMs": 1795985431000,
+   "playedAtMs": 1795985431000
+  },
+  {
+   "key": "q997769-26-story-m3wf3y",
+   "firstQueuedAtMs": 1795985489000,
+   "playedAtMs": 1795985489000
+  },
+  {
+   "key": "q997769-27-story-ihis6e",
+   "firstQueuedAtMs": 1795985505000,
+   "playedAtMs": 1795985505000
+  },
+  {
+   "key": "q997769-28-story-1lbcw7s",
+   "firstQueuedAtMs": 1795985520000,
+   "playedAtMs": 1795985520000
+  },
+  {
+   "key": "q997769-29-story-69xvyp",
+   "firstQueuedAtMs": 1795985541000,
+   "playedAtMs": 1795985541000
+  },
+  {
+   "key": "q997769-30-story-1nixy83",
+   "firstQueuedAtMs": 1795985556000,
+   "playedAtMs": 1795985556000
+  },
+  {
+   "key": "q997769-31-story-bo6z2w",
+   "firstQueuedAtMs": 1795985615000,
+   "playedAtMs": 1795985615000
+  },
+  {
+   "key": "q997769-32-story-1hh3t8g",
+   "firstQueuedAtMs": 1795985633000,
+   "playedAtMs": 1795985633000
+  },
+  {
+   "key": "q997769-33-story-bifc3m",
+   "firstQueuedAtMs": 1795985748000,
+   "playedAtMs": 1795985748000
+  },
+  {
+   "key": "q997769-34-story-16ni9df",
+   "firstQueuedAtMs": 1795985761000,
+   "playedAtMs": 1795985761000
+  },
+  {
+   "key": "q997769-35-story-6t034l",
+   "firstQueuedAtMs": 1795985777000,
+   "playedAtMs": 1795985777000
+  },
+  {
+   "key": "q997769-36-story-15k9okx",
+   "firstQueuedAtMs": 1795985788000,
+   "playedAtMs": 1795985788000
+  },
+  {
+   "key": "q997769-37-story-e7chgy",
+   "firstQueuedAtMs": 1795985897000,
+   "playedAtMs": 1795985897000
   }
  ]
 }
