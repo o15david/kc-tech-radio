@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T01:21:00.714Z",
- "lastSyncBucket": 997729,
- "lastSyncCarryInSeconds": 91.2000000000005,
+ "updatedAt": "2026-11-29T01:35:34.319Z",
+ "lastSyncBucket": 997730,
+ "lastSyncCarryInSeconds": 91.40000000000055,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -51954,6 +51954,431 @@
    "key": "q997729-46-story-1uinaj8",
    "firstQueuedAtMs": 1795913938000,
    "playedAtMs": 1795913938000
+  },
+  {
+   "key": "https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "74554986",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249758",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "000001a2-1535-d8fb-a7b3-353dfdd60000",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.techmeme.com/261127/p15#a261127p15",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/small-business-saturday-brings-new-chapter-for-northland-bookstore",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6134366",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.twz.com/?p=6611367",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3233074",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084108",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "urn:latent-space:post:pod_ep_01a21efa-24c7-769b-afbe-cd7e135e4e85",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249719",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.cybersecuritydive.com/news/sap-investigates-attack-source-code/875820/",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://9to5google.com/?p=740882",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084101",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.techmeme.com/261127/p14#a261127p14",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/epa-releases-preliminary-results-lead-levels-water-supplies-following-iowa-detonation/",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://9to5google.com/?p=740847",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://9to5google.com/?p=737317",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/25/2026/innovation-is-never-democratic-benedetto-vigna-on-ferraris-electric-shock",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129020",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084092",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/farm-policy-news/farm-bill-leftovers-a-tariff-menu-and-new-seats-at-the-table",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752327",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129013",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://reason.com/?p=8412803",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "TheNextWeb=492e66450d3e2fa360faa209d46352e2",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=128963",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752480",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129059",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129056",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797110",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129009",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413134",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129030",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133407",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084057",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "https://www.twz.com/?p=6611082",
+   "firstQueuedAtMs": 1795914000000,
+   "playedAtMs": 1795914000000
+  },
+  {
+   "key": "q997730-2-story-d0ehkk",
+   "firstQueuedAtMs": 1795914017000,
+   "playedAtMs": 1795914017000
+  },
+  {
+   "key": "q997730-3-story-rn4w3h",
+   "firstQueuedAtMs": 1795914033000,
+   "playedAtMs": 1795914033000
+  },
+  {
+   "key": "q997730-4-story-193auj2",
+   "firstQueuedAtMs": 1795914049000,
+   "playedAtMs": 1795914049000
+  },
+  {
+   "key": "q997730-5-story-1ipcyht",
+   "firstQueuedAtMs": 1795914069000,
+   "playedAtMs": 1795914069000
+  },
+  {
+   "key": "q997730-6-story-bjd02c",
+   "firstQueuedAtMs": 1795914101000,
+   "playedAtMs": 1795914101000
+  },
+  {
+   "key": "q997730-7-story-1r70lop",
+   "firstQueuedAtMs": 1795914136000,
+   "playedAtMs": 1795914136000
+  },
+  {
+   "key": "q997730-8-story-1s2ocm7",
+   "firstQueuedAtMs": 1795914148000,
+   "playedAtMs": 1795914148000
+  },
+  {
+   "key": "q997730-9-story-15lqyxc",
+   "firstQueuedAtMs": 1795914156000,
+   "playedAtMs": 1795914156000
+  },
+  {
+   "key": "q997730-10-story-h1d3ys",
+   "firstQueuedAtMs": 1795914204000,
+   "playedAtMs": 1795914204000
+  },
+  {
+   "key": "q997730-11-story-1wsny7k",
+   "firstQueuedAtMs": 1795914318000,
+   "playedAtMs": 1795914318000
+  },
+  {
+   "key": "q997730-12-story-x8y1vv",
+   "firstQueuedAtMs": 1795914335000,
+   "playedAtMs": 1795914335000
+  },
+  {
+   "key": "q997730-13-story-hahy5v",
+   "firstQueuedAtMs": 1795914432000,
+   "playedAtMs": 1795914432000
+  },
+  {
+   "key": "q997730-14-story-ygfmqo",
+   "firstQueuedAtMs": 1795914550000,
+   "playedAtMs": 1795914550000
+  },
+  {
+   "key": "q997730-15-story-wdnk7r",
+   "firstQueuedAtMs": 1795914563000,
+   "playedAtMs": 1795914563000
+  },
+  {
+   "key": "q997730-16-story-9gbh7",
+   "firstQueuedAtMs": 1795914584000,
+   "playedAtMs": 1795914584000
+  },
+  {
+   "key": "q997730-17-story-uzrydm",
+   "firstQueuedAtMs": 1795914604000,
+   "playedAtMs": 1795914604000
+  },
+  {
+   "key": "q997730-18-story-1uinaj8",
+   "firstQueuedAtMs": 1795914638000,
+   "playedAtMs": 1795914638000
+  },
+  {
+   "key": "q997730-19-story-1i7g7qa",
+   "firstQueuedAtMs": 1795914698000,
+   "playedAtMs": 1795914698000
+  },
+  {
+   "key": "q997730-20-story-j7uxhh",
+   "firstQueuedAtMs": 1795914747000,
+   "playedAtMs": 1795914747000
+  },
+  {
+   "key": "q997730-21-story-sfd670",
+   "firstQueuedAtMs": 1795914759000,
+   "playedAtMs": 1795914759000
+  },
+  {
+   "key": "q997730-22-story-1og2chj",
+   "firstQueuedAtMs": 1795914778000,
+   "playedAtMs": 1795914778000
+  },
+  {
+   "key": "q997730-23-story-1wu66sm",
+   "firstQueuedAtMs": 1795914795000,
+   "playedAtMs": 1795914795000
+  },
+  {
+   "key": "q997730-24-story-1scot14",
+   "firstQueuedAtMs": 1795914810000,
+   "playedAtMs": 1795914810000
+  },
+  {
+   "key": "q997730-25-story-1dwmxx0",
+   "firstQueuedAtMs": 1795914932000,
+   "playedAtMs": 1795914932000
+  },
+  {
+   "key": "q997730-26-story-8bhrkc",
+   "firstQueuedAtMs": 1795914981000,
+   "playedAtMs": 1795914981000
+  },
+  {
+   "key": "q997730-27-story-1v0hz21",
+   "firstQueuedAtMs": 1795915000000,
+   "playedAtMs": 1795915000000
+  },
+  {
+   "key": "q997730-28-story-3xik12",
+   "firstQueuedAtMs": 1795915029000,
+   "playedAtMs": 1795915029000
+  },
+  {
+   "key": "q997730-29-story-2u7ji6",
+   "firstQueuedAtMs": 1795915148000,
+   "playedAtMs": 1795915148000
+  },
+  {
+   "key": "q997730-31-story-1ytctcm",
+   "firstQueuedAtMs": 1795915172000,
+   "playedAtMs": 1795915172000
+  },
+  {
+   "key": "q997730-32-story-1k1x30m",
+   "firstQueuedAtMs": 1795915185000,
+   "playedAtMs": 1795915185000
+  },
+  {
+   "key": "q997730-33-story-3e3le5",
+   "firstQueuedAtMs": 1795915311000,
+   "playedAtMs": 1795915311000
+  },
+  {
+   "key": "q997730-34-story-pti28g",
+   "firstQueuedAtMs": 1795915328000,
+   "playedAtMs": 1795915328000
+  },
+  {
+   "key": "q997730-35-story-ziokly",
+   "firstQueuedAtMs": 1795915349000,
+   "playedAtMs": 1795915349000
+  },
+  {
+   "key": "q997730-36-story-485jz1",
+   "firstQueuedAtMs": 1795915354000,
+   "playedAtMs": 1795915354000
+  },
+  {
+   "key": "q997730-37-story-14lbnrz",
+   "firstQueuedAtMs": 1795915369000,
+   "playedAtMs": 1795915369000
+  },
+  {
+   "key": "q997730-38-story-1vkx6lj",
+   "firstQueuedAtMs": 1795915378000,
+   "playedAtMs": 1795915378000
+  },
+  {
+   "key": "q997730-39-story-1y9aggp",
+   "firstQueuedAtMs": 1795915401000,
+   "playedAtMs": 1795915401000
+  },
+  {
+   "key": "q997730-40-story-ps6tlj",
+   "firstQueuedAtMs": 1795915414000,
+   "playedAtMs": 1795915414000
+  },
+  {
+   "key": "q997730-41-story-ysyqqo",
+   "firstQueuedAtMs": 1795915425000,
+   "playedAtMs": 1795915425000
+  },
+  {
+   "key": "q997730-42-story-257ki",
+   "firstQueuedAtMs": 1795915551000,
+   "playedAtMs": 1795915551000
+  },
+  {
+   "key": "q997730-43-story-1snmr8v",
+   "firstQueuedAtMs": 1795915558000,
+   "playedAtMs": 1795915558000
+  },
+  {
+   "key": "q997730-44-story-1f6di6m",
+   "firstQueuedAtMs": 1795915572000,
+   "playedAtMs": 1795915572000
+  },
+  {
+   "key": "q997730-45-story-1e2ht9w",
+   "firstQueuedAtMs": 1795915584000,
+   "playedAtMs": 1795915584000
+  },
+  {
+   "key": "q997730-46-story-1w9kqrh",
+   "firstQueuedAtMs": 1795915619000,
+   "playedAtMs": 1795915619000
+  },
+  {
+   "key": "q997730-47-story-1kz6q1f",
+   "firstQueuedAtMs": 1795915635000,
+   "playedAtMs": 1795915635000
+  },
+  {
+   "key": "q997730-48-story-1vb0qej",
+   "firstQueuedAtMs": 1795915682000,
+   "playedAtMs": 1795915682000
   }
  ]
 }
