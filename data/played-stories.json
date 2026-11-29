@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T15:50:50.365Z",
- "lastSyncBucket": 997758,
- "lastSyncCarryInSeconds": 73.00000000000182,
+ "updatedAt": "2026-11-29T16:05:54.355Z",
+ "lastSyncBucket": 997759,
+ "lastSyncCarryInSeconds": 13.200000000001864,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -61794,6 +61794,356 @@
    "key": "q997758-33-story-19nfr9j",
    "firstQueuedAtMs": 1795966190000,
    "playedAtMs": 1795966190000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165757",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://thehill.com/?p=6243249",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230249",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "108560238",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.engadget.com/2326106/disable-suggestions-in-messages-feature-iphone/",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43441",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "TheNextWeb=a402cfd54efd2edc70db5c45529557cb",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192870",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "ud72ZMSW7HEkPerFC6T42C",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "57e594f8-8968-4362-8d4f-b66b21a5c4f7",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "TheNextWeb=d7761c19a456222acef277eede015ebe",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.stlpr.org/culture-history/2026-11-25/st-louis-metro-independent-movie-theaters",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "TheNextWeb=35efe83112c04b74027afe3b6868e3cb",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "news713701415",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.engadget.com/2323043/dont-throw-away-your-old-pc-fans-repurpose-instead/",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.engadget.com/2326102/deep-discounts-smart-home-gadgets-cost-you-later/",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=163675",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=163660",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210589",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "0dfc98de-5367-4969-8b9f-3b7de02f36ad",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.clawdtime.com/",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605808",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210497",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/26/best-black-friday-macbook-air-deals-start-at-999-save-up-to-400?utm_source=rss",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/opinion/ai-zombie-celebrities.html",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083665",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210519",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083648",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179452//",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337164",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "852a1924-ad37-4ba2-892d-ea620cea066e",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://9to5google.com/?p=740155",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "https://bigthink.com/history-society/how-propagandists-weaponize-archaeology/",
+   "firstQueuedAtMs": 1795966200000,
+   "playedAtMs": 1795966200000
+  },
+  {
+   "key": "q997759-2-story-89kh8l",
+   "firstQueuedAtMs": 1795966212000,
+   "playedAtMs": 1795966212000
+  },
+  {
+   "key": "q997759-3-story-czns3l",
+   "firstQueuedAtMs": 1795966289000,
+   "playedAtMs": 1795966289000
+  },
+  {
+   "key": "q997759-4-story-1hxkk56",
+   "firstQueuedAtMs": 1795966398000,
+   "playedAtMs": 1795966398000
+  },
+  {
+   "key": "q997759-5-story-1sayfv7",
+   "firstQueuedAtMs": 1795966412000,
+   "playedAtMs": 1795966412000
+  },
+  {
+   "key": "q997759-6-story-gr1d8d",
+   "firstQueuedAtMs": 1795966453000,
+   "playedAtMs": 1795966453000
+  },
+  {
+   "key": "q997759-7-story-1vhcwsg",
+   "firstQueuedAtMs": 1795966469000,
+   "playedAtMs": 1795966469000
+  },
+  {
+   "key": "q997759-8-story-sk00lh",
+   "firstQueuedAtMs": 1795966581000,
+   "playedAtMs": 1795966581000
+  },
+  {
+   "key": "q997759-9-story-10mc16y",
+   "firstQueuedAtMs": 1795966594000,
+   "playedAtMs": 1795966594000
+  },
+  {
+   "key": "q997759-10-story-coy288",
+   "firstQueuedAtMs": 1795966617000,
+   "playedAtMs": 1795966617000
+  },
+  {
+   "key": "q997759-11-story-y21jo3",
+   "firstQueuedAtMs": 1795966642000,
+   "playedAtMs": 1795966642000
+  },
+  {
+   "key": "q997759-12-story-8jxban",
+   "firstQueuedAtMs": 1795966670000,
+   "playedAtMs": 1795966670000
+  },
+  {
+   "key": "q997759-13-story-l1md73",
+   "firstQueuedAtMs": 1795966782000,
+   "playedAtMs": 1795966782000
+  },
+  {
+   "key": "q997759-14-story-8u02hl",
+   "firstQueuedAtMs": 1795966800000,
+   "playedAtMs": 1795966800000
+  },
+  {
+   "key": "q997759-15-story-i8uacr",
+   "firstQueuedAtMs": 1795966926000,
+   "playedAtMs": 1795966926000
+  },
+  {
+   "key": "q997759-16-story-1sqyr35",
+   "firstQueuedAtMs": 1795966943000,
+   "playedAtMs": 1795966943000
+  },
+  {
+   "key": "q997759-17-story-1vharax",
+   "firstQueuedAtMs": 1795967069000,
+   "playedAtMs": 1795967069000
+  },
+  {
+   "key": "q997759-18-story-1qovskw",
+   "firstQueuedAtMs": 1795967113000,
+   "playedAtMs": 1795967113000
+  },
+  {
+   "key": "q997759-19-story-ejck7r",
+   "firstQueuedAtMs": 1795967150000,
+   "playedAtMs": 1795967150000
+  },
+  {
+   "key": "q997759-20-story-e7chgy",
+   "firstQueuedAtMs": 1795967211000,
+   "playedAtMs": 1795967211000
+  },
+  {
+   "key": "q997759-21-story-e9j9iq",
+   "firstQueuedAtMs": 1795967238000,
+   "playedAtMs": 1795967238000
+  },
+  {
+   "key": "q997759-22-story-3ynndr",
+   "firstQueuedAtMs": 1795967266000,
+   "playedAtMs": 1795967266000
+  },
+  {
+   "key": "q997759-23-story-12523ih",
+   "firstQueuedAtMs": 1795967283000,
+   "playedAtMs": 1795967283000
+  },
+  {
+   "key": "q997759-24-story-12dr0fk",
+   "firstQueuedAtMs": 1795967310000,
+   "playedAtMs": 1795967310000
+  },
+  {
+   "key": "q997759-25-story-1or6ws5",
+   "firstQueuedAtMs": 1795967326000,
+   "playedAtMs": 1795967326000
+  },
+  {
+   "key": "q997759-27-story-174yqcp",
+   "firstQueuedAtMs": 1795967442000,
+   "playedAtMs": 1795967442000
+  },
+  {
+   "key": "q997759-28-story-i92gpy",
+   "firstQueuedAtMs": 1795967469000,
+   "playedAtMs": 1795967469000
+  },
+  {
+   "key": "q997759-29-story-1vs9v6c",
+   "firstQueuedAtMs": 1795967509000,
+   "playedAtMs": 1795967509000
+  },
+  {
+   "key": "q997759-30-story-p11ojs",
+   "firstQueuedAtMs": 1795967545000,
+   "playedAtMs": 1795967545000
+  },
+  {
+   "key": "q997759-31-story-1sfc4wc",
+   "firstQueuedAtMs": 1795967642000,
+   "playedAtMs": 1795967642000
+  },
+  {
+   "key": "q997759-32-story-101imdh",
+   "firstQueuedAtMs": 1795967662000,
+   "playedAtMs": 1795967662000
+  },
+  {
+   "key": "q997759-33-story-gv4w3n",
+   "firstQueuedAtMs": 1795967685000,
+   "playedAtMs": 1795967685000
+  },
+  {
+   "key": "q997759-34-story-zffjt4",
+   "firstQueuedAtMs": 1795967699000,
+   "playedAtMs": 1795967699000
+  },
+  {
+   "key": "q997759-35-story-1888v10",
+   "firstQueuedAtMs": 1795967817000,
+   "playedAtMs": 1795967817000
+  },
+  {
+   "key": "q997759-36-story-1ct2b7f",
+   "firstQueuedAtMs": 1795967844000,
+   "playedAtMs": 1795967844000
+  },
+  {
+   "key": "q997759-37-story-1upxy3f",
+   "firstQueuedAtMs": 1795967873000,
+   "playedAtMs": 1795967873000
   }
  ]
 }
