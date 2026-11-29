@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T16:20:38.401Z",
- "lastSyncBucket": 997759,
- "lastSyncCarryInSeconds": 13.200000000001864,
+ "updatedAt": "2026-11-29T16:36:12.258Z",
+ "lastSyncBucket": 997760,
+ "lastSyncCarryInSeconds": 6.40000000000191,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -62144,6 +62144,376 @@
    "key": "q997759-37-story-1upxy3f",
    "firstQueuedAtMs": 1795967873000,
    "playedAtMs": 1795967873000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045395",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3194736",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797253",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/really-special-trooper-shares-thanksgiving-meal-with-man-seen-walking-alone-rain/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "74556964",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/sheriff-warns-parents-about-gta6/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/economy/u-s-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1073330",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/29/cyber-monday-macbook-pro-deals-start-at-1749-save-up-to-800?utm_source=rss",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338201",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "74556824",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/human-remains-found-wooded-area-near-cameron/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=386968",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "e7WMEWVzvWWMMAaxLfoVhi",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://thehill.com/?p=6246603",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.engadget.com/2326367/overlooked-samsung-one-ui-setting-cleans-up-screenshots/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://lobste.rs/s/lvmlc9",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "gLczgjwaKZTEXRgLQC4tJ3",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796153",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://thehill.com/?p=6246593",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.earth.com/space/new-theory-suggests-gravity-can-snap-and-reconnect-like-the-suns-magnetic-field/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210503",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "TheNextWeb=5c61c8136959f98719f7d0f5815c185c",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.engadget.com/2326322/block-spam-texts-on-iphone-and-android/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/29/apple-gift-card-amazon-deal/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "4d4ac1b5-c440-449b-894b-ad48a3b2157a",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210466",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-cargo-craft-counts-down-to-launch-atop-falcon-9-rocket/",
+   "firstQueuedAtMs": 1795968000000,
+   "playedAtMs": 1795968000000
+  },
+  {
+   "key": "q997760-2-story-xbrcj4",
+   "firstQueuedAtMs": 1795968012000,
+   "playedAtMs": 1795968012000
+  },
+  {
+   "key": "q997760-3-story-14cb9tf",
+   "firstQueuedAtMs": 1795968018000,
+   "playedAtMs": 1795968018000
+  },
+  {
+   "key": "q997760-4-story-sk00lh",
+   "firstQueuedAtMs": 1795968045000,
+   "playedAtMs": 1795968045000
+  },
+  {
+   "key": "q997760-5-story-ps1pjy",
+   "firstQueuedAtMs": 1795968058000,
+   "playedAtMs": 1795968058000
+  },
+  {
+   "key": "q997760-6-story-9zi8oa",
+   "firstQueuedAtMs": 1795968177000,
+   "playedAtMs": 1795968177000
+  },
+  {
+   "key": "q997760-7-story-l1md73",
+   "firstQueuedAtMs": 1795968304000,
+   "playedAtMs": 1795968304000
+  },
+  {
+   "key": "q997760-8-story-5a8noh",
+   "firstQueuedAtMs": 1795968322000,
+   "playedAtMs": 1795968322000
+  },
+  {
+   "key": "q997760-9-story-1xl7syy",
+   "firstQueuedAtMs": 1795968349000,
+   "playedAtMs": 1795968349000
+  },
+  {
+   "key": "q997760-10-story-hwpfh7",
+   "firstQueuedAtMs": 1795968456000,
+   "playedAtMs": 1795968456000
+  },
+  {
+   "key": "q997760-11-story-1vqiokf",
+   "firstQueuedAtMs": 1795968478000,
+   "playedAtMs": 1795968478000
+  },
+  {
+   "key": "q997760-12-story-i8uacr",
+   "firstQueuedAtMs": 1795968506000,
+   "playedAtMs": 1795968506000
+  },
+  {
+   "key": "q997760-13-story-6iiz82",
+   "firstQueuedAtMs": 1795968523000,
+   "playedAtMs": 1795968523000
+  },
+  {
+   "key": "q997760-14-story-89kh8l",
+   "firstQueuedAtMs": 1795968538000,
+   "playedAtMs": 1795968538000
+  },
+  {
+   "key": "q997760-15-story-jaqlg1",
+   "firstQueuedAtMs": 1795968615000,
+   "playedAtMs": 1795968615000
+  },
+  {
+   "key": "q997760-16-story-1mwjvup",
+   "firstQueuedAtMs": 1795968634000,
+   "playedAtMs": 1795968634000
+  },
+  {
+   "key": "q997760-17-story-1ycjaju",
+   "firstQueuedAtMs": 1795968743000,
+   "playedAtMs": 1795968743000
+  },
+  {
+   "key": "q997760-18-story-e7chgy",
+   "firstQueuedAtMs": 1795968770000,
+   "playedAtMs": 1795968770000
+  },
+  {
+   "key": "q997760-19-story-16lg9z9",
+   "firstQueuedAtMs": 1795968797000,
+   "playedAtMs": 1795968797000
+  },
+  {
+   "key": "q997760-20-story-i92gpy",
+   "firstQueuedAtMs": 1795968842000,
+   "playedAtMs": 1795968842000
+  },
+  {
+   "key": "q997760-21-story-1vs9v6c",
+   "firstQueuedAtMs": 1795968882000,
+   "playedAtMs": 1795968882000
+  },
+  {
+   "key": "q997760-22-story-p11ojs",
+   "firstQueuedAtMs": 1795968918000,
+   "playedAtMs": 1795968918000
+  },
+  {
+   "key": "q997760-23-story-tuk4vk",
+   "firstQueuedAtMs": 1795969015000,
+   "playedAtMs": 1795969015000
+  },
+  {
+   "key": "q997760-24-story-gv4w3n",
+   "firstQueuedAtMs": 1795969044000,
+   "playedAtMs": 1795969044000
+  },
+  {
+   "key": "q997760-25-story-zffjt4",
+   "firstQueuedAtMs": 1795969058000,
+   "playedAtMs": 1795969058000
+  },
+  {
+   "key": "q997760-27-story-1sfc4wc",
+   "firstQueuedAtMs": 1795969193000,
+   "playedAtMs": 1795969193000
+  },
+  {
+   "key": "q997760-28-story-pmqkqh",
+   "firstQueuedAtMs": 1795969213000,
+   "playedAtMs": 1795969213000
+  },
+  {
+   "key": "q997760-29-story-1ct2b7f",
+   "firstQueuedAtMs": 1795969230000,
+   "playedAtMs": 1795969230000
+  },
+  {
+   "key": "q997760-30-story-1upxy3f",
+   "firstQueuedAtMs": 1795969259000,
+   "playedAtMs": 1795969259000
+  },
+  {
+   "key": "q997760-31-story-2e1w09",
+   "firstQueuedAtMs": 1795969315000,
+   "playedAtMs": 1795969315000
+  },
+  {
+   "key": "q997760-32-story-1eqrmrq",
+   "firstQueuedAtMs": 1795969320000,
+   "playedAtMs": 1795969320000
+  },
+  {
+   "key": "q997760-33-story-w4jgbh",
+   "firstQueuedAtMs": 1795969399000,
+   "playedAtMs": 1795969399000
+  },
+  {
+   "key": "q997760-34-story-ldi4ha",
+   "firstQueuedAtMs": 1795969416000,
+   "playedAtMs": 1795969416000
+  },
+  {
+   "key": "q997760-35-story-12k4eth",
+   "firstQueuedAtMs": 1795969433000,
+   "playedAtMs": 1795969433000
+  },
+  {
+   "key": "q997760-36-story-4hh0o5",
+   "firstQueuedAtMs": 1795969447000,
+   "playedAtMs": 1795969447000
+  },
+  {
+   "key": "q997760-37-story-24a17a",
+   "firstQueuedAtMs": 1795969496000,
+   "playedAtMs": 1795969496000
+  },
+  {
+   "key": "q997760-38-story-1sqpy38",
+   "firstQueuedAtMs": 1795969511000,
+   "playedAtMs": 1795969511000
+  },
+  {
+   "key": "q997760-39-story-nzxqxm",
+   "firstQueuedAtMs": 1795969536000,
+   "playedAtMs": 1795969536000
+  },
+  {
+   "key": "q997760-40-story-18xt262",
+   "firstQueuedAtMs": 1795969554000,
+   "playedAtMs": 1795969554000
+  },
+  {
+   "key": "q997760-41-story-19lj6mx",
+   "firstQueuedAtMs": 1795969571000,
+   "playedAtMs": 1795969571000
+  },
+  {
+   "key": "q997760-42-story-1g1mq2f",
+   "firstQueuedAtMs": 1795969590000,
+   "playedAtMs": 1795969590000
+  },
+  {
+   "key": "q997760-43-story-kkqzfp",
+   "firstQueuedAtMs": 1795969610000,
+   "playedAtMs": 1795969610000
+  },
+  {
+   "key": "q997760-44-story-fsjf0a",
+   "firstQueuedAtMs": 1795969625000,
+   "playedAtMs": 1795969625000
+  },
+  {
+   "key": "q997760-45-story-tnjioq",
+   "firstQueuedAtMs": 1795969638000,
+   "playedAtMs": 1795969638000
+  },
+  {
+   "key": "q997760-46-story-s9li7v",
+   "firstQueuedAtMs": 1795969665000,
+   "playedAtMs": 1795969665000
+  },
+  {
+   "key": "q997760-47-story-lz6bu4",
+   "firstQueuedAtMs": 1795969689000,
+   "playedAtMs": 1795969689000
   }
  ]
 }
