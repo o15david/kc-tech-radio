@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T18:20:57.578Z",
- "lastSyncBucket": 997763,
- "lastSyncCarryInSeconds": 28.000000000002046,
+ "updatedAt": "2026-11-29T18:38:54.528Z",
+ "lastSyncBucket": 997764,
+ "lastSyncCarryInSeconds": 2.200000000002092,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -63719,6 +63719,351 @@
    "key": "q997763-44-story-qgefv0",
    "firstQueuedAtMs": 1795975012000,
    "playedAtMs": 1795975012000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6751604",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/chiefs-bench-harrison-butker-after-latest-miss-against-bills/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "07f6c341-2a3e-47fb-97a6-9ec3a4ed0282",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213509",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213138",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://thehill.com/?p=6246773",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.engadget.com/2326408/how-to-change-default-browser-mac-stop-reverts/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "h9c2M4ojNbbfm62enoyYdQ",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/seven-hospitalized-including-three-children-after-car-crashes-into-home/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3249777",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://lobste.rs/s/fhlkud",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://electrek.co/?p=497011",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2328115/us-navy-retiring-cruisers-whats-replacing-them/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.inc.com/moses-jeanfrancois/dollar-general-alleged-price-errors-30-state-problem-customer-complaints/91426044",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338285",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/man-dies-after-hitting-unoccupied-vehicle-greene-county-road/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "97d69e37-81a3-4dd9-a3a6-3e47a78be78e",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4458287",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/uss-arizona-oil-leak-pearl-harbor-85-years-half-million-gallons/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "news714660740",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "58f28e21-9ca9-4aab-b82d-ebe1e3d54694",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796161",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/28/woman-accused-intentionally-killing-her-husband-thanksgiving-authorities-say/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/where-the-amazon-meets-the-atlantic-earth-looks-like-a-living-canvas/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.engadget.com/2326228/graphics-card-repair-vs-new-purchase/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/29/ipod-nano-can-finally-run-ios/",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/spain-votes-in-an-election-dominated-by-housing-issues-and-potential-far-right-gains",
+   "firstQueuedAtMs": 1795975200000,
+   "playedAtMs": 1795975200000
+  },
+  {
+   "key": "q997764-2-story-698ur",
+   "firstQueuedAtMs": 1795975214000,
+   "playedAtMs": 1795975214000
+  },
+  {
+   "key": "q997764-3-story-m7g4ri",
+   "firstQueuedAtMs": 1795975328000,
+   "playedAtMs": 1795975328000
+  },
+  {
+   "key": "q997764-4-story-1cny9s7",
+   "firstQueuedAtMs": 1795975387000,
+   "playedAtMs": 1795975387000
+  },
+  {
+   "key": "q997764-5-story-15rhgwc",
+   "firstQueuedAtMs": 1795975414000,
+   "playedAtMs": 1795975414000
+  },
+  {
+   "key": "q997764-6-story-nzxqxm",
+   "firstQueuedAtMs": 1795975529000,
+   "playedAtMs": 1795975529000
+  },
+  {
+   "key": "q997764-7-story-18xt262",
+   "firstQueuedAtMs": 1795975547000,
+   "playedAtMs": 1795975547000
+  },
+  {
+   "key": "q997764-8-story-19lj6mx",
+   "firstQueuedAtMs": 1795975564000,
+   "playedAtMs": 1795975564000
+  },
+  {
+   "key": "q997764-9-story-fsjf0a",
+   "firstQueuedAtMs": 1795975583000,
+   "playedAtMs": 1795975583000
+  },
+  {
+   "key": "q997764-10-story-tnjioq",
+   "firstQueuedAtMs": 1795975596000,
+   "playedAtMs": 1795975596000
+  },
+  {
+   "key": "q997764-11-story-s9li7v",
+   "firstQueuedAtMs": 1795975623000,
+   "playedAtMs": 1795975623000
+  },
+  {
+   "key": "q997764-12-story-1qmvjco",
+   "firstQueuedAtMs": 1795975647000,
+   "playedAtMs": 1795975647000
+  },
+  {
+   "key": "q997764-13-story-lz6bu4",
+   "firstQueuedAtMs": 1795975663000,
+   "playedAtMs": 1795975663000
+  },
+  {
+   "key": "q997764-14-story-1ren4m4",
+   "firstQueuedAtMs": 1795975766000,
+   "playedAtMs": 1795975766000
+  },
+  {
+   "key": "q997764-15-story-xp1m3y",
+   "firstQueuedAtMs": 1795975792000,
+   "playedAtMs": 1795975792000
+  },
+  {
+   "key": "q997764-16-story-h8dsrv",
+   "firstQueuedAtMs": 1795975821000,
+   "playedAtMs": 1795975821000
+  },
+  {
+   "key": "q997764-17-story-1w1gok8",
+   "firstQueuedAtMs": 1795975858000,
+   "playedAtMs": 1795975858000
+  },
+  {
+   "key": "q997764-18-story-bifc3m",
+   "firstQueuedAtMs": 1795975980000,
+   "playedAtMs": 1795975980000
+  },
+  {
+   "key": "q997764-19-story-1o5k5dx",
+   "firstQueuedAtMs": 1795975993000,
+   "playedAtMs": 1795975993000
+  },
+  {
+   "key": "q997764-20-story-1r0ifbc",
+   "firstQueuedAtMs": 1795976005000,
+   "playedAtMs": 1795976005000
+  },
+  {
+   "key": "q997764-21-story-qgefv0",
+   "firstQueuedAtMs": 1795976023000,
+   "playedAtMs": 1795976023000
+  },
+  {
+   "key": "q997764-22-story-l1md73",
+   "firstQueuedAtMs": 1795976141000,
+   "playedAtMs": 1795976141000
+  },
+  {
+   "key": "q997764-23-story-4r1vh7",
+   "firstQueuedAtMs": 1795976159000,
+   "playedAtMs": 1795976159000
+  },
+  {
+   "key": "q997764-24-story-1de1pok",
+   "firstQueuedAtMs": 1795976171000,
+   "playedAtMs": 1795976171000
+  },
+  {
+   "key": "q997764-25-story-1q2g0pd",
+   "firstQueuedAtMs": 1795976187000,
+   "playedAtMs": 1795976187000
+  },
+  {
+   "key": "q997764-26-story-1bcurxr",
+   "firstQueuedAtMs": 1795976203000,
+   "playedAtMs": 1795976203000
+  },
+  {
+   "key": "q997764-27-story-161psrd",
+   "firstQueuedAtMs": 1795976214000,
+   "playedAtMs": 1795976214000
+  },
+  {
+   "key": "q997764-28-story-1rx56bi",
+   "firstQueuedAtMs": 1795976240000,
+   "playedAtMs": 1795976240000
+  },
+  {
+   "key": "q997764-29-story-1o7x8sb",
+   "firstQueuedAtMs": 1795976264000,
+   "playedAtMs": 1795976264000
+  },
+  {
+   "key": "q997764-30-story-vxpy8f",
+   "firstQueuedAtMs": 1795976293000,
+   "playedAtMs": 1795976293000
+  },
+  {
+   "key": "q997764-31-story-1nz4t25",
+   "firstQueuedAtMs": 1795976324000,
+   "playedAtMs": 1795976324000
+  },
+  {
+   "key": "q997764-33-story-e7chgy",
+   "firstQueuedAtMs": 1795976443000,
+   "playedAtMs": 1795976443000
+  },
+  {
+   "key": "q997764-34-story-4z1c5e",
+   "firstQueuedAtMs": 1795976470000,
+   "playedAtMs": 1795976470000
+  },
+  {
+   "key": "q997764-35-story-1mecqjm",
+   "firstQueuedAtMs": 1795976493000,
+   "playedAtMs": 1795976493000
+  },
+  {
+   "key": "q997764-36-story-oojqsm",
+   "firstQueuedAtMs": 1795976499000,
+   "playedAtMs": 1795976499000
+  },
+  {
+   "key": "q997764-37-story-j1keb8",
+   "firstQueuedAtMs": 1795976504000,
+   "playedAtMs": 1795976504000
+  },
+  {
+   "key": "q997764-38-story-ax9ox",
+   "firstQueuedAtMs": 1795976545000,
+   "playedAtMs": 1795976545000
+  },
+  {
+   "key": "q997764-39-story-cjrkso",
+   "firstQueuedAtMs": 1795976641000,
+   "playedAtMs": 1795976641000
+  },
+  {
+   "key": "q997764-40-story-vet34k",
+   "firstQueuedAtMs": 1795976667000,
+   "playedAtMs": 1795976667000
+  },
+  {
+   "key": "q997764-41-story-1qydz85",
+   "firstQueuedAtMs": 1795976783000,
+   "playedAtMs": 1795976783000
+  },
+  {
+   "key": "q997764-42-story-1a58shf",
+   "firstQueuedAtMs": 1795976801000,
+   "playedAtMs": 1795976801000
+  },
+  {
+   "key": "q997764-43-story-1oz7qoo",
+   "firstQueuedAtMs": 1795976919000,
+   "playedAtMs": 1795976919000
   }
  ]
 }
