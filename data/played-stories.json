@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T09:50:45.842Z",
- "lastSyncBucket": 997746,
- "lastSyncCarryInSeconds": 12.600000000001273,
+ "updatedAt": "2026-11-29T10:05:37.745Z",
+ "lastSyncBucket": 997747,
+ "lastSyncCarryInSeconds": 115.80000000000132,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -57579,6 +57579,331 @@
    "key": "q997746-42-story-73mhbz",
    "firstQueuedAtMs": 1795944557000,
    "playedAtMs": 1795944557000
+  },
+  {
+   "key": "74556183",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64242",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "qLPMMLmefDDmBoZNaAhUjh",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=229638",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=116727",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "wEr4hpkacd5etrebNLJSvE",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133276",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43414",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "TP971HKJH6V400",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4253806/microsofts-agent-365-tackles-multicloud-ai-governance.html",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://reason.com/?p=8412995",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://scienceblog.com/?p=606165",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8412998",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://insideevs.com/news/816974/rivian-winter-sale-2026-discounts-chargers-accessories-apparel/",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1083692",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337025",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://payloadspace.com/?p=33836",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.propublica.org/article/smithsonian-white-house-plans-pingree",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.stlpr.org/news-briefs/2026-11-26/thanksgiving-snowstorm-collapses-wentzville-ice-arena-mayor-calls-total-loss",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://bigthink.com/starts-with-a-bang/do-atoms-touch/",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://reason.com/?p=8412972",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/get-1200-off-iphone-duo-or-iphone-18-pro-during-t-mobile-black-friday-sale?utm_source=rss",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179581//",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4254127/microsoft-365-backup-extends-retention-period-from-two-to-ten-years.html",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.govexec.com/technology/2026/11/treasurys-financial-crimes-bureau-takes-systems-offline-after-hack/417443/",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/black-friday-deal-zone-slashes-15-inch-m5-macbook-air-24gb-ram-to-1399?utm_source=rss",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337222",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337220",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/27/best-video-color-grading-software-in-2026-includes-adobe-premiere?utm_source=rss",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796949",
+   "firstQueuedAtMs": 1795944600000,
+   "playedAtMs": 1795944600000
+  },
+  {
+   "key": "q997747-2-story-1sdfl9k",
+   "firstQueuedAtMs": 1795944617000,
+   "playedAtMs": 1795944617000
+  },
+  {
+   "key": "q997747-3-story-lfrmh5",
+   "firstQueuedAtMs": 1795944648000,
+   "playedAtMs": 1795944648000
+  },
+  {
+   "key": "q997747-4-story-1hf4pnz",
+   "firstQueuedAtMs": 1795944767000,
+   "playedAtMs": 1795944767000
+  },
+  {
+   "key": "q997747-5-story-y8aca9",
+   "firstQueuedAtMs": 1795944778000,
+   "playedAtMs": 1795944778000
+  },
+  {
+   "key": "q997747-6-story-367jgt",
+   "firstQueuedAtMs": 1795944800000,
+   "playedAtMs": 1795944800000
+  },
+  {
+   "key": "q997747-7-story-14ddc2w",
+   "firstQueuedAtMs": 1795944901000,
+   "playedAtMs": 1795944901000
+  },
+  {
+   "key": "q997747-8-story-5dftn8",
+   "firstQueuedAtMs": 1795944915000,
+   "playedAtMs": 1795944915000
+  },
+  {
+   "key": "q997747-9-story-1nw74h7",
+   "firstQueuedAtMs": 1795945023000,
+   "playedAtMs": 1795945023000
+  },
+  {
+   "key": "q997747-10-story-c1czh1",
+   "firstQueuedAtMs": 1795945038000,
+   "playedAtMs": 1795945038000
+  },
+  {
+   "key": "q997747-11-story-1fz4wpg",
+   "firstQueuedAtMs": 1795945097000,
+   "playedAtMs": 1795945097000
+  },
+  {
+   "key": "q997747-12-story-1bccu1d",
+   "firstQueuedAtMs": 1795945111000,
+   "playedAtMs": 1795945111000
+  },
+  {
+   "key": "q997747-13-story-73mhbz",
+   "firstQueuedAtMs": 1795945140000,
+   "playedAtMs": 1795945140000
+  },
+  {
+   "key": "q997747-14-story-15cwju5",
+   "firstQueuedAtMs": 1795945251000,
+   "playedAtMs": 1795945251000
+  },
+  {
+   "key": "q997747-15-story-the8yt",
+   "firstQueuedAtMs": 1795945377000,
+   "playedAtMs": 1795945377000
+  },
+  {
+   "key": "q997747-16-story-serg2d",
+   "firstQueuedAtMs": 1795945393000,
+   "playedAtMs": 1795945393000
+  },
+  {
+   "key": "q997747-17-story-18jz88c",
+   "firstQueuedAtMs": 1795945434000,
+   "playedAtMs": 1795945434000
+  },
+  {
+   "key": "q997747-18-story-1433ods",
+   "firstQueuedAtMs": 1795945477000,
+   "playedAtMs": 1795945477000
+  },
+  {
+   "key": "q997747-19-story-1ydc8jw",
+   "firstQueuedAtMs": 1795945489000,
+   "playedAtMs": 1795945489000
+  },
+  {
+   "key": "q997747-20-story-1dblmp4",
+   "firstQueuedAtMs": 1795945551000,
+   "playedAtMs": 1795945551000
+  },
+  {
+   "key": "q997747-21-story-1q6cqk8",
+   "firstQueuedAtMs": 1795945584000,
+   "playedAtMs": 1795945584000
+  },
+  {
+   "key": "q997747-22-story-19oe779",
+   "firstQueuedAtMs": 1795945685000,
+   "playedAtMs": 1795945685000
+  },
+  {
+   "key": "q997747-23-story-194eztb",
+   "firstQueuedAtMs": 1795945713000,
+   "playedAtMs": 1795945713000
+  },
+  {
+   "key": "q997747-24-story-dznavj",
+   "firstQueuedAtMs": 1795945742000,
+   "playedAtMs": 1795945742000
+  },
+  {
+   "key": "q997747-26-story-2lmry",
+   "firstQueuedAtMs": 1795945767000,
+   "playedAtMs": 1795945767000
+  },
+  {
+   "key": "q997747-27-story-1cku7lt",
+   "firstQueuedAtMs": 1795945816000,
+   "playedAtMs": 1795945816000
+  },
+  {
+   "key": "q997747-28-story-easzr2",
+   "firstQueuedAtMs": 1795945936000,
+   "playedAtMs": 1795945936000
+  },
+  {
+   "key": "q997747-29-story-1tdt15w",
+   "firstQueuedAtMs": 1795945949000,
+   "playedAtMs": 1795945949000
+  },
+  {
+   "key": "q997747-30-story-16mda8w",
+   "firstQueuedAtMs": 1795946071000,
+   "playedAtMs": 1795946071000
+  },
+  {
+   "key": "q997747-31-story-1cds1sg",
+   "firstQueuedAtMs": 1795946095000,
+   "playedAtMs": 1795946095000
+  },
+  {
+   "key": "q997747-32-story-c80t8j",
+   "firstQueuedAtMs": 1795946104000,
+   "playedAtMs": 1795946104000
+  },
+  {
+   "key": "q997747-33-story-yike8y",
+   "firstQueuedAtMs": 1795946228000,
+   "playedAtMs": 1795946228000
+  },
+  {
+   "key": "q997747-34-story-j01d4o",
+   "firstQueuedAtMs": 1795946239000,
+   "playedAtMs": 1795946239000
+  },
+  {
+   "key": "q997747-35-story-74dfif",
+   "firstQueuedAtMs": 1795946338000,
+   "playedAtMs": 1795946338000
+  },
+  {
+   "key": "q997747-36-story-1sitgt5",
+   "firstQueuedAtMs": 1795946351000,
+   "playedAtMs": 1795946351000
+  },
+  {
+   "key": "q997747-37-story-kdgxfo",
+   "firstQueuedAtMs": 1795946369000,
+   "playedAtMs": 1795946369000
   }
  ]
 }
