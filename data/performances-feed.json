@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T13:02:01.656Z",
+  "generatedAt": "2026-11-29T13:01:23.378Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
@@ -51,18 +51,6 @@
       "url": "https://kcrep.org/2026-27-season/"
     },
     {
-      "id": 104,
-      "title": "A Thanksgiving Dinner Party",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Improv",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "timeText": "9:30 PM",
-      "preview": "Improv comedy staged like an awkward family Thanksgiving dinner, arguments, secrets and all, made up on the spot.",
-      "url": "https://thebirdkc.com/category/shows/"
-    },
-    {
       "id": 94,
       "title": "April Macie",
       "venue": "The Comedy Club of Kansas City",
@@ -73,42 +61,6 @@
       "timeText": "Fri & Sat 6:00 & 8:30 PM · Sun 7:00 PM",
       "preview": "Fearless, adults-only headliner from the Howard Stern Show and Last Comic Standing, known for unfiltered sets on dating, sex and double standards.",
       "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
-    },
-    {
-      "id": 84,
-      "title": "Godfrey",
-      "venue": "Funny Bone Kansas City",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-28",
-      "timeText": "Fri 7:00 & 9:45 PM · Sat 6:30 & 9:15 PM",
-      "preview": "High-energy impressionist and actor (Zoolander, Soul Plane) famous for spot-on voices and riffs on race, pop culture and everyday absurdity.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
-    },
-    {
-      "id": 103,
-      "title": "The Bird Comedy Show",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Improv & sketch",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-27",
-      "timeText": "7:30 PM",
-      "preview": "The Bird's house troupe does fast improv and sketch built from your suggestions. The best intro to the Crossroads comedy scene if you have never been.",
-      "url": "https://thebirdkc.com/category/shows/"
-    },
-    {
-      "id": 105,
-      "title": "The All-Ages Truck Noises Show!",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Sketch & improv",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "timeText": "6:00 PM",
-      "preview": "All-ages sketch and improv where the cast builds scenes out of silly sounds, truck noises very much included. A good first comedy show for families.",
-      "url": "https://thebirdkc.com/category/shows/"
     },
     {
       "id": 75,
