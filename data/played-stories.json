@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T06:50:34.869Z",
- "lastSyncBucket": 997740,
- "lastSyncCarryInSeconds": 1.4000000000010004,
+ "updatedAt": "2026-11-29T07:05:41.569Z",
+ "lastSyncBucket": 997741,
+ "lastSyncCarryInSeconds": 71.60000000000105,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -55284,6 +55284,426 @@
    "key": "q997740-35-story-2lind1",
    "firstQueuedAtMs": 1795933561000,
    "playedAtMs": 1795933561000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122102",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "2833f957-bf30-4ab6-a8db-f0371623286e",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.thefp.com/p/what-we-are-grateful-for-2026",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122091",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p6#a261129p6",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122077",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "e6564dab-8fdd-4da9-a6fd-b31b37c0b780",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://reason.com/?p=8406587",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91644982/3-ways-to-keep-experimentation-alive-as-your-company-scales",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122068",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122065",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248558",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122072",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91647707/ai-is-making-work-lonelier-here-are-4-ways-to-reconnect-with-your-coworkers",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689567",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "eb93e3f3-808e-411d-b6e2-9dab0b291792",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122054",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689556",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122051",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=386953",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "bwDMbK9dqFaP9iC8K63HxG",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://reason.com/?p=8412792",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3210115",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "k7pQkPRjYPPJbFTfkk2xGb",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "JRLBpPWXerjnETu8ujBt7h",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8412953",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "c231a8f7-49ad-4c5a-876d-13ab585e49e7",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133353",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "XvStkCp2UknTthc9UrcYfb",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248432",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133378",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "K2rWdiGYgRtKhZ9utji5Si",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3211890",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://reason.com/?p=8413118",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "cxPk5n4qDkcWiEGGjhKiea",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3193801",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "2rk787FBQicjCtbFLUmGoP",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "fc35834c-a704-4862-bf26-f5e9790c14cf",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413132",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "rsFgiqHeRzQVzfWjdVBTe8",
+   "firstQueuedAtMs": 1795933800000,
+   "playedAtMs": 1795933800000
+  },
+  {
+   "key": "q997741-2-story-10tso2m",
+   "firstQueuedAtMs": 1795933811000,
+   "playedAtMs": 1795933811000
+  },
+  {
+   "key": "q997741-3-story-1r70lop",
+   "firstQueuedAtMs": 1795933844000,
+   "playedAtMs": 1795933844000
+  },
+  {
+   "key": "q997741-4-story-150r2tc",
+   "firstQueuedAtMs": 1795933856000,
+   "playedAtMs": 1795933856000
+  },
+  {
+   "key": "q997741-5-story-12gpsdf",
+   "firstQueuedAtMs": 1795933870000,
+   "playedAtMs": 1795933870000
+  },
+  {
+   "key": "q997741-6-story-1fceyji",
+   "firstQueuedAtMs": 1795933878000,
+   "playedAtMs": 1795933878000
+  },
+  {
+   "key": "q997741-7-story-1wu66sm",
+   "firstQueuedAtMs": 1795933911000,
+   "playedAtMs": 1795933911000
+  },
+  {
+   "key": "q997741-8-story-1a9iv7f",
+   "firstQueuedAtMs": 1795933926000,
+   "playedAtMs": 1795933926000
+  },
+  {
+   "key": "q997741-9-story-2u7ji6",
+   "firstQueuedAtMs": 1795934031000,
+   "playedAtMs": 1795934031000
+  },
+  {
+   "key": "q997741-10-story-xxv4w3",
+   "firstQueuedAtMs": 1795934043000,
+   "playedAtMs": 1795934043000
+  },
+  {
+   "key": "q997741-11-story-g530sk",
+   "firstQueuedAtMs": 1795934061000,
+   "playedAtMs": 1795934061000
+  },
+  {
+   "key": "q997741-12-story-1ytctcm",
+   "firstQueuedAtMs": 1795934072000,
+   "playedAtMs": 1795934072000
+  },
+  {
+   "key": "q997741-13-story-3e3le5",
+   "firstQueuedAtMs": 1795934085000,
+   "playedAtMs": 1795934085000
+  },
+  {
+   "key": "q997741-14-story-genaxj",
+   "firstQueuedAtMs": 1795934102000,
+   "playedAtMs": 1795934102000
+  },
+  {
+   "key": "q997741-15-story-fhdl4e",
+   "firstQueuedAtMs": 1795934221000,
+   "playedAtMs": 1795934221000
+  },
+  {
+   "key": "q997741-16-story-485jz1",
+   "firstQueuedAtMs": 1795934237000,
+   "playedAtMs": 1795934237000
+  },
+  {
+   "key": "q997741-17-story-xooqo0",
+   "firstQueuedAtMs": 1795934252000,
+   "playedAtMs": 1795934252000
+  },
+  {
+   "key": "q997741-18-story-1si9f6r",
+   "firstQueuedAtMs": 1795934260000,
+   "playedAtMs": 1795934260000
+  },
+  {
+   "key": "q997741-19-story-19sg5c5",
+   "firstQueuedAtMs": 1795934349000,
+   "playedAtMs": 1795934349000
+  },
+  {
+   "key": "q997741-20-story-1y9aggp",
+   "firstQueuedAtMs": 1795934371000,
+   "playedAtMs": 1795934371000
+  },
+  {
+   "key": "q997741-21-story-2c30dw",
+   "firstQueuedAtMs": 1795934384000,
+   "playedAtMs": 1795934384000
+  },
+  {
+   "key": "q997741-22-story-257ki",
+   "firstQueuedAtMs": 1795934389000,
+   "playedAtMs": 1795934389000
+  },
+  {
+   "key": "q997741-23-story-id41m9",
+   "firstQueuedAtMs": 1795934396000,
+   "playedAtMs": 1795934396000
+  },
+  {
+   "key": "q997741-24-story-1iwephn",
+   "firstQueuedAtMs": 1795934509000,
+   "playedAtMs": 1795934509000
+  },
+  {
+   "key": "q997741-25-story-1nkkjpw",
+   "firstQueuedAtMs": 1795934525000,
+   "playedAtMs": 1795934525000
+  },
+  {
+   "key": "q997741-26-story-2lind1",
+   "firstQueuedAtMs": 1795934553000,
+   "playedAtMs": 1795934553000
+  },
+  {
+   "key": "q997741-27-story-1s6d6o8",
+   "firstQueuedAtMs": 1795934679000,
+   "playedAtMs": 1795934679000
+  },
+  {
+   "key": "q997741-28-story-8h5hux",
+   "firstQueuedAtMs": 1795934684000,
+   "playedAtMs": 1795934684000
+  },
+  {
+   "key": "q997741-29-story-1plltlg",
+   "firstQueuedAtMs": 1795934704000,
+   "playedAtMs": 1795934704000
+  },
+  {
+   "key": "q997741-30-story-ubeasn",
+   "firstQueuedAtMs": 1795934826000,
+   "playedAtMs": 1795934826000
+  },
+  {
+   "key": "q997741-31-story-1mlpsz5",
+   "firstQueuedAtMs": 1795934835000,
+   "playedAtMs": 1795934835000
+  },
+  {
+   "key": "q997741-32-story-12tq56k",
+   "firstQueuedAtMs": 1795934852000,
+   "playedAtMs": 1795934852000
+  },
+  {
+   "key": "q997741-34-story-c1udvk",
+   "firstQueuedAtMs": 1795934969000,
+   "playedAtMs": 1795934969000
+  },
+  {
+   "key": "q997741-35-story-11i7djp",
+   "firstQueuedAtMs": 1795934980000,
+   "playedAtMs": 1795934980000
+  },
+  {
+   "key": "q997741-36-story-exku56",
+   "firstQueuedAtMs": 1795935005000,
+   "playedAtMs": 1795935005000
+  },
+  {
+   "key": "q997741-37-story-11mv6xy",
+   "firstQueuedAtMs": 1795935125000,
+   "playedAtMs": 1795935125000
+  },
+  {
+   "key": "q997741-38-story-yk19b",
+   "firstQueuedAtMs": 1795935144000,
+   "playedAtMs": 1795935144000
+  },
+  {
+   "key": "q997741-39-story-m4spw2",
+   "firstQueuedAtMs": 1795935250000,
+   "playedAtMs": 1795935250000
+  },
+  {
+   "key": "q997741-40-story-o1ogyk",
+   "firstQueuedAtMs": 1795935266000,
+   "playedAtMs": 1795935266000
+  },
+  {
+   "key": "q997741-41-story-191klws",
+   "firstQueuedAtMs": 1795935283000,
+   "playedAtMs": 1795935283000
+  },
+  {
+   "key": "q997741-42-story-102nrzw",
+   "firstQueuedAtMs": 1795935388000,
+   "playedAtMs": 1795935388000
+  },
+  {
+   "key": "q997741-43-story-tyz3la",
+   "firstQueuedAtMs": 1795935410000,
+   "playedAtMs": 1795935410000
+  },
+  {
+   "key": "q997741-44-story-ssxbo9",
+   "firstQueuedAtMs": 1795935426000,
+   "playedAtMs": 1795935426000
+  },
+  {
+   "key": "q997741-45-story-1xt63hm",
+   "firstQueuedAtMs": 1795935559000,
+   "playedAtMs": 1795935559000
+  },
+  {
+   "key": "q997741-46-story-1j0206q",
+   "firstQueuedAtMs": 1795935577000,
+   "playedAtMs": 1795935577000
   }
  ]
 }
