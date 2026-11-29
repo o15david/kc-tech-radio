@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T06:20:56.365Z",
- "lastSyncBucket": 997739,
- "lastSyncCarryInSeconds": 121.20000000000095,
+ "updatedAt": "2026-11-29T06:35:38.235Z",
+ "lastSyncBucket": 997740,
+ "lastSyncCarryInSeconds": 1.4000000000010004,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -54989,6 +54989,301 @@
    "key": "q997739-33-story-a2kl2t",
    "firstQueuedAtMs": 1795931887000,
    "playedAtMs": 1795931887000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64228",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.ksn.com/hill-politics/5-big-questions-for-democrats-this-thanksgiving/",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "91e3517d-3cd6-4ce5-a4df-b08c6d9e973c",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=321792",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p5#a261129p5",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p4#a261129p4",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/28/opinion/trump-icc-hague-duerte-garganta.html",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://lobste.rs/s/rybx0k",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p3#a261129p3",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "108560112",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431024",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/south-koreas-central-bank-raises-interest-rates-to-highest-level-in-more-than-two-years",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "C8LF82CDRxL3Bv5cRFAuWR",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://reason.com/?p=8406553",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "5KKSVLALCr4wCPE7SsJxbd",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "MGkptnpfTaitp9VdzyWz4F",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/us-led-consortium-to-buy-russian-energy-giant-lukoils-assets",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "Htk39LoWuA6cY6GxPhjzuk",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/dutch-lawmakers-condemn-us-legislation-curbing-chip-exports",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3248611",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "SaXL2C5StCBoLDzNvs2n5L",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129091",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3193859",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/26/2026/president-trumps-latest-tariffs-face-criticism-from-trading-partners-and-experts",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "GHRZznzN4MWuAwQHTgyDQj",
+   "firstQueuedAtMs": 1795932000000,
+   "playedAtMs": 1795932000000
+  },
+  {
+   "key": "q997740-2-story-1lnfjri",
+   "firstQueuedAtMs": 1795932012000,
+   "playedAtMs": 1795932012000
+  },
+  {
+   "key": "q997740-3-story-1r70lop",
+   "firstQueuedAtMs": 1795932104000,
+   "playedAtMs": 1795932104000
+  },
+  {
+   "key": "q997740-4-story-9tfg8",
+   "firstQueuedAtMs": 1795932116000,
+   "playedAtMs": 1795932116000
+  },
+  {
+   "key": "q997740-5-story-f8snbx",
+   "firstQueuedAtMs": 1795932130000,
+   "playedAtMs": 1795932130000
+  },
+  {
+   "key": "q997740-6-story-1wu66sm",
+   "firstQueuedAtMs": 1795932142000,
+   "playedAtMs": 1795932142000
+  },
+  {
+   "key": "q997740-7-story-2u7ji6",
+   "firstQueuedAtMs": 1795932157000,
+   "playedAtMs": 1795932157000
+  },
+  {
+   "key": "q997740-8-story-a2kl2t",
+   "firstQueuedAtMs": 1795932169000,
+   "playedAtMs": 1795932169000
+  },
+  {
+   "key": "q997740-9-story-vyadpd",
+   "firstQueuedAtMs": 1795932285000,
+   "playedAtMs": 1795932285000
+  },
+  {
+   "key": "q997740-10-story-1ytctcm",
+   "firstQueuedAtMs": 1795932403000,
+   "playedAtMs": 1795932403000
+  },
+  {
+   "key": "q997740-11-story-56buzq",
+   "firstQueuedAtMs": 1795932416000,
+   "playedAtMs": 1795932416000
+  },
+  {
+   "key": "q997740-12-story-3e3le5",
+   "firstQueuedAtMs": 1795932431000,
+   "playedAtMs": 1795932431000
+  },
+  {
+   "key": "q997740-13-story-485jz1",
+   "firstQueuedAtMs": 1795932448000,
+   "playedAtMs": 1795932448000
+  },
+  {
+   "key": "q997740-14-story-ar4lxd",
+   "firstQueuedAtMs": 1795932463000,
+   "playedAtMs": 1795932463000
+  },
+  {
+   "key": "q997740-15-story-1y9aggp",
+   "firstQueuedAtMs": 1795932587000,
+   "playedAtMs": 1795932587000
+  },
+  {
+   "key": "q997740-16-story-1gjjt4b",
+   "firstQueuedAtMs": 1795932600000,
+   "playedAtMs": 1795932600000
+  },
+  {
+   "key": "q997740-17-story-257ki",
+   "firstQueuedAtMs": 1795932613000,
+   "playedAtMs": 1795932613000
+  },
+  {
+   "key": "q997740-18-story-uyuoir",
+   "firstQueuedAtMs": 1795932620000,
+   "playedAtMs": 1795932620000
+  },
+  {
+   "key": "q997740-19-story-1jw0999",
+   "firstQueuedAtMs": 1795932732000,
+   "playedAtMs": 1795932732000
+  },
+  {
+   "key": "q997740-20-story-h8jggt",
+   "firstQueuedAtMs": 1795932857000,
+   "playedAtMs": 1795932857000
+  },
+  {
+   "key": "q997740-21-story-arq07m",
+   "firstQueuedAtMs": 1795932872000,
+   "playedAtMs": 1795932872000
+  },
+  {
+   "key": "q997740-22-story-rm93ya",
+   "firstQueuedAtMs": 1795933001000,
+   "playedAtMs": 1795933001000
+  },
+  {
+   "key": "q997740-23-story-u2lzpz",
+   "firstQueuedAtMs": 1795933015000,
+   "playedAtMs": 1795933015000
+  },
+  {
+   "key": "q997740-24-story-genaxj",
+   "firstQueuedAtMs": 1795933135000,
+   "playedAtMs": 1795933135000
+  },
+  {
+   "key": "q997740-26-story-jldlpy",
+   "firstQueuedAtMs": 1795933266000,
+   "playedAtMs": 1795933266000
+  },
+  {
+   "key": "q997740-27-story-18rx4po",
+   "firstQueuedAtMs": 1795933280000,
+   "playedAtMs": 1795933280000
+  },
+  {
+   "key": "q997740-28-story-zxh28v",
+   "firstQueuedAtMs": 1795933292000,
+   "playedAtMs": 1795933292000
+  },
+  {
+   "key": "q997740-29-story-1si9f6r",
+   "firstQueuedAtMs": 1795933306000,
+   "playedAtMs": 1795933306000
+  },
+  {
+   "key": "q997740-30-story-l0cc0j",
+   "firstQueuedAtMs": 1795933395000,
+   "playedAtMs": 1795933395000
+  },
+  {
+   "key": "q997740-31-story-1qwwhvx",
+   "firstQueuedAtMs": 1795933412000,
+   "playedAtMs": 1795933412000
+  },
+  {
+   "key": "q997740-32-story-id41m9",
+   "firstQueuedAtMs": 1795933422000,
+   "playedAtMs": 1795933422000
+  },
+  {
+   "key": "q997740-33-story-xxv4w3",
+   "firstQueuedAtMs": 1795933535000,
+   "playedAtMs": 1795933535000
+  },
+  {
+   "key": "q997740-34-story-12gpsdf",
+   "firstQueuedAtMs": 1795933553000,
+   "playedAtMs": 1795933553000
+  },
+  {
+   "key": "q997740-35-story-2lind1",
+   "firstQueuedAtMs": 1795933561000,
+   "playedAtMs": 1795933561000
   }
  ]
 }
