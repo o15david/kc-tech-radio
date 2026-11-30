@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T07:51:13.440Z",
- "lastSyncBucket": 997790,
- "lastSyncCarryInSeconds": 54.400000000003274,
+ "updatedAt": "2026-11-30T08:08:21.480Z",
+ "lastSyncBucket": 997791,
+ "lastSyncCarryInSeconds": 3.6000000000033197,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -73344,6 +73344,631 @@
    "key": "q997790-45-story-wk31aq",
    "firstQueuedAtMs": 1796023727000,
    "playedAtMs": 1796023727000
+  },
+  {
+   "key": "https://signalcleveland.org/?p=87625",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133337",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "6b007bf086dbfc862f91bf79",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231196",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.propublica.org/article/snap-theft-explained-stolen-benefits",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75906",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75905",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "000001a1-f5c1-d4f2-aded-f7e11dd40000",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.manufacturingdive.com/news/ford-motor-industrial-platform-revolution-space-manufacturing-satellites/875534/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.manufacturingdive.com/news/us-manufacturing-leaders-urge-policy-reform-counter-china-house-committee/875612/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=101688",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "000001a1-f62a-d4f2-aded-f6eb95a40000",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://insideevs.com/news/816539/new-york-subscription-ban-law/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.retaildive.com/news/kohls-turns-corner-q3-sephora-falls/875593/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/pnc-mark-wiedman-board-seat-20-million-award-5-years-demchak-succession/875643/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.supplychaindive.com/news/procter-gamble-plans-supply-chain-workforce-cuts-as-automation-expands/875533/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.route-fifty.com/digital-government/2026/11/alabama-lawmakers-plan-bills-regulating-license-plate-readers-coming-session/417427/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605645",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "000001a1-f60e-d232-adbf-f71fbd6d0000",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605768",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "000001a1-f608-d232-adbf-f719b98c0000",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://signalcleveland.org/?p=87574",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/adyen-co-founder-van-der-does-step-down-uytdehaage/875640/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=101841",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=101813",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.healthcaredive.com/news/florida-ag-sues-leapfrog-over-bogus-hospital-grades/875635/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.retaildive.com/news/dollar-tree-q3-holiday-shoppers-buy-closer-to-need/875619/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.constructiondive.com/news/asce-grades-pennsylvania-infrastructure/875611/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "74559187",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.utilitydive.com/news/tva-touts-17b-data-center-deal-under-new-large-load-tariff/875630/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.govexec.com/pay-benefits/2026/11/unions-call-38-pay-raise-part-funding-deal/417356/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=169641",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.utilitydive.com/news/spp-decision-to-prevent-transmission-competition-escalates-electric-prices/874143/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=101669",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=170038",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://kfor.com/?p=3571423",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.utilitydive.com/news/vistra-midterms-data-center-ercot-pjm/875626/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.cybersecuritydive.com/news/ai-enabled-campaign-targets-check-point-security-management-servers/875622/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.hrdive.com/news/court-blocks-dhs-policy-limiting-international-student-training-opportuniti/875568/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.hrdive.com/news/training-is-key-to-ai-adoption-but-is-still-hitting-roadblocks/875542/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.paymentsdive.com/news/intermex-sues-western-union/875625/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "74558773",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=101811",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.smartcitiesdive.com/news/local-governments-sue-to-block-radical-hud-mixed-immigration-status-rule/875616/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.supplychaindive.com/news/under-armour-continues-efforts-to-trim-skus-lead-times/875483/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.retaildive.com/news/black-friday-retailers-tech-outages-ai/875541/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "000001a1-f5d8-d8fb-a7b3-f5d80abc0001",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.supplychaindive.com/news/fedex-ups-upcoming-rate-hikes-what-shippers-should-know/875495/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://insideevs.com/news/816535/self-driving-ev-parking-868/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "74558771",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/daniel-vitiello-cooklist-agentic-ai-grocery-shopping-supermarkets/875511/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.smartcitiesdive.com/news/cities-have-power-over-surveillance-technology-they-should-use-it/875608/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.fooddive.com/news/alcohol-ceo-changes-2026/875607/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.supplychaindive.com/news/tropical-smoothie-powers-expansion-with-strong-supplier-relationships-data/875588/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.route-fifty.com/artificial-intelligence/2026/11/states-need-ai-agenda-their-own/417372/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.fooddive.com/news/new-york-gras-bill-veto/875600/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://indianacitizen.org/?p=27244",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.constructiondive.com/news/trump-administration-puts-more-than-15k-contractors-on-notice-over-e-verify-compliance/875599/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.constructiondive.com/news/4-construction-contract-provisions-ill-never-sign/875516/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.govexec.com/technology/2026/11/usda-grapples-security-breach-it-staff-take-multiple-systems-offline/417354/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "https://www.supplychaindive.com/news/amazon-enlists-customers-in-fight-against-nyc-delivery-worker-bill/875500/",
+   "firstQueuedAtMs": 1796023800000,
+   "playedAtMs": 1796023800000
+  },
+  {
+   "key": "q997791-2-story-1tn5fju",
+   "firstQueuedAtMs": 1796023814000,
+   "playedAtMs": 1796023814000
+  },
+  {
+   "key": "q997791-3-story-1y8n1cf",
+   "firstQueuedAtMs": 1796023915000,
+   "playedAtMs": 1796023915000
+  },
+  {
+   "key": "q997791-4-story-11d3kyy",
+   "firstQueuedAtMs": 1796024014000,
+   "playedAtMs": 1796024014000
+  },
+  {
+   "key": "q997791-5-story-1x62y09",
+   "firstQueuedAtMs": 1796024030000,
+   "playedAtMs": 1796024030000
+  },
+  {
+   "key": "q997791-6-story-vazax5",
+   "firstQueuedAtMs": 1796024045000,
+   "playedAtMs": 1796024045000
+  },
+  {
+   "key": "q997791-7-story-fixolh",
+   "firstQueuedAtMs": 1796024063000,
+   "playedAtMs": 1796024063000
+  },
+  {
+   "key": "q997791-8-story-qwpjyl",
+   "firstQueuedAtMs": 1796024081000,
+   "playedAtMs": 1796024081000
+  },
+  {
+   "key": "q997791-9-story-euse13",
+   "firstQueuedAtMs": 1796024100000,
+   "playedAtMs": 1796024100000
+  },
+  {
+   "key": "q997791-10-story-j59b1u",
+   "firstQueuedAtMs": 1796024115000,
+   "playedAtMs": 1796024115000
+  },
+  {
+   "key": "q997791-11-story-7bzqn3",
+   "firstQueuedAtMs": 1796024130000,
+   "playedAtMs": 1796024130000
+  },
+  {
+   "key": "q997791-12-story-1negah7",
+   "firstQueuedAtMs": 1796024136000,
+   "playedAtMs": 1796024136000
+  },
+  {
+   "key": "q997791-13-story-3kfxlb",
+   "firstQueuedAtMs": 1796024157000,
+   "playedAtMs": 1796024157000
+  },
+  {
+   "key": "q997791-14-story-iilgr3",
+   "firstQueuedAtMs": 1796024171000,
+   "playedAtMs": 1796024171000
+  },
+  {
+   "key": "q997791-15-story-1f3izhw",
+   "firstQueuedAtMs": 1796024187000,
+   "playedAtMs": 1796024187000
+  },
+  {
+   "key": "q997791-16-story-zfwt8j",
+   "firstQueuedAtMs": 1796024300000,
+   "playedAtMs": 1796024300000
+  },
+  {
+   "key": "q997791-17-story-1mirckc",
+   "firstQueuedAtMs": 1796024310000,
+   "playedAtMs": 1796024310000
+  },
+  {
+   "key": "q997791-18-story-1p0fxdp",
+   "firstQueuedAtMs": 1796024429000,
+   "playedAtMs": 1796024429000
+  },
+  {
+   "key": "q997791-19-story-wk31aq",
+   "firstQueuedAtMs": 1796024440000,
+   "playedAtMs": 1796024440000
+  },
+  {
+   "key": "q997791-20-story-1xscet",
+   "firstQueuedAtMs": 1796024559000,
+   "playedAtMs": 1796024559000
+  },
+  {
+   "key": "q997791-21-story-o3zbnb",
+   "firstQueuedAtMs": 1796024573000,
+   "playedAtMs": 1796024573000
+  },
+  {
+   "key": "q997791-22-story-1gthhzo",
+   "firstQueuedAtMs": 1796024589000,
+   "playedAtMs": 1796024589000
+  },
+  {
+   "key": "q997791-23-story-huft3b",
+   "firstQueuedAtMs": 1796024606000,
+   "playedAtMs": 1796024606000
+  },
+  {
+   "key": "q997791-24-story-b6rmzq",
+   "firstQueuedAtMs": 1796024623000,
+   "playedAtMs": 1796024623000
+  },
+  {
+   "key": "q997791-25-story-1800tl0",
+   "firstQueuedAtMs": 1796024639000,
+   "playedAtMs": 1796024639000
+  },
+  {
+   "key": "q997791-26-story-1xlv2ad",
+   "firstQueuedAtMs": 1796024660000,
+   "playedAtMs": 1796024660000
+  },
+  {
+   "key": "q997791-27-story-76w75e",
+   "firstQueuedAtMs": 1796024673000,
+   "playedAtMs": 1796024673000
+  },
+  {
+   "key": "q997791-28-story-qjc8v8",
+   "firstQueuedAtMs": 1796024686000,
+   "playedAtMs": 1796024686000
+  },
+  {
+   "key": "q997791-29-story-a4uozy",
+   "firstQueuedAtMs": 1796024709000,
+   "playedAtMs": 1796024709000
+  },
+  {
+   "key": "q997791-30-story-1ulgu3x",
+   "firstQueuedAtMs": 1796024726000,
+   "playedAtMs": 1796024726000
+  },
+  {
+   "key": "q997791-31-story-aipuaf",
+   "firstQueuedAtMs": 1796024745000,
+   "playedAtMs": 1796024745000
+  },
+  {
+   "key": "q997791-32-story-1msfwj4",
+   "firstQueuedAtMs": 1796024766000,
+   "playedAtMs": 1796024766000
+  },
+  {
+   "key": "q997791-33-story-ce92qx",
+   "firstQueuedAtMs": 1796024788000,
+   "playedAtMs": 1796024788000
+  },
+  {
+   "key": "q997791-34-story-e3yj2j",
+   "firstQueuedAtMs": 1796024806000,
+   "playedAtMs": 1796024806000
+  },
+  {
+   "key": "q997791-35-story-jk0kim",
+   "firstQueuedAtMs": 1796024820000,
+   "playedAtMs": 1796024820000
+  },
+  {
+   "key": "q997791-36-story-17pijz7",
+   "firstQueuedAtMs": 1796024933000,
+   "playedAtMs": 1796024933000
+  },
+  {
+   "key": "q997791-37-story-knml9x",
+   "firstQueuedAtMs": 1796024946000,
+   "playedAtMs": 1796024946000
+  },
+  {
+   "key": "q997791-39-story-1nqtb0s",
+   "firstQueuedAtMs": 1796024976000,
+   "playedAtMs": 1796024976000
+  },
+  {
+   "key": "q997791-40-story-1i6muf2",
+   "firstQueuedAtMs": 1796024988000,
+   "playedAtMs": 1796024988000
+  },
+  {
+   "key": "q997791-41-story-k025ch",
+   "firstQueuedAtMs": 1796025000000,
+   "playedAtMs": 1796025000000
+  },
+  {
+   "key": "q997791-42-story-7hv3fa",
+   "firstQueuedAtMs": 1796025016000,
+   "playedAtMs": 1796025016000
+  },
+  {
+   "key": "q997791-43-story-4xsccr",
+   "firstQueuedAtMs": 1796025031000,
+   "playedAtMs": 1796025031000
+  },
+  {
+   "key": "q997791-44-story-tm6lm5",
+   "firstQueuedAtMs": 1796025046000,
+   "playedAtMs": 1796025046000
+  },
+  {
+   "key": "q997791-45-story-ief0h9",
+   "firstQueuedAtMs": 1796025059000,
+   "playedAtMs": 1796025059000
+  },
+  {
+   "key": "q997791-46-story-1gtc4vw",
+   "firstQueuedAtMs": 1796025070000,
+   "playedAtMs": 1796025070000
+  },
+  {
+   "key": "q997791-47-story-3scfs0",
+   "firstQueuedAtMs": 1796025085000,
+   "playedAtMs": 1796025085000
+  },
+  {
+   "key": "q997791-48-story-nuzwbg",
+   "firstQueuedAtMs": 1796025103000,
+   "playedAtMs": 1796025103000
+  },
+  {
+   "key": "q997791-49-story-16y5kbz",
+   "firstQueuedAtMs": 1796025121000,
+   "playedAtMs": 1796025121000
+  },
+  {
+   "key": "q997791-50-story-5hrjqp",
+   "firstQueuedAtMs": 1796025136000,
+   "playedAtMs": 1796025136000
+  },
+  {
+   "key": "q997791-51-story-1bvd55i",
+   "firstQueuedAtMs": 1796025149000,
+   "playedAtMs": 1796025149000
+  },
+  {
+   "key": "q997791-52-story-lx384v",
+   "firstQueuedAtMs": 1796025163000,
+   "playedAtMs": 1796025163000
+  },
+  {
+   "key": "q997791-53-story-rwkou3",
+   "firstQueuedAtMs": 1796025182000,
+   "playedAtMs": 1796025182000
+  },
+  {
+   "key": "q997791-54-story-op2k1m",
+   "firstQueuedAtMs": 1796025202000,
+   "playedAtMs": 1796025202000
+  },
+  {
+   "key": "q997791-55-story-oz2xoz",
+   "firstQueuedAtMs": 1796025221000,
+   "playedAtMs": 1796025221000
+  },
+  {
+   "key": "q997791-56-story-bbtnm7",
+   "firstQueuedAtMs": 1796025237000,
+   "playedAtMs": 1796025237000
+  },
+  {
+   "key": "q997791-57-story-1kjzi2g",
+   "firstQueuedAtMs": 1796025252000,
+   "playedAtMs": 1796025252000
+  },
+  {
+   "key": "q997791-58-story-h0kcur",
+   "firstQueuedAtMs": 1796025365000,
+   "playedAtMs": 1796025365000
+  },
+  {
+   "key": "q997791-59-story-yba6g",
+   "firstQueuedAtMs": 1796025377000,
+   "playedAtMs": 1796025377000
+  },
+  {
+   "key": "q997791-60-story-xvejf8",
+   "firstQueuedAtMs": 1796025391000,
+   "playedAtMs": 1796025391000
+  },
+  {
+   "key": "q997791-61-story-1fjd8ob",
+   "firstQueuedAtMs": 1796025406000,
+   "playedAtMs": 1796025406000
+  },
+  {
+   "key": "q997791-62-story-jccnnb",
+   "firstQueuedAtMs": 1796025422000,
+   "playedAtMs": 1796025422000
+  },
+  {
+   "key": "q997791-63-story-1ku8kmf",
+   "firstQueuedAtMs": 1796025441000,
+   "playedAtMs": 1796025441000
+  },
+  {
+   "key": "q997791-64-story-oq6t4a",
+   "firstQueuedAtMs": 1796025454000,
+   "playedAtMs": 1796025454000
   }
  ]
 }
