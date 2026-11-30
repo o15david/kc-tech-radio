@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T09:51:06.824Z",
- "lastSyncBucket": 997794,
- "lastSyncCarryInSeconds": 0.20000000000345608,
+ "updatedAt": "2026-11-30T10:05:48.563Z",
+ "lastSyncBucket": 997795,
+ "lastSyncCarryInSeconds": 10.400000000003502,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -75229,6 +75229,526 @@
    "key": "q997794-43-story-1k9wqvi",
    "firstQueuedAtMs": 1796030901000,
    "playedAtMs": 1796030901000
+  },
+  {
+   "key": "74561265",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64248",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/republicans-face-december-hemp-fight",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=116745",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601325-auto-draft/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129071",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/trump-officials-wary-of-israels-next-steps-in-iran",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://kffhealthnews.org/?p=2286306",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/anti-ai-group-launches-new-campaign",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://kffhealthnews.org/?p=2309865",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/congress-readies-for-huang-interrogation",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://kffhealthnews.org/?p=2313614",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.utilitydive.com/spons/from-pipeline-to-power-what-will-determine-which-data-center-projects-get/875432/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.nbcnews.com/select/shopping/airpods-cyber-monday-deals-2026-rcna611939",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.utilitydive.com/spons/why-ferc-order-1920-demands-a-common-language-for-transmission-planning/874842/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.utilitydive.com/spons/why-most-mro-rfps-miss-the-point/874859/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.ciodive.com/spons/business-teams-are-shipping-ai-built-apps-heres-how-cios-secure-and-gover/875586/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.ciodive.com/spons/conversational-ais-infrastructure-gap-how-to-keep-ai-agents-in-front-of-c/875572/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.ciodive.com/spons/beyond-the-token-counter-how-cios-actually-plan-for-agentic-ai/875387/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.cybersecuritydive.com/spons/cybersecurity-patching-needs-a-new-model-in-the-frontier-ai-era/875431/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.cybersecuritydive.com/spons/why-its-time-to-replace-periodic-scans-with-continuous-vulnerability-detec/875430/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.cybersecuritydive.com/spons/establishing-a-new-equilibrium-between-ai-and-human-soc-analysts/875003/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.smartcitiesdive.com/spons/av-safety-principles-to-street-operations-a-connected-model-for-cities/874833/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "Hns2C4JwSQjN6imUgo2RBF",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.supplychaindive.com/spons/navigating-uncertainty-how-to-improve-supply-chain-resilience-in-2027/875575/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.supplychaindive.com/spons/how-to-choose-a-3pl-provider-for-warehousing/875429/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.healthcaredive.com/spons/5-ways-to-improve-your-patient-comms-strategy-starting-today/875435/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.healthcaredive.com/spons/healthcare-growth-isnt-always-about-adding-more-services/875001/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.retaildive.com/spons/cross-border-done-right-the-payment-infrastructure-behind-global-retail-gr/875756/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.nbcnews.com/select/shopping/cyber-monday-vacuum-deals-2026-rcna611863",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.retaildive.com/spons/the-scarcity-of-quality-why-retailers-are-competing-for-the-best-mall-loca/875702/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.fooddive.com/spons/the-chicken-innovation-challenge-what-it-really-takes-to-win-in-todays-ma/875577/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.constructiondive.com/spons/settlement-often-starts-before-the-pavement-goes-down-where-polyurethane-g/875802/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.highereddive.com/news/fall-brought-unexpected-shortfalls-at-boston-u-penn-state-and-others/875771/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.highereddive.com/spons/help-students-stay-enrolled-through-personal-balance-outreach/875584/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.paymentsdive.com/spons/when-ai-agents-shop-the-payment-moment-still-belongs-to-the-customer/875283/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.paymentsdive.com/spons/card-not-present-fraud-is-evolving-is-payment-security-keeping-up/875011/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.truckingdive.com/spons/preparing-your-fleet-for-el-nino-means-giving-drivers-alerts-they-can-act-o/875436/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.hrdive.com/spons/employers-are-asking-candidates-about-ai-skills-the-answers-rarely-count/875669/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.hrdive.com/spons/the-costs-of-confusion-why-disjointed-benefits-tech-disrupts-the-employee/875007/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.hrdive.com/spons/finish-strong-start-ready-a-small-business-year-end-checklist-for-2026/874858/",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://lobste.rs/s/pupf4s",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "TheNextWeb=3cf3c8cd054e4f51121ccde33ea7a608",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p7#a261130p7",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/30/nx-s1-6051020/schoool-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://grist.org/?p=761439",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338431",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p6#a261130p6",
+   "firstQueuedAtMs": 1796031000000,
+   "playedAtMs": 1796031000000
+  },
+  {
+   "key": "q997795-2-story-ztdnd3",
+   "firstQueuedAtMs": 1796031014000,
+   "playedAtMs": 1796031014000
+  },
+  {
+   "key": "q997795-3-story-3aqjnc",
+   "firstQueuedAtMs": 1796031117000,
+   "playedAtMs": 1796031117000
+  },
+  {
+   "key": "q997795-4-story-1mvsnb0",
+   "firstQueuedAtMs": 1796031135000,
+   "playedAtMs": 1796031135000
+  },
+  {
+   "key": "q997795-5-story-o02e6",
+   "firstQueuedAtMs": 1796031150000,
+   "playedAtMs": 1796031150000
+  },
+  {
+   "key": "q997795-6-story-1i4kx1h",
+   "firstQueuedAtMs": 1796031183000,
+   "playedAtMs": 1796031183000
+  },
+  {
+   "key": "q997795-7-story-lk1ekz",
+   "firstQueuedAtMs": 1796031203000,
+   "playedAtMs": 1796031203000
+  },
+  {
+   "key": "q997795-8-story-e6ft5u",
+   "firstQueuedAtMs": 1796031208000,
+   "playedAtMs": 1796031208000
+  },
+  {
+   "key": "q997795-9-story-1vplh03",
+   "firstQueuedAtMs": 1796031227000,
+   "playedAtMs": 1796031227000
+  },
+  {
+   "key": "q997795-10-story-1ymjn7q",
+   "firstQueuedAtMs": 1796031260000,
+   "playedAtMs": 1796031260000
+  },
+  {
+   "key": "q997795-11-story-7x8ph3",
+   "firstQueuedAtMs": 1796031280000,
+   "playedAtMs": 1796031280000
+  },
+  {
+   "key": "q997795-12-story-1th4z51",
+   "firstQueuedAtMs": 1796031286000,
+   "playedAtMs": 1796031286000
+  },
+  {
+   "key": "q997795-13-story-1a05nwm",
+   "firstQueuedAtMs": 1796031306000,
+   "playedAtMs": 1796031306000
+  },
+  {
+   "key": "q997795-14-story-p2mzpr",
+   "firstQueuedAtMs": 1796031339000,
+   "playedAtMs": 1796031339000
+  },
+  {
+   "key": "q997795-15-story-12vqbrj",
+   "firstQueuedAtMs": 1796031361000,
+   "playedAtMs": 1796031361000
+  },
+  {
+   "key": "q997795-16-story-2chfy3",
+   "firstQueuedAtMs": 1796031386000,
+   "playedAtMs": 1796031386000
+  },
+  {
+   "key": "q997795-17-story-gnf8qm",
+   "firstQueuedAtMs": 1796031461000,
+   "playedAtMs": 1796031461000
+  },
+  {
+   "key": "q997795-18-story-5ka3r5",
+   "firstQueuedAtMs": 1796031467000,
+   "playedAtMs": 1796031467000
+  },
+  {
+   "key": "q997795-19-story-1mykb9z",
+   "firstQueuedAtMs": 1796031480000,
+   "playedAtMs": 1796031480000
+  },
+  {
+   "key": "q997795-20-story-a5oeym",
+   "firstQueuedAtMs": 1796031490000,
+   "playedAtMs": 1796031490000
+  },
+  {
+   "key": "q997795-21-story-f5fbos",
+   "firstQueuedAtMs": 1796031608000,
+   "playedAtMs": 1796031608000
+  },
+  {
+   "key": "q997795-22-story-207k2e",
+   "firstQueuedAtMs": 1796031624000,
+   "playedAtMs": 1796031624000
+  },
+  {
+   "key": "q997795-23-story-gxzuim",
+   "firstQueuedAtMs": 1796031641000,
+   "playedAtMs": 1796031641000
+  },
+  {
+   "key": "q997795-24-story-11c9wli",
+   "firstQueuedAtMs": 1796031652000,
+   "playedAtMs": 1796031652000
+  },
+  {
+   "key": "q997795-25-story-y0smhv",
+   "firstQueuedAtMs": 1796031669000,
+   "playedAtMs": 1796031669000
+  },
+  {
+   "key": "q997795-26-story-1yhk16c",
+   "firstQueuedAtMs": 1796031683000,
+   "playedAtMs": 1796031683000
+  },
+  {
+   "key": "q997795-27-story-55m3z7",
+   "firstQueuedAtMs": 1796031702000,
+   "playedAtMs": 1796031702000
+  },
+  {
+   "key": "q997795-28-story-sb0r4z",
+   "firstQueuedAtMs": 1796031793000,
+   "playedAtMs": 1796031793000
+  },
+  {
+   "key": "q997795-29-story-r7herr",
+   "firstQueuedAtMs": 1796031812000,
+   "playedAtMs": 1796031812000
+  },
+  {
+   "key": "q997795-30-story-wz41i0",
+   "firstQueuedAtMs": 1796031817000,
+   "playedAtMs": 1796031817000
+  },
+  {
+   "key": "q997795-31-story-1rmyldf",
+   "firstQueuedAtMs": 1796031828000,
+   "playedAtMs": 1796031828000
+  },
+  {
+   "key": "q997795-32-story-hcgc1l",
+   "firstQueuedAtMs": 1796031850000,
+   "playedAtMs": 1796031850000
+  },
+  {
+   "key": "q997795-33-story-dtb86g",
+   "firstQueuedAtMs": 1796031865000,
+   "playedAtMs": 1796031865000
+  },
+  {
+   "key": "q997795-34-story-17uqzoq",
+   "firstQueuedAtMs": 1796031880000,
+   "playedAtMs": 1796031880000
+  },
+  {
+   "key": "q997795-35-story-pz0z39",
+   "firstQueuedAtMs": 1796031992000,
+   "playedAtMs": 1796031992000
+  },
+  {
+   "key": "q997795-36-story-112ur5f",
+   "firstQueuedAtMs": 1796032006000,
+   "playedAtMs": 1796032006000
+  },
+  {
+   "key": "q997795-37-story-sb0pop",
+   "firstQueuedAtMs": 1796032029000,
+   "playedAtMs": 1796032029000
+  },
+  {
+   "key": "q997795-38-story-ws506y",
+   "firstQueuedAtMs": 1796032137000,
+   "playedAtMs": 1796032137000
+  },
+  {
+   "key": "q997795-39-story-okyark",
+   "firstQueuedAtMs": 1796032149000,
+   "playedAtMs": 1796032149000
+  },
+  {
+   "key": "q997795-41-story-sxya5b",
+   "firstQueuedAtMs": 1796032176000,
+   "playedAtMs": 1796032176000
+  },
+  {
+   "key": "q997795-42-story-31xo1n",
+   "firstQueuedAtMs": 1796032191000,
+   "playedAtMs": 1796032191000
+  },
+  {
+   "key": "q997795-43-story-aus51w",
+   "firstQueuedAtMs": 1796032202000,
+   "playedAtMs": 1796032202000
+  },
+  {
+   "key": "q997795-44-story-gkdiex",
+   "firstQueuedAtMs": 1796032220000,
+   "playedAtMs": 1796032220000
+  },
+  {
+   "key": "q997795-45-story-1d0ehl7",
+   "firstQueuedAtMs": 1796032235000,
+   "playedAtMs": 1796032235000
+  },
+  {
+   "key": "q997795-46-story-1srnlgb",
+   "firstQueuedAtMs": 1796032256000,
+   "playedAtMs": 1796032256000
+  },
+  {
+   "key": "q997795-47-story-1kej84x",
+   "firstQueuedAtMs": 1796032268000,
+   "playedAtMs": 1796032268000
+  },
+  {
+   "key": "q997795-48-story-1qtusm8",
+   "firstQueuedAtMs": 1796032287000,
+   "playedAtMs": 1796032287000
+  },
+  {
+   "key": "q997795-49-story-1hd2ytp",
+   "firstQueuedAtMs": 1796032305000,
+   "playedAtMs": 1796032305000
+  },
+  {
+   "key": "q997795-50-story-nehnsh",
+   "firstQueuedAtMs": 1796032323000,
+   "playedAtMs": 1796032323000
+  },
+  {
+   "key": "q997795-51-story-1kezkqv",
+   "firstQueuedAtMs": 1796032338000,
+   "playedAtMs": 1796032338000
+  },
+  {
+   "key": "q997795-52-story-w90hmy",
+   "firstQueuedAtMs": 1796032442000,
+   "playedAtMs": 1796032442000
+  },
+  {
+   "key": "q997795-53-story-1exnlj",
+   "firstQueuedAtMs": 1796032462000,
+   "playedAtMs": 1796032462000
+  },
+  {
+   "key": "q997795-54-story-zratzj",
+   "firstQueuedAtMs": 1796032560000,
+   "playedAtMs": 1796032560000
+  },
+  {
+   "key": "q997795-55-story-evz7cq",
+   "firstQueuedAtMs": 1796032575000,
+   "playedAtMs": 1796032575000
+  },
+  {
+   "key": "q997795-56-story-30ldoz",
+   "firstQueuedAtMs": 1796032690000,
+   "playedAtMs": 1796032690000
   }
  ]
 }
