@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T19:50:42.965Z",
- "lastSyncBucket": 997814,
- "lastSyncCarryInSeconds": 97.20000000000437,
+ "updatedAt": "2026-11-30T20:05:35.957Z",
+ "lastSyncBucket": 997815,
+ "lastSyncCarryInSeconds": 82.40000000000441,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -82644,6 +82644,371 @@
    "key": "q997814-40-story-1vo56i7",
    "firstQueuedAtMs": 1796066949000,
    "playedAtMs": 1796066949000
+  },
+  {
+   "key": "74566355",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-11-30/deadline-approaches-for-texas-sheriffs-to-partner-with-ice-under-state-law",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://thehill.com/?p=6249353",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "74567373",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/former-deputy-accused-paying-sex-duty-falsifying-report/",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/3-injured-after-log-road-leads-crash-taney-county/",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "vZpHLTJL9mwveU2sWh395Y",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "60eec946-1c83-4d35-b28f-cfa4fbb91500",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://news.osu.edu/business-civic-leader-corrine-burger-to-deliver-autumn-commencement-address/",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "TPBYYRKIUPSD00",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.kshb.com/health/your-sleep-habits-could-be-connected-to-your-eye-health",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084655",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.sci.news/?p=112939",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/education/nonprofit-that-runs-sat-says-some-student-accounts-were-hacked",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "108560733",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "d32f8340-f156-4788-8ffc-5ee9925c4055",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88367",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "cde27eab-b5a8-4206-b65a-a66868bb1d35",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "108560939",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "108560836",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/toy-prices-jump-13-as-holiday-shoppers-head-to-cross-off-their-wish-lists",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552525",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://thehill.com/?p=6249259",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "192f75df-94af-483b-85da-710116e9627c",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "news715271821",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552506&preview=true&preview_id=552506",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "WP-MKTW-0005373126",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3196066",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805371",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.inc.com/anjelika-lours-kour/the-market-cap-of-irl/91443339",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "1472096",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "news715258313",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "news715267112",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43463",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "bc92f415-b27b-41fd-9b97-2d0fbe5f655c",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/fort-hood-shooter-nidal-hasan-appears-in-kck-federal-court-judge-to-rule-monday",
+   "firstQueuedAtMs": 1796067000000,
+   "playedAtMs": 1796067000000
+  },
+  {
+   "key": "q997815-2-story-1vd0kad",
+   "firstQueuedAtMs": 1796067012000,
+   "playedAtMs": 1796067012000
+  },
+  {
+   "key": "q997815-3-story-unru5m",
+   "firstQueuedAtMs": 1796067036000,
+   "playedAtMs": 1796067036000
+  },
+  {
+   "key": "q997815-4-story-qm8zvm",
+   "firstQueuedAtMs": 1796067107000,
+   "playedAtMs": 1796067107000
+  },
+  {
+   "key": "q997815-5-story-2brniz",
+   "firstQueuedAtMs": 1796067127000,
+   "playedAtMs": 1796067127000
+  },
+  {
+   "key": "q997815-6-story-zj2wq2",
+   "firstQueuedAtMs": 1796067146000,
+   "playedAtMs": 1796067146000
+  },
+  {
+   "key": "q997815-7-story-skrpa6",
+   "firstQueuedAtMs": 1796067160000,
+   "playedAtMs": 1796067160000
+  },
+  {
+   "key": "q997815-8-story-mal1l1",
+   "firstQueuedAtMs": 1796067195000,
+   "playedAtMs": 1796067195000
+  },
+  {
+   "key": "q997815-9-story-1esggkw",
+   "firstQueuedAtMs": 1796067310000,
+   "playedAtMs": 1796067310000
+  },
+  {
+   "key": "q997815-10-story-af123l",
+   "firstQueuedAtMs": 1796067421000,
+   "playedAtMs": 1796067421000
+  },
+  {
+   "key": "q997815-11-story-kphecr",
+   "firstQueuedAtMs": 1796067538000,
+   "playedAtMs": 1796067538000
+  },
+  {
+   "key": "q997815-12-story-cg5tpe",
+   "firstQueuedAtMs": 1796067643000,
+   "playedAtMs": 1796067643000
+  },
+  {
+   "key": "q997815-13-story-1s4aiyj",
+   "firstQueuedAtMs": 1796067661000,
+   "playedAtMs": 1796067661000
+  },
+  {
+   "key": "q997815-14-story-17dzaxs",
+   "firstQueuedAtMs": 1796067688000,
+   "playedAtMs": 1796067688000
+  },
+  {
+   "key": "q997815-15-story-1c1fcb9",
+   "firstQueuedAtMs": 1796067725000,
+   "playedAtMs": 1796067725000
+  },
+  {
+   "key": "q997815-16-story-1eta45n",
+   "firstQueuedAtMs": 1796067737000,
+   "playedAtMs": 1796067737000
+  },
+  {
+   "key": "q997815-17-story-125h999",
+   "firstQueuedAtMs": 1796067837000,
+   "playedAtMs": 1796067837000
+  },
+  {
+   "key": "q997815-18-story-zwq4uz",
+   "firstQueuedAtMs": 1796067856000,
+   "playedAtMs": 1796067856000
+  },
+  {
+   "key": "q997815-19-story-1bs0ffn",
+   "firstQueuedAtMs": 1796067873000,
+   "playedAtMs": 1796067873000
+  },
+  {
+   "key": "q997815-20-story-18454m4",
+   "firstQueuedAtMs": 1796067985000,
+   "playedAtMs": 1796067985000
+  },
+  {
+   "key": "q997815-21-story-iqycuj",
+   "firstQueuedAtMs": 1796068073000,
+   "playedAtMs": 1796068073000
+  },
+  {
+   "key": "q997815-22-story-zo93zi",
+   "firstQueuedAtMs": 1796068090000,
+   "playedAtMs": 1796068090000
+  },
+  {
+   "key": "q997815-23-story-11em1y2",
+   "firstQueuedAtMs": 1796068102000,
+   "playedAtMs": 1796068102000
+  },
+  {
+   "key": "q997815-24-story-1iya0hl",
+   "firstQueuedAtMs": 1796068130000,
+   "playedAtMs": 1796068130000
+  },
+  {
+   "key": "q997815-26-story-1nwzuzt",
+   "firstQueuedAtMs": 1796068257000,
+   "playedAtMs": 1796068257000
+  },
+  {
+   "key": "q997815-27-story-qpy1u3",
+   "firstQueuedAtMs": 1796068273000,
+   "playedAtMs": 1796068273000
+  },
+  {
+   "key": "q997815-28-story-jwunny",
+   "firstQueuedAtMs": 1796068289000,
+   "playedAtMs": 1796068289000
+  },
+  {
+   "key": "q997815-29-story-1cp2six",
+   "firstQueuedAtMs": 1796068301000,
+   "playedAtMs": 1796068301000
+  },
+  {
+   "key": "q997815-30-story-1mez747",
+   "firstQueuedAtMs": 1796068316000,
+   "playedAtMs": 1796068316000
+  },
+  {
+   "key": "q997815-31-story-zo0zls",
+   "firstQueuedAtMs": 1796068332000,
+   "playedAtMs": 1796068332000
+  },
+  {
+   "key": "q997815-32-story-260nsk",
+   "firstQueuedAtMs": 1796068438000,
+   "playedAtMs": 1796068438000
+  },
+  {
+   "key": "q997815-33-story-7sdqb7",
+   "firstQueuedAtMs": 1796068453000,
+   "playedAtMs": 1796068453000
+  },
+  {
+   "key": "q997815-34-story-upmlr9",
+   "firstQueuedAtMs": 1796068561000,
+   "playedAtMs": 1796068561000
+  },
+  {
+   "key": "q997815-35-story-18xnuct",
+   "firstQueuedAtMs": 1796068587000,
+   "playedAtMs": 1796068587000
+  },
+  {
+   "key": "q997815-36-story-1skojx9",
+   "firstQueuedAtMs": 1796068604000,
+   "playedAtMs": 1796068604000
+  },
+  {
+   "key": "q997815-37-story-1k1hmhx",
+   "firstQueuedAtMs": 1796068614000,
+   "playedAtMs": 1796068614000
   }
  ]
 }
