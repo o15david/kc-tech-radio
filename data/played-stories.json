@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T19:21:36.424Z",
- "lastSyncBucket": 997813,
- "lastSyncCarryInSeconds": 36.00000000000432,
+ "updatedAt": "2026-11-30T19:35:57.063Z",
+ "lastSyncBucket": 997814,
+ "lastSyncCarryInSeconds": 97.20000000000437,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -82289,6 +82289,361 @@
    "key": "q997813-41-story-17jtdls",
    "firstQueuedAtMs": 1796065121000,
    "playedAtMs": 1796065121000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58347",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "74567896",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/marshals-most-wanted-fugitive-wanted-two-rape-charges-republic-mo/",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "74567675",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/college-board-is-latest-victim-possible-ai-hack-heres-what-info-could-be-risk/",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/fort-hood-gunman-asks-federal-judge-to-halt-military-execution",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.kshb.com/investigations/ice-inc/records-reveal-suicide-prevention-failures-before-ice-detainee-deaths",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1046688",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://reason.com/?post_type=podcast&p=8413317",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "rdghnTBDZEyAfp2zeVQs6k",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/what-modis-plan-for-a-bigger-parliament-could-mean-for-india",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1077939",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://9to5google.com/?p=738553",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/animals-and-insects/tsa-unleashes-its-2027-calendar-featuring-its-cutest-working-canines",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "Qa5PFgmoLFAb27xmG32Zvk",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/former-world-boxing-champion-jorge-linares-opens-ice-detention-rcna611999",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92677",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214432",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3234398",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4459220",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33890",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316037",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "news715266661",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/timeline-from-the-2009-fort-hood-shooting-to-nidal-hasans-scheduled-execution",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "news715258285",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "TPBWNBKGIFPE00",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "WP-MKTW-0005373695",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://thehill.com/?p=6247474/",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "TheNextWeb=42cc608cfa36537c60ba2b136c5894b9",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "TPBLB1T9NJLT00",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125013",
+   "firstQueuedAtMs": 1796065200000,
+   "playedAtMs": 1796065200000
+  },
+  {
+   "key": "q997814-2-story-17i46y0",
+   "firstQueuedAtMs": 1796065212000,
+   "playedAtMs": 1796065212000
+  },
+  {
+   "key": "q997814-3-story-18uw07w",
+   "firstQueuedAtMs": 1796065240000,
+   "playedAtMs": 1796065240000
+  },
+  {
+   "key": "q997814-4-story-1pe119e",
+   "firstQueuedAtMs": 1796065288000,
+   "playedAtMs": 1796065288000
+  },
+  {
+   "key": "q997814-5-story-1nwzuzt",
+   "firstQueuedAtMs": 1796065389000,
+   "playedAtMs": 1796065389000
+  },
+  {
+   "key": "q997814-6-story-gp4yxp",
+   "firstQueuedAtMs": 1796065405000,
+   "playedAtMs": 1796065405000
+  },
+  {
+   "key": "q997814-7-story-1jx2rvg",
+   "firstQueuedAtMs": 1796065506000,
+   "playedAtMs": 1796065506000
+  },
+  {
+   "key": "q997814-8-story-1y4fxrp",
+   "firstQueuedAtMs": 1796065519000,
+   "playedAtMs": 1796065519000
+  },
+  {
+   "key": "q997814-9-story-v2wqna",
+   "firstQueuedAtMs": 1796065538000,
+   "playedAtMs": 1796065538000
+  },
+  {
+   "key": "q997814-10-story-gv72bi",
+   "firstQueuedAtMs": 1796065650000,
+   "playedAtMs": 1796065650000
+  },
+  {
+   "key": "q997814-11-story-15o8p7r",
+   "firstQueuedAtMs": 1796065679000,
+   "playedAtMs": 1796065679000
+  },
+  {
+   "key": "q997814-12-story-bm3v4i",
+   "firstQueuedAtMs": 1796065721000,
+   "playedAtMs": 1796065721000
+  },
+  {
+   "key": "q997814-13-story-1qqqgd9",
+   "firstQueuedAtMs": 1796065736000,
+   "playedAtMs": 1796065736000
+  },
+  {
+   "key": "q997814-14-story-3t4x4o",
+   "firstQueuedAtMs": 1796065814000,
+   "playedAtMs": 1796065814000
+  },
+  {
+   "key": "q997814-15-story-1308swe",
+   "firstQueuedAtMs": 1796065832000,
+   "playedAtMs": 1796065832000
+  },
+  {
+   "key": "q997814-16-story-1d2kko6",
+   "firstQueuedAtMs": 1796065851000,
+   "playedAtMs": 1796065851000
+  },
+  {
+   "key": "q997814-17-story-1wyug5f",
+   "firstQueuedAtMs": 1796065864000,
+   "playedAtMs": 1796065864000
+  },
+  {
+   "key": "q997814-18-story-11hedps",
+   "firstQueuedAtMs": 1796065899000,
+   "playedAtMs": 1796065899000
+  },
+  {
+   "key": "q997814-19-story-1vzylz6",
+   "firstQueuedAtMs": 1796065909000,
+   "playedAtMs": 1796065909000
+  },
+  {
+   "key": "q997814-20-story-8lizs",
+   "firstQueuedAtMs": 1796066014000,
+   "playedAtMs": 1796066014000
+  },
+  {
+   "key": "q997814-21-story-aky7d9",
+   "firstQueuedAtMs": 1796066047000,
+   "playedAtMs": 1796066047000
+  },
+  {
+   "key": "q997814-22-story-unru5m",
+   "firstQueuedAtMs": 1796066061000,
+   "playedAtMs": 1796066061000
+  },
+  {
+   "key": "q997814-23-story-68iba0",
+   "firstQueuedAtMs": 1796066132000,
+   "playedAtMs": 1796066132000
+  },
+  {
+   "key": "q997814-24-story-1ys3t1k",
+   "firstQueuedAtMs": 1796066150000,
+   "playedAtMs": 1796066150000
+  },
+  {
+   "key": "q997814-25-story-qwch7b",
+   "firstQueuedAtMs": 1796066255000,
+   "playedAtMs": 1796066255000
+  },
+  {
+   "key": "q997814-26-story-zhlajm",
+   "firstQueuedAtMs": 1796066271000,
+   "playedAtMs": 1796066271000
+  },
+  {
+   "key": "q997814-27-story-dpkp5b",
+   "firstQueuedAtMs": 1796066287000,
+   "playedAtMs": 1796066287000
+  },
+  {
+   "key": "q997814-29-story-as87jk",
+   "firstQueuedAtMs": 1796066407000,
+   "playedAtMs": 1796066407000
+  },
+  {
+   "key": "q997814-30-story-kphecr",
+   "firstQueuedAtMs": 1796066426000,
+   "playedAtMs": 1796066426000
+  },
+  {
+   "key": "q997814-31-story-1po0myd",
+   "firstQueuedAtMs": 1796066531000,
+   "playedAtMs": 1796066531000
+  },
+  {
+   "key": "q997814-32-story-oz9qe",
+   "firstQueuedAtMs": 1796066636000,
+   "playedAtMs": 1796066636000
+  },
+  {
+   "key": "q997814-33-story-102p7qe",
+   "firstQueuedAtMs": 1796066643000,
+   "playedAtMs": 1796066643000
+  },
+  {
+   "key": "q997814-34-story-83j9fr",
+   "firstQueuedAtMs": 1796066658000,
+   "playedAtMs": 1796066658000
+  },
+  {
+   "key": "q997814-35-story-1jsmmph",
+   "firstQueuedAtMs": 1796066663000,
+   "playedAtMs": 1796066663000
+  },
+  {
+   "key": "q997814-36-story-8sfg7g",
+   "firstQueuedAtMs": 1796066752000,
+   "playedAtMs": 1796066752000
+  },
+  {
+   "key": "q997814-37-story-p5efit",
+   "firstQueuedAtMs": 1796066781000,
+   "playedAtMs": 1796066781000
+  },
+  {
+   "key": "q997814-38-story-4f7g4z",
+   "firstQueuedAtMs": 1796066807000,
+   "playedAtMs": 1796066807000
+  },
+  {
+   "key": "q997814-39-story-15ufct",
+   "firstQueuedAtMs": 1796066837000,
+   "playedAtMs": 1796066837000
+  },
+  {
+   "key": "q997814-40-story-1vo56i7",
+   "firstQueuedAtMs": 1796066949000,
+   "playedAtMs": 1796066949000
   }
  ]
 }
