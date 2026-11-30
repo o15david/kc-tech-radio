@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T03:50:32.773Z",
- "lastSyncBucket": 997782,
- "lastSyncCarryInSeconds": 5.80000000000291,
+ "updatedAt": "2026-11-30T04:05:45.311Z",
+ "lastSyncBucket": 997783,
+ "lastSyncCarryInSeconds": 96.00000000000296,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -70739,6 +70739,266 @@
    "key": "q997782-30-story-1rqgh96",
    "firstQueuedAtMs": 1796009270000,
    "playedAtMs": 1796009270000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/amalgamated-bank-hires-morgan-stanley-alum-sean-wright-cso-sustainability/875806/",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "bfaefdf0-7799-406e-8728-30a9f5bdeabf",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.nbcnews.com/sports/nfl/kyle-juszczyk-nick-emmanwori-comments-wife-49ers-seahawks-rcna611911",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://9to5google.com/?p=741000",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338269",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961034",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/kimberling-city-mo-police-increase-patrols-target-impaired-drivers/",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p19#a261129p19",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338289",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "706d1956-2575-4f85-a9c7-9d8326ce9e20",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/california-fines-afterpay-27m/875794/",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4252807/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive.html",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4252841/openclaw-launches-an-ai-performance-benchmark-that-it-argues-is-more-realistic-than-others.html",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "mtp_clip_khanna2028_261129",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961156",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605766",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43777",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92668",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://thehill.com/?p=6246517",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43776",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/umkc-mens-soccer-advances-ncaa-quarterfinals-first-time-ever/",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165819",
+   "firstQueuedAtMs": 1796009400000,
+   "playedAtMs": 1796009400000
+  },
+  {
+   "key": "q997783-2-story-18e25jo",
+   "firstQueuedAtMs": 1796009412000,
+   "playedAtMs": 1796009412000
+  },
+  {
+   "key": "q997783-3-story-azf0sz",
+   "firstQueuedAtMs": 1796009519000,
+   "playedAtMs": 1796009519000
+  },
+  {
+   "key": "q997783-4-story-16j6f71",
+   "firstQueuedAtMs": 1796009647000,
+   "playedAtMs": 1796009647000
+  },
+  {
+   "key": "q997783-5-story-7rr4l2",
+   "firstQueuedAtMs": 1796009673000,
+   "playedAtMs": 1796009673000
+  },
+  {
+   "key": "q997783-6-story-53z5f",
+   "firstQueuedAtMs": 1796009769000,
+   "playedAtMs": 1796009769000
+  },
+  {
+   "key": "q997783-7-story-vr5juq",
+   "firstQueuedAtMs": 1796009870000,
+   "playedAtMs": 1796009870000
+  },
+  {
+   "key": "q997783-8-story-19tl7g5",
+   "firstQueuedAtMs": 1796009982000,
+   "playedAtMs": 1796009982000
+  },
+  {
+   "key": "q997783-9-story-zote5o",
+   "firstQueuedAtMs": 1796010010000,
+   "playedAtMs": 1796010010000
+  },
+  {
+   "key": "q997783-10-story-x428oo",
+   "firstQueuedAtMs": 1796010028000,
+   "playedAtMs": 1796010028000
+  },
+  {
+   "key": "q997783-11-story-az1904",
+   "firstQueuedAtMs": 1796010143000,
+   "playedAtMs": 1796010143000
+  },
+  {
+   "key": "q997783-12-story-6hilxe",
+   "firstQueuedAtMs": 1796010210000,
+   "playedAtMs": 1796010210000
+  },
+  {
+   "key": "q997783-13-story-1rqgh96",
+   "firstQueuedAtMs": 1796010232000,
+   "playedAtMs": 1796010232000
+  },
+  {
+   "key": "q997783-14-story-187r3z",
+   "firstQueuedAtMs": 1796010334000,
+   "playedAtMs": 1796010334000
+  },
+  {
+   "key": "q997783-15-story-b90up3",
+   "firstQueuedAtMs": 1796010344000,
+   "playedAtMs": 1796010344000
+  },
+  {
+   "key": "q997783-16-story-5o1sjn",
+   "firstQueuedAtMs": 1796010447000,
+   "playedAtMs": 1796010447000
+  },
+  {
+   "key": "q997783-17-story-1rin243",
+   "firstQueuedAtMs": 1796010468000,
+   "playedAtMs": 1796010468000
+  },
+  {
+   "key": "q997783-19-story-ci1sv3",
+   "firstQueuedAtMs": 1796010598000,
+   "playedAtMs": 1796010598000
+  },
+  {
+   "key": "q997783-20-story-18ox5bs",
+   "firstQueuedAtMs": 1796010722000,
+   "playedAtMs": 1796010722000
+  },
+  {
+   "key": "q997783-21-story-1fknune",
+   "firstQueuedAtMs": 1796010836000,
+   "playedAtMs": 1796010836000
+  },
+  {
+   "key": "q997783-22-story-17jg9s",
+   "firstQueuedAtMs": 1796010845000,
+   "playedAtMs": 1796010845000
+  },
+  {
+   "key": "q997783-23-story-1l7a67w",
+   "firstQueuedAtMs": 1796010858000,
+   "playedAtMs": 1796010858000
+  },
+  {
+   "key": "q997783-24-story-s9bndx",
+   "firstQueuedAtMs": 1796010880000,
+   "playedAtMs": 1796010880000
+  },
+  {
+   "key": "q997783-25-story-17ovdny",
+   "firstQueuedAtMs": 1796010894000,
+   "playedAtMs": 1796010894000
+  },
+  {
+   "key": "q997783-26-story-13y2szk",
+   "firstQueuedAtMs": 1796010911000,
+   "playedAtMs": 1796010911000
+  },
+  {
+   "key": "q997783-27-story-1z0hsdy",
+   "firstQueuedAtMs": 1796011037000,
+   "playedAtMs": 1796011037000
+  },
+  {
+   "key": "q997783-28-story-127nsvw",
+   "firstQueuedAtMs": 1796011053000,
+   "playedAtMs": 1796011053000
+  },
+  {
+   "key": "q997783-29-story-1hf4pnz",
+   "firstQueuedAtMs": 1796011168000,
+   "playedAtMs": 1796011168000
+  },
+  {
+   "key": "q997783-30-story-15yp3n",
+   "firstQueuedAtMs": 1796011179000,
+   "playedAtMs": 1796011179000
+  },
+  {
+   "key": "q997783-31-story-18rzkjf",
+   "firstQueuedAtMs": 1796011192000,
+   "playedAtMs": 1796011192000
   }
  ]
 }
