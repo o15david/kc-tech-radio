@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T13:43:05.481Z",
- "lastSyncBucket": 997802,
- "lastSyncCarryInSeconds": 40.80000000000382,
+ "updatedAt": "2026-11-30T14:30:25.686Z",
+ "lastSyncBucket": 997804,
+ "lastSyncCarryInSeconds": 14.20000000000391,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -78424,6 +78424,476 @@
    "key": "q997802-51-story-1o3m8y9",
    "firstQueuedAtMs": 1796045296000,
    "playedAtMs": 1796045296000
+  },
+  {
+   "key": "https://siliconprairienews.com/?p=54669",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58333",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/296126",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.ksmu.org/show/weekday-morning-newscast/2026-11-30/weekday-morning-newscast-monday-november-30",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.ksmu.org/show/making-democracy-work/2026-11-30/longtime-volunteer-says-scouting-teaches-youth-about-democracy",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.stlpr.org/government-politics-issues/2026-11-30/watchdog-group-says-data-center-tax-breaks-will-cost-missouri-schools-2-3-billion-over-20-years",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/corrections-officer-killed-thanksgiving-crash-caused-by-alleged-impaired-driver-officials-say/",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/217959/chiefs-news-nfl-expected-to-review-catch-rules-again",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "075c208c-1d90-4d92-97b6-c89d2d22ab84",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/week-ahead-washington-november-29/",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/hy-vee-expands-toys-tots-drive-all-midwest-stores/",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/seven-hospitalized-including-three-children-after-car-crashes-into-home/",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://thehill.com/?p=6248129",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://thehill.com/?p=6243621",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045994",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182296",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230328",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://spacenews.com/?p=629971",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.inc.com/tony-manganiello/nike-wants-investors-to-be-patient-heres-what-every-business-owner-should-consider/91443218",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796668",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=167538//",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689591",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601414-auto-draft/",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133426",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.lightreading.com/ai-machine-learning/aoi-s-2-2b-hyperscaler-deal-spotlights-a-swing-back-to-data-centers",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://www.restaurantdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875842/",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/30/apple-revives-productred-collection-to-help-fight-aids?utm_source=rss",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://thehill.com/?p=6247461",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338589",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "WP-MKTW-0005372700",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "https://payloadspace.com/?p=33852",
+   "firstQueuedAtMs": 1796045400000,
+   "playedAtMs": 1796045400000
+  },
+  {
+   "key": "q997803-2-story-z62ace",
+   "firstQueuedAtMs": 1796045416000,
+   "playedAtMs": 1796045416000
+  },
+  {
+   "key": "q997803-3-story-1ovtkwz",
+   "firstQueuedAtMs": 1796045461000,
+   "playedAtMs": 1796045461000
+  },
+  {
+   "key": "q997803-4-story-16enti4",
+   "firstQueuedAtMs": 1796045475000,
+   "playedAtMs": 1796045475000
+  },
+  {
+   "key": "q997803-5-story-etayuz",
+   "firstQueuedAtMs": 1796045573000,
+   "playedAtMs": 1796045573000
+  },
+  {
+   "key": "q997803-6-story-1tfeb5j",
+   "firstQueuedAtMs": 1796045592000,
+   "playedAtMs": 1796045592000
+  },
+  {
+   "key": "q997803-7-story-1ubxf2b",
+   "firstQueuedAtMs": 1796045693000,
+   "playedAtMs": 1796045693000
+  },
+  {
+   "key": "q997803-8-story-13f44x6",
+   "firstQueuedAtMs": 1796045793000,
+   "playedAtMs": 1796045793000
+  },
+  {
+   "key": "q997803-9-story-1kc85tc",
+   "firstQueuedAtMs": 1796045816000,
+   "playedAtMs": 1796045816000
+  },
+  {
+   "key": "q997803-10-story-6nw9s6",
+   "firstQueuedAtMs": 1796045844000,
+   "playedAtMs": 1796045844000
+  },
+  {
+   "key": "q997803-11-story-jxpb7p",
+   "firstQueuedAtMs": 1796045860000,
+   "playedAtMs": 1796045860000
+  },
+  {
+   "key": "q997803-12-story-l82n84",
+   "firstQueuedAtMs": 1796045868000,
+   "playedAtMs": 1796045868000
+  },
+  {
+   "key": "q997803-13-story-15rlxv8",
+   "firstQueuedAtMs": 1796045887000,
+   "playedAtMs": 1796045887000
+  },
+  {
+   "key": "q997803-14-story-12v0jn0",
+   "firstQueuedAtMs": 1796045998000,
+   "playedAtMs": 1796045998000
+  },
+  {
+   "key": "q997803-15-story-f8g8xa",
+   "firstQueuedAtMs": 1796046044000,
+   "playedAtMs": 1796046044000
+  },
+  {
+   "key": "q997803-16-story-1qucr96",
+   "firstQueuedAtMs": 1796046067000,
+   "playedAtMs": 1796046067000
+  },
+  {
+   "key": "q997803-17-story-4mu7u3",
+   "firstQueuedAtMs": 1796046172000,
+   "playedAtMs": 1796046172000
+  },
+  {
+   "key": "q997803-18-story-1hay0bw",
+   "firstQueuedAtMs": 1796046194000,
+   "playedAtMs": 1796046194000
+  },
+  {
+   "key": "q997803-19-story-pwn2nr",
+   "firstQueuedAtMs": 1796046300000,
+   "playedAtMs": 1796046300000
+  },
+  {
+   "key": "q997803-20-story-1dlah3f",
+   "firstQueuedAtMs": 1796046320000,
+   "playedAtMs": 1796046320000
+  },
+  {
+   "key": "q997803-21-story-1b3awcp",
+   "firstQueuedAtMs": 1796046333000,
+   "playedAtMs": 1796046333000
+  },
+  {
+   "key": "q997803-22-story-1rsj04b",
+   "firstQueuedAtMs": 1796046439000,
+   "playedAtMs": 1796046439000
+  },
+  {
+   "key": "q997803-23-story-1x66rr7",
+   "firstQueuedAtMs": 1796046509000,
+   "playedAtMs": 1796046509000
+  },
+  {
+   "key": "q997803-24-story-oiw1wk",
+   "firstQueuedAtMs": 1796046524000,
+   "playedAtMs": 1796046524000
+  },
+  {
+   "key": "q997803-25-story-1ffzkoo",
+   "firstQueuedAtMs": 1796046533000,
+   "playedAtMs": 1796046533000
+  },
+  {
+   "key": "q997803-27-story-18uu4oz",
+   "firstQueuedAtMs": 1796046657000,
+   "playedAtMs": 1796046657000
+  },
+  {
+   "key": "q997803-28-story-9bq4co",
+   "firstQueuedAtMs": 1796046773000,
+   "playedAtMs": 1796046773000
+  },
+  {
+   "key": "q997803-29-story-aoyms9",
+   "firstQueuedAtMs": 1796046789000,
+   "playedAtMs": 1796046789000
+  },
+  {
+   "key": "q997803-30-story-5mtl9y",
+   "firstQueuedAtMs": 1796046900000,
+   "playedAtMs": 1796046900000
+  },
+  {
+   "key": "q997803-31-story-bf2hm2",
+   "firstQueuedAtMs": 1796046916000,
+   "playedAtMs": 1796046916000
+  },
+  {
+   "key": "q997803-32-story-3ialf4",
+   "firstQueuedAtMs": 1796047024000,
+   "playedAtMs": 1796047024000
+  },
+  {
+   "key": "q997803-33-story-1ayuf8s",
+   "firstQueuedAtMs": 1796047076000,
+   "playedAtMs": 1796047076000
+  },
+  {
+   "key": "q997803-34-story-13voz69",
+   "firstQueuedAtMs": 1796047099000,
+   "playedAtMs": 1796047099000
+  },
+  {
+   "key": "3d7c2ac5-79d1-4499-90a5-63218232048e",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/nigeria-and-togo-seek-50million-for-data-center-investments",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/millions-of-people-live-below-glacial-lakes-that-lack-formal-safety-oversight/",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "74564046",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "74564277",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3250954",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "6b0d862c1454f40001c46cf1",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4458907",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3250626",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/niger-to-fine-chinese-firms-that-produce-and-transport-its-oil-over-revenues",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/30/siri-ai-will-answer-news-queries-after-apple-strikes-deal-with-bbc-cnn-and-more?utm_source=rss",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "74563616",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://wreg.com/?p=3217966",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "humLzM3eQ7NnMRAtTcY4kN",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=960187",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/south-africa-is-on-course-for-investment-grade-by-2028",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752564",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "41482083",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "74563386",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/ramaphosas-political-capital-shrinks-despite-impeachment-win",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://blockclubchicago.org/?p=1108437",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "TPBK33R24U8300",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43450",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192916",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.sci.news/?p=112929",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "cxHBmV2nZBTkTKNhYpZveY",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "c1836e78-a758-4e0c-b6cf-297c2be88763",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://eos.org/?p=252892",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338493",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://thehill.com/?p=6248180",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
+  },
+  {
+   "key": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+   "firstQueuedAtMs": 1796047200000,
+   "playedAtMs": 1796047200000
   }
  ]
 }
