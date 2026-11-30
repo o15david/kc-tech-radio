@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T06:50:36.801Z",
- "lastSyncBucket": 997788,
- "lastSyncCarryInSeconds": 16.000000000003183,
+ "updatedAt": "2026-11-30T07:05:48.974Z",
+ "lastSyncBucket": 997789,
+ "lastSyncCarryInSeconds": 5.200000000003229,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -72649,6 +72649,306 @@
    "key": "q997788-39-story-26r7c2",
    "firstQueuedAtMs": 1796020137000,
    "playedAtMs": 1796020137000
+  },
+  {
+   "key": "https://nondoc.com/?p=63793",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.propublica.org/article/dc-metro-smithsonian-american-history-plan",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230333",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://bigthink.com/starts-with-a-bang/time-amateurs-see-universe-evolve/",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/30/cyber-monday-apple-watch-deals-start-at-just-179?utm_source=rss",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "000001a2-063d-d48e-a1ef-273d5dd60000",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75903",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.propublica.org/article/immigration-domestic-violence",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "74559645",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75899",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "000001a1-fb23-d232-adbf-fb336aa30000",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p3#a261130p3",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5312465",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.3newsnow.com/southwest-iowa/mills-county-supervisors-citation-for-underage-alcohol-possession-dismissed",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.propublica.org/article/carbon-capture-and-storage-climate-models",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "301dfb41-be31-4930-b540-c46a2499021c",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91642893/is-your-company-falling-victim-to-the-ai-language-gap",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.govexec.com/management/2026/11/irs-staff-displaced-jobs-arent-sure-what-happens-next/417385/",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.percona.com/blog/why-mysql-or-is-slower-than-in/",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=386731",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43772",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://signalcleveland.org/?p=87601",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=435644",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/295737",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://www.govexec.com/workforce/2026/11/judge-va-subverting-court-order-union-case/417383/",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://spectrum.ieee.org/mitsubishi-electric-research-lab-ceo",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "https://electrek.co/?p=495812",
+   "firstQueuedAtMs": 1796020200000,
+   "playedAtMs": 1796020200000
+  },
+  {
+   "key": "q997789-2-story-1wtzo7w",
+   "firstQueuedAtMs": 1796020217000,
+   "playedAtMs": 1796020217000
+  },
+  {
+   "key": "q997789-3-story-1u4kcbl",
+   "firstQueuedAtMs": 1796020323000,
+   "playedAtMs": 1796020323000
+  },
+  {
+   "key": "q997789-4-story-1fcjfex",
+   "firstQueuedAtMs": 1796020361000,
+   "playedAtMs": 1796020361000
+  },
+  {
+   "key": "q997789-5-story-1o4otva",
+   "firstQueuedAtMs": 1796020376000,
+   "playedAtMs": 1796020376000
+  },
+  {
+   "key": "q997789-6-story-1k7d83d",
+   "firstQueuedAtMs": 1796020412000,
+   "playedAtMs": 1796020412000
+  },
+  {
+   "key": "q997789-7-story-165n4gh",
+   "firstQueuedAtMs": 1796020534000,
+   "playedAtMs": 1796020534000
+  },
+  {
+   "key": "q997789-8-story-xcgi1n",
+   "firstQueuedAtMs": 1796020539000,
+   "playedAtMs": 1796020539000
+  },
+  {
+   "key": "q997789-9-story-1yy0jrk",
+   "firstQueuedAtMs": 1796020553000,
+   "playedAtMs": 1796020553000
+  },
+  {
+   "key": "q997789-10-story-lfy0hp",
+   "firstQueuedAtMs": 1796020575000,
+   "playedAtMs": 1796020575000
+  },
+  {
+   "key": "q997789-11-story-1umhfss",
+   "firstQueuedAtMs": 1796020689000,
+   "playedAtMs": 1796020689000
+  },
+  {
+   "key": "q997789-12-story-yos4ji",
+   "firstQueuedAtMs": 1796020726000,
+   "playedAtMs": 1796020726000
+  },
+  {
+   "key": "q997789-13-story-a52fx7",
+   "firstQueuedAtMs": 1796020739000,
+   "playedAtMs": 1796020739000
+  },
+  {
+   "key": "q997789-14-story-esbf2r",
+   "firstQueuedAtMs": 1796020847000,
+   "playedAtMs": 1796020847000
+  },
+  {
+   "key": "q997789-15-story-dp1rul",
+   "firstQueuedAtMs": 1796020903000,
+   "playedAtMs": 1796020903000
+  },
+  {
+   "key": "q997789-16-story-1ywr4kj",
+   "firstQueuedAtMs": 1796021016000,
+   "playedAtMs": 1796021016000
+  },
+  {
+   "key": "q997789-17-story-q76qb8",
+   "firstQueuedAtMs": 1796021030000,
+   "playedAtMs": 1796021030000
+  },
+  {
+   "key": "q997789-18-story-1lgr79",
+   "firstQueuedAtMs": 1796021047000,
+   "playedAtMs": 1796021047000
+  },
+  {
+   "key": "q997789-19-story-rgq5xa",
+   "firstQueuedAtMs": 1796021154000,
+   "playedAtMs": 1796021154000
+  },
+  {
+   "key": "q997789-20-story-u22ipz",
+   "firstQueuedAtMs": 1796021177000,
+   "playedAtMs": 1796021177000
+  },
+  {
+   "key": "q997789-21-story-rumj4s",
+   "firstQueuedAtMs": 1796021253000,
+   "playedAtMs": 1796021253000
+  },
+  {
+   "key": "q997789-22-story-10y78ph",
+   "firstQueuedAtMs": 1796021338000,
+   "playedAtMs": 1796021338000
+  },
+  {
+   "key": "q997789-24-story-qkau2j",
+   "firstQueuedAtMs": 1796021476000,
+   "playedAtMs": 1796021476000
+  },
+  {
+   "key": "q997789-25-story-163as1l",
+   "firstQueuedAtMs": 1796021486000,
+   "playedAtMs": 1796021486000
+  },
+  {
+   "key": "q997789-26-story-26r7c2",
+   "firstQueuedAtMs": 1796021546000,
+   "playedAtMs": 1796021546000
+  },
+  {
+   "key": "q997789-27-story-1vuqdps",
+   "firstQueuedAtMs": 1796021656000,
+   "playedAtMs": 1796021656000
+  },
+  {
+   "key": "q997789-28-story-guha0k",
+   "firstQueuedAtMs": 1796021679000,
+   "playedAtMs": 1796021679000
+  },
+  {
+   "key": "q997789-29-story-zbk1mg",
+   "firstQueuedAtMs": 1796021778000,
+   "playedAtMs": 1796021778000
+  },
+  {
+   "key": "q997789-30-story-m06616",
+   "firstQueuedAtMs": 1796021789000,
+   "playedAtMs": 1796021789000
+  },
+  {
+   "key": "q997789-31-story-gx3c0k",
+   "firstQueuedAtMs": 1796021804000,
+   "playedAtMs": 1796021804000
+  },
+  {
+   "key": "q997789-32-story-mr22mt",
+   "firstQueuedAtMs": 1796021885000,
+   "playedAtMs": 1796021885000
+  },
+  {
+   "key": "q997789-33-story-o67lqc",
+   "firstQueuedAtMs": 1796021900000,
+   "playedAtMs": 1796021900000
   }
  ]
 }
