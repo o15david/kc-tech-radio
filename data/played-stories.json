@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T15:01:46.596Z",
- "lastSyncBucket": 997805,
- "lastSyncCarryInSeconds": 80.40000000000396,
+ "updatedAt": "2026-11-30T15:37:08.599Z",
+ "lastSyncBucket": 997806,
+ "lastSyncCarryInSeconds": 20.600000000004002,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -79329,6 +79329,366 @@
    "key": "q997805-48-story-1kr1109",
    "firstQueuedAtMs": 1796050774000,
    "playedAtMs": 1796050774000
+  },
+  {
+   "key": "https://www.kshb.com/politics/immigration/video-shows-man-dragged-from-central-california-market-amid-reported-ice-activity",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/medicaid-recipients-face-uncertainty-over-timing-of-new-work-requirements-despite-states-option-to-delay",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192334",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "8zYD6XYsy3s5SGjiMiiT35",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/30/owc-thunderbolt-go-dock-for-14888-beats-amazons-cyber-monday-deal?utm_source=rss",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.axios.com/2026/11/27/state-income-taxes-high-earners",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "news715252697",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "news715253706",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4433201",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://electrek.co/?p=481248",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "74564705",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.lightreading.com/cable-technology/underwood-and-mataya-join-mediacom",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.lightreading.com/fttx/verizon-in-talks-to-bulk-up-with-6b-fidium-fiber-buy",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084467",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1046453",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/natural-disasters/powerful-7-4-earthquake-rattles-remote-alaska-islands-but-no-tsunami-observed",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1045446",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.inc.com/mark-holland/holiday-hangxiety-sobering-facts-every-business-owner-should-know/91443300",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://9to5google.com/?p=741086",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.quantamagazine.org/?p=169635",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/how-make-holiday-travel-easier-you-age/",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://showme.missouri.edu/?p=87689",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://9to5google.com/?p=741107",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91648361/a-new-2000-tax-deduction-is-available-to-millions-of-americans-most-have-no-idea-it-exists",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/childrens-miracle-network-child-meet-ella-cook-her-family/",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-hears-case-on-title-ix-for-school-employees",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1046511",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/30/apple-pay-global-fund-donations/",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.paymentsdive.com/news/trump-democrats-target-credit-cards-interest-rates-cap-consumer-spending/875695/",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.retaildive.com/news/consumer-sentiment-surges-midterm-elections-conference-board-inflation-trump-economy-fed/875725/",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1553421",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "https://9to5google.com/?p=741089",
+   "firstQueuedAtMs": 1796050800000,
+   "playedAtMs": 1796050800000
+  },
+  {
+   "key": "q997806-2-story-1j7y8w9",
+   "firstQueuedAtMs": 1796050816000,
+   "playedAtMs": 1796050816000
+  },
+  {
+   "key": "q997806-3-story-pcjf40",
+   "firstQueuedAtMs": 1796050834000,
+   "playedAtMs": 1796050834000
+  },
+  {
+   "key": "q997806-4-story-1ts8mq",
+   "firstQueuedAtMs": 1796050846000,
+   "playedAtMs": 1796050846000
+  },
+  {
+   "key": "q997806-5-story-njm6i2",
+   "firstQueuedAtMs": 1796050863000,
+   "playedAtMs": 1796050863000
+  },
+  {
+   "key": "q997806-6-story-1t3b3tb",
+   "firstQueuedAtMs": 1796050881000,
+   "playedAtMs": 1796050881000
+  },
+  {
+   "key": "q997806-7-story-12jdzra",
+   "firstQueuedAtMs": 1796050961000,
+   "playedAtMs": 1796050961000
+  },
+  {
+   "key": "q997806-8-story-1rsjs7s",
+   "firstQueuedAtMs": 1796050970000,
+   "playedAtMs": 1796050970000
+  },
+  {
+   "key": "q997806-9-story-16w06et",
+   "firstQueuedAtMs": 1796051075000,
+   "playedAtMs": 1796051075000
+  },
+  {
+   "key": "q997806-10-story-1fwh5o9",
+   "firstQueuedAtMs": 1796051083000,
+   "playedAtMs": 1796051083000
+  },
+  {
+   "key": "q997806-11-story-9yzw16",
+   "firstQueuedAtMs": 1796051092000,
+   "playedAtMs": 1796051092000
+  },
+  {
+   "key": "q997806-12-story-stbb3v",
+   "firstQueuedAtMs": 1796051107000,
+   "playedAtMs": 1796051107000
+  },
+  {
+   "key": "q997806-13-story-1hoeph8",
+   "firstQueuedAtMs": 1796051220000,
+   "playedAtMs": 1796051220000
+  },
+  {
+   "key": "q997806-14-story-1nszt4x",
+   "firstQueuedAtMs": 1796051237000,
+   "playedAtMs": 1796051237000
+  },
+  {
+   "key": "q997806-15-story-vfj8ru",
+   "firstQueuedAtMs": 1796051348000,
+   "playedAtMs": 1796051348000
+  },
+  {
+   "key": "q997806-16-story-rlfbln",
+   "firstQueuedAtMs": 1796051374000,
+   "playedAtMs": 1796051374000
+  },
+  {
+   "key": "q997806-17-story-93nnrz",
+   "firstQueuedAtMs": 1796051389000,
+   "playedAtMs": 1796051389000
+  },
+  {
+   "key": "q997806-18-story-17at57z",
+   "firstQueuedAtMs": 1796051413000,
+   "playedAtMs": 1796051413000
+  },
+  {
+   "key": "q997806-19-story-1wo5nk4",
+   "firstQueuedAtMs": 1796051524000,
+   "playedAtMs": 1796051524000
+  },
+  {
+   "key": "q997806-20-story-ml955t",
+   "firstQueuedAtMs": 1796051543000,
+   "playedAtMs": 1796051543000
+  },
+  {
+   "key": "q997806-21-story-16kaod3",
+   "firstQueuedAtMs": 1796051636000,
+   "playedAtMs": 1796051636000
+  },
+  {
+   "key": "q997806-22-story-1ouymas",
+   "firstQueuedAtMs": 1796051689000,
+   "playedAtMs": 1796051689000
+  },
+  {
+   "key": "q997806-23-story-14a77yh",
+   "firstQueuedAtMs": 1796051718000,
+   "playedAtMs": 1796051718000
+  },
+  {
+   "key": "q997806-24-story-1x3wli0",
+   "firstQueuedAtMs": 1796051728000,
+   "playedAtMs": 1796051728000
+  },
+  {
+   "key": "q997806-25-story-1as9624",
+   "firstQueuedAtMs": 1796051840000,
+   "playedAtMs": 1796051840000
+  },
+  {
+   "key": "q997806-26-story-aks2wp",
+   "firstQueuedAtMs": 1796051852000,
+   "playedAtMs": 1796051852000
+  },
+  {
+   "key": "q997806-27-story-1ez4ttk",
+   "firstQueuedAtMs": 1796051872000,
+   "playedAtMs": 1796051872000
+  },
+  {
+   "key": "q997806-28-story-cw32dt",
+   "firstQueuedAtMs": 1796051912000,
+   "playedAtMs": 1796051912000
+  },
+  {
+   "key": "q997806-29-story-14aadgg",
+   "firstQueuedAtMs": 1796051928000,
+   "playedAtMs": 1796051928000
+  },
+  {
+   "key": "q997806-30-story-bhvb8",
+   "firstQueuedAtMs": 1796051939000,
+   "playedAtMs": 1796051939000
+  },
+  {
+   "key": "q997806-32-story-1c5qwco",
+   "firstQueuedAtMs": 1796051973000,
+   "playedAtMs": 1796051973000
+  },
+  {
+   "key": "q997806-33-story-s2cr9m",
+   "firstQueuedAtMs": 1796051983000,
+   "playedAtMs": 1796051983000
+  },
+  {
+   "key": "q997806-34-story-1yfyjny",
+   "firstQueuedAtMs": 1796052016000,
+   "playedAtMs": 1796052016000
+  },
+  {
+   "key": "q997806-35-story-1kr1109",
+   "firstQueuedAtMs": 1796052127000,
+   "playedAtMs": 1796052127000
+  },
+  {
+   "key": "q997806-36-story-wsqrzz",
+   "firstQueuedAtMs": 1796052233000,
+   "playedAtMs": 1796052233000
+  },
+  {
+   "key": "q997806-37-story-uuuwrg",
+   "firstQueuedAtMs": 1796052322000,
+   "playedAtMs": 1796052322000
+  },
+  {
+   "key": "q997806-38-story-1u033j8",
+   "firstQueuedAtMs": 1796052329000,
+   "playedAtMs": 1796052329000
+  },
+  {
+   "key": "q997806-39-story-16x46wg",
+   "firstQueuedAtMs": 1796052348000,
+   "playedAtMs": 1796052348000
+  },
+  {
+   "key": "q997806-40-story-1ey5ukg",
+   "firstQueuedAtMs": 1796052467000,
+   "playedAtMs": 1796052467000
+  },
+  {
+   "key": "q997806-41-story-1tq3hu9",
+   "firstQueuedAtMs": 1796052484000,
+   "playedAtMs": 1796052484000
   }
  ]
 }
