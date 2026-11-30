@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T21:50:49.549Z",
- "lastSyncBucket": 997818,
- "lastSyncCarryInSeconds": 8.000000000004547,
+ "updatedAt": "2026-11-30T22:10:39.593Z",
+ "lastSyncBucket": 997819,
+ "lastSyncCarryInSeconds": 4.200000000004593,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -84074,6 +84074,366 @@
    "key": "q997818-39-story-iuskjp",
    "firstQueuedAtMs": 1796074108000,
    "playedAtMs": 1796074108000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/your-side-how-give-wisely-this-giving-tuesday/",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/quebec-court-ruling-allows-lawmakers-to-skip-swearing-allegiance-to-king-charles-iii",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "5DBPzjyESRj3dGGfRKWwX",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.nbcnews.com/health/health-news/flu-cases-rising-2026-explained-rcna612041",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=topic&p=1529593",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.thefp.com/p/douglas-murray-what-the-washington",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6136922",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "TPC48KKGIFPC00",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=321720",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=320822",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://reason.com/?p=8413371",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337356",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284846",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.missourinet.com/?p=178074",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338962",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://abcnews.com/Entertainment/wireStory/thomas-noguchi-coroner-probed-deaths-marilyn-monroe-rfk-138543763",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251698",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://9to5google.com/?p=740817",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p46#a261130p46",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/sponsored-place-springfield-brewing-company-is-ready-holidays/",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "d5e6a4ae-0754-4c62-accd-038d43b11726",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "Lr5ghBWpagQKKeoaCGKjfh",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-11-30/u-s-farms-rely-on-complex-machines-but-there-arent-enough-workers-who-know-how-to-fix-them",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1081997",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "WP-MKTW-0005373997",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337416",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "WP-MKTW-0005374458",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4434795",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=321560",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/30/third-developer-betas-of-ios-273-macos-273-are-out-now?utm_source=rss",
+   "firstQueuedAtMs": 1796074200000,
+   "playedAtMs": 1796074200000
+  },
+  {
+   "key": "q997819-2-story-1p472nk",
+   "firstQueuedAtMs": 1796074215000,
+   "playedAtMs": 1796074215000
+  },
+  {
+   "key": "q997819-3-story-vthn97",
+   "firstQueuedAtMs": 1796074243000,
+   "playedAtMs": 1796074243000
+  },
+  {
+   "key": "q997819-4-story-17qsl3j",
+   "firstQueuedAtMs": 1796074290000,
+   "playedAtMs": 1796074290000
+  },
+  {
+   "key": "q997819-5-story-66panw",
+   "firstQueuedAtMs": 1796074309000,
+   "playedAtMs": 1796074309000
+  },
+  {
+   "key": "q997819-6-story-1h2ojm0",
+   "firstQueuedAtMs": 1796074331000,
+   "playedAtMs": 1796074331000
+  },
+  {
+   "key": "q997819-7-story-l5r73h",
+   "firstQueuedAtMs": 1796074435000,
+   "playedAtMs": 1796074435000
+  },
+  {
+   "key": "q997819-8-story-95kupx",
+   "firstQueuedAtMs": 1796074452000,
+   "playedAtMs": 1796074452000
+  },
+  {
+   "key": "q997819-9-story-15wi4b1",
+   "firstQueuedAtMs": 1796074466000,
+   "playedAtMs": 1796074466000
+  },
+  {
+   "key": "q997819-10-story-nxn3nu",
+   "firstQueuedAtMs": 1796074482000,
+   "playedAtMs": 1796074482000
+  },
+  {
+   "key": "q997819-11-story-frqt49",
+   "firstQueuedAtMs": 1796074585000,
+   "playedAtMs": 1796074585000
+  },
+  {
+   "key": "q997819-12-story-12j5a5",
+   "firstQueuedAtMs": 1796074686000,
+   "playedAtMs": 1796074686000
+  },
+  {
+   "key": "q997819-13-story-xx0his",
+   "firstQueuedAtMs": 1796074703000,
+   "playedAtMs": 1796074703000
+  },
+  {
+   "key": "q997819-14-story-tq8wxg",
+   "firstQueuedAtMs": 1796074718000,
+   "playedAtMs": 1796074718000
+  },
+  {
+   "key": "q997819-15-story-lxch9z",
+   "firstQueuedAtMs": 1796074737000,
+   "playedAtMs": 1796074737000
+  },
+  {
+   "key": "q997819-16-story-rxm9on",
+   "firstQueuedAtMs": 1796074839000,
+   "playedAtMs": 1796074839000
+  },
+  {
+   "key": "q997819-17-story-zi8dkz",
+   "firstQueuedAtMs": 1796074854000,
+   "playedAtMs": 1796074854000
+  },
+  {
+   "key": "q997819-18-story-ibhn9c",
+   "firstQueuedAtMs": 1796074867000,
+   "playedAtMs": 1796074867000
+  },
+  {
+   "key": "q997819-19-story-1hb9tmr",
+   "firstQueuedAtMs": 1796074923000,
+   "playedAtMs": 1796074923000
+  },
+  {
+   "key": "q997819-20-story-1mm2skf",
+   "firstQueuedAtMs": 1796075042000,
+   "playedAtMs": 1796075042000
+  },
+  {
+   "key": "q997819-21-story-1gq6vxv",
+   "firstQueuedAtMs": 1796075064000,
+   "playedAtMs": 1796075064000
+  },
+  {
+   "key": "q997819-22-story-xxms4l",
+   "firstQueuedAtMs": 1796075181000,
+   "playedAtMs": 1796075181000
+  },
+  {
+   "key": "q997819-23-story-s2barm",
+   "firstQueuedAtMs": 1796075254000,
+   "playedAtMs": 1796075254000
+  },
+  {
+   "key": "q997819-24-story-u6eswa",
+   "firstQueuedAtMs": 1796075283000,
+   "playedAtMs": 1796075283000
+  },
+  {
+   "key": "q997819-25-story-1nrkcoq",
+   "firstQueuedAtMs": 1796075311000,
+   "playedAtMs": 1796075311000
+  },
+  {
+   "key": "q997819-27-story-18j7d1e",
+   "firstQueuedAtMs": 1796075369000,
+   "playedAtMs": 1796075369000
+  },
+  {
+   "key": "q997819-28-story-5xqs8f",
+   "firstQueuedAtMs": 1796075381000,
+   "playedAtMs": 1796075381000
+  },
+  {
+   "key": "q997819-29-story-4uugt4",
+   "firstQueuedAtMs": 1796075498000,
+   "playedAtMs": 1796075498000
+  },
+  {
+   "key": "q997819-30-story-crbw76",
+   "firstQueuedAtMs": 1796075514000,
+   "playedAtMs": 1796075514000
+  },
+  {
+   "key": "q997819-31-story-1ymq08c",
+   "firstQueuedAtMs": 1796075590000,
+   "playedAtMs": 1796075590000
+  },
+  {
+   "key": "q997819-32-story-j6njnc",
+   "firstQueuedAtMs": 1796075609000,
+   "playedAtMs": 1796075609000
+  },
+  {
+   "key": "q997819-33-story-1tpn8hd",
+   "firstQueuedAtMs": 1796075621000,
+   "playedAtMs": 1796075621000
+  },
+  {
+   "key": "q997819-34-story-1c3ikc6",
+   "firstQueuedAtMs": 1796075643000,
+   "playedAtMs": 1796075643000
+  },
+  {
+   "key": "q997819-35-story-1gbw4ef",
+   "firstQueuedAtMs": 1796075654000,
+   "playedAtMs": 1796075654000
+  },
+  {
+   "key": "q997819-36-story-j7q7ub",
+   "firstQueuedAtMs": 1796075668000,
+   "playedAtMs": 1796075668000
+  },
+  {
+   "key": "q997819-37-story-1nl7i8f",
+   "firstQueuedAtMs": 1796075690000,
+   "playedAtMs": 1796075690000
+  },
+  {
+   "key": "q997819-38-story-1gg8xif",
+   "firstQueuedAtMs": 1796075713000,
+   "playedAtMs": 1796075713000
+  },
+  {
+   "key": "q997819-39-story-1w5qkbl",
+   "firstQueuedAtMs": 1796075729000,
+   "playedAtMs": 1796075729000
+  },
+  {
+   "key": "q997819-40-story-gh6wyd",
+   "firstQueuedAtMs": 1796075748000,
+   "playedAtMs": 1796075748000
+  },
+  {
+   "key": "q997819-41-story-jerrxn",
+   "firstQueuedAtMs": 1796075765000,
+   "playedAtMs": 1796075765000
+  },
+  {
+   "key": "q997819-42-story-16v8arv",
+   "firstQueuedAtMs": 1796075878000,
+   "playedAtMs": 1796075878000
   }
  ]
 }
