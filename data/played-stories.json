@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-29T23:59:17.962Z",
- "lastSyncBucket": 997774,
- "lastSyncCarryInSeconds": 12.200000000002547,
+ "updatedAt": "2026-11-30T00:08:10.184Z",
+ "lastSyncBucket": 997775,
+ "lastSyncCarryInSeconds": 87.40000000000259,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -67544,6 +67544,466 @@
    "key": "q997774-44-story-68bxy4",
    "firstQueuedAtMs": 1795994901000,
    "playedAtMs": 1795994901000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192846",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/29/merry-market-brings-local-artists-holiday-shopping-city-market/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213682",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "Rmy57TdDn3Af9KiiH4CeEg",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213715",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "74558440",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=335038",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3195373",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4431905",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://lobste.rs/s/6eokxr",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://lobste.rs/s/uxrpca",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://radar.cloudflare.com/post-quantum",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "TPAEM1R24U8V00",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.ksn.com/news/national-world/aclu-sues-trump-administration-over-investigations-into-online-ice-critics/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2328833/nasa-sending-mars-rovers-backups-to-the-moon/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4431894",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "7Qc73uR37VKp68HKPd3zAJ",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://themaneater.com/?p=138136",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86652",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326711/oil-tanker-sizes-how-much-each-can-carry/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283542",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://9to5google.com/?p=740363",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.supplychaindive.com/news/molson-coors-primo-brands-use-fuel-hedging-to-tackle-logistics-costs/875552/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=435591",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://9to5toys.com/2026/11/25/today-google-play-deals-app-deals-stardew-valley/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://electrek.co/?p=495794",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6132459",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.defensenews.com/news/2026/11/25/estimates-of-russians-killed-in-ukraine-surpass-all-combined-us-war-deaths-since-wwi/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.therobotreport.com/?p=590372",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/frozen-beef-supplies-rise-pork-belly-stocks-surge-34-",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://www.highereddive.com/news/how-colleges-and-schools-can-grow-career-focused-dual-enrollment/875769/",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=101880",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6132444",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "1460451",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86649",
+   "firstQueuedAtMs": 1795995000000,
+   "playedAtMs": 1795995000000
+  },
+  {
+   "key": "q997775-2-story-mjcrek",
+   "firstQueuedAtMs": 1795995012000,
+   "playedAtMs": 1795995012000
+  },
+  {
+   "key": "q997775-3-story-7ksa6d",
+   "firstQueuedAtMs": 1795995017000,
+   "playedAtMs": 1795995017000
+  },
+  {
+   "key": "q997775-4-story-p4m5tj",
+   "firstQueuedAtMs": 1795995042000,
+   "playedAtMs": 1795995042000
+  },
+  {
+   "key": "q997775-5-story-vxpwv2",
+   "firstQueuedAtMs": 1795995076000,
+   "playedAtMs": 1795995076000
+  },
+  {
+   "key": "q997775-6-story-d4oo8s",
+   "firstQueuedAtMs": 1795995081000,
+   "playedAtMs": 1795995081000
+  },
+  {
+   "key": "q997775-7-story-xruv8g",
+   "firstQueuedAtMs": 1795995086000,
+   "playedAtMs": 1795995086000
+  },
+  {
+   "key": "q997775-8-story-1uq5vyb",
+   "firstQueuedAtMs": 1795995091000,
+   "playedAtMs": 1795995091000
+  },
+  {
+   "key": "q997775-9-story-1i23nei",
+   "firstQueuedAtMs": 1795995096000,
+   "playedAtMs": 1795995096000
+  },
+  {
+   "key": "q997775-10-story-ry4us0",
+   "firstQueuedAtMs": 1795995101000,
+   "playedAtMs": 1795995101000
+  },
+  {
+   "key": "q997775-11-story-1fhwacy",
+   "firstQueuedAtMs": 1795995114000,
+   "playedAtMs": 1795995114000
+  },
+  {
+   "key": "q997775-12-story-1b40zjf",
+   "firstQueuedAtMs": 1795995131000,
+   "playedAtMs": 1795995131000
+  },
+  {
+   "key": "q997775-13-story-10i92rj",
+   "firstQueuedAtMs": 1795995164000,
+   "playedAtMs": 1795995164000
+  },
+  {
+   "key": "q997775-14-story-148vn74",
+   "firstQueuedAtMs": 1795995283000,
+   "playedAtMs": 1795995283000
+  },
+  {
+   "key": "q997775-15-story-1w03t9g",
+   "firstQueuedAtMs": 1795995296000,
+   "playedAtMs": 1795995296000
+  },
+  {
+   "key": "q997775-16-story-ghsaxv",
+   "firstQueuedAtMs": 1795995315000,
+   "playedAtMs": 1795995315000
+  },
+  {
+   "key": "q997775-17-story-jsjnuc",
+   "firstQueuedAtMs": 1795995322000,
+   "playedAtMs": 1795995322000
+  },
+  {
+   "key": "q997775-18-story-1d20qfv",
+   "firstQueuedAtMs": 1795995336000,
+   "playedAtMs": 1795995336000
+  },
+  {
+   "key": "q997775-19-story-vn7o2g",
+   "firstQueuedAtMs": 1795995355000,
+   "playedAtMs": 1795995355000
+  },
+  {
+   "key": "q997775-20-story-fcalhk",
+   "firstQueuedAtMs": 1795995441000,
+   "playedAtMs": 1795995441000
+  },
+  {
+   "key": "q997775-21-story-jgpz1j",
+   "firstQueuedAtMs": 1795995453000,
+   "playedAtMs": 1795995453000
+  },
+  {
+   "key": "q997775-22-story-3c9391",
+   "firstQueuedAtMs": 1795995475000,
+   "playedAtMs": 1795995475000
+  },
+  {
+   "key": "q997775-23-story-pxnsaa",
+   "firstQueuedAtMs": 1795995489000,
+   "playedAtMs": 1795995489000
+  },
+  {
+   "key": "q997775-24-story-bzp7wr",
+   "firstQueuedAtMs": 1795995587000,
+   "playedAtMs": 1795995587000
+  },
+  {
+   "key": "q997775-25-story-176rlfy",
+   "firstQueuedAtMs": 1795995686000,
+   "playedAtMs": 1795995686000
+  },
+  {
+   "key": "q997775-26-story-p9dnro",
+   "firstQueuedAtMs": 1795995715000,
+   "playedAtMs": 1795995715000
+  },
+  {
+   "key": "q997775-27-story-1yz8iqk",
+   "firstQueuedAtMs": 1795995765000,
+   "playedAtMs": 1795995765000
+  },
+  {
+   "key": "q997775-28-story-hcfnw2",
+   "firstQueuedAtMs": 1795995789000,
+   "playedAtMs": 1795995789000
+  },
+  {
+   "key": "q997775-29-story-152r62m",
+   "firstQueuedAtMs": 1795995808000,
+   "playedAtMs": 1795995808000
+  },
+  {
+   "key": "q997775-30-story-nw4uje",
+   "firstQueuedAtMs": 1795995916000,
+   "playedAtMs": 1795995916000
+  },
+  {
+   "key": "q997775-31-story-1t6ijhm",
+   "firstQueuedAtMs": 1795996012000,
+   "playedAtMs": 1795996012000
+  },
+  {
+   "key": "q997775-32-story-1gp80d2",
+   "firstQueuedAtMs": 1795996022000,
+   "playedAtMs": 1795996022000
+  },
+  {
+   "key": "q997775-33-story-fbv3qz",
+   "firstQueuedAtMs": 1795996037000,
+   "playedAtMs": 1795996037000
+  },
+  {
+   "key": "q997775-34-story-h2cwp4",
+   "firstQueuedAtMs": 1795996055000,
+   "playedAtMs": 1795996055000
+  },
+  {
+   "key": "q997775-35-story-150ebhs",
+   "firstQueuedAtMs": 1795996074000,
+   "playedAtMs": 1795996074000
+  },
+  {
+   "key": "q997775-36-story-18kwfre",
+   "firstQueuedAtMs": 1795996087000,
+   "playedAtMs": 1795996087000
+  },
+  {
+   "key": "q997775-37-story-1fkjul0",
+   "firstQueuedAtMs": 1795996107000,
+   "playedAtMs": 1795996107000
+  },
+  {
+   "key": "q997775-38-story-lt3y36",
+   "firstQueuedAtMs": 1795996125000,
+   "playedAtMs": 1795996125000
+  },
+  {
+   "key": "q997775-39-story-1tppr4v",
+   "firstQueuedAtMs": 1795996142000,
+   "playedAtMs": 1795996142000
+  },
+  {
+   "key": "q997775-41-story-1957n3k",
+   "firstQueuedAtMs": 1795996180000,
+   "playedAtMs": 1795996180000
+  },
+  {
+   "key": "q997775-42-story-1hj81z8",
+   "firstQueuedAtMs": 1795996198000,
+   "playedAtMs": 1795996198000
+  },
+  {
+   "key": "q997775-43-story-eaakrg",
+   "firstQueuedAtMs": 1795996311000,
+   "playedAtMs": 1795996311000
+  },
+  {
+   "key": "q997775-44-story-1ql8q4l",
+   "firstQueuedAtMs": 1795996327000,
+   "playedAtMs": 1795996327000
+  },
+  {
+   "key": "q997775-45-story-8xqfs3",
+   "firstQueuedAtMs": 1795996442000,
+   "playedAtMs": 1795996442000
+  },
+  {
+   "key": "q997775-46-story-uycgtw",
+   "firstQueuedAtMs": 1795996562000,
+   "playedAtMs": 1795996562000
+  },
+  {
+   "key": "q997775-47-story-jyhg8l",
+   "firstQueuedAtMs": 1795996581000,
+   "playedAtMs": 1795996581000
+  },
+  {
+   "key": "q997775-48-story-xkrspx",
+   "firstQueuedAtMs": 1795996690000,
+   "playedAtMs": 1795996690000
+  },
+  {
+   "key": "q997775-49-story-1cgb8t9",
+   "firstQueuedAtMs": 1795996706000,
+   "playedAtMs": 1795996706000
+  },
+  {
+   "key": "q997775-50-story-q0mhl1",
+   "firstQueuedAtMs": 1795996733000,
+   "playedAtMs": 1795996733000
   }
  ]
 }
