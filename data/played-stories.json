@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T04:21:03.991Z",
- "lastSyncBucket": 997783,
- "lastSyncCarryInSeconds": 96.00000000000296,
+ "updatedAt": "2026-11-30T04:35:43.549Z",
+ "lastSyncBucket": 997784,
+ "lastSyncCarryInSeconds": 76.200000000003,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -70999,6 +70999,326 @@
    "key": "q997783-31-story-18rzkjf",
    "firstQueuedAtMs": 1796011192000,
    "playedAtMs": 1796011192000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3213787",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://abcnews.com/US/magnitude-75-earthquake-alaskas-aleutian-islands-prompts-tsunami/story?id=138523925",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://lobste.rs/s/6ymvpf",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338352",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://kcsoccerjournal.com/?p=8848",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3233167",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413212",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/how-old-photos-tossed-hawaii-were-returned-relatives-chicago/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.techmeme.com/261129/p20#a261129p20",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/297050",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20168",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://thehill.com/?p=6247818",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.propublica.org/article/donald-trump-jr-hadrian-pentagon-loan",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.defenseone.com/business/2026/11/program-looks-build-shipbuilding-defense-manufacturing-capability-hawaii/417440/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/24/nx-s1-6051029/how-high-technology-is-changing-cargo-crime",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.nextgov.com/cybersecurity/2026/11/cia-odni-unclassified-intelligence-system-hacked/417438/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.healthcaredive.com/news/rural-health-orgs-keep-pace-with-chronic-care-demand-but-medicaid-cuts-cou/875567/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796177",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689548",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.twz.com/?p=6610579",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.paymentsdive.com/news/cap-one-pursues-payments-modernization/875673/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=435668",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.highereddive.com/news/dol-flips-independent-contractor-switch-back-with-new-final-rule/875696/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.highereddive.com/news/syracuse-university-adds-ai-review-to-undergraduate-admissions/875674/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.highereddive.com/news/court-approves-54m-bankruptcy-sale-of-bacone-college-assets/875691/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283529",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/chiefs-bench-harrison-butker-turn-justin-tucker-kick-thursday-night-against-rams/",
+   "firstQueuedAtMs": 1796011200000,
+   "playedAtMs": 1796011200000
+  },
+  {
+   "key": "q997784-2-story-zote5o",
+   "firstQueuedAtMs": 1796011214000,
+   "playedAtMs": 1796011214000
+  },
+  {
+   "key": "q997784-3-story-1dmjof0",
+   "firstQueuedAtMs": 1796011232000,
+   "playedAtMs": 1796011232000
+  },
+  {
+   "key": "q997784-4-story-w9l9zq",
+   "firstQueuedAtMs": 1796011257000,
+   "playedAtMs": 1796011257000
+  },
+  {
+   "key": "q997784-5-story-nd7woy",
+   "firstQueuedAtMs": 1796011343000,
+   "playedAtMs": 1796011343000
+  },
+  {
+   "key": "q997784-6-story-ci1sv3",
+   "firstQueuedAtMs": 1796011371000,
+   "playedAtMs": 1796011371000
+  },
+  {
+   "key": "q997784-7-story-1ukfvt9",
+   "firstQueuedAtMs": 1796011495000,
+   "playedAtMs": 1796011495000
+  },
+  {
+   "key": "q997784-8-story-18ox5bs",
+   "firstQueuedAtMs": 1796011622000,
+   "playedAtMs": 1796011622000
+  },
+  {
+   "key": "q997784-9-story-17jg9s",
+   "firstQueuedAtMs": 1796011736000,
+   "playedAtMs": 1796011736000
+  },
+  {
+   "key": "q997784-10-story-1l7a67w",
+   "firstQueuedAtMs": 1796011749000,
+   "playedAtMs": 1796011749000
+  },
+  {
+   "key": "q997784-11-story-s9bndx",
+   "firstQueuedAtMs": 1796011771000,
+   "playedAtMs": 1796011771000
+  },
+  {
+   "key": "q997784-12-story-17ovdny",
+   "firstQueuedAtMs": 1796011785000,
+   "playedAtMs": 1796011785000
+  },
+  {
+   "key": "q997784-13-story-13y2szk",
+   "firstQueuedAtMs": 1796011802000,
+   "playedAtMs": 1796011802000
+  },
+  {
+   "key": "q997784-14-story-187r3z",
+   "firstQueuedAtMs": 1796011928000,
+   "playedAtMs": 1796011928000
+  },
+  {
+   "key": "q997784-15-story-127nsvw",
+   "firstQueuedAtMs": 1796011938000,
+   "playedAtMs": 1796011938000
+  },
+  {
+   "key": "q997784-16-story-5o1sjn",
+   "firstQueuedAtMs": 1796012053000,
+   "playedAtMs": 1796012053000
+  },
+  {
+   "key": "q997784-17-story-15yp3n",
+   "firstQueuedAtMs": 1796012074000,
+   "playedAtMs": 1796012074000
+  },
+  {
+   "key": "q997784-18-story-1rhc5v5",
+   "firstQueuedAtMs": 1796012087000,
+   "playedAtMs": 1796012087000
+  },
+  {
+   "key": "q997784-19-story-18rzkjf",
+   "firstQueuedAtMs": 1796012160000,
+   "playedAtMs": 1796012160000
+  },
+  {
+   "key": "q997784-20-story-18lyqds",
+   "firstQueuedAtMs": 1796012280000,
+   "playedAtMs": 1796012280000
+  },
+  {
+   "key": "q997784-21-story-37jfre",
+   "firstQueuedAtMs": 1796012296000,
+   "playedAtMs": 1796012296000
+  },
+  {
+   "key": "q997784-22-story-9kfght",
+   "firstQueuedAtMs": 1796012311000,
+   "playedAtMs": 1796012311000
+  },
+  {
+   "key": "q997784-23-story-1snb90j",
+   "firstQueuedAtMs": 1796012326000,
+   "playedAtMs": 1796012326000
+  },
+  {
+   "key": "q997784-25-story-1fknune",
+   "firstQueuedAtMs": 1796012446000,
+   "playedAtMs": 1796012446000
+  },
+  {
+   "key": "q997784-26-story-1s3wqgg",
+   "firstQueuedAtMs": 1796012455000,
+   "playedAtMs": 1796012455000
+  },
+  {
+   "key": "q997784-27-story-1z0hsdy",
+   "firstQueuedAtMs": 1796012489000,
+   "playedAtMs": 1796012489000
+  },
+  {
+   "key": "q997784-28-story-fm002d",
+   "firstQueuedAtMs": 1796012505000,
+   "playedAtMs": 1796012505000
+  },
+  {
+   "key": "q997784-29-story-ik8hcc",
+   "firstQueuedAtMs": 1796012527000,
+   "playedAtMs": 1796012527000
+  },
+  {
+   "key": "q997784-30-story-bj0ge2",
+   "firstQueuedAtMs": 1796012542000,
+   "playedAtMs": 1796012542000
+  },
+  {
+   "key": "q997784-31-story-bt0231",
+   "firstQueuedAtMs": 1796012591000,
+   "playedAtMs": 1796012591000
+  },
+  {
+   "key": "q997784-32-story-1rin243",
+   "firstQueuedAtMs": 1796012690000,
+   "playedAtMs": 1796012690000
+  },
+  {
+   "key": "q997784-33-story-1hf4pnz",
+   "firstQueuedAtMs": 1796012809000,
+   "playedAtMs": 1796012809000
+  },
+  {
+   "key": "q997784-34-story-190vbtc",
+   "firstQueuedAtMs": 1796012820000,
+   "playedAtMs": 1796012820000
+  },
+  {
+   "key": "q997784-35-story-ros4j4",
+   "firstQueuedAtMs": 1796012832000,
+   "playedAtMs": 1796012832000
   }
  ]
 }
