@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T04:50:37.960Z",
- "lastSyncBucket": 997784,
- "lastSyncCarryInSeconds": 76.200000000003,
+ "updatedAt": "2026-11-30T05:05:50.342Z",
+ "lastSyncBucket": 997785,
+ "lastSyncCarryInSeconds": 89.40000000000305,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -71319,6 +71319,371 @@
    "key": "q997784-35-story-ros4j4",
    "firstQueuedAtMs": 1796012832000,
    "playedAtMs": 1796012832000
+  },
+  {
+   "key": "74559462",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/toddler-need-new-kidney-parents-asking-help-finding-one/",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413219",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/cybersecurity-expert-offers-tips-you-can-use-prepare-outages-disruptions-technology/",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://kcsoccerjournal.com/?p=8855",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "108560501",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/30/amazons-599-macbook-neo-deal-ends-on-cyber-monday?utm_source=rss",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "74559348",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://lobste.rs/s/uw0ysw",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338217",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326690/suvs-ranked-best-to-worst-cargo-space-behind-third-row/",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2326562/mercedes-300sl-gullwing-top-speed-final-drive-ratio/",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://maritime-executive.com/article/historic-great-lakes-bulker-set-to-depart-for-boneyard",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=386740",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.healthcaredive.com/news/a-quarter-of-physicians-eye-the-exit-and-its-not-just-burnout-survey/875700/",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.nbcnews.com/select/shopping/apple-black-friday-deals-2026-rcna611459",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://electrek.co/?p=495916",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43775",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43774",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "000001a2-1a2a-d8aa-a5f6-fe3aa3950000",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445552",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/29/4-year-old-girl-kicked-head-by-horse-while-visiting-family-thanksgiving/",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.societyforscience.org/?p=68692",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "000001a1-fb8d-db63-a9f5-ff8d422f0000",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.thefp.com/p/artificial-intelligence-dark-age-broken-institutions",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91731",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445549",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.thefp.com/p/rod-dreher-new-christian-right-nationalism-politics",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=170054",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.understandingai.org/p/an-anthropic-mathematician-just-solved",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://www.fooddive.com/news/Smucker-uncrustables-shortage-supply-demand-capacity/875662/",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92666",
+   "firstQueuedAtMs": 1796013000000,
+   "playedAtMs": 1796013000000
+  },
+  {
+   "key": "q997785-2-story-15lhuid",
+   "firstQueuedAtMs": 1796013011000,
+   "playedAtMs": 1796013011000
+  },
+  {
+   "key": "q997785-3-story-1g4j95q",
+   "firstQueuedAtMs": 1796013114000,
+   "playedAtMs": 1796013114000
+  },
+  {
+   "key": "q997785-4-story-w9l9zq",
+   "firstQueuedAtMs": 1796013150000,
+   "playedAtMs": 1796013150000
+  },
+  {
+   "key": "q997785-5-story-1z0hsdy",
+   "firstQueuedAtMs": 1796013236000,
+   "playedAtMs": 1796013236000
+  },
+  {
+   "key": "q997785-6-story-1r4hxox",
+   "firstQueuedAtMs": 1796013252000,
+   "playedAtMs": 1796013252000
+  },
+  {
+   "key": "q997785-7-story-kffcpc",
+   "firstQueuedAtMs": 1796013272000,
+   "playedAtMs": 1796013272000
+  },
+  {
+   "key": "q997785-8-story-1f578nq",
+   "firstQueuedAtMs": 1796013288000,
+   "playedAtMs": 1796013288000
+  },
+  {
+   "key": "q997785-9-story-1s3wqgg",
+   "firstQueuedAtMs": 1796013309000,
+   "playedAtMs": 1796013309000
+  },
+  {
+   "key": "q997785-10-story-fm002d",
+   "firstQueuedAtMs": 1796013343000,
+   "playedAtMs": 1796013343000
+  },
+  {
+   "key": "q997785-11-story-1hf4pnz",
+   "firstQueuedAtMs": 1796013365000,
+   "playedAtMs": 1796013365000
+  },
+  {
+   "key": "q997785-12-story-ik8hcc",
+   "firstQueuedAtMs": 1796013376000,
+   "playedAtMs": 1796013376000
+  },
+  {
+   "key": "q997785-13-story-bj0ge2",
+   "firstQueuedAtMs": 1796013391000,
+   "playedAtMs": 1796013391000
+  },
+  {
+   "key": "q997785-14-story-bt0231",
+   "firstQueuedAtMs": 1796013440000,
+   "playedAtMs": 1796013440000
+  },
+  {
+   "key": "q997785-15-story-1mck2tx",
+   "firstQueuedAtMs": 1796013539000,
+   "playedAtMs": 1796013539000
+  },
+  {
+   "key": "q997785-16-story-190vbtc",
+   "firstQueuedAtMs": 1796013553000,
+   "playedAtMs": 1796013553000
+  },
+  {
+   "key": "q997785-17-story-ros4j4",
+   "firstQueuedAtMs": 1796013565000,
+   "playedAtMs": 1796013565000
+  },
+  {
+   "key": "q997785-18-story-h880vu",
+   "firstQueuedAtMs": 1796013648000,
+   "playedAtMs": 1796013648000
+  },
+  {
+   "key": "q997785-19-story-qetf1f",
+   "firstQueuedAtMs": 1796013747000,
+   "playedAtMs": 1796013747000
+  },
+  {
+   "key": "q997785-20-story-1xo2j4y",
+   "firstQueuedAtMs": 1796013756000,
+   "playedAtMs": 1796013756000
+  },
+  {
+   "key": "q997785-21-story-1rhc5v5",
+   "firstQueuedAtMs": 1796013869000,
+   "playedAtMs": 1796013869000
+  },
+  {
+   "key": "q997785-22-story-iuayry",
+   "firstQueuedAtMs": 1796013942000,
+   "playedAtMs": 1796013942000
+  },
+  {
+   "key": "q997785-23-story-vupbfo",
+   "firstQueuedAtMs": 1796013948000,
+   "playedAtMs": 1796013948000
+  },
+  {
+   "key": "q997785-24-story-1lhy20k",
+   "firstQueuedAtMs": 1796014063000,
+   "playedAtMs": 1796014063000
+  },
+  {
+   "key": "q997785-25-story-emr0wb",
+   "firstQueuedAtMs": 1796014076000,
+   "playedAtMs": 1796014076000
+  },
+  {
+   "key": "q997785-26-story-1ils1vr",
+   "firstQueuedAtMs": 1796014095000,
+   "playedAtMs": 1796014095000
+  },
+  {
+   "key": "q997785-28-story-1r8iq9v",
+   "firstQueuedAtMs": 1796014212000,
+   "playedAtMs": 1796014212000
+  },
+  {
+   "key": "q997785-29-story-1amo3jb",
+   "firstQueuedAtMs": 1796014233000,
+   "playedAtMs": 1796014233000
+  },
+  {
+   "key": "q997785-30-story-1806ftj",
+   "firstQueuedAtMs": 1796014239000,
+   "playedAtMs": 1796014239000
+  },
+  {
+   "key": "q997785-31-story-10cxym4",
+   "firstQueuedAtMs": 1796014254000,
+   "playedAtMs": 1796014254000
+  },
+  {
+   "key": "q997785-32-story-1c2e8xg",
+   "firstQueuedAtMs": 1796014361000,
+   "playedAtMs": 1796014361000
+  },
+  {
+   "key": "q997785-33-story-1rin243",
+   "firstQueuedAtMs": 1796014375000,
+   "playedAtMs": 1796014375000
+  },
+  {
+   "key": "q997785-34-story-meiwps",
+   "firstQueuedAtMs": 1796014494000,
+   "playedAtMs": 1796014494000
+  },
+  {
+   "key": "q997785-35-story-1wsn4ym",
+   "firstQueuedAtMs": 1796014606000,
+   "playedAtMs": 1796014606000
+  },
+  {
+   "key": "q997785-36-story-1num1jk",
+   "firstQueuedAtMs": 1796014620000,
+   "playedAtMs": 1796014620000
+  },
+  {
+   "key": "q997785-37-story-1s5u51v",
+   "firstQueuedAtMs": 1796014710000,
+   "playedAtMs": 1796014710000
   }
  ]
 }
