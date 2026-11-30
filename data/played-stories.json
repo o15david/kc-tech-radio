@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T01:51:00.089Z",
- "lastSyncBucket": 997778,
- "lastSyncCarryInSeconds": 7.0000000000027285,
+ "updatedAt": "2026-11-30T02:09:37.862Z",
+ "lastSyncBucket": 997779,
+ "lastSyncCarryInSeconds": 103.20000000000277,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -69334,6 +69334,186 @@
    "key": "q997778-51-story-utaqe7",
    "firstQueuedAtMs": 1796002070000,
    "playedAtMs": 1796002070000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3250516",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "1cd371a6-fde5-4e01-926c-e99d85134dc2",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231001",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "108560437",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "74558868",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.earth.com/science/one-music-lesson-measurably-changes-brain-waves-and-bigger-electrical-shifts-lead-to-better-playing/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "74558683",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/first-alert-weather-cold-night-followed-by-brighter-drier-monday/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/johnson-county/overland-park-police-department-launches-new-program-to-bring-down-domestic-violence-cases",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "108560422",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4432017",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "TO8E1ZT3BZLS00",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://thehill.com/?p=6247546",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=340874",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=340953",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.utilitydive.com/news/what-is-holding-back-bidirectional-ev-charging-as-a-grid-resource/875766/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://thehill.com/?p=6247697",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://bigthink.com/mini-philosophy/the-facts-you-learned-at-school-that-other-countries-tell-differently/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/cardi-b-am-i-the-drama-analysis/875706/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.feedstuffs.com/dairy/tips-for-managing-calf-comfort-in-cold-weather",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796604",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "wnn_vca_thanksgiving_sunday_travel_weather_261129",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/alabama-family-savings-credit-union-buys-liberty-bank/875745/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/glp1-usage-grocery-spending-fresh-products-dunnhumby/875684/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.utilitydive.com/news/cheyenne-light-microsoft-google-data-center-bright-horizon/875739/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.defenseone.com/business/2026/11/defense-business-brief-building-warships-drones-neighborhood-watch-and-more/417441/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.lightreading.com/cable-technology/comcast-s-bill-in-wherevertv-patent-case-grows-to-334m",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/albertsons-kris-staaf-chief-communications-public-affairs-officer/875686/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/news/2026/11/25/us-air-force-buys-final-kc-46-lot-under-boeings-original-tanker-deal/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/police-department-mourns-death-officer-shot-killed-during-standoff/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.cybersecuritydive.com/news/alliance-critical-infrastructure-guidance-cybersecurity-ai/875741/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88279",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/rosenfeld-cambridge-savings-bank-board-jenius/875738/",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=796382",
+   "firstQueuedAtMs": 1796002200000,
+   "playedAtMs": 1796002200000
   }
  ]
 }
