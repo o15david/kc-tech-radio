@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T16:46:35.688Z",
- "lastSyncBucket": 997808,
- "lastSyncCarryInSeconds": 86.00000000000409,
+ "updatedAt": "2026-11-30T17:13:10.098Z",
+ "lastSyncBucket": 997809,
+ "lastSyncCarryInSeconds": 3.200000000004138,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -80469,6 +80469,286 @@
    "key": "q997808-40-story-8y0ey6",
    "firstQueuedAtMs": 1796056137000,
    "playedAtMs": 1796056137000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/how-health-savings-account-works-how-it-can-be-invested/",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/melania-trump-unveils-white-house-christmas-decorations-with-a-high-tech-twist",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/brock-grain-welcomes-leiter-and-wilson-as-customer-service-reps",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.iowapublicradio.org/harvest-public-media/2026-11-23/ash-trees-emerald-ash-borer-lingering-forest-service",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://thehill.com/?p=6247903",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "74565908",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165813",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/world/europe/ranulph-fiennes-explorer-missing-found-uk.html",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "97d1e5a1-9010-4e88-9a2a-5e06c0d102f4",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/trump-highlights-flooding-to-make-case-for-dc-golf-course-renovation",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.nbcnews.com/tech/security/uk-prime-minister-says-hackers-used-ai-breach-pension-agency-rcna611986",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/science/how-many-species-are-out-there.html",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3192989",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "WP-MKTW-0005373033",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "evcjvgMoSnQqXQHHewvGh",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302453",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413202",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75030",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797343",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214208",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.route-fifty.com/public-safety/2026/11/new-app-consolidates-alaska-tsunami-hazard-and-preparation-information/417448/",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://scienceblog.com/?p=605760",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/wyandotte-county/kansas-city-kansas-hosts-free-small-business-saturday-market-nov-28",
+   "firstQueuedAtMs": 1796056200000,
+   "playedAtMs": 1796056200000
+  },
+  {
+   "key": "q997809-2-story-8d0gsc",
+   "firstQueuedAtMs": 1796056214000,
+   "playedAtMs": 1796056214000
+  },
+  {
+   "key": "q997809-3-story-owmpk",
+   "firstQueuedAtMs": 1796056334000,
+   "playedAtMs": 1796056334000
+  },
+  {
+   "key": "q997809-4-story-170p8c",
+   "firstQueuedAtMs": 1796056448000,
+   "playedAtMs": 1796056448000
+  },
+  {
+   "key": "q997809-5-story-10dyg2e",
+   "firstQueuedAtMs": 1796056460000,
+   "playedAtMs": 1796056460000
+  },
+  {
+   "key": "q997809-6-story-5g0o4x",
+   "firstQueuedAtMs": 1796056478000,
+   "playedAtMs": 1796056478000
+  },
+  {
+   "key": "q997809-7-story-17ofce2",
+   "firstQueuedAtMs": 1796056507000,
+   "playedAtMs": 1796056507000
+  },
+  {
+   "key": "q997809-8-story-195cqoa",
+   "firstQueuedAtMs": 1796056539000,
+   "playedAtMs": 1796056539000
+  },
+  {
+   "key": "q997809-9-story-5h6hfb",
+   "firstQueuedAtMs": 1796056572000,
+   "playedAtMs": 1796056572000
+  },
+  {
+   "key": "q997809-10-story-1eebylb",
+   "firstQueuedAtMs": 1796056584000,
+   "playedAtMs": 1796056584000
+  },
+  {
+   "key": "q997809-11-story-1bi3y7l",
+   "firstQueuedAtMs": 1796056619000,
+   "playedAtMs": 1796056619000
+  },
+  {
+   "key": "q997809-12-story-x00aq2",
+   "firstQueuedAtMs": 1796056630000,
+   "playedAtMs": 1796056630000
+  },
+  {
+   "key": "q997809-13-story-j7s3tz",
+   "firstQueuedAtMs": 1796056744000,
+   "playedAtMs": 1796056744000
+  },
+  {
+   "key": "q997809-14-story-duujcu",
+   "firstQueuedAtMs": 1796056758000,
+   "playedAtMs": 1796056758000
+  },
+  {
+   "key": "q997809-15-story-15a9ms7",
+   "firstQueuedAtMs": 1796056774000,
+   "playedAtMs": 1796056774000
+  },
+  {
+   "key": "q997809-16-story-lgceew",
+   "firstQueuedAtMs": 1796056874000,
+   "playedAtMs": 1796056874000
+  },
+  {
+   "key": "q997809-17-story-jbiyen",
+   "firstQueuedAtMs": 1796056902000,
+   "playedAtMs": 1796056902000
+  },
+  {
+   "key": "q997809-18-story-1gkop8f",
+   "firstQueuedAtMs": 1796057009000,
+   "playedAtMs": 1796057009000
+  },
+  {
+   "key": "q997809-19-story-1l66yw9",
+   "firstQueuedAtMs": 1796057104000,
+   "playedAtMs": 1796057104000
+  },
+  {
+   "key": "q997809-20-story-1vy5ghe",
+   "firstQueuedAtMs": 1796057164000,
+   "playedAtMs": 1796057164000
+  },
+  {
+   "key": "q997809-21-story-1lg6fqc",
+   "firstQueuedAtMs": 1796057179000,
+   "playedAtMs": 1796057179000
+  },
+  {
+   "key": "q997809-22-story-p1ihhg",
+   "firstQueuedAtMs": 1796057299000,
+   "playedAtMs": 1796057299000
+  },
+  {
+   "key": "q997809-23-story-1d8vhi3",
+   "firstQueuedAtMs": 1796057316000,
+   "playedAtMs": 1796057316000
+  },
+  {
+   "key": "q997809-25-story-1lfyb3g",
+   "firstQueuedAtMs": 1796057444000,
+   "playedAtMs": 1796057444000
+  },
+  {
+   "key": "q997809-26-story-14n5qoj",
+   "firstQueuedAtMs": 1796057494000,
+   "playedAtMs": 1796057494000
+  },
+  {
+   "key": "q997809-27-story-1eb1xj7",
+   "firstQueuedAtMs": 1796057509000,
+   "playedAtMs": 1796057509000
+  },
+  {
+   "key": "q997809-28-story-1x1k9b7",
+   "firstQueuedAtMs": 1796057524000,
+   "playedAtMs": 1796057524000
+  },
+  {
+   "key": "q997809-29-story-1c0jsej",
+   "firstQueuedAtMs": 1796057651000,
+   "playedAtMs": 1796057651000
+  },
+  {
+   "key": "q997809-30-story-3bqmr0",
+   "firstQueuedAtMs": 1796057670000,
+   "playedAtMs": 1796057670000
+  },
+  {
+   "key": "q997809-31-story-112dkeu",
+   "firstQueuedAtMs": 1796057703000,
+   "playedAtMs": 1796057703000
+  },
+  {
+   "key": "q997809-32-story-1khntkq",
+   "firstQueuedAtMs": 1796057714000,
+   "playedAtMs": 1796057714000
+  },
+  {
+   "key": "q997809-33-story-3kgatj",
+   "firstQueuedAtMs": 1796057735000,
+   "playedAtMs": 1796057735000
+  },
+  {
+   "key": "q997809-34-story-2cfaxi",
+   "firstQueuedAtMs": 1796057854000,
+   "playedAtMs": 1796057854000
   }
  ]
 }
