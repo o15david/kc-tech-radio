@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T02:51:00.648Z",
- "lastSyncBucket": 997780,
- "lastSyncCarryInSeconds": 69.40000000000282,
+ "updatedAt": "2026-11-30T03:05:36.021Z",
+ "lastSyncBucket": 997781,
+ "lastSyncCarryInSeconds": 41.600000000002865,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -70059,6 +70059,371 @@
    "key": "q997780-59-story-7hwabo",
    "firstQueuedAtMs": 1796005690000,
    "playedAtMs": 1796005690000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52282",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313246",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "108560421",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "TP7613KIP3IU00",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/telescope-weighs-a-65b-solar-mass-early-universe-quasar",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52264",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313239",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://hyperties.org/machine/games/zork/",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=336926",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.lightreading.com/regulatory-politics/eurobites-openreach-sounds-isdn-warning-as-migration-deadline-nears",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/farm-policy-news/pork-producers-warn-against-misuse-of-retaliatory-tariff-law",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4253057/prompting-ai-to-be-thorough-can-drive-sandbox-escapes-anthropic-says-2.html",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://thehill.com/?p=6247800",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/smithfield-foods-fights-hunger-with-mayflower-marathon-donation",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.ciodive.com/news/therabody-builds-AI-shopping-assistant-aws/875677/",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.lightreading.com/6g/china-rolls-out-6g-pilot-testing-in-eight-provinces",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/capital-one-pursues-payments-modernization-real-time-cloud-avik-chatterjee/875712/",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52259",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4251640/why-the-blue-tsunami-may-help-microsoft.html",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4253109/anthropic-lets-you-install-claude-artifacts-as-mac-apps.html",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "0ba4b9cc-0b2d-443f-b6e7-c2fbd9fe60ed",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4250434/google-pixel-create-my-widget.html",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52256",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://insideevs.com/news/816728/chargepoint-kassbohrer-chargers-ski-resorts/",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88270",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://kffhealthnews.org/news/listen-kff-health-news-minute-2026/",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52251",
+   "firstQueuedAtMs": 1796005800000,
+   "playedAtMs": 1796005800000
+  },
+  {
+   "key": "q997781-2-story-uounjy",
+   "firstQueuedAtMs": 1796005817000,
+   "playedAtMs": 1796005817000
+  },
+  {
+   "key": "q997781-3-story-noezrg",
+   "firstQueuedAtMs": 1796005833000,
+   "playedAtMs": 1796005833000
+  },
+  {
+   "key": "q997781-4-story-idi7pf",
+   "firstQueuedAtMs": 1796005855000,
+   "playedAtMs": 1796005855000
+  },
+  {
+   "key": "q997781-5-story-rx1t0b",
+   "firstQueuedAtMs": 1796005874000,
+   "playedAtMs": 1796005874000
+  },
+  {
+   "key": "q997781-6-story-1mf1gi",
+   "firstQueuedAtMs": 1796005893000,
+   "playedAtMs": 1796005893000
+  },
+  {
+   "key": "q997781-7-story-1uzmd9q",
+   "firstQueuedAtMs": 1796005930000,
+   "playedAtMs": 1796005930000
+  },
+  {
+   "key": "q997781-8-story-wgnooc",
+   "firstQueuedAtMs": 1796005958000,
+   "playedAtMs": 1796005958000
+  },
+  {
+   "key": "q997781-9-story-13bx7nv",
+   "firstQueuedAtMs": 1796005976000,
+   "playedAtMs": 1796005976000
+  },
+  {
+   "key": "q997781-10-story-1mrnyow",
+   "firstQueuedAtMs": 1796005990000,
+   "playedAtMs": 1796005990000
+  },
+  {
+   "key": "q997781-11-story-1dew72q",
+   "firstQueuedAtMs": 1796006089000,
+   "playedAtMs": 1796006089000
+  },
+  {
+   "key": "q997781-12-story-1wrdmbr",
+   "firstQueuedAtMs": 1796006115000,
+   "playedAtMs": 1796006115000
+  },
+  {
+   "key": "q997781-13-story-176rlfy",
+   "firstQueuedAtMs": 1796006131000,
+   "playedAtMs": 1796006131000
+  },
+  {
+   "key": "q997781-14-story-1x8yrxm",
+   "firstQueuedAtMs": 1796006160000,
+   "playedAtMs": 1796006160000
+  },
+  {
+   "key": "q997781-15-story-1ek6crc",
+   "firstQueuedAtMs": 1796006173000,
+   "playedAtMs": 1796006173000
+  },
+  {
+   "key": "q997781-16-story-6n9mh5",
+   "firstQueuedAtMs": 1796006187000,
+   "playedAtMs": 1796006187000
+  },
+  {
+   "key": "q997781-17-story-1ymkf0x",
+   "firstQueuedAtMs": 1796006200000,
+   "playedAtMs": 1796006200000
+  },
+  {
+   "key": "q997781-18-story-w9ix39",
+   "firstQueuedAtMs": 1796006313000,
+   "playedAtMs": 1796006313000
+  },
+  {
+   "key": "q997781-19-story-kaq4dy",
+   "firstQueuedAtMs": 1796006328000,
+   "playedAtMs": 1796006328000
+  },
+  {
+   "key": "q997781-20-story-66sq1n",
+   "firstQueuedAtMs": 1796006348000,
+   "playedAtMs": 1796006348000
+  },
+  {
+   "key": "q997781-21-story-1uxhdys",
+   "firstQueuedAtMs": 1796006473000,
+   "playedAtMs": 1796006473000
+  },
+  {
+   "key": "q997781-22-story-7hwabo",
+   "firstQueuedAtMs": 1796006484000,
+   "playedAtMs": 1796006484000
+  },
+  {
+   "key": "q997781-23-story-qff2sj",
+   "firstQueuedAtMs": 1796006608000,
+   "playedAtMs": 1796006608000
+  },
+  {
+   "key": "q997781-24-story-r6vu46",
+   "firstQueuedAtMs": 1796006634000,
+   "playedAtMs": 1796006634000
+  },
+  {
+   "key": "q997781-25-story-10gdra0",
+   "firstQueuedAtMs": 1796006644000,
+   "playedAtMs": 1796006644000
+  },
+  {
+   "key": "q997781-26-story-jzauay",
+   "firstQueuedAtMs": 1796006657000,
+   "playedAtMs": 1796006657000
+  },
+  {
+   "key": "q997781-27-story-apb71i",
+   "firstQueuedAtMs": 1796006763000,
+   "playedAtMs": 1796006763000
+  },
+  {
+   "key": "q997781-28-story-16j6f71",
+   "firstQueuedAtMs": 1796006770000,
+   "playedAtMs": 1796006770000
+  },
+  {
+   "key": "q997781-29-story-qv26ga",
+   "firstQueuedAtMs": 1796006796000,
+   "playedAtMs": 1796006796000
+  },
+  {
+   "key": "q997781-30-story-hwetv4",
+   "firstQueuedAtMs": 1796006911000,
+   "playedAtMs": 1796006911000
+  },
+  {
+   "key": "q997781-31-story-1jjuhxs",
+   "firstQueuedAtMs": 1796006930000,
+   "playedAtMs": 1796006930000
+  },
+  {
+   "key": "q997781-33-story-1esc8fy",
+   "firstQueuedAtMs": 1796007052000,
+   "playedAtMs": 1796007052000
+  },
+  {
+   "key": "q997781-34-story-192wr3y",
+   "firstQueuedAtMs": 1796007075000,
+   "playedAtMs": 1796007075000
+  },
+  {
+   "key": "q997781-35-story-vg4cba",
+   "firstQueuedAtMs": 1796007175000,
+   "playedAtMs": 1796007175000
+  },
+  {
+   "key": "q997781-36-story-19tl7g5",
+   "firstQueuedAtMs": 1796007201000,
+   "playedAtMs": 1796007201000
+  },
+  {
+   "key": "q997781-37-story-12cknmj",
+   "firstQueuedAtMs": 1796007229000,
+   "playedAtMs": 1796007229000
+  },
+  {
+   "key": "q997781-38-story-1hrdvfm",
+   "firstQueuedAtMs": 1796007244000,
+   "playedAtMs": 1796007244000
+  },
+  {
+   "key": "q997781-39-story-li9nvr",
+   "firstQueuedAtMs": 1796007340000,
+   "playedAtMs": 1796007340000
+  },
+  {
+   "key": "q997781-40-story-pcr29x",
+   "firstQueuedAtMs": 1796007356000,
+   "playedAtMs": 1796007356000
+  },
+  {
+   "key": "q997781-41-story-xu8jpm",
+   "firstQueuedAtMs": 1796007482000,
+   "playedAtMs": 1796007482000
   }
  ]
 }
