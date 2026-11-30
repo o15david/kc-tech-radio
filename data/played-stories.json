@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T05:20:44.360Z",
- "lastSyncBucket": 997785,
- "lastSyncCarryInSeconds": 89.40000000000305,
+ "updatedAt": "2026-11-30T05:38:38.818Z",
+ "lastSyncBucket": 997786,
+ "lastSyncCarryInSeconds": 32.60000000000309,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -71684,6 +71684,286 @@
    "key": "q997785-37-story-1s5u51v",
    "firstQueuedAtMs": 1796014710000,
    "playedAtMs": 1796014710000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/humanity-its-finest-flight-crew-helps-mom-with-sleeping-kids-during-nationwide-ground-stop/",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86577",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/11/30/apples-1tb-m6-macbook-pro-plunges-to-1599-save-420-on-cyber-monday?utm_source=rss",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.inc.com/nick-hobson/why-young-workers-struggle-with-not-knowing-and-the-30-minute-habit-that-rewires-it/91442411",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337104",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=image-article&p=1528551",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "TP60B8KGIFQ600",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "WP-MKTW-0005370578",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://science.nasa.gov/?p=1523241",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://sifted.eu/articles/anthropic-maths-solved-ai-what-next/",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "news714978215",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://unya.github.io/xl1200-emu/",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://lobste.rs/s/2u2dbq",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.fooddive.com/news/Mccormick-unilever-merger-antitrust-regulator/875743/",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=340898",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.twz.com/?p=6610400",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.thefp.com/p/first-lady-melania-trump-new-documentary",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283506",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86559",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.thefp.com/p/the-altruists-netflix-sam-bankman-fried",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/297434",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445539",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=340892",
+   "firstQueuedAtMs": 1796014800000,
+   "playedAtMs": 1796014800000
+  },
+  {
+   "key": "q997786-2-story-12cp5v7",
+   "firstQueuedAtMs": 1796014814000,
+   "playedAtMs": 1796014814000
+  },
+  {
+   "key": "q997786-3-story-1tbtxnu",
+   "firstQueuedAtMs": 1796014908000,
+   "playedAtMs": 1796014908000
+  },
+  {
+   "key": "q997786-4-story-1rhc5v5",
+   "firstQueuedAtMs": 1796015034000,
+   "playedAtMs": 1796015034000
+  },
+  {
+   "key": "q997786-5-story-1343diw",
+   "firstQueuedAtMs": 1796015107000,
+   "playedAtMs": 1796015107000
+  },
+  {
+   "key": "q997786-6-story-1iz5zab",
+   "firstQueuedAtMs": 1796015125000,
+   "playedAtMs": 1796015125000
+  },
+  {
+   "key": "q997786-7-story-82whem",
+   "firstQueuedAtMs": 1796015166000,
+   "playedAtMs": 1796015166000
+  },
+  {
+   "key": "q997786-8-story-1fu2o6y",
+   "firstQueuedAtMs": 1796015185000,
+   "playedAtMs": 1796015185000
+  },
+  {
+   "key": "q997786-9-story-tox01w",
+   "firstQueuedAtMs": 1796015297000,
+   "playedAtMs": 1796015297000
+  },
+  {
+   "key": "q997786-10-story-1wtv3yx",
+   "firstQueuedAtMs": 1796015312000,
+   "playedAtMs": 1796015312000
+  },
+  {
+   "key": "q997786-11-story-1a3k42a",
+   "firstQueuedAtMs": 1796015317000,
+   "playedAtMs": 1796015317000
+  },
+  {
+   "key": "q997786-12-story-1ils1vr",
+   "firstQueuedAtMs": 1796015343000,
+   "playedAtMs": 1796015343000
+  },
+  {
+   "key": "q997786-13-story-meiwps",
+   "firstQueuedAtMs": 1796015443000,
+   "playedAtMs": 1796015443000
+  },
+  {
+   "key": "q997786-14-story-1957lfa",
+   "firstQueuedAtMs": 1796015555000,
+   "playedAtMs": 1796015555000
+  },
+  {
+   "key": "q997786-15-story-1rin243",
+   "firstQueuedAtMs": 1796015573000,
+   "playedAtMs": 1796015573000
+  },
+  {
+   "key": "q997786-16-story-1s5u51v",
+   "firstQueuedAtMs": 1796015692000,
+   "playedAtMs": 1796015692000
+  },
+  {
+   "key": "q997786-17-story-1w9ce14",
+   "firstQueuedAtMs": 1796015790000,
+   "playedAtMs": 1796015790000
+  },
+  {
+   "key": "q997786-18-story-1wsn4ym",
+   "firstQueuedAtMs": 1796015904000,
+   "playedAtMs": 1796015904000
+  },
+  {
+   "key": "q997786-19-story-eef8aa",
+   "firstQueuedAtMs": 1796015918000,
+   "playedAtMs": 1796015918000
+  },
+  {
+   "key": "q997786-21-story-tm47sb",
+   "firstQueuedAtMs": 1796015960000,
+   "playedAtMs": 1796015960000
+  },
+  {
+   "key": "q997786-22-story-1n38i1f",
+   "firstQueuedAtMs": 1796016065000,
+   "playedAtMs": 1796016065000
+  },
+  {
+   "key": "q997786-23-story-p6exni",
+   "firstQueuedAtMs": 1796016083000,
+   "playedAtMs": 1796016083000
+  },
+  {
+   "key": "q997786-24-story-ugrayt",
+   "firstQueuedAtMs": 1796016183000,
+   "playedAtMs": 1796016183000
+  },
+  {
+   "key": "q997786-25-story-1j8y7mt",
+   "firstQueuedAtMs": 1796016291000,
+   "playedAtMs": 1796016291000
+  },
+  {
+   "key": "q997786-26-story-u27j3w",
+   "firstQueuedAtMs": 1796016308000,
+   "playedAtMs": 1796016308000
+  },
+  {
+   "key": "q997786-27-story-sg0tei",
+   "firstQueuedAtMs": 1796016323000,
+   "playedAtMs": 1796016323000
+  },
+  {
+   "key": "q997786-28-story-pcxk11",
+   "firstQueuedAtMs": 1796016424000,
+   "playedAtMs": 1796016424000
+  },
+  {
+   "key": "q997786-29-story-1umeaat",
+   "firstQueuedAtMs": 1796016452000,
+   "playedAtMs": 1796016452000
+  },
+  {
+   "key": "q997786-30-story-i8p7uz",
+   "firstQueuedAtMs": 1796016480000,
+   "playedAtMs": 1796016480000
+  },
+  {
+   "key": "q997786-31-story-ckstjc",
+   "firstQueuedAtMs": 1796016500000,
+   "playedAtMs": 1796016500000
   }
  ]
 }
