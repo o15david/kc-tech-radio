@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T18:50:32.473Z",
- "lastSyncBucket": 997812,
- "lastSyncCarryInSeconds": 10.800000000004275,
+ "updatedAt": "2026-11-30T19:05:50.825Z",
+ "lastSyncBucket": 997813,
+ "lastSyncCarryInSeconds": 36.00000000000432,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -81924,6 +81924,371 @@
    "key": "q997812-44-story-1v0dsrp",
    "firstQueuedAtMs": 1796063264000,
    "playedAtMs": 1796063264000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165838",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://thereader.com/?p=96498",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/arabia-steamboat-museum-closes-current-building-manager-says-story-continues/",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "503d51e5-020b-47a8-b7ca-ad0fd1ac1512",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "BXUE9wt37jhinkDFGhMAuM",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230994",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://electrek.co/?p=497362",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084590",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084595",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "TPBMCUT96OSP00",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.kshb.com/life/holidays-and-celebrations/shipping-holiday-gifts-here-are-the-2026-christmas-delivery-deadlines",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "540dba46045344eff31cc9473cc6f6f34abb6aae",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p39#a261130p39",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084578",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "108560390",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "urn:latent-space:post:pod_ep_01a22d9e-c7cb-74e8-9595-ef608c45e0cc",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p38#a261130p38",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.purdue.edu/newsroom/?p=25527",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.futurity.org/?p=3355242",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/xi-invites-north-koreas-kim-to-china-for-state-visit",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.kshb.com/world/africa/ebola-death-toll-in-congo-exceeds-6-000-as-health-workers-endure-attacks",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3234350",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102051",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "108560880",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.futurity.org/?p=3355262",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214417",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://9to5google.com/?p=741241",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91647480/ai-agents-cut-out-the-middleman-but-they-still-need-one",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3196043",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=170073",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "news715264201",
+   "firstQueuedAtMs": 1796063400000,
+   "playedAtMs": 1796063400000
+  },
+  {
+   "key": "q997813-2-story-8lizs",
+   "firstQueuedAtMs": 1796063412000,
+   "playedAtMs": 1796063412000
+  },
+  {
+   "key": "q997813-3-story-kphecr",
+   "firstQueuedAtMs": 1796063445000,
+   "playedAtMs": 1796063445000
+  },
+  {
+   "key": "q997813-4-story-18xnuct",
+   "firstQueuedAtMs": 1796063550000,
+   "playedAtMs": 1796063550000
+  },
+  {
+   "key": "q997813-5-story-p5efit",
+   "firstQueuedAtMs": 1796063567000,
+   "playedAtMs": 1796063567000
+  },
+  {
+   "key": "q997813-6-story-1ys3t1k",
+   "firstQueuedAtMs": 1796063593000,
+   "playedAtMs": 1796063593000
+  },
+  {
+   "key": "q997813-7-story-l5r73h",
+   "firstQueuedAtMs": 1796063698000,
+   "playedAtMs": 1796063698000
+  },
+  {
+   "key": "q997813-8-story-qwch7b",
+   "firstQueuedAtMs": 1796063715000,
+   "playedAtMs": 1796063715000
+  },
+  {
+   "key": "q997813-9-story-1vo56i7",
+   "firstQueuedAtMs": 1796063731000,
+   "playedAtMs": 1796063731000
+  },
+  {
+   "key": "q997813-10-story-12j5a5",
+   "firstQueuedAtMs": 1796063823000,
+   "playedAtMs": 1796063823000
+  },
+  {
+   "key": "q997813-11-story-yd68c",
+   "firstQueuedAtMs": 1796063840000,
+   "playedAtMs": 1796063840000
+  },
+  {
+   "key": "q997813-12-story-rxm9on",
+   "firstQueuedAtMs": 1796063917000,
+   "playedAtMs": 1796063917000
+  },
+  {
+   "key": "q997813-13-story-50crl0",
+   "firstQueuedAtMs": 1796063932000,
+   "playedAtMs": 1796063932000
+  },
+  {
+   "key": "q997813-14-story-f70w3k",
+   "firstQueuedAtMs": 1796063952000,
+   "playedAtMs": 1796063952000
+  },
+  {
+   "key": "q997813-15-story-18454m4",
+   "firstQueuedAtMs": 1796064068000,
+   "playedAtMs": 1796064068000
+  },
+  {
+   "key": "q997813-16-story-1hb9tmr",
+   "firstQueuedAtMs": 1796064150000,
+   "playedAtMs": 1796064150000
+  },
+  {
+   "key": "q997813-17-story-4kmbha",
+   "firstQueuedAtMs": 1796064269000,
+   "playedAtMs": 1796064269000
+  },
+  {
+   "key": "q997813-18-story-17oxepi",
+   "firstQueuedAtMs": 1796064288000,
+   "playedAtMs": 1796064288000
+  },
+  {
+   "key": "q997813-19-story-cbye75",
+   "firstQueuedAtMs": 1796064320000,
+   "playedAtMs": 1796064320000
+  },
+  {
+   "key": "q997813-20-story-1xd6906",
+   "firstQueuedAtMs": 1796064338000,
+   "playedAtMs": 1796064338000
+  },
+  {
+   "key": "q997813-21-story-1h3lubs",
+   "firstQueuedAtMs": 1796064346000,
+   "playedAtMs": 1796064346000
+  },
+  {
+   "key": "q997813-22-story-1vzy7gd",
+   "firstQueuedAtMs": 1796064372000,
+   "playedAtMs": 1796064372000
+  },
+  {
+   "key": "q997813-23-story-7sdqb7",
+   "firstQueuedAtMs": 1796064391000,
+   "playedAtMs": 1796064391000
+  },
+  {
+   "key": "q997813-24-story-3cu9ew",
+   "firstQueuedAtMs": 1796064499000,
+   "playedAtMs": 1796064499000
+  },
+  {
+   "key": "q997813-26-story-1b0zo7q",
+   "firstQueuedAtMs": 1796064619000,
+   "playedAtMs": 1796064619000
+  },
+  {
+   "key": "q997813-27-story-11r24v4",
+   "firstQueuedAtMs": 1796064636000,
+   "playedAtMs": 1796064636000
+  },
+  {
+   "key": "q997813-28-story-1ehyhwv",
+   "firstQueuedAtMs": 1796064676000,
+   "playedAtMs": 1796064676000
+  },
+  {
+   "key": "q997813-29-story-1vrwzv8",
+   "firstQueuedAtMs": 1796064695000,
+   "playedAtMs": 1796064695000
+  },
+  {
+   "key": "q997813-30-story-jrlanp",
+   "firstQueuedAtMs": 1796064727000,
+   "playedAtMs": 1796064727000
+  },
+  {
+   "key": "q997813-31-story-zbo06",
+   "firstQueuedAtMs": 1796064756000,
+   "playedAtMs": 1796064756000
+  },
+  {
+   "key": "q997813-32-story-9ozqcj",
+   "firstQueuedAtMs": 1796064772000,
+   "playedAtMs": 1796064772000
+  },
+  {
+   "key": "q997813-33-story-1no1f2a",
+   "firstQueuedAtMs": 1796064860000,
+   "playedAtMs": 1796064860000
+  },
+  {
+   "key": "q997813-34-story-1pn12ww",
+   "firstQueuedAtMs": 1796064871000,
+   "playedAtMs": 1796064871000
+  },
+  {
+   "key": "q997813-35-story-puj6n7",
+   "firstQueuedAtMs": 1796064951000,
+   "playedAtMs": 1796064951000
+  },
+  {
+   "key": "q997813-36-story-m0ljex",
+   "firstQueuedAtMs": 1796064980000,
+   "playedAtMs": 1796064980000
+  },
+  {
+   "key": "q997813-37-story-wpqcvq",
+   "firstQueuedAtMs": 1796064991000,
+   "playedAtMs": 1796064991000
+  },
+  {
+   "key": "q997813-38-story-8d91z0",
+   "firstQueuedAtMs": 1796065007000,
+   "playedAtMs": 1796065007000
+  },
+  {
+   "key": "q997813-39-story-64tful",
+   "firstQueuedAtMs": 1796065022000,
+   "playedAtMs": 1796065022000
+  },
+  {
+   "key": "q997813-40-story-1ptuqui",
+   "firstQueuedAtMs": 1796065108000,
+   "playedAtMs": 1796065108000
+  },
+  {
+   "key": "q997813-41-story-17jtdls",
+   "firstQueuedAtMs": 1796065121000,
+   "playedAtMs": 1796065121000
   }
  ]
 }
