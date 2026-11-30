@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T22:24:00.886Z",
- "lastSyncBucket": 997819,
- "lastSyncCarryInSeconds": 4.200000000004593,
+ "updatedAt": "2026-11-30T22:35:34.761Z",
+ "lastSyncBucket": 997820,
+ "lastSyncCarryInSeconds": 17.40000000000464,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -84434,6 +84434,356 @@
    "key": "q997819-42-story-16v8arv",
    "firstQueuedAtMs": 1796075878000,
    "playedAtMs": 1796075878000
+  },
+  {
+   "key": "https://www.keloland.com/?p=3220756",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p48#a261130p48",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "TPC6HXR24U8U00",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43788",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/springfield-city-council-consider-bill-public-comment-last-minute-changes/",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "WP-MKTW-0005374120",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://insideevs.com/news/817279/battery-swap-hyundai-mercury-concept/",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "A8ZAtBABmVk9UWZPhi7YX9",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302876",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/countries-move-to-reduce-climate-commitments",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137027",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4435746",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://electrek.co/?p=497536",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "news715257933",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/taiwan-votes-to-reverse-nuclear-phaseout",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://9to5google.com/?p=741293",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4435593",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.twz.com/?p=6611644",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/anthropic-ceo-dario-amodei-calls-for-ai-speed-limit",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302873",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=286405",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.engadget.com/2331653/cyber-monday-2026-tv-deals/",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "news715278302",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://thehill.com/?p=6249669",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/tech-stocks-lift-us-markets",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214601",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://lobste.rs/s/k2tzvi",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/news/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3226491",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "https://thehill.com/?p=6249726",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "108561036",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "TheNextWeb=0ecac268b0adae88cf284ebe2251eb75",
+   "firstQueuedAtMs": 1796076000000,
+   "playedAtMs": 1796076000000
+  },
+  {
+   "key": "q997820-2-story-1hshdtw",
+   "firstQueuedAtMs": 1796076016000,
+   "playedAtMs": 1796076016000
+  },
+  {
+   "key": "q997820-3-story-dwe3v2",
+   "firstQueuedAtMs": 1796076115000,
+   "playedAtMs": 1796076115000
+  },
+  {
+   "key": "q997820-4-story-1r1vhx9",
+   "firstQueuedAtMs": 1796076227000,
+   "playedAtMs": 1796076227000
+  },
+  {
+   "key": "q997820-5-story-lpchi9",
+   "firstQueuedAtMs": 1796076345000,
+   "playedAtMs": 1796076345000
+  },
+  {
+   "key": "q997820-6-story-x9k543",
+   "firstQueuedAtMs": 1796076359000,
+   "playedAtMs": 1796076359000
+  },
+  {
+   "key": "q997820-7-story-nzzu3l",
+   "firstQueuedAtMs": 1796076376000,
+   "playedAtMs": 1796076376000
+  },
+  {
+   "key": "q997820-8-story-tq8wxg",
+   "firstQueuedAtMs": 1796076495000,
+   "playedAtMs": 1796076495000
+  },
+  {
+   "key": "q997820-9-story-1ojfte2",
+   "firstQueuedAtMs": 1796076514000,
+   "playedAtMs": 1796076514000
+  },
+  {
+   "key": "q997820-10-story-1secpxu",
+   "firstQueuedAtMs": 1796076546000,
+   "playedAtMs": 1796076546000
+  },
+  {
+   "key": "q997820-11-story-130by9c",
+   "firstQueuedAtMs": 1796076558000,
+   "playedAtMs": 1796076558000
+  },
+  {
+   "key": "q997820-12-story-a9gzet",
+   "firstQueuedAtMs": 1796076571000,
+   "playedAtMs": 1796076571000
+  },
+  {
+   "key": "q997820-13-story-1ooo04g",
+   "firstQueuedAtMs": 1796076598000,
+   "playedAtMs": 1796076598000
+  },
+  {
+   "key": "q997820-14-story-1doth8q",
+   "firstQueuedAtMs": 1796076694000,
+   "playedAtMs": 1796076694000
+  },
+  {
+   "key": "q997820-15-story-egggqz",
+   "firstQueuedAtMs": 1796076705000,
+   "playedAtMs": 1796076705000
+  },
+  {
+   "key": "q997820-16-story-j7q7ub",
+   "firstQueuedAtMs": 1796076828000,
+   "playedAtMs": 1796076828000
+  },
+  {
+   "key": "q997820-17-story-pmbauw",
+   "firstQueuedAtMs": 1796076850000,
+   "playedAtMs": 1796076850000
+  },
+  {
+   "key": "q997820-18-story-htrz7u",
+   "firstQueuedAtMs": 1796076862000,
+   "playedAtMs": 1796076862000
+  },
+  {
+   "key": "q997820-19-story-2karog",
+   "firstQueuedAtMs": 1796076880000,
+   "playedAtMs": 1796076880000
+  },
+  {
+   "key": "q997820-20-story-jgzhjf",
+   "firstQueuedAtMs": 1796077000000,
+   "playedAtMs": 1796077000000
+  },
+  {
+   "key": "q997820-21-story-162coje",
+   "firstQueuedAtMs": 1796077100000,
+   "playedAtMs": 1796077100000
+  },
+  {
+   "key": "q997820-22-story-1jjm49k",
+   "firstQueuedAtMs": 1796077105000,
+   "playedAtMs": 1796077105000
+  },
+  {
+   "key": "q997820-23-story-ns68ds",
+   "firstQueuedAtMs": 1796077110000,
+   "playedAtMs": 1796077110000
+  },
+  {
+   "key": "q997820-24-story-cymyco",
+   "firstQueuedAtMs": 1796077134000,
+   "playedAtMs": 1796077134000
+  },
+  {
+   "key": "q997820-26-story-17qsl3j",
+   "firstQueuedAtMs": 1796077266000,
+   "playedAtMs": 1796077266000
+  },
+  {
+   "key": "q997820-27-story-1ysiupf",
+   "firstQueuedAtMs": 1796077285000,
+   "playedAtMs": 1796077285000
+  },
+  {
+   "key": "q997820-28-story-bozlmd",
+   "firstQueuedAtMs": 1796077301000,
+   "playedAtMs": 1796077301000
+  },
+  {
+   "key": "q997820-29-story-j9ye2k",
+   "firstQueuedAtMs": 1796077412000,
+   "playedAtMs": 1796077412000
+  },
+  {
+   "key": "q997820-30-story-yi8rel",
+   "firstQueuedAtMs": 1796077427000,
+   "playedAtMs": 1796077427000
+  },
+  {
+   "key": "q997820-31-story-l5r73h",
+   "firstQueuedAtMs": 1796077526000,
+   "playedAtMs": 1796077526000
+  },
+  {
+   "key": "q997820-32-story-jfcwj9",
+   "firstQueuedAtMs": 1796077543000,
+   "playedAtMs": 1796077543000
+  },
+  {
+   "key": "q997820-33-story-o8fe6m",
+   "firstQueuedAtMs": 1796077637000,
+   "playedAtMs": 1796077637000
+  },
+  {
+   "key": "q997820-34-story-1pe119e",
+   "firstQueuedAtMs": 1796077650000,
+   "playedAtMs": 1796077650000
+  },
+  {
+   "key": "q997820-35-story-1gz4ow7",
+   "firstQueuedAtMs": 1796077751000,
+   "playedAtMs": 1796077751000
+  },
+  {
+   "key": "q997820-36-story-u14qf7",
+   "firstQueuedAtMs": 1796077770000,
+   "playedAtMs": 1796077770000
   }
  ]
 }
