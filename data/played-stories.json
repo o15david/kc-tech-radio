@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T05:51:00.952Z",
- "lastSyncBucket": 997786,
- "lastSyncCarryInSeconds": 32.60000000000309,
+ "updatedAt": "2026-11-30T06:05:44.763Z",
+ "lastSyncBucket": 997787,
+ "lastSyncCarryInSeconds": 12.800000000003138,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -71964,6 +71964,361 @@
    "key": "q997786-31-story-ckstjc",
    "firstQueuedAtMs": 1796016500000,
    "playedAtMs": 1796016500000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230088",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337357",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p1#a261130p1",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "TPASS7KK3NYB00",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133384",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=321676",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.govexec.com/management/2026/11/trumps-pick-run-gao-faces-confirmation-hurdles-lame-duck-congress/417435/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://mndaily.com/?p=305481",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445542",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "1458540",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283492",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.propublica.org/article/cop31-climate-conference-fossil-fuels-carbon-capture",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://electrek.co/?p=495883",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=386725",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.constructiondive.com/news/jacobs-fiscal-q4-2026-life-sciences-advanced-manufacturing/875661/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283472",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.propublica.org/article/ambetter-prior-authorization-denials",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/297128",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/former-uber-worker-disability-bias-termination-work-from-home/875617/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/many-companies-use-ai-but-few-pair-it-with-culture-changes-report-says/875631/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/dishonesty-and-unprotected-absences-not-fmla-use-caused-csx-to-fire-worke/875614/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.lightreading.com/broadband/ntia-spacex-agreement-undermines-goal-of-bead-fba",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92661",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "000001a2-0ac6-d4f2-adef-9ae75f480000",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.ciodive.com/news/executives-get-more-ai-training-than-other-workers-hurting-adoption/875670/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=435600",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "74559485",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.newcomer.co/p/scoop-ai-search-platform-exa-in-talks",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=101864",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=340901",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "https://www.govexec.com/oversight/2026/11/trump-exec-order-pushes-white-house-gatekeeper-between-contractors-and-congress/417429/",
+   "firstQueuedAtMs": 1796016600000,
+   "playedAtMs": 1796016600000
+  },
+  {
+   "key": "q997787-2-story-p6exni",
+   "firstQueuedAtMs": 1796016616000,
+   "playedAtMs": 1796016616000
+  },
+  {
+   "key": "q997787-3-story-1plfj3m",
+   "firstQueuedAtMs": 1796016716000,
+   "playedAtMs": 1796016716000
+  },
+  {
+   "key": "q997787-4-story-1j8y7mt",
+   "firstQueuedAtMs": 1796016735000,
+   "playedAtMs": 1796016735000
+  },
+  {
+   "key": "q997787-5-story-ugrayt",
+   "firstQueuedAtMs": 1796016752000,
+   "playedAtMs": 1796016752000
+  },
+  {
+   "key": "q997787-6-story-1yy0jrk",
+   "firstQueuedAtMs": 1796016860000,
+   "playedAtMs": 1796016860000
+  },
+  {
+   "key": "q997787-7-story-tqloo4",
+   "firstQueuedAtMs": 1796016882000,
+   "playedAtMs": 1796016882000
+  },
+  {
+   "key": "q997787-8-story-u27j3w",
+   "firstQueuedAtMs": 1796016904000,
+   "playedAtMs": 1796016904000
+  },
+  {
+   "key": "q997787-9-story-sg0tei",
+   "firstQueuedAtMs": 1796016919000,
+   "playedAtMs": 1796016919000
+  },
+  {
+   "key": "q997787-10-story-pcxk11",
+   "firstQueuedAtMs": 1796017020000,
+   "playedAtMs": 1796017020000
+  },
+  {
+   "key": "q997787-11-story-1umeaat",
+   "firstQueuedAtMs": 1796017048000,
+   "playedAtMs": 1796017048000
+  },
+  {
+   "key": "q997787-12-story-esbf2r",
+   "firstQueuedAtMs": 1796017076000,
+   "playedAtMs": 1796017076000
+  },
+  {
+   "key": "q997787-13-story-ckstjc",
+   "firstQueuedAtMs": 1796017132000,
+   "playedAtMs": 1796017132000
+  },
+  {
+   "key": "q997787-14-story-1rz4v6s",
+   "firstQueuedAtMs": 1796017150000,
+   "playedAtMs": 1796017150000
+  },
+  {
+   "key": "q997787-15-story-i8p7uz",
+   "firstQueuedAtMs": 1796017264000,
+   "playedAtMs": 1796017264000
+  },
+  {
+   "key": "q997787-16-story-7rjkxo",
+   "firstQueuedAtMs": 1796017284000,
+   "playedAtMs": 1796017284000
+  },
+  {
+   "key": "q997787-17-story-1cipcyx",
+   "firstQueuedAtMs": 1796017306000,
+   "playedAtMs": 1796017306000
+  },
+  {
+   "key": "q997787-18-story-dp0tv3",
+   "firstQueuedAtMs": 1796017325000,
+   "playedAtMs": 1796017325000
+  },
+  {
+   "key": "q997787-19-story-lvz9qj",
+   "firstQueuedAtMs": 1796017343000,
+   "playedAtMs": 1796017343000
+  },
+  {
+   "key": "q997787-20-story-847d7p",
+   "firstQueuedAtMs": 1796017360000,
+   "playedAtMs": 1796017360000
+  },
+  {
+   "key": "q997787-21-story-1psj9ed",
+   "firstQueuedAtMs": 1796017382000,
+   "playedAtMs": 1796017382000
+  },
+  {
+   "key": "q997787-22-story-12pmtrd",
+   "firstQueuedAtMs": 1796017494000,
+   "playedAtMs": 1796017494000
+  },
+  {
+   "key": "q997787-23-story-1eyo96a",
+   "firstQueuedAtMs": 1796017508000,
+   "playedAtMs": 1796017508000
+  },
+  {
+   "key": "q997787-24-story-19w4ab9",
+   "firstQueuedAtMs": 1796017526000,
+   "playedAtMs": 1796017526000
+  },
+  {
+   "key": "q997787-25-story-10y78ph",
+   "firstQueuedAtMs": 1796017649000,
+   "playedAtMs": 1796017649000
+  },
+  {
+   "key": "q997787-27-story-12wx28u",
+   "firstQueuedAtMs": 1796017786000,
+   "playedAtMs": 1796017786000
+  },
+  {
+   "key": "q997787-28-story-1cnh5l5",
+   "firstQueuedAtMs": 1796017799000,
+   "playedAtMs": 1796017799000
+  },
+  {
+   "key": "q997787-29-story-vgno5d",
+   "firstQueuedAtMs": 1796017818000,
+   "playedAtMs": 1796017818000
+  },
+  {
+   "key": "q997787-30-story-1six44o",
+   "firstQueuedAtMs": 1796017926000,
+   "playedAtMs": 1796017926000
+  },
+  {
+   "key": "q997787-31-story-10na21u",
+   "firstQueuedAtMs": 1796017942000,
+   "playedAtMs": 1796017942000
+  },
+  {
+   "key": "q997787-32-story-1y9dnbi",
+   "firstQueuedAtMs": 1796018056000,
+   "playedAtMs": 1796018056000
+  },
+  {
+   "key": "q997787-33-story-1jko6hp",
+   "firstQueuedAtMs": 1796018169000,
+   "playedAtMs": 1796018169000
+  },
+  {
+   "key": "q997787-34-story-kjnnlt",
+   "firstQueuedAtMs": 1796018183000,
+   "playedAtMs": 1796018183000
+  },
+  {
+   "key": "q997787-35-story-1tij10w",
+   "firstQueuedAtMs": 1796018195000,
+   "playedAtMs": 1796018195000
+  },
+  {
+   "key": "q997787-36-story-1szo0px",
+   "firstQueuedAtMs": 1796018228000,
+   "playedAtMs": 1796018228000
+  },
+  {
+   "key": "q997787-37-story-15nfr2j",
+   "firstQueuedAtMs": 1796018240000,
+   "playedAtMs": 1796018240000
+  },
+  {
+   "key": "q997787-38-story-wqkym0",
+   "firstQueuedAtMs": 1796018331000,
+   "playedAtMs": 1796018331000
+  },
+  {
+   "key": "q997787-39-story-gi9ue5",
+   "firstQueuedAtMs": 1796018348000,
+   "playedAtMs": 1796018348000
   }
  ]
 }
