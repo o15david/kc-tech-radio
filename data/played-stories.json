@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-11-30T21:20:57.553Z",
- "lastSyncBucket": 997817,
- "lastSyncCarryInSeconds": 25.800000000004502,
+ "updatedAt": "2026-11-30T21:38:56.112Z",
+ "lastSyncBucket": 997818,
+ "lastSyncCarryInSeconds": 8.000000000004547,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -83719,6 +83719,361 @@
    "key": "q997817-38-story-7sdqb7",
    "firstQueuedAtMs": 1796072232000,
    "playedAtMs": 1796072232000
+  },
+  {
+   "key": "https://www.kshb.com/health/whats-the-best-way-to-treat-a-dangerous-tear-in-the-bodys-main-artery-new-study-aims-to-find-out",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3234452",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-11-30/springfield-photographer-julie-blackmons-story-is-featured-in-a-national-documentary",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "96e41fde-e4ff-4caf-bb75-40b88941c334",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251645",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "74568769",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.stlpr.org/news-briefs/2026-11-30/st-louis-tornado-victims-who-applied-could-now-benefit-from-a-revived-state-tax-credit",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/destination-heartland-cuba-missouri/",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/far-right-leaders-across-europe-cheer-results-of-spains-election-and-look-ahead-to-2027-elections",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "fg8wMEzrK7ftoYMLQotFLn",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://nautil.us/?p=1287193",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445598",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "7c38bbd1-fd5d-413d-b92b-c9ba8380af83",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "74568672",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "74569021",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "6b0da7a33bda367537ce9b6c",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "7b1947e9-81ae-450c-9791-7d6abde0d53d",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "WP-MKTW-0005373896",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/11/30/team-fidelis-helps-veterans-find-purpose-through-woodworking-camaraderie/",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4435515",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://thehill.com/?p=6249518",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/sponsored-place-missouri-eye-institute-wants-help-keep-your-vision-clear/",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125058",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251620",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445600",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "a5c34bf1-b84a-4641-9e14-48f15474c8c9",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445603",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "1d8f4ab4-c355-4944-a35a-2417252fecd2",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://thehill.com/?p=6249506",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316054",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "https://www.kshb.com/entertainment/apple-music-replay-is-out-with-ella-langley-dominating-the-charts",
+   "firstQueuedAtMs": 1796072400000,
+   "playedAtMs": 1796072400000
+  },
+  {
+   "key": "q997818-2-story-132307o",
+   "firstQueuedAtMs": 1796072414000,
+   "playedAtMs": 1796072414000
+  },
+  {
+   "key": "q997818-3-story-kkfjoo",
+   "firstQueuedAtMs": 1796072526000,
+   "playedAtMs": 1796072526000
+  },
+  {
+   "key": "q997818-4-story-xtfh5a",
+   "firstQueuedAtMs": 1796072631000,
+   "playedAtMs": 1796072631000
+  },
+  {
+   "key": "q997818-5-story-vecu38",
+   "firstQueuedAtMs": 1796072641000,
+   "playedAtMs": 1796072641000
+  },
+  {
+   "key": "q997818-6-story-124yikt",
+   "firstQueuedAtMs": 1796072655000,
+   "playedAtMs": 1796072655000
+  },
+  {
+   "key": "q997818-7-story-1h2ojm0",
+   "firstQueuedAtMs": 1796072673000,
+   "playedAtMs": 1796072673000
+  },
+  {
+   "key": "q997818-8-story-2jv3kj",
+   "firstQueuedAtMs": 1796072777000,
+   "playedAtMs": 1796072777000
+  },
+  {
+   "key": "q997818-9-story-9q2xbb",
+   "firstQueuedAtMs": 1796072795000,
+   "playedAtMs": 1796072795000
+  },
+  {
+   "key": "q997818-10-story-frqt49",
+   "firstQueuedAtMs": 1796072813000,
+   "playedAtMs": 1796072813000
+  },
+  {
+   "key": "q997818-11-story-g07nin",
+   "firstQueuedAtMs": 1796072914000,
+   "playedAtMs": 1796072914000
+  },
+  {
+   "key": "q997818-12-story-ibhn9c",
+   "firstQueuedAtMs": 1796072931000,
+   "playedAtMs": 1796072931000
+  },
+  {
+   "key": "q997818-13-story-lhcm0s",
+   "firstQueuedAtMs": 1796072987000,
+   "playedAtMs": 1796072987000
+  },
+  {
+   "key": "q997818-14-story-1mm2skf",
+   "firstQueuedAtMs": 1796073003000,
+   "playedAtMs": 1796073003000
+  },
+  {
+   "key": "q997818-15-story-hh1dqi",
+   "firstQueuedAtMs": 1796073025000,
+   "playedAtMs": 1796073025000
+  },
+  {
+   "key": "q997818-16-story-tq8wxg",
+   "firstQueuedAtMs": 1796073139000,
+   "playedAtMs": 1796073139000
+  },
+  {
+   "key": "q997818-17-story-vthn97",
+   "firstQueuedAtMs": 1796073158000,
+   "playedAtMs": 1796073158000
+  },
+  {
+   "key": "q997818-18-story-1gq6vxv",
+   "firstQueuedAtMs": 1796073205000,
+   "playedAtMs": 1796073205000
+  },
+  {
+   "key": "q997818-19-story-u6eswa",
+   "firstQueuedAtMs": 1796073322000,
+   "playedAtMs": 1796073322000
+  },
+  {
+   "key": "q997818-20-story-1nrkcoq",
+   "firstQueuedAtMs": 1796073350000,
+   "playedAtMs": 1796073350000
+  },
+  {
+   "key": "q997818-21-story-nxn3nu",
+   "firstQueuedAtMs": 1796073392000,
+   "playedAtMs": 1796073392000
+  },
+  {
+   "key": "q997818-22-story-18j7d1e",
+   "firstQueuedAtMs": 1796073495000,
+   "playedAtMs": 1796073495000
+  },
+  {
+   "key": "q997818-23-story-1ymq08c",
+   "firstQueuedAtMs": 1796073507000,
+   "playedAtMs": 1796073507000
+  },
+  {
+   "key": "q997818-24-story-1c3ikc6",
+   "firstQueuedAtMs": 1796073526000,
+   "playedAtMs": 1796073526000
+  },
+  {
+   "key": "q997818-25-story-s2barm",
+   "firstQueuedAtMs": 1796073537000,
+   "playedAtMs": 1796073537000
+  },
+  {
+   "key": "q997818-27-story-1gbw4ef",
+   "firstQueuedAtMs": 1796073583000,
+   "playedAtMs": 1796073583000
+  },
+  {
+   "key": "q997818-28-story-1nl7i8f",
+   "firstQueuedAtMs": 1796073597000,
+   "playedAtMs": 1796073597000
+  },
+  {
+   "key": "q997818-29-story-1w5qkbl",
+   "firstQueuedAtMs": 1796073620000,
+   "playedAtMs": 1796073620000
+  },
+  {
+   "key": "q997818-30-story-gh6wyd",
+   "firstQueuedAtMs": 1796073639000,
+   "playedAtMs": 1796073639000
+  },
+  {
+   "key": "q997818-31-story-jerrxn",
+   "firstQueuedAtMs": 1796073656000,
+   "playedAtMs": 1796073656000
+  },
+  {
+   "key": "q997818-32-story-2vwc3l",
+   "firstQueuedAtMs": 1796073769000,
+   "playedAtMs": 1796073769000
+  },
+  {
+   "key": "q997818-33-story-19iptrm",
+   "firstQueuedAtMs": 1796073777000,
+   "playedAtMs": 1796073777000
+  },
+  {
+   "key": "q997818-34-story-og91xz",
+   "firstQueuedAtMs": 1796073788000,
+   "playedAtMs": 1796073788000
+  },
+  {
+   "key": "q997818-35-story-hr0mw4",
+   "firstQueuedAtMs": 1796073821000,
+   "playedAtMs": 1796073821000
+  },
+  {
+   "key": "q997818-36-story-4uugt4",
+   "firstQueuedAtMs": 1796073950000,
+   "playedAtMs": 1796073950000
+  },
+  {
+   "key": "q997818-37-story-16v8arv",
+   "firstQueuedAtMs": 1796073966000,
+   "playedAtMs": 1796073966000
+  },
+  {
+   "key": "q997818-38-story-j7q7ub",
+   "firstQueuedAtMs": 1796074086000,
+   "playedAtMs": 1796074086000
+  },
+  {
+   "key": "q997818-39-story-iuskjp",
+   "firstQueuedAtMs": 1796074108000,
+   "playedAtMs": 1796074108000
   }
  ]
 }
