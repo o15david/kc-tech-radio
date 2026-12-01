@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T06:50:30.049Z",
- "lastSyncBucket": 997836,
- "lastSyncCarryInSeconds": 30.600000000005366,
+ "updatedAt": "2026-12-01T07:05:37.143Z",
+ "lastSyncBucket": 997837,
+ "lastSyncCarryInSeconds": 16.80000000000541,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -90764,6 +90764,276 @@
    "key": "q997836-37-story-1bs0ffn",
    "firstQueuedAtMs": 1796106524000,
    "playedAtMs": 1796106524000
+  },
+  {
+   "key": "https://www.kshb.com/politics/white-house-downplays-security-risk-of-jensen-huangs-affair-as-the-nvidia-ceo-heads-to-capitol-hill",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://themaneater.com/?p=138181",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/van-hollen-on-huang-economic-risks-from-ai-his-case-to-lead-democrats",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://bigthink.com/starts-with-a-bang/5-are-there-more-questions/",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/exoplanet-hazes-may-fuel-prebiotic-chemistry",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193637",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75944",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-democrats-leadership-battle-and-partys-future",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "TPCFVZKJH6V400",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://lobste.rs/s/sc4p3j",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p3#a261201p3",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2/",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218004",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "687565481c98b721c8067ce0",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "6859959712304f4d67bd7fd3",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://thehill.com/?p=6249639",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313561",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313464",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/funeral-arrangements-announced-for-slain-raytown-corporal-joshua-kerr",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=280811",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "firstQueuedAtMs": 1796106600000,
+   "playedAtMs": 1796106600000
+  },
+  {
+   "key": "q997837-2-story-1gqw20z",
+   "firstQueuedAtMs": 1796106617000,
+   "playedAtMs": 1796106617000
+  },
+  {
+   "key": "q997837-3-story-nme0h5",
+   "firstQueuedAtMs": 1796106627000,
+   "playedAtMs": 1796106627000
+  },
+  {
+   "key": "q997837-4-story-almrli",
+   "firstQueuedAtMs": 1796106741000,
+   "playedAtMs": 1796106741000
+  },
+  {
+   "key": "q997837-5-story-qymhok",
+   "firstQueuedAtMs": 1796106867000,
+   "playedAtMs": 1796106867000
+  },
+  {
+   "key": "q997837-6-story-kzfrf8",
+   "firstQueuedAtMs": 1796106890000,
+   "playedAtMs": 1796106890000
+  },
+  {
+   "key": "q997837-7-story-1t9g1ns",
+   "firstQueuedAtMs": 1796106907000,
+   "playedAtMs": 1796106907000
+  },
+  {
+   "key": "q997837-8-story-w9b4it",
+   "firstQueuedAtMs": 1796106984000,
+   "playedAtMs": 1796106984000
+  },
+  {
+   "key": "q997837-9-story-xvpvgv",
+   "firstQueuedAtMs": 1796107094000,
+   "playedAtMs": 1796107094000
+  },
+  {
+   "key": "q997837-10-story-128a8ub",
+   "firstQueuedAtMs": 1796107202000,
+   "playedAtMs": 1796107202000
+  },
+  {
+   "key": "q997837-11-story-jygk1c",
+   "firstQueuedAtMs": 1796107230000,
+   "playedAtMs": 1796107230000
+  },
+  {
+   "key": "q997837-12-story-rzvjnz",
+   "firstQueuedAtMs": 1796107236000,
+   "playedAtMs": 1796107236000
+  },
+  {
+   "key": "q997837-13-story-10rx2r5",
+   "firstQueuedAtMs": 1796107336000,
+   "playedAtMs": 1796107336000
+  },
+  {
+   "key": "q997837-14-story-3cxc9t",
+   "firstQueuedAtMs": 1796107462000,
+   "playedAtMs": 1796107462000
+  },
+  {
+   "key": "q997837-15-story-xs7823",
+   "firstQueuedAtMs": 1796107490000,
+   "playedAtMs": 1796107490000
+  },
+  {
+   "key": "q997837-16-story-mal1l1",
+   "firstQueuedAtMs": 1796107495000,
+   "playedAtMs": 1796107495000
+  },
+  {
+   "key": "q997837-17-story-1fsopgw",
+   "firstQueuedAtMs": 1796107610000,
+   "playedAtMs": 1796107610000
+  },
+  {
+   "key": "q997837-18-story-af123l",
+   "firstQueuedAtMs": 1796107626000,
+   "playedAtMs": 1796107626000
+  },
+  {
+   "key": "q997837-20-story-x62t37",
+   "firstQueuedAtMs": 1796107757000,
+   "playedAtMs": 1796107757000
+  },
+  {
+   "key": "q997837-21-story-v58sak",
+   "firstQueuedAtMs": 1796107785000,
+   "playedAtMs": 1796107785000
+  },
+  {
+   "key": "q997837-22-story-1s4aiyj",
+   "firstQueuedAtMs": 1796107796000,
+   "playedAtMs": 1796107796000
+  },
+  {
+   "key": "q997837-23-story-1c1fcb9",
+   "firstQueuedAtMs": 1796107823000,
+   "playedAtMs": 1796107823000
+  },
+  {
+   "key": "q997837-24-story-1eta45n",
+   "firstQueuedAtMs": 1796107835000,
+   "playedAtMs": 1796107835000
+  },
+  {
+   "key": "q997837-25-story-1pn12ww",
+   "firstQueuedAtMs": 1796107935000,
+   "playedAtMs": 1796107935000
+  },
+  {
+   "key": "q997837-26-story-c2l1sb",
+   "firstQueuedAtMs": 1796108019000,
+   "playedAtMs": 1796108019000
+  },
+  {
+   "key": "q997837-27-story-zwq4uz",
+   "firstQueuedAtMs": 1796108141000,
+   "playedAtMs": 1796108141000
+  },
+  {
+   "key": "q997837-28-story-1bs0ffn",
+   "firstQueuedAtMs": 1796108158000,
+   "playedAtMs": 1796108158000
+  },
+  {
+   "key": "q997837-29-story-18r6w3r",
+   "firstQueuedAtMs": 1796108270000,
+   "playedAtMs": 1796108270000
+  },
+  {
+   "key": "q997837-30-story-zo93zi",
+   "firstQueuedAtMs": 1796108303000,
+   "playedAtMs": 1796108303000
+  },
+  {
+   "key": "q997837-31-story-11em1y2",
+   "firstQueuedAtMs": 1796108315000,
+   "playedAtMs": 1796108315000
+  },
+  {
+   "key": "q997837-32-story-1iya0hl",
+   "firstQueuedAtMs": 1796108343000,
+   "playedAtMs": 1796108343000
   }
  ]
 }
