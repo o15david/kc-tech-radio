@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T16:21:20.395Z",
- "lastSyncBucket": 997855,
- "lastSyncCarryInSeconds": 47.00000000000023,
+ "updatedAt": "2026-12-01T16:36:21.130Z",
+ "lastSyncBucket": 997856,
+ "lastSyncCarryInSeconds": 110.20000000000027,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -97119,6 +97119,296 @@
    "key": "q997855-24-story-146r0z0",
    "firstQueuedAtMs": 1796140792000,
    "playedAtMs": 1796140792000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=217847",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2023/11/28/homebody-finance-understanding-the-impact-of-holiday-spending-on-your-financial-health-220365/",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.kshb.com/politics/congress/senate-democrats-stick-with-schumer-despite-leadership-challenge",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/sponsored-place-visit-paula-deans-delicious-home-cooked-meal/",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/lakefront-house-south-gravois-mills-total-loss-after-saturday-fire/",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460046",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302912",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "74576065",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/christa-pike-prison-conditions-hearing-set-tuesday-what-expect/",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302023",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://minnesotareformer.com/?post_type=republished&p=40096",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "74575880",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "74575746",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.kshb.com/life/travel/contractor-reveals-what-triggered-nationwide-faa-ground-stop",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/new-2000-charitable-tax-deduction-is-available-2026-heres-what-know/",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://minnesotareformer.com/?p=40053",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/man-dies-after-flipping-car-in-independence",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "74575424",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218036",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/when-how-watch-cincinnati-zoos-celebration-life-fiona-hippo/",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "https://nebraskaexaminer.com/?post_type=republished&p=46085",
+   "firstQueuedAtMs": 1796140800000,
+   "playedAtMs": 1796140800000
+  },
+  {
+   "key": "q997856-2-story-6blkj4",
+   "firstQueuedAtMs": 1796140814000,
+   "playedAtMs": 1796140814000
+  },
+  {
+   "key": "q997856-3-story-jp4m8o",
+   "firstQueuedAtMs": 1796140832000,
+   "playedAtMs": 1796140832000
+  },
+  {
+   "key": "q997856-4-story-htwyra",
+   "firstQueuedAtMs": 1796140942000,
+   "playedAtMs": 1796140942000
+  },
+  {
+   "key": "q997856-5-story-el47gw",
+   "firstQueuedAtMs": 1796141015000,
+   "playedAtMs": 1796141015000
+  },
+  {
+   "key": "q997856-6-story-1pnbtb2",
+   "firstQueuedAtMs": 1796141031000,
+   "playedAtMs": 1796141031000
+  },
+  {
+   "key": "q997856-7-story-nttul4",
+   "firstQueuedAtMs": 1796141047000,
+   "playedAtMs": 1796141047000
+  },
+  {
+   "key": "q997856-8-story-6vhmf3",
+   "firstQueuedAtMs": 1796141066000,
+   "playedAtMs": 1796141066000
+  },
+  {
+   "key": "q997856-9-story-1tmswg5",
+   "firstQueuedAtMs": 1796141081000,
+   "playedAtMs": 1796141081000
+  },
+  {
+   "key": "q997856-10-story-jyaf9p",
+   "firstQueuedAtMs": 1796141095000,
+   "playedAtMs": 1796141095000
+  },
+  {
+   "key": "q997856-11-story-xwnfvv",
+   "firstQueuedAtMs": 1796141123000,
+   "playedAtMs": 1796141123000
+  },
+  {
+   "key": "q997856-12-story-18b5oio",
+   "firstQueuedAtMs": 1796141147000,
+   "playedAtMs": 1796141147000
+  },
+  {
+   "key": "q997856-13-story-1e2s4c1",
+   "firstQueuedAtMs": 1796141164000,
+   "playedAtMs": 1796141164000
+  },
+  {
+   "key": "q997856-14-story-9u7fr4",
+   "firstQueuedAtMs": 1796141185000,
+   "playedAtMs": 1796141185000
+  },
+  {
+   "key": "q997856-15-story-1q0n4fw",
+   "firstQueuedAtMs": 1796141204000,
+   "playedAtMs": 1796141204000
+  },
+  {
+   "key": "q997856-16-story-18nuwv8",
+   "firstQueuedAtMs": 1796141301000,
+   "playedAtMs": 1796141301000
+  },
+  {
+   "key": "q997856-17-story-rvqjme",
+   "firstQueuedAtMs": 1796141320000,
+   "playedAtMs": 1796141320000
+  },
+  {
+   "key": "q997856-18-story-1fdro0p",
+   "firstQueuedAtMs": 1796141415000,
+   "playedAtMs": 1796141415000
+  },
+  {
+   "key": "q997856-19-story-1k7irez",
+   "firstQueuedAtMs": 1796141526000,
+   "playedAtMs": 1796141526000
+  },
+  {
+   "key": "q997856-20-story-1hc9tnn",
+   "firstQueuedAtMs": 1796141541000,
+   "playedAtMs": 1796141541000
+  },
+  {
+   "key": "q997856-21-story-l9bnm5",
+   "firstQueuedAtMs": 1796141556000,
+   "playedAtMs": 1796141556000
+  },
+  {
+   "key": "q997856-22-story-1l7zrtc",
+   "firstQueuedAtMs": 1796141570000,
+   "playedAtMs": 1796141570000
+  },
+  {
+   "key": "q997856-23-story-1hooy1d",
+   "firstQueuedAtMs": 1796141685000,
+   "playedAtMs": 1796141685000
+  },
+  {
+   "key": "q997856-24-story-1jctzyl",
+   "firstQueuedAtMs": 1796141703000,
+   "playedAtMs": 1796141703000
+  },
+  {
+   "key": "q997856-25-story-lfbvty",
+   "firstQueuedAtMs": 1796141811000,
+   "playedAtMs": 1796141811000
+  },
+  {
+   "key": "q997856-26-story-hhk58c",
+   "firstQueuedAtMs": 1796141831000,
+   "playedAtMs": 1796141831000
+  },
+  {
+   "key": "q997856-27-story-lgezj7",
+   "firstQueuedAtMs": 1796141858000,
+   "playedAtMs": 1796141858000
+  },
+  {
+   "key": "q997856-29-story-1yc475g",
+   "firstQueuedAtMs": 1796141975000,
+   "playedAtMs": 1796141975000
+  },
+  {
+   "key": "q997856-30-story-q6bdtp",
+   "firstQueuedAtMs": 1796141994000,
+   "playedAtMs": 1796141994000
+  },
+  {
+   "key": "q997856-31-story-3917z",
+   "firstQueuedAtMs": 1796142110000,
+   "playedAtMs": 1796142110000
+  },
+  {
+   "key": "q997856-32-story-cmdgc8",
+   "firstQueuedAtMs": 1796142125000,
+   "playedAtMs": 1796142125000
+  },
+  {
+   "key": "q997856-33-story-jzjpz2",
+   "firstQueuedAtMs": 1796142136000,
+   "playedAtMs": 1796142136000
+  },
+  {
+   "key": "q997856-34-story-jltg6h",
+   "firstQueuedAtMs": 1796142165000,
+   "playedAtMs": 1796142165000
+  },
+  {
+   "key": "q997856-35-story-j5elw7",
+   "firstQueuedAtMs": 1796142272000,
+   "playedAtMs": 1796142272000
+  },
+  {
+   "key": "q997856-36-story-1jrjbuv",
+   "firstQueuedAtMs": 1796142298000,
+   "playedAtMs": 1796142298000
+  },
+  {
+   "key": "q997856-37-story-14c4af2",
+   "firstQueuedAtMs": 1796142331000,
+   "playedAtMs": 1796142331000
+  },
+  {
+   "key": "q997856-38-story-pwexmp",
+   "firstQueuedAtMs": 1796142431000,
+   "playedAtMs": 1796142431000
+  },
+  {
+   "key": "q997856-39-story-gdffgi",
+   "firstQueuedAtMs": 1796142540000,
+   "playedAtMs": 1796142540000
   }
  ]
 }
