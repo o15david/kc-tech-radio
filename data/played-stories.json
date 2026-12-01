@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T18:51:03.704Z",
- "lastSyncBucket": 997860,
- "lastSyncCarryInSeconds": 76.40000000000009,
+ "updatedAt": "2026-12-01T19:05:32.451Z",
+ "lastSyncBucket": 997861,
+ "lastSyncCarryInSeconds": 83.60000000000014,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -98699,6 +98699,351 @@
    "key": "q997860-49-story-1a3tne8",
    "firstQueuedAtMs": 1796149680000,
    "playedAtMs": 1796149680000
+  },
+  {
+   "key": "766a9b39-92aa-4fbd-8efc-b1c73a02aac0",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33908",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://thehill.com/?p=6250240",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://bridgemi.com/?p=84493",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/missouri-virtual-teacher-indicted-federal-child-exploitation-charges/",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.3newsnow.com/health/medicine/study-links-glp-1-drugs-to-lower-risk-of-breast-cancer-recurrence",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/arts/italian-court-fines-netflix-over-movie-joke-about-michelangelos-david",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "74572090",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218106",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://reason.com/?p=8413413",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048174",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "zgRoRijjEGJTUM4zXtpfcT",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "321c76c9-6435-4107-8b51-4cfe9b28bd66",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://nautil.us/?p=1287251",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://electrek.co/?p=497689",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460481",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797475",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/data-privacy-and-cybersecurity/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "370c2358-bc67-43e3-9ce1-2d7c4552bc9b",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601885-auto-draft/",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "25adaf97-50be-4e6f-9776-faa04f56614c",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://9to5google.com/?p=741292",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194081",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://themaneater.com/?p=138208",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=podcasts&p=337150",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "TPDQNAKK3NY900",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92697",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/kansas-city-nonprofit-launches-donation-drive-baby-formula-prices-surge/",
+   "firstQueuedAtMs": 1796149800000,
+   "playedAtMs": 1796149800000
+  },
+  {
+   "key": "q997861-2-story-1es193t",
+   "firstQueuedAtMs": 1796149816000,
+   "playedAtMs": 1796149816000
+  },
+  {
+   "key": "q997861-3-story-oczct3",
+   "firstQueuedAtMs": 1796149834000,
+   "playedAtMs": 1796149834000
+  },
+  {
+   "key": "q997861-4-story-5b7a11",
+   "firstQueuedAtMs": 1796149944000,
+   "playedAtMs": 1796149944000
+  },
+  {
+   "key": "q997861-5-story-179rrd5",
+   "firstQueuedAtMs": 1796149958000,
+   "playedAtMs": 1796149958000
+  },
+  {
+   "key": "q997861-6-story-msdd9o",
+   "firstQueuedAtMs": 1796149976000,
+   "playedAtMs": 1796149976000
+  },
+  {
+   "key": "q997861-7-story-hw0fv2",
+   "firstQueuedAtMs": 1796150102000,
+   "playedAtMs": 1796150102000
+  },
+  {
+   "key": "q997861-8-story-poy6ff",
+   "firstQueuedAtMs": 1796150120000,
+   "playedAtMs": 1796150120000
+  },
+  {
+   "key": "q997861-9-story-jto79h",
+   "firstQueuedAtMs": 1796150233000,
+   "playedAtMs": 1796150233000
+  },
+  {
+   "key": "q997861-10-story-1pw1ca6",
+   "firstQueuedAtMs": 1796150252000,
+   "playedAtMs": 1796150252000
+  },
+  {
+   "key": "q997861-11-story-r4l6t7",
+   "firstQueuedAtMs": 1796150274000,
+   "playedAtMs": 1796150274000
+  },
+  {
+   "key": "q997861-12-story-1gl476b",
+   "firstQueuedAtMs": 1796150363000,
+   "playedAtMs": 1796150363000
+  },
+  {
+   "key": "q997861-13-story-uur0q6",
+   "firstQueuedAtMs": 1796150383000,
+   "playedAtMs": 1796150383000
+  },
+  {
+   "key": "q997861-14-story-1ouqlzs",
+   "firstQueuedAtMs": 1796150398000,
+   "playedAtMs": 1796150398000
+  },
+  {
+   "key": "q997861-15-story-g5oaqv",
+   "firstQueuedAtMs": 1796150418000,
+   "playedAtMs": 1796150418000
+  },
+  {
+   "key": "q997861-16-story-mz9rh3",
+   "firstQueuedAtMs": 1796150436000,
+   "playedAtMs": 1796150436000
+  },
+  {
+   "key": "q997861-17-story-2gw4bg",
+   "firstQueuedAtMs": 1796150459000,
+   "playedAtMs": 1796150459000
+  },
+  {
+   "key": "q997861-18-story-ltdfg4",
+   "firstQueuedAtMs": 1796150524000,
+   "playedAtMs": 1796150524000
+  },
+  {
+   "key": "q997861-19-story-mfdlvo",
+   "firstQueuedAtMs": 1796150539000,
+   "playedAtMs": 1796150539000
+  },
+  {
+   "key": "q997861-20-story-mjvdcj",
+   "firstQueuedAtMs": 1796150552000,
+   "playedAtMs": 1796150552000
+  },
+  {
+   "key": "q997861-21-story-w9p9lh",
+   "firstQueuedAtMs": 1796150586000,
+   "playedAtMs": 1796150586000
+  },
+  {
+   "key": "q997861-22-story-1clo8i0",
+   "firstQueuedAtMs": 1796150597000,
+   "playedAtMs": 1796150597000
+  },
+  {
+   "key": "q997861-23-story-18v7vm2",
+   "firstQueuedAtMs": 1796150610000,
+   "playedAtMs": 1796150610000
+  },
+  {
+   "key": "q997861-24-story-chp5w2",
+   "firstQueuedAtMs": 1796150725000,
+   "playedAtMs": 1796150725000
+  },
+  {
+   "key": "q997861-25-story-zj6651",
+   "firstQueuedAtMs": 1796150751000,
+   "playedAtMs": 1796150751000
+  },
+  {
+   "key": "q997861-26-story-158kr51",
+   "firstQueuedAtMs": 1796150770000,
+   "playedAtMs": 1796150770000
+  },
+  {
+   "key": "q997861-27-story-12t2lt2",
+   "firstQueuedAtMs": 1796150795000,
+   "playedAtMs": 1796150795000
+  },
+  {
+   "key": "q997861-28-story-okqeup",
+   "firstQueuedAtMs": 1796150816000,
+   "playedAtMs": 1796150816000
+  },
+  {
+   "key": "q997861-29-story-2h86b8",
+   "firstQueuedAtMs": 1796150847000,
+   "playedAtMs": 1796150847000
+  },
+  {
+   "key": "q997861-30-story-rw685v",
+   "firstQueuedAtMs": 1796150864000,
+   "playedAtMs": 1796150864000
+  },
+  {
+   "key": "q997861-31-story-gtf9dg",
+   "firstQueuedAtMs": 1796150879000,
+   "playedAtMs": 1796150879000
+  },
+  {
+   "key": "q997861-32-story-1bc85p3",
+   "firstQueuedAtMs": 1796150892000,
+   "playedAtMs": 1796150892000
+  },
+  {
+   "key": "q997861-33-story-1gprl84",
+   "firstQueuedAtMs": 1796150909000,
+   "playedAtMs": 1796150909000
+  },
+  {
+   "key": "q997861-34-story-1wbqhwg",
+   "firstQueuedAtMs": 1796150926000,
+   "playedAtMs": 1796150926000
+  },
+  {
+   "key": "q997861-35-story-1d8mavf",
+   "firstQueuedAtMs": 1796150940000,
+   "playedAtMs": 1796150940000
+  },
+  {
+   "key": "q997861-37-story-1cbuc6g",
+   "firstQueuedAtMs": 1796151062000,
+   "playedAtMs": 1796151062000
+  },
+  {
+   "key": "q997861-38-story-nler9a",
+   "firstQueuedAtMs": 1796151170000,
+   "playedAtMs": 1796151170000
+  },
+  {
+   "key": "q997861-39-story-1eoqrmd",
+   "firstQueuedAtMs": 1796151273000,
+   "playedAtMs": 1796151273000
+  },
+  {
+   "key": "q997861-40-story-xwabam",
+   "firstQueuedAtMs": 1796151287000,
+   "playedAtMs": 1796151287000
+  },
+  {
+   "key": "q997861-41-story-1q03g2i",
+   "firstQueuedAtMs": 1796151382000,
+   "playedAtMs": 1796151382000
+  },
+  {
+   "key": "q997861-42-story-yx54k",
+   "firstQueuedAtMs": 1796151508000,
+   "playedAtMs": 1796151508000
   }
  ]
 }
