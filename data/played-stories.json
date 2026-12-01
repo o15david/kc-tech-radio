@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T17:21:16.775Z",
- "lastSyncBucket": 997857,
- "lastSyncCarryInSeconds": 32.40000000000032,
+ "updatedAt": "2026-12-01T17:36:53.529Z",
+ "lastSyncBucket": 997858,
+ "lastSyncCarryInSeconds": 0,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -97744,6 +97744,196 @@
    "key": "q997857-42-story-16tt3z6",
    "firstQueuedAtMs": 1796144284000,
    "playedAtMs": 1796144284000
+  },
+  {
+   "key": "q997858-2-story-mv0hp2",
+   "firstQueuedAtMs": 1796144414000,
+   "playedAtMs": 1796144414000
+  },
+  {
+   "key": "q997858-3-story-lky7kt",
+   "firstQueuedAtMs": 1796144515000,
+   "playedAtMs": 1796144515000
+  },
+  {
+   "key": "q997858-4-story-zp6xq",
+   "firstQueuedAtMs": 1796144635000,
+   "playedAtMs": 1796144635000
+  },
+  {
+   "key": "q997858-5-story-4205r4",
+   "firstQueuedAtMs": 1796144653000,
+   "playedAtMs": 1796144653000
+  },
+  {
+   "key": "q997858-6-story-jfgd1",
+   "firstQueuedAtMs": 1796144686000,
+   "playedAtMs": 1796144686000
+  },
+  {
+   "key": "q997858-7-story-c2aol8",
+   "firstQueuedAtMs": 1796144691000,
+   "playedAtMs": 1796144691000
+  },
+  {
+   "key": "q997858-8-story-4mmxh1",
+   "firstQueuedAtMs": 1796144715000,
+   "playedAtMs": 1796144715000
+  },
+  {
+   "key": "q997858-9-story-19ovtdj",
+   "firstQueuedAtMs": 1796144820000,
+   "playedAtMs": 1796144820000
+  },
+  {
+   "key": "q997858-10-story-7qppf6",
+   "firstQueuedAtMs": 1796144838000,
+   "playedAtMs": 1796144838000
+  },
+  {
+   "key": "q997858-11-story-kngoh6",
+   "firstQueuedAtMs": 1796144852000,
+   "playedAtMs": 1796144852000
+  },
+  {
+   "key": "q997858-12-story-1y6acay",
+   "firstQueuedAtMs": 1796144882000,
+   "playedAtMs": 1796144882000
+  },
+  {
+   "key": "q997858-13-story-mb1ab4",
+   "firstQueuedAtMs": 1796144914000,
+   "playedAtMs": 1796144914000
+  },
+  {
+   "key": "q997858-14-story-agqip9",
+   "firstQueuedAtMs": 1796145008000,
+   "playedAtMs": 1796145008000
+  },
+  {
+   "key": "q997858-15-story-6m39vo",
+   "firstQueuedAtMs": 1796145027000,
+   "playedAtMs": 1796145027000
+  },
+  {
+   "key": "q997858-16-story-auvw0i",
+   "firstQueuedAtMs": 1796145061000,
+   "playedAtMs": 1796145061000
+  },
+  {
+   "key": "q997858-17-story-1m069ya",
+   "firstQueuedAtMs": 1796145079000,
+   "playedAtMs": 1796145079000
+  },
+  {
+   "key": "q997858-18-story-1mk5hc8",
+   "firstQueuedAtMs": 1796145126000,
+   "playedAtMs": 1796145126000
+  },
+  {
+   "key": "q997858-19-story-1ny3ht3",
+   "firstQueuedAtMs": 1796145228000,
+   "playedAtMs": 1796145228000
+  },
+  {
+   "key": "q997858-20-story-1cbnp5o",
+   "firstQueuedAtMs": 1796145343000,
+   "playedAtMs": 1796145343000
+  },
+  {
+   "key": "q997858-21-story-ruvuuj",
+   "firstQueuedAtMs": 1796145357000,
+   "playedAtMs": 1796145357000
+  },
+  {
+   "key": "q997858-22-story-bey8wf",
+   "firstQueuedAtMs": 1796145482000,
+   "playedAtMs": 1796145482000
+  },
+  {
+   "key": "q997858-23-story-1o833i2",
+   "firstQueuedAtMs": 1796145494000,
+   "playedAtMs": 1796145494000
+  },
+  {
+   "key": "q997858-25-story-j88cai",
+   "firstQueuedAtMs": 1796145617000,
+   "playedAtMs": 1796145617000
+  },
+  {
+   "key": "q997858-26-story-xfhwe6",
+   "firstQueuedAtMs": 1796145648000,
+   "playedAtMs": 1796145648000
+  },
+  {
+   "key": "q997858-27-story-e2nevt",
+   "firstQueuedAtMs": 1796145667000,
+   "playedAtMs": 1796145667000
+  },
+  {
+   "key": "q997858-28-story-1tjl34",
+   "firstQueuedAtMs": 1796145689000,
+   "playedAtMs": 1796145689000
+  },
+  {
+   "key": "q997858-29-story-17lzrqa",
+   "firstQueuedAtMs": 1796145725000,
+   "playedAtMs": 1796145725000
+  },
+  {
+   "key": "q997858-30-story-5tku7c",
+   "firstQueuedAtMs": 1796145742000,
+   "playedAtMs": 1796145742000
+  },
+  {
+   "key": "q997858-31-story-ny2wfe",
+   "firstQueuedAtMs": 1796145831000,
+   "playedAtMs": 1796145831000
+  },
+  {
+   "key": "q997858-32-story-m3r25g",
+   "firstQueuedAtMs": 1796145869000,
+   "playedAtMs": 1796145869000
+  },
+  {
+   "key": "q997858-33-story-el47gw",
+   "firstQueuedAtMs": 1796145897000,
+   "playedAtMs": 1796145897000
+  },
+  {
+   "key": "q997858-34-story-13kko7i",
+   "firstQueuedAtMs": 1796145913000,
+   "playedAtMs": 1796145913000
+  },
+  {
+   "key": "q997858-35-story-kppw6m",
+   "firstQueuedAtMs": 1796146030000,
+   "playedAtMs": 1796146030000
+  },
+  {
+   "key": "q997858-36-story-1bh3ftg",
+   "firstQueuedAtMs": 1796146053000,
+   "playedAtMs": 1796146053000
+  },
+  {
+   "key": "q997858-37-story-18nuwv8",
+   "firstQueuedAtMs": 1796146088000,
+   "playedAtMs": 1796146088000
+  },
+  {
+   "key": "q997858-38-story-19ttk1s",
+   "firstQueuedAtMs": 1796146107000,
+   "playedAtMs": 1796146107000
+  },
+  {
+   "key": "q997858-39-story-9748e3",
+   "firstQueuedAtMs": 1796146140000,
+   "playedAtMs": 1796146140000
+  },
+  {
+   "key": "q997858-40-story-nguows",
+   "firstQueuedAtMs": 1796146160000,
+   "playedAtMs": 1796146160000
   }
  ]
 }
