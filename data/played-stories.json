@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T03:50:47.218Z",
- "lastSyncBucket": 997830,
- "lastSyncCarryInSeconds": 1.4000000000050932,
+ "updatedAt": "2026-12-01T04:05:38.813Z",
+ "lastSyncBucket": 997831,
+ "lastSyncCarryInSeconds": 39.60000000000514,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -88659,6 +88659,331 @@
    "key": "q997830-33-story-5xqs8f",
    "firstQueuedAtMs": 1796095728000,
    "playedAtMs": 1796095728000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337454",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108642",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://thehill.com/?p=6250162",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "TPCKYXKIUPS400",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387086",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "news715270776",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/springfield-businesses-speak-november-break-ins-police-search-suspect/",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339003",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338991",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4254969/google-wants-to-turn-search-into-an-ai-agent-that-knows-you-and-acts-for-you.html",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://abcnews.com/Politics/vance-el-sayed-meet-capitol-hill-after-months/story?id=138550086",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "74571467",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p56#a261130p56",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43790",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/johnson-county/data-center-proposal-moves-forward-in-osawatomie-kansas-despite-neighbor-pushback",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://blog.cloudflare.com/open-clairic/",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.jalopnik.com/2331414/honda-recalls-16000-s2000-for-fuel-system-leaks/",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125048",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.thefp.com/p/the-patients-who-want-to-donate-their",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/poultry-companies-file-new-appeal-in-oklahoma-case",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125045",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431235",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.thefp.com/p/the-questions-jensen-huang-needs",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649881/this-ceo-asks-his-direct-reports-to-override-their-phones-do-not-disturb-settings",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/police-lieutenant-investigated-over-wifes-onlyfans/",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413408",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165918",
+   "firstQueuedAtMs": 1796095800000,
+   "playedAtMs": 1796095800000
+  },
+  {
+   "key": "q997831-2-story-1ilj3a6",
+   "firstQueuedAtMs": 1796095815000,
+   "playedAtMs": 1796095815000
+  },
+  {
+   "key": "q997831-3-story-1jrr17s",
+   "firstQueuedAtMs": 1796095843000,
+   "playedAtMs": 1796095843000
+  },
+  {
+   "key": "q997831-4-story-19277x6",
+   "firstQueuedAtMs": 1796095958000,
+   "playedAtMs": 1796095958000
+  },
+  {
+   "key": "q997831-5-story-1y6j8yj",
+   "firstQueuedAtMs": 1796096070000,
+   "playedAtMs": 1796096070000
+  },
+  {
+   "key": "q997831-6-story-9kfce7",
+   "firstQueuedAtMs": 1796096098000,
+   "playedAtMs": 1796096098000
+  },
+  {
+   "key": "q997831-7-story-1wdc1j2",
+   "firstQueuedAtMs": 1796096191000,
+   "playedAtMs": 1796096191000
+  },
+  {
+   "key": "q997831-8-story-80sy27",
+   "firstQueuedAtMs": 1796096293000,
+   "playedAtMs": 1796096293000
+  },
+  {
+   "key": "q997831-9-story-10iqro6",
+   "firstQueuedAtMs": 1796096394000,
+   "playedAtMs": 1796096394000
+  },
+  {
+   "key": "q997831-10-story-1dgtvw4",
+   "firstQueuedAtMs": 1796096423000,
+   "playedAtMs": 1796096423000
+  },
+  {
+   "key": "q997831-11-story-7d03zj",
+   "firstQueuedAtMs": 1796096441000,
+   "playedAtMs": 1796096441000
+  },
+  {
+   "key": "q997831-12-story-19je9ft",
+   "firstQueuedAtMs": 1796096468000,
+   "playedAtMs": 1796096468000
+  },
+  {
+   "key": "q997831-13-story-xx0his",
+   "firstQueuedAtMs": 1796096582000,
+   "playedAtMs": 1796096582000
+  },
+  {
+   "key": "q997831-14-story-lxch9z",
+   "firstQueuedAtMs": 1796096597000,
+   "playedAtMs": 1796096597000
+  },
+  {
+   "key": "q997831-15-story-zi8dkz",
+   "firstQueuedAtMs": 1796096699000,
+   "playedAtMs": 1796096699000
+  },
+  {
+   "key": "q997831-16-story-ibhn9c",
+   "firstQueuedAtMs": 1796096712000,
+   "playedAtMs": 1796096712000
+  },
+  {
+   "key": "q997831-17-story-1oarv28",
+   "firstQueuedAtMs": 1796096768000,
+   "playedAtMs": 1796096768000
+  },
+  {
+   "key": "q997831-18-story-1gq6vxv",
+   "firstQueuedAtMs": 1796096783000,
+   "playedAtMs": 1796096783000
+  },
+  {
+   "key": "q997831-19-story-18j7d1e",
+   "firstQueuedAtMs": 1796096900000,
+   "playedAtMs": 1796096900000
+  },
+  {
+   "key": "q997831-20-story-5xqs8f",
+   "firstQueuedAtMs": 1796096912000,
+   "playedAtMs": 1796096912000
+  },
+  {
+   "key": "q997831-22-story-67h66u",
+   "firstQueuedAtMs": 1796097043000,
+   "playedAtMs": 1796097043000
+  },
+  {
+   "key": "q997831-23-story-1iiwo02",
+   "firstQueuedAtMs": 1796097154000,
+   "playedAtMs": 1796097154000
+  },
+  {
+   "key": "q997831-24-story-18pfgcw",
+   "firstQueuedAtMs": 1796097167000,
+   "playedAtMs": 1796097167000
+  },
+  {
+   "key": "q997831-25-story-1ymq08c",
+   "firstQueuedAtMs": 1796097285000,
+   "playedAtMs": 1796097285000
+  },
+  {
+   "key": "q997831-26-story-j6njnc",
+   "firstQueuedAtMs": 1796097304000,
+   "playedAtMs": 1796097304000
+  },
+  {
+   "key": "q997831-27-story-1c3ikc6",
+   "firstQueuedAtMs": 1796097316000,
+   "playedAtMs": 1796097316000
+  },
+  {
+   "key": "q997831-28-story-1gbw4ef",
+   "firstQueuedAtMs": 1796097327000,
+   "playedAtMs": 1796097327000
+  },
+  {
+   "key": "q997831-29-story-1nl7i8f",
+   "firstQueuedAtMs": 1796097341000,
+   "playedAtMs": 1796097341000
+  },
+  {
+   "key": "q997831-30-story-1gg8xif",
+   "firstQueuedAtMs": 1796097364000,
+   "playedAtMs": 1796097364000
+  },
+  {
+   "key": "q997831-31-story-1wradpy",
+   "firstQueuedAtMs": 1796097380000,
+   "playedAtMs": 1796097380000
+  },
+  {
+   "key": "q997831-32-story-qvrjx",
+   "firstQueuedAtMs": 1796097399000,
+   "playedAtMs": 1796097399000
+  },
+  {
+   "key": "q997831-33-story-gh6wyd",
+   "firstQueuedAtMs": 1796097421000,
+   "playedAtMs": 1796097421000
+  },
+  {
+   "key": "q997831-34-story-1w5qkbl",
+   "firstQueuedAtMs": 1796097438000,
+   "playedAtMs": 1796097438000
+  },
+  {
+   "key": "q997831-35-story-jerrxn",
+   "firstQueuedAtMs": 1796097457000,
+   "playedAtMs": 1796097457000
+  },
+  {
+   "key": "q997831-36-story-1u3o6y8",
+   "firstQueuedAtMs": 1796097570000,
+   "playedAtMs": 1796097570000
+  },
+  {
+   "key": "q997831-37-story-2vwc3l",
+   "firstQueuedAtMs": 1796097575000,
+   "playedAtMs": 1796097575000
+  },
+  {
+   "key": "q997831-38-story-19iptrm",
+   "firstQueuedAtMs": 1796097583000,
+   "playedAtMs": 1796097583000
+  },
+  {
+   "key": "q997831-39-story-og91xz",
+   "firstQueuedAtMs": 1796097594000,
+   "playedAtMs": 1796097594000
   }
  ]
 }
