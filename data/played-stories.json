@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T00:51:17.564Z",
- "lastSyncBucket": 997824,
- "lastSyncCarryInSeconds": 21.20000000000482,
+ "updatedAt": "2026-12-01T01:05:49.486Z",
+ "lastSyncBucket": 997825,
+ "lastSyncCarryInSeconds": 71.40000000000487,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -86459,6 +86459,401 @@
    "key": "q997824-35-story-yi8rel",
    "firstQueuedAtMs": 1796084900000,
    "playedAtMs": 1796084900000
+  },
+  {
+   "key": "74570586",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "d3d05726-67cd-4d78-a93e-e93665e16bfd",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "74570493",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "74570543",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1046897",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214829",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "74570638",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/ctb-names-reinholt-associate-director-of-financial-analysis",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://lobste.rs/s/7kquc0",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/supreme-court-considers-crime-asylum-status/",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "108560381",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88391",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "6e70ceac-c6b4-4170-90b2-453325fbd35a",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251844",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129292",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.nextgov.com/digital-government/2026/11/trump-accounts-error-messages-come-amid-extraordinary-number-requests-design-chief-says/417471/",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4436034",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1553954",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "608ad9d3-c7ae-4d0a-bb49-aa1bea3c6bb9",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/01/jim-jordan-house-freedom-caucus-rules-vote",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214599",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "6b0dc396761c45da3520f5a0",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/01/narwal-flow-2-review-cleaning-your-apple-home-with-matter?utm_source=rss",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "bada218d-76ed-44b3-ba62-e08ef7631d92",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "TPCC8HRKV2TN00",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/flood-damages-seton-center-kansas-city-ahead-giving-tuesday/",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p52#a261130p52",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129280",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "TPBWSST96OSG00",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "9uF6SmokusbWcHqGwdBX4W",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/van-hollen-win-or-lose-may-have-changed-senate-democrats",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.stlpr.org/show/st-louis-on-the-air/2026-11-30/university-of-illinois-marching-illini-macys-thanksgiving-parade",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "TPC685KGZAIQ00",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552578",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "12ebae92-27d9-419c-8299-96cc71191fca",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://bel.belfortlabs.com/",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/artificial-intelligence/nvidia-and-others-unveil-plans-for-ai-factory-build-out-in-israel",
+   "firstQueuedAtMs": 1796085000000,
+   "playedAtMs": 1796085000000
+  },
+  {
+   "key": "q997825-2-story-17flhp2",
+   "firstQueuedAtMs": 1796085014000,
+   "playedAtMs": 1796085014000
+  },
+  {
+   "key": "q997825-3-story-d50f3o",
+   "firstQueuedAtMs": 1796085061000,
+   "playedAtMs": 1796085061000
+  },
+  {
+   "key": "q997825-4-story-12psuzy",
+   "firstQueuedAtMs": 1796085176000,
+   "playedAtMs": 1796085176000
+  },
+  {
+   "key": "q997825-5-story-r0aj9f",
+   "firstQueuedAtMs": 1796085185000,
+   "playedAtMs": 1796085185000
+  },
+  {
+   "key": "q997825-6-story-1h3fihf",
+   "firstQueuedAtMs": 1796085214000,
+   "playedAtMs": 1796085214000
+  },
+  {
+   "key": "q997825-7-story-8xwyn4",
+   "firstQueuedAtMs": 1796085231000,
+   "playedAtMs": 1796085231000
+  },
+  {
+   "key": "q997825-8-story-1gt1e2d",
+   "firstQueuedAtMs": 1796085253000,
+   "playedAtMs": 1796085253000
+  },
+  {
+   "key": "q997825-9-story-m2q4nm",
+   "firstQueuedAtMs": 1796085308000,
+   "playedAtMs": 1796085308000
+  },
+  {
+   "key": "q997825-10-story-1i1ylxy",
+   "firstQueuedAtMs": 1796085326000,
+   "playedAtMs": 1796085326000
+  },
+  {
+   "key": "q997825-11-story-12j6yfc",
+   "firstQueuedAtMs": 1796085358000,
+   "playedAtMs": 1796085358000
+  },
+  {
+   "key": "q997825-12-story-7xnqj7",
+   "firstQueuedAtMs": 1796085371000,
+   "playedAtMs": 1796085371000
+  },
+  {
+   "key": "q997825-13-story-4o4f9q",
+   "firstQueuedAtMs": 1796085376000,
+   "playedAtMs": 1796085376000
+  },
+  {
+   "key": "q997825-14-story-dz5lv4",
+   "firstQueuedAtMs": 1796085398000,
+   "playedAtMs": 1796085398000
+  },
+  {
+   "key": "q997825-15-story-9lzxn2",
+   "firstQueuedAtMs": 1796085426000,
+   "playedAtMs": 1796085426000
+  },
+  {
+   "key": "q997825-16-story-1pxk0q",
+   "firstQueuedAtMs": 1796085449000,
+   "playedAtMs": 1796085449000
+  },
+  {
+   "key": "q997825-17-story-1fb8mfh",
+   "firstQueuedAtMs": 1796085577000,
+   "playedAtMs": 1796085577000
+  },
+  {
+   "key": "q997825-18-story-b5wxov",
+   "firstQueuedAtMs": 1796085583000,
+   "playedAtMs": 1796085583000
+  },
+  {
+   "key": "q997825-19-story-10wtpsd",
+   "firstQueuedAtMs": 1796085599000,
+   "playedAtMs": 1796085599000
+  },
+  {
+   "key": "q997825-20-story-1a5pfj3",
+   "firstQueuedAtMs": 1796085629000,
+   "playedAtMs": 1796085629000
+  },
+  {
+   "key": "q997825-21-story-v1pwk2",
+   "firstQueuedAtMs": 1796085737000,
+   "playedAtMs": 1796085737000
+  },
+  {
+   "key": "q997825-22-story-a9gzet",
+   "firstQueuedAtMs": 1796085754000,
+   "playedAtMs": 1796085754000
+  },
+  {
+   "key": "q997825-23-story-wigxex",
+   "firstQueuedAtMs": 1796085781000,
+   "playedAtMs": 1796085781000
+  },
+  {
+   "key": "q997825-24-story-19mmnyn",
+   "firstQueuedAtMs": 1796085892000,
+   "playedAtMs": 1796085892000
+  },
+  {
+   "key": "q997825-25-story-1ooo04g",
+   "firstQueuedAtMs": 1796086011000,
+   "playedAtMs": 1796086011000
+  },
+  {
+   "key": "q997825-26-story-1gc8kv9",
+   "firstQueuedAtMs": 1796086107000,
+   "playedAtMs": 1796086107000
+  },
+  {
+   "key": "q997825-27-story-5l0dlm",
+   "firstQueuedAtMs": 1796086127000,
+   "playedAtMs": 1796086127000
+  },
+  {
+   "key": "q997825-29-story-ur3ai4",
+   "firstQueuedAtMs": 1796086164000,
+   "playedAtMs": 1796086164000
+  },
+  {
+   "key": "q997825-30-story-18fwudx",
+   "firstQueuedAtMs": 1796086265000,
+   "playedAtMs": 1796086265000
+  },
+  {
+   "key": "q997825-31-story-jgzhjf",
+   "firstQueuedAtMs": 1796086277000,
+   "playedAtMs": 1796086277000
+  },
+  {
+   "key": "q997825-32-story-9tiyr9",
+   "firstQueuedAtMs": 1796086377000,
+   "playedAtMs": 1796086377000
+  },
+  {
+   "key": "q997825-33-story-qt8qrk",
+   "firstQueuedAtMs": 1796086500000,
+   "playedAtMs": 1796086500000
+  },
+  {
+   "key": "q997825-34-story-1jjm49k",
+   "firstQueuedAtMs": 1796086530000,
+   "playedAtMs": 1796086530000
+  },
+  {
+   "key": "q997825-35-story-1ysiupf",
+   "firstQueuedAtMs": 1796086535000,
+   "playedAtMs": 1796086535000
+  },
+  {
+   "key": "q997825-36-story-j9ye2k",
+   "firstQueuedAtMs": 1796086551000,
+   "playedAtMs": 1796086551000
+  },
+  {
+   "key": "q997825-37-story-yi8rel",
+   "firstQueuedAtMs": 1796086566000,
+   "playedAtMs": 1796086566000
+  },
+  {
+   "key": "q997825-38-story-jfcwj9",
+   "firstQueuedAtMs": 1796086665000,
+   "playedAtMs": 1796086665000
+  },
+  {
+   "key": "q997825-39-story-1gz4ow7",
+   "firstQueuedAtMs": 1796086759000,
+   "playedAtMs": 1796086759000
+  },
+  {
+   "key": "q997825-40-story-u14qf7",
+   "firstQueuedAtMs": 1796086778000,
+   "playedAtMs": 1796086778000
   }
  ]
 }
