@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T12:20:32.953Z",
- "lastSyncBucket": 997847,
- "lastSyncCarryInSeconds": 6.800000000005866,
+ "updatedAt": "2026-12-01T12:35:36.484Z",
+ "lastSyncBucket": 997848,
+ "lastSyncCarryInSeconds": 39.00000000000591,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -94414,6 +94414,356 @@
    "key": "q997847-33-story-8lbn51",
    "firstQueuedAtMs": 1796126235000,
    "playedAtMs": 1796126235000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/livestock-management/when-where-and-how-recent-prrsv-and-pedv-detection-patterns",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "74570909",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/first-alert-weather-warmer-afternoons-ahead/",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/weather/la-school-district-open-storm.html",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "601929639",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "74575422",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/morning-drivers-urged-expect-delays-firefighters-battle-2-kansas-city-house-fires/",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-ar-15-semiautomatic-rifle-ban.html",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "74575314",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://earthsky.org/?p=565278",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/schumer-senate-leadership-severe-weather-california-morning-rundown-rcna612142",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43478",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=384873",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://lobste.rs/s/bmrool",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084780",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/01/nx-s1-6054057/npr-journalism-impact-stories",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/01/apple-battersea-christmas-project-returns/",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/esas-hera-spies-an-unusual-asteroid-eclipse",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "dc712590-9fff-4d8a-ba41-879548de7c58",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "0eb45c14-1df4-4485-b1ec-2b54df6bad09",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "Sjbu5kpKp7yLSMNxwXepFA",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34632",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p18#a261201p18",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "WP-MKTW-0005373724",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://reason.com/?p=8413356",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75972",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/chandra-uncovers-dust-shrouded-details-in-a-high-mass-x-ray-binary",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387163",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8306626",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/natwest-hires-cfo-bbva-alum-luisa-gomez-bravo-succeed-retiring-katie-murray/875945/",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/lightning-never-strikes-same-place-twice-myth-empire-state-building-23-times/",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75971",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "f9baa5eb-e7e8-436c-8591-e24565ce0172",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/01/iphone-18-and-iphone-18e-to-share-9gb-ram/",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "8d516449-55aa-4495-86dd-b948e1c6c73f",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/opecs-founders-are-running-out-of-reasons-to-stay",
+   "firstQueuedAtMs": 1796126400000,
+   "playedAtMs": 1796126400000
+  },
+  {
+   "key": "q997848-2-story-1hoj9wm",
+   "firstQueuedAtMs": 1796126417000,
+   "playedAtMs": 1796126417000
+  },
+  {
+   "key": "q997848-3-story-1fsh7yf",
+   "firstQueuedAtMs": 1796126464000,
+   "playedAtMs": 1796126464000
+  },
+  {
+   "key": "q997848-4-story-jfenyp",
+   "firstQueuedAtMs": 1796126551000,
+   "playedAtMs": 1796126551000
+  },
+  {
+   "key": "q997848-5-story-y6mcwr",
+   "firstQueuedAtMs": 1796126565000,
+   "playedAtMs": 1796126565000
+  },
+  {
+   "key": "q997848-6-story-183aaur",
+   "firstQueuedAtMs": 1796126580000,
+   "playedAtMs": 1796126580000
+  },
+  {
+   "key": "q997848-7-story-pg3ujm",
+   "firstQueuedAtMs": 1796126692000,
+   "playedAtMs": 1796126692000
+  },
+  {
+   "key": "q997848-8-story-c2i2mw",
+   "firstQueuedAtMs": 1796126705000,
+   "playedAtMs": 1796126705000
+  },
+  {
+   "key": "q997848-9-story-1tl7gw0",
+   "firstQueuedAtMs": 1796126807000,
+   "playedAtMs": 1796126807000
+  },
+  {
+   "key": "q997848-10-story-f6j6z5",
+   "firstQueuedAtMs": 1796126915000,
+   "playedAtMs": 1796126915000
+  },
+  {
+   "key": "q997848-11-story-fwsxtw",
+   "firstQueuedAtMs": 1796126928000,
+   "playedAtMs": 1796126928000
+  },
+  {
+   "key": "q997848-12-story-11uzfkv",
+   "firstQueuedAtMs": 1796126940000,
+   "playedAtMs": 1796126940000
+  },
+  {
+   "key": "q997848-13-story-1ozjgpd",
+   "firstQueuedAtMs": 1796126966000,
+   "playedAtMs": 1796126966000
+  },
+  {
+   "key": "q997848-14-story-zo5o71",
+   "firstQueuedAtMs": 1796127081000,
+   "playedAtMs": 1796127081000
+  },
+  {
+   "key": "q997848-15-story-1prpz7a",
+   "firstQueuedAtMs": 1796127116000,
+   "playedAtMs": 1796127116000
+  },
+  {
+   "key": "q997848-16-story-1btbzwy",
+   "firstQueuedAtMs": 1796127153000,
+   "playedAtMs": 1796127153000
+  },
+  {
+   "key": "q997848-17-story-egaogc",
+   "firstQueuedAtMs": 1796127270000,
+   "playedAtMs": 1796127270000
+  },
+  {
+   "key": "q997848-18-story-1ppzi4m",
+   "firstQueuedAtMs": 1796127379000,
+   "playedAtMs": 1796127379000
+  },
+  {
+   "key": "q997848-19-story-1x8vuk4",
+   "firstQueuedAtMs": 1796127392000,
+   "playedAtMs": 1796127392000
+  },
+  {
+   "key": "q997848-20-story-117g5n7",
+   "firstQueuedAtMs": 1796127498000,
+   "playedAtMs": 1796127498000
+  },
+  {
+   "key": "q997848-21-story-f00oxt",
+   "firstQueuedAtMs": 1796127530000,
+   "playedAtMs": 1796127530000
+  },
+  {
+   "key": "q997848-23-story-p91elp",
+   "firstQueuedAtMs": 1796127583000,
+   "playedAtMs": 1796127583000
+  },
+  {
+   "key": "q997848-24-story-1amy1iv",
+   "firstQueuedAtMs": 1796127689000,
+   "playedAtMs": 1796127689000
+  },
+  {
+   "key": "q997848-25-story-11vup4z",
+   "firstQueuedAtMs": 1796127708000,
+   "playedAtMs": 1796127708000
+  },
+  {
+   "key": "q997848-26-story-1ug732t",
+   "firstQueuedAtMs": 1796127713000,
+   "playedAtMs": 1796127713000
+  },
+  {
+   "key": "q997848-27-story-1j1z7ye",
+   "firstQueuedAtMs": 1796127828000,
+   "playedAtMs": 1796127828000
+  },
+  {
+   "key": "q997848-28-story-1o5dwk",
+   "firstQueuedAtMs": 1796127849000,
+   "playedAtMs": 1796127849000
+  },
+  {
+   "key": "q997848-29-story-avf1s6",
+   "firstQueuedAtMs": 1796127962000,
+   "playedAtMs": 1796127962000
+  },
+  {
+   "key": "q997848-30-story-1dydkxa",
+   "firstQueuedAtMs": 1796127974000,
+   "playedAtMs": 1796127974000
+  },
+  {
+   "key": "q997848-31-story-1uugyo0",
+   "firstQueuedAtMs": 1796127996000,
+   "playedAtMs": 1796127996000
+  },
+  {
+   "key": "q997848-32-story-1052isa",
+   "firstQueuedAtMs": 1796128029000,
+   "playedAtMs": 1796128029000
+  },
+  {
+   "key": "q997848-33-story-90czia",
+   "firstQueuedAtMs": 1796128044000,
+   "playedAtMs": 1796128044000
+  },
+  {
+   "key": "q997848-34-story-1430qo0",
+   "firstQueuedAtMs": 1796128159000,
+   "playedAtMs": 1796128159000
+  },
+  {
+   "key": "q997848-35-story-bxnlbc",
+   "firstQueuedAtMs": 1796128177000,
+   "playedAtMs": 1796128177000
   }
  ]
 }
