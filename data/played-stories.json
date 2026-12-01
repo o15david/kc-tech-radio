@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T12:50:33.849Z",
- "lastSyncBucket": 997848,
- "lastSyncCarryInSeconds": 39.00000000000591,
+ "updatedAt": "2026-12-01T13:05:29.578Z",
+ "lastSyncBucket": 997849,
+ "lastSyncCarryInSeconds": 71.20000000000596,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -94764,6 +94764,281 @@
    "key": "q997848-35-story-bxnlbc",
    "firstQueuedAtMs": 1796128177000,
    "playedAtMs": 1796128177000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108645",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=165947",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://www.technologyreview.com/?p=1149847",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "3zjMK6abiM3JohwvekRYNn",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://www.manufacturingdive.com/spons/podcast-from-telemetry-to-intelligence-the-data-layer-for-industrial-ai/833757/",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/01/anthropics-hypothetical-encryption-breaking-quantum-algorithm-does-nothing-yet?utm_source=rss",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=382479",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387158",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "TheNextWeb=17cc93503a9b3543a841473785e6359c",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460007",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "news715327366",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084793",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "108561055",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "74574367",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "WP-MKTW-0005373832",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339265",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://www.kshb.com/weather/evacuations-ordered-universal-studios-closing-as-powerful-storm-bears-down-on-la",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://thehill.com/?p=6250368",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "TheNextWeb=db211708146cff10b633507cde68f5c9",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "TPCZJTKK3NY800",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339025",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/indiana-pork-tincaps-donate-meals-to-community-harvest-food-bank",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339146",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=321748",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "news715269330",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "https://earthsky.org/?p=567117",
+   "firstQueuedAtMs": 1796128200000,
+   "playedAtMs": 1796128200000
+  },
+  {
+   "key": "q997849-2-story-1321yfh",
+   "firstQueuedAtMs": 1796128212000,
+   "playedAtMs": 1796128212000
+  },
+  {
+   "key": "q997849-3-story-1btbzwy",
+   "firstQueuedAtMs": 1796128321000,
+   "playedAtMs": 1796128321000
+  },
+  {
+   "key": "q997849-4-story-8vud3j",
+   "firstQueuedAtMs": 1796128438000,
+   "playedAtMs": 1796128438000
+  },
+  {
+   "key": "q997849-5-story-1wim4xt",
+   "firstQueuedAtMs": 1796128466000,
+   "playedAtMs": 1796128466000
+  },
+  {
+   "key": "q997849-6-story-oytprk",
+   "firstQueuedAtMs": 1796128586000,
+   "playedAtMs": 1796128586000
+  },
+  {
+   "key": "q997849-7-story-1kssnbp",
+   "firstQueuedAtMs": 1796128632000,
+   "playedAtMs": 1796128632000
+  },
+  {
+   "key": "q997849-8-story-1aumvio",
+   "firstQueuedAtMs": 1796128652000,
+   "playedAtMs": 1796128652000
+  },
+  {
+   "key": "q997849-9-story-1ez4gi8",
+   "firstQueuedAtMs": 1796128695000,
+   "playedAtMs": 1796128695000
+  },
+  {
+   "key": "q997849-10-story-1wleatz",
+   "firstQueuedAtMs": 1796128806000,
+   "playedAtMs": 1796128806000
+  },
+  {
+   "key": "q997849-11-story-c2i2mw",
+   "firstQueuedAtMs": 1796128818000,
+   "playedAtMs": 1796128818000
+  },
+  {
+   "key": "q997849-12-story-1yk4s82",
+   "firstQueuedAtMs": 1796128920000,
+   "playedAtMs": 1796128920000
+  },
+  {
+   "key": "q997849-13-story-1tl7gw0",
+   "firstQueuedAtMs": 1796128929000,
+   "playedAtMs": 1796128929000
+  },
+  {
+   "key": "q997849-14-story-1amy1iv",
+   "firstQueuedAtMs": 1796129037000,
+   "playedAtMs": 1796129037000
+  },
+  {
+   "key": "q997849-15-story-fwsxtw",
+   "firstQueuedAtMs": 1796129056000,
+   "playedAtMs": 1796129056000
+  },
+  {
+   "key": "q997849-16-story-11uzfkv",
+   "firstQueuedAtMs": 1796129068000,
+   "playedAtMs": 1796129068000
+  },
+  {
+   "key": "q997849-17-story-157hl47",
+   "firstQueuedAtMs": 1796129094000,
+   "playedAtMs": 1796129094000
+  },
+  {
+   "key": "q997849-18-story-1ozjgpd",
+   "firstQueuedAtMs": 1796129112000,
+   "playedAtMs": 1796129112000
+  },
+  {
+   "key": "q997849-19-story-bxnlbc",
+   "firstQueuedAtMs": 1796129227000,
+   "playedAtMs": 1796129227000
+  },
+  {
+   "key": "q997849-20-story-avf1s6",
+   "firstQueuedAtMs": 1796129332000,
+   "playedAtMs": 1796129332000
+  },
+  {
+   "key": "q997849-22-story-1prpz7a",
+   "firstQueuedAtMs": 1796129359000,
+   "playedAtMs": 1796129359000
+  },
+  {
+   "key": "q997849-23-story-egaogc",
+   "firstQueuedAtMs": 1796129396000,
+   "playedAtMs": 1796129396000
+  },
+  {
+   "key": "q997849-24-story-1430qo0",
+   "firstQueuedAtMs": 1796129505000,
+   "playedAtMs": 1796129505000
+  },
+  {
+   "key": "q997849-25-story-134syro",
+   "firstQueuedAtMs": 1796129523000,
+   "playedAtMs": 1796129523000
+  },
+  {
+   "key": "q997849-26-story-zxbako",
+   "firstQueuedAtMs": 1796129632000,
+   "playedAtMs": 1796129632000
+  },
+  {
+   "key": "q997849-27-story-1avjpdt",
+   "firstQueuedAtMs": 1796129754000,
+   "playedAtMs": 1796129754000
+  },
+  {
+   "key": "q997849-28-story-tn1bg0",
+   "firstQueuedAtMs": 1796129766000,
+   "playedAtMs": 1796129766000
+  },
+  {
+   "key": "q997849-29-story-1ppzi4m",
+   "firstQueuedAtMs": 1796129878000,
+   "playedAtMs": 1796129878000
+  },
+  {
+   "key": "q997849-30-story-1x8vuk4",
+   "firstQueuedAtMs": 1796129891000,
+   "playedAtMs": 1796129891000
   }
  ]
 }
