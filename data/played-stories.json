@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T09:20:25.660Z",
- "lastSyncBucket": 997841,
- "lastSyncCarryInSeconds": 13.600000000005593,
+ "updatedAt": "2026-12-01T09:35:33.833Z",
+ "lastSyncBucket": 997842,
+ "lastSyncCarryInSeconds": 14.800000000005639,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -92409,6 +92409,361 @@
    "key": "q997841-36-story-1uk0mzf",
    "firstQueuedAtMs": 1796115572000,
    "playedAtMs": 1796115572000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1552938",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "74572348",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://abcnews.com/US/wireStory/christa-pikes-attorneys-isolation-after-tennessee-failed-execute-138556896",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1552363",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://badgerherald.com/?p=384604",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1553832",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://grist.org/?p=761241",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://reason.com/?p=8413291",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313342",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.inc.com/jessica-stillman/doctors-started-prescribing-visits-to-art-galleries-amazing-things-happened/91442695",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805509",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p8#a261201p8",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://thehill.com/?p=6249528",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://lobste.rs/s/zlooiq",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "TheNextWeb=6bc84d2bf0192f7f34d85a5dae1e335e",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75953",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://abcnews.com/video/138542894/",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://lobste.rs/s/jsq2jy",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4434759",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4435671",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p7#a261201p7",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4434642",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "TheNextWeb=6bf802ffd735dfc2921bd93e838427eb",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/rfk-jr-raised-vaccine-concerns-in-samoa-but-that-wasnt-why-he-visited-former-leader-says",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://physicsworld.com/?p=131844",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4432286",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://ohiocapitaljournal.com/?p=42924",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4426700",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431368",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "TheNextWeb=de3d4f69027ece97ae07bd2bda782bed",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91648511/karl-anthony-towns-is-betting-big-on-the-trading-card-boom",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649293/boards-compliance-risks-new-economic-order",
+   "firstQueuedAtMs": 1796115600000,
+   "playedAtMs": 1796115600000
+  },
+  {
+   "key": "q997842-2-story-j49dwm",
+   "firstQueuedAtMs": 1796115616000,
+   "playedAtMs": 1796115616000
+  },
+  {
+   "key": "q997842-3-story-1a9cn70",
+   "firstQueuedAtMs": 1796115635000,
+   "playedAtMs": 1796115635000
+  },
+  {
+   "key": "q997842-4-story-1szxskw",
+   "firstQueuedAtMs": 1796115759000,
+   "playedAtMs": 1796115759000
+  },
+  {
+   "key": "q997842-5-story-qrw0c4",
+   "firstQueuedAtMs": 1796115776000,
+   "playedAtMs": 1796115776000
+  },
+  {
+   "key": "q997842-6-story-juefox",
+   "firstQueuedAtMs": 1796115811000,
+   "playedAtMs": 1796115811000
+  },
+  {
+   "key": "q997842-7-story-g4edxg",
+   "firstQueuedAtMs": 1796115828000,
+   "playedAtMs": 1796115828000
+  },
+  {
+   "key": "q997842-8-story-1ar9i28",
+   "firstQueuedAtMs": 1796115863000,
+   "playedAtMs": 1796115863000
+  },
+  {
+   "key": "q997842-9-story-i3nohv",
+   "firstQueuedAtMs": 1796115893000,
+   "playedAtMs": 1796115893000
+  },
+  {
+   "key": "q997842-10-story-risqpo",
+   "firstQueuedAtMs": 1796115931000,
+   "playedAtMs": 1796115931000
+  },
+  {
+   "key": "q997842-11-story-12qkqqa",
+   "firstQueuedAtMs": 1796115951000,
+   "playedAtMs": 1796115951000
+  },
+  {
+   "key": "q997842-12-story-tq8wxg",
+   "firstQueuedAtMs": 1796115969000,
+   "playedAtMs": 1796115969000
+  },
+  {
+   "key": "q997842-13-story-32pts9",
+   "firstQueuedAtMs": 1796115988000,
+   "playedAtMs": 1796115988000
+  },
+  {
+   "key": "q997842-14-story-1xyvnjn",
+   "firstQueuedAtMs": 1796116022000,
+   "playedAtMs": 1796116022000
+  },
+  {
+   "key": "q997842-15-story-10s23mh",
+   "firstQueuedAtMs": 1796116047000,
+   "playedAtMs": 1796116047000
+  },
+  {
+   "key": "q997842-16-story-1czh74q",
+   "firstQueuedAtMs": 1796116075000,
+   "playedAtMs": 1796116075000
+  },
+  {
+   "key": "q997842-17-story-l48tlo",
+   "firstQueuedAtMs": 1796116091000,
+   "playedAtMs": 1796116091000
+  },
+  {
+   "key": "q997842-18-story-1lg69f3",
+   "firstQueuedAtMs": 1796116192000,
+   "playedAtMs": 1796116192000
+  },
+  {
+   "key": "q997842-19-story-qq2zra",
+   "firstQueuedAtMs": 1796116197000,
+   "playedAtMs": 1796116197000
+  },
+  {
+   "key": "q997842-20-story-u9hou0",
+   "firstQueuedAtMs": 1796116283000,
+   "playedAtMs": 1796116283000
+  },
+  {
+   "key": "q997842-21-story-1qpdxig",
+   "firstQueuedAtMs": 1796116298000,
+   "playedAtMs": 1796116298000
+  },
+  {
+   "key": "q997842-22-story-1l1bntt",
+   "firstQueuedAtMs": 1796116411000,
+   "playedAtMs": 1796116411000
+  },
+  {
+   "key": "q997842-23-story-j7q7ub",
+   "firstQueuedAtMs": 1796116426000,
+   "playedAtMs": 1796116426000
+  },
+  {
+   "key": "q997842-24-story-efcugw",
+   "firstQueuedAtMs": 1796116448000,
+   "playedAtMs": 1796116448000
+  },
+  {
+   "key": "q997842-25-story-ra5cn7",
+   "firstQueuedAtMs": 1796116553000,
+   "playedAtMs": 1796116553000
+  },
+  {
+   "key": "q997842-26-story-v3owyr",
+   "firstQueuedAtMs": 1796116666000,
+   "playedAtMs": 1796116666000
+  },
+  {
+   "key": "q997842-28-story-7wk3es",
+   "firstQueuedAtMs": 1796116809000,
+   "playedAtMs": 1796116809000
+  },
+  {
+   "key": "q997842-29-story-ns68ds",
+   "firstQueuedAtMs": 1796116928000,
+   "playedAtMs": 1796116928000
+  },
+  {
+   "key": "q997842-30-story-1hrqe1t",
+   "firstQueuedAtMs": 1796116952000,
+   "playedAtMs": 1796116952000
+  },
+  {
+   "key": "q997842-31-story-lelqmq",
+   "firstQueuedAtMs": 1796117056000,
+   "playedAtMs": 1796117056000
+  },
+  {
+   "key": "q997842-32-story-1425x81",
+   "firstQueuedAtMs": 1796117070000,
+   "playedAtMs": 1796117070000
+  },
+  {
+   "key": "q997842-33-story-gp4yxp",
+   "firstQueuedAtMs": 1796117082000,
+   "playedAtMs": 1796117082000
+  },
+  {
+   "key": "q997842-34-story-ok4w7f",
+   "firstQueuedAtMs": 1796117183000,
+   "playedAtMs": 1796117183000
+  },
+  {
+   "key": "q997842-35-story-6ontxe",
+   "firstQueuedAtMs": 1796117208000,
+   "playedAtMs": 1796117208000
+  },
+  {
+   "key": "q997842-36-story-pbd2mg",
+   "firstQueuedAtMs": 1796117220000,
+   "playedAtMs": 1796117220000
+  },
+  {
+   "key": "q997842-37-story-iktayo",
+   "firstQueuedAtMs": 1796117234000,
+   "playedAtMs": 1796117234000
+  },
+  {
+   "key": "q997842-38-story-s3wlj3",
+   "firstQueuedAtMs": 1796117246000,
+   "playedAtMs": 1796117246000
+  },
+  {
+   "key": "q997842-39-story-19wydhg",
+   "firstQueuedAtMs": 1796117364000,
+   "playedAtMs": 1796117364000
+  },
+  {
+   "key": "q997842-40-story-1uk0mzf",
+   "firstQueuedAtMs": 1796117382000,
+   "playedAtMs": 1796117382000
   }
  ]
 }
