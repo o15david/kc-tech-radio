@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T01:50:52.951Z",
- "lastSyncBucket": 997826,
- "lastSyncCarryInSeconds": 28.60000000000491,
+ "updatedAt": "2026-12-01T02:06:08.264Z",
+ "lastSyncBucket": 997827,
+ "lastSyncCarryInSeconds": 14.800000000004957,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -87199,6 +87199,406 @@
    "key": "q997826-33-story-u14qf7",
    "firstQueuedAtMs": 1796088478000,
    "playedAtMs": 1796088478000
+  },
+  {
+   "key": "74570063",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "aca0239e-bf34-48b7-800f-9bb6c31375be",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "d7091bb1-be6d-44ef-9f66-95cf4c4efda0",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p54#a261130p54",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "74559147",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://9to5google.com/?p=735429",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4459422",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387022",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/feeds/sponsors//11.43789",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "fbf273da-62f8-4456-8021-e6ca207fd482",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4459587",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338971",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "f363e62d-32f4-4474-a931-40d672ace6f4",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4459557",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3196307",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "6b0dff6471fcd70001923c4d",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302879",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "news715270500",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4436153",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "a52fbee2-5163-45a7-88b6-519852556e04",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64267",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://lobste.rs/s/3pbdks",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://lobste.rs/s/zoulel",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "news715254162",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "news715276179",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "news715277133",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "news715261025",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "TPC3YOKGZAJ100",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552553",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "4068b58b-c20c-4572-91cb-cbd0c436dbe0",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "02459dcf-581c-4e80-bb87-5159ba9c583d",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302870",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92679",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "TheNextWeb=763fed0defbe882aea794b20e4569b6c",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.highereddive.com/news/supreme-court-hears-key-case-on-how-far-title-ix-extends/875928/",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "news715276322",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/congress/jd-vance-abdul-el-sayed-meet-clashing-midterm-campaign-trail-rcna612101",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313498",
+   "firstQueuedAtMs": 1796088600000,
+   "playedAtMs": 1796088600000
+  },
+  {
+   "key": "q997827-2-story-1an6kly",
+   "firstQueuedAtMs": 1796088614000,
+   "playedAtMs": 1796088614000
+  },
+  {
+   "key": "q997827-3-story-3m1ps5",
+   "firstQueuedAtMs": 1796088648000,
+   "playedAtMs": 1796088648000
+  },
+  {
+   "key": "q997827-4-story-1hweuyt",
+   "firstQueuedAtMs": 1796088659000,
+   "playedAtMs": 1796088659000
+  },
+  {
+   "key": "q997827-5-story-obpzg4",
+   "firstQueuedAtMs": 1796088680000,
+   "playedAtMs": 1796088680000
+  },
+  {
+   "key": "q997827-6-story-1o60ma1",
+   "firstQueuedAtMs": 1796088697000,
+   "playedAtMs": 1796088697000
+  },
+  {
+   "key": "q997827-7-story-1w8fali",
+   "firstQueuedAtMs": 1796088814000,
+   "playedAtMs": 1796088814000
+  },
+  {
+   "key": "q997827-8-story-1jit4lb",
+   "firstQueuedAtMs": 1796088838000,
+   "playedAtMs": 1796088838000
+  },
+  {
+   "key": "q997827-9-story-rd420d",
+   "firstQueuedAtMs": 1796088851000,
+   "playedAtMs": 1796088851000
+  },
+  {
+   "key": "q997827-10-story-1ry5szj",
+   "firstQueuedAtMs": 1796088859000,
+   "playedAtMs": 1796088859000
+  },
+  {
+   "key": "q997827-11-story-vxygwb",
+   "firstQueuedAtMs": 1796088880000,
+   "playedAtMs": 1796088880000
+  },
+  {
+   "key": "q997827-12-story-1hasuig",
+   "firstQueuedAtMs": 1796088905000,
+   "playedAtMs": 1796088905000
+  },
+  {
+   "key": "q997827-13-story-6jg284",
+   "firstQueuedAtMs": 1796088924000,
+   "playedAtMs": 1796088924000
+  },
+  {
+   "key": "q997827-14-story-ddh53p",
+   "firstQueuedAtMs": 1796088943000,
+   "playedAtMs": 1796088943000
+  },
+  {
+   "key": "q997827-15-story-a9gzet",
+   "firstQueuedAtMs": 1796088971000,
+   "playedAtMs": 1796088971000
+  },
+  {
+   "key": "q997827-16-story-wigxex",
+   "firstQueuedAtMs": 1796088998000,
+   "playedAtMs": 1796088998000
+  },
+  {
+   "key": "q997827-17-story-19o24kv",
+   "firstQueuedAtMs": 1796089109000,
+   "playedAtMs": 1796089109000
+  },
+  {
+   "key": "q997827-18-story-1h4e60c",
+   "firstQueuedAtMs": 1796089126000,
+   "playedAtMs": 1796089126000
+  },
+  {
+   "key": "q997827-19-story-1ooo04g",
+   "firstQueuedAtMs": 1796089152000,
+   "playedAtMs": 1796089152000
+  },
+  {
+   "key": "q997827-20-story-5l0dlm",
+   "firstQueuedAtMs": 1796089248000,
+   "playedAtMs": 1796089248000
+  },
+  {
+   "key": "q997827-21-story-r4lx2t",
+   "firstQueuedAtMs": 1796089274000,
+   "playedAtMs": 1796089274000
+  },
+  {
+   "key": "q997827-22-story-174cn6j",
+   "firstQueuedAtMs": 1796089385000,
+   "playedAtMs": 1796089385000
+  },
+  {
+   "key": "q997827-23-story-yxzusb",
+   "firstQueuedAtMs": 1796089408000,
+   "playedAtMs": 1796089408000
+  },
+  {
+   "key": "q997827-24-story-1pzfwbx",
+   "firstQueuedAtMs": 1796089523000,
+   "playedAtMs": 1796089523000
+  },
+  {
+   "key": "q997827-25-story-ur3ai4",
+   "firstQueuedAtMs": 1796089555000,
+   "playedAtMs": 1796089555000
+  },
+  {
+   "key": "q997827-26-story-jgzhjf",
+   "firstQueuedAtMs": 1796089656000,
+   "playedAtMs": 1796089656000
+  },
+  {
+   "key": "q997827-28-story-1jjm49k",
+   "firstQueuedAtMs": 1796089768000,
+   "playedAtMs": 1796089768000
+  },
+  {
+   "key": "q997827-29-story-1ysiupf",
+   "firstQueuedAtMs": 1796089773000,
+   "playedAtMs": 1796089773000
+  },
+  {
+   "key": "q997827-30-story-yk9rna",
+   "firstQueuedAtMs": 1796089789000,
+   "playedAtMs": 1796089789000
+  },
+  {
+   "key": "q997827-31-story-1u0u9hn",
+   "firstQueuedAtMs": 1796089824000,
+   "playedAtMs": 1796089824000
+  },
+  {
+   "key": "q997827-32-story-rk6s0l",
+   "firstQueuedAtMs": 1796089844000,
+   "playedAtMs": 1796089844000
+  },
+  {
+   "key": "q997827-33-story-j9ye2k",
+   "firstQueuedAtMs": 1796089864000,
+   "playedAtMs": 1796089864000
+  },
+  {
+   "key": "q997827-34-story-yi8rel",
+   "firstQueuedAtMs": 1796089879000,
+   "playedAtMs": 1796089879000
+  },
+  {
+   "key": "q997827-35-story-181b8tj",
+   "firstQueuedAtMs": 1796089978000,
+   "playedAtMs": 1796089978000
+  },
+  {
+   "key": "q997827-36-story-jfcwj9",
+   "firstQueuedAtMs": 1796090079000,
+   "playedAtMs": 1796090079000
+  },
+  {
+   "key": "q997827-37-story-2twk3e",
+   "firstQueuedAtMs": 1796090173000,
+   "playedAtMs": 1796090173000
+  },
+  {
+   "key": "q997827-38-story-1gz4ow7",
+   "firstQueuedAtMs": 1796090194000,
+   "playedAtMs": 1796090194000
+  },
+  {
+   "key": "q997827-39-story-u14qf7",
+   "firstQueuedAtMs": 1796090213000,
+   "playedAtMs": 1796090213000
+  },
+  {
+   "key": "q997827-40-story-iqycuj",
+   "firstQueuedAtMs": 1796090284000,
+   "playedAtMs": 1796090284000
+  },
+  {
+   "key": "q997827-41-story-prs5wf",
+   "firstQueuedAtMs": 1796090301000,
+   "playedAtMs": 1796090301000
+  },
+  {
+   "key": "q997827-42-story-hrfadf",
+   "firstQueuedAtMs": 1796090315000,
+   "playedAtMs": 1796090315000
   }
  ]
 }
