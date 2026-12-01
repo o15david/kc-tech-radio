@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T17:50:42.819Z",
- "lastSyncBucket": 997858,
- "lastSyncCarryInSeconds": 0,
+ "updatedAt": "2026-12-01T18:05:39.152Z",
+ "lastSyncBucket": 997859,
+ "lastSyncCarryInSeconds": 41.200000000000045,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -97934,6 +97934,356 @@
    "key": "q997858-40-story-nguows",
    "firstQueuedAtMs": 1796146160000,
    "playedAtMs": 1796146160000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302919",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://showme.missouri.edu/?p=87514",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.inc.com/marcel-schwantes/warren-buffetts-simple-formula-for-success-comes-down-to-1-daily-habit/91444311",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231274",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084930",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048189",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "TPDOJTRKV2TU00",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/kansas-city-receives-339-million-home-repairs/",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.earth.com/climate/extreme-heat-in-the-past-few-years-sparked-an-unprecedented-decline-in-global-freshwater-supplies/",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "48efeb89-c5cb-4ca0-9b97-1370896a99a3",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339103",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/lawmakers-ask-army-to-investigate-outrageous-failure-in-how-it-handled-iowa-lead-azide-detonation",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "WP-MKTW-0005375894",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "TheNextWeb=ee7883c5f217ee141dfb38e7725d1bb6",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125114",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/news/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125110",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "74455034",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://lobste.rs/s/aqpucu",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "umF5Dy4aRGxsijXa8XspAh",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "d7ef541e-077c-49c8-9399-41d9921d9e42",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "74578555",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/military/us-military-strikes-on-alleged-drug-vessels-have-killed-at-least-249-people",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p36#a261201p36",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://www.constructiondive.com/news/city-seatac-washington-freezes-new-airport-construction-permits/876023/",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=435734",
+   "firstQueuedAtMs": 1796146200000,
+   "playedAtMs": 1796146200000
+  },
+  {
+   "key": "q997859-2-story-1wdot88",
+   "firstQueuedAtMs": 1796146215000,
+   "playedAtMs": 1796146215000
+  },
+  {
+   "key": "q997859-3-story-18probv",
+   "firstQueuedAtMs": 1796146220000,
+   "playedAtMs": 1796146220000
+  },
+  {
+   "key": "q997859-4-story-1cnwvpp",
+   "firstQueuedAtMs": 1796146239000,
+   "playedAtMs": 1796146239000
+  },
+  {
+   "key": "q997859-5-story-emk24m",
+   "firstQueuedAtMs": 1796146272000,
+   "playedAtMs": 1796146272000
+  },
+  {
+   "key": "q997859-6-story-xf20z9",
+   "firstQueuedAtMs": 1796146289000,
+   "playedAtMs": 1796146289000
+  },
+  {
+   "key": "q997859-7-story-1ufxem",
+   "firstQueuedAtMs": 1796146335000,
+   "playedAtMs": 1796146335000
+  },
+  {
+   "key": "q997859-8-story-12m1xdf",
+   "firstQueuedAtMs": 1796146420000,
+   "playedAtMs": 1796146420000
+  },
+  {
+   "key": "q997859-9-story-19wibcf",
+   "firstQueuedAtMs": 1796146438000,
+   "playedAtMs": 1796146438000
+  },
+  {
+   "key": "q997859-10-story-1brjf0e",
+   "firstQueuedAtMs": 1796146551000,
+   "playedAtMs": 1796146551000
+  },
+  {
+   "key": "q997859-11-story-y9adjn",
+   "firstQueuedAtMs": 1796146571000,
+   "playedAtMs": 1796146571000
+  },
+  {
+   "key": "q997859-12-story-dyp5eg",
+   "firstQueuedAtMs": 1796146593000,
+   "playedAtMs": 1796146593000
+  },
+  {
+   "key": "q997859-13-story-13vn2oa",
+   "firstQueuedAtMs": 1796146604000,
+   "playedAtMs": 1796146604000
+  },
+  {
+   "key": "q997859-14-story-a70ryd",
+   "firstQueuedAtMs": 1796146621000,
+   "playedAtMs": 1796146621000
+  },
+  {
+   "key": "q997859-15-story-pwkc63",
+   "firstQueuedAtMs": 1796146637000,
+   "playedAtMs": 1796146637000
+  },
+  {
+   "key": "q997859-16-story-erjm9e",
+   "firstQueuedAtMs": 1796146650000,
+   "playedAtMs": 1796146650000
+  },
+  {
+   "key": "q997859-17-story-e1k2un",
+   "firstQueuedAtMs": 1796146758000,
+   "playedAtMs": 1796146758000
+  },
+  {
+   "key": "q997859-18-story-oiy3uw",
+   "firstQueuedAtMs": 1796146769000,
+   "playedAtMs": 1796146769000
+  },
+  {
+   "key": "q997859-19-story-nozarz",
+   "firstQueuedAtMs": 1796146867000,
+   "playedAtMs": 1796146867000
+  },
+  {
+   "key": "q997859-20-story-1101rml",
+   "firstQueuedAtMs": 1796146986000,
+   "playedAtMs": 1796146986000
+  },
+  {
+   "key": "q997859-21-story-sq96m0",
+   "firstQueuedAtMs": 1796147004000,
+   "playedAtMs": 1796147004000
+  },
+  {
+   "key": "q997859-22-story-s47jhd",
+   "firstQueuedAtMs": 1796147010000,
+   "playedAtMs": 1796147010000
+  },
+  {
+   "key": "q997859-23-story-1q03g2i",
+   "firstQueuedAtMs": 1796147063000,
+   "playedAtMs": 1796147063000
+  },
+  {
+   "key": "q997859-24-story-mv0hp2",
+   "firstQueuedAtMs": 1796147189000,
+   "playedAtMs": 1796147189000
+  },
+  {
+   "key": "q997859-25-story-tukxug",
+   "firstQueuedAtMs": 1796147290000,
+   "playedAtMs": 1796147290000
+  },
+  {
+   "key": "q997859-26-story-1o97pel",
+   "firstQueuedAtMs": 1796147308000,
+   "playedAtMs": 1796147308000
+  },
+  {
+   "key": "q997859-28-story-1o8czgj",
+   "firstQueuedAtMs": 1796147437000,
+   "playedAtMs": 1796147437000
+  },
+  {
+   "key": "q997859-29-story-jfgd1",
+   "firstQueuedAtMs": 1796147477000,
+   "playedAtMs": 1796147477000
+  },
+  {
+   "key": "q997859-30-story-iijhey",
+   "firstQueuedAtMs": 1796147482000,
+   "playedAtMs": 1796147482000
+  },
+  {
+   "key": "q997859-31-story-c2aol8",
+   "firstQueuedAtMs": 1796147487000,
+   "playedAtMs": 1796147487000
+  },
+  {
+   "key": "q997859-32-story-1pw5l2z",
+   "firstQueuedAtMs": 1796147511000,
+   "playedAtMs": 1796147511000
+  },
+  {
+   "key": "q997859-33-story-1o8c3g2",
+   "firstQueuedAtMs": 1796147537000,
+   "playedAtMs": 1796147537000
+  },
+  {
+   "key": "q997859-34-story-empkfp",
+   "firstQueuedAtMs": 1796147552000,
+   "playedAtMs": 1796147552000
+  },
+  {
+   "key": "q997859-35-story-g4297o",
+   "firstQueuedAtMs": 1796147575000,
+   "playedAtMs": 1796147575000
+  },
+  {
+   "key": "q997859-36-story-l2ff3p",
+   "firstQueuedAtMs": 1796147619000,
+   "playedAtMs": 1796147619000
+  },
+  {
+   "key": "q997859-37-story-1llprjr",
+   "firstQueuedAtMs": 1796147633000,
+   "playedAtMs": 1796147633000
+  },
+  {
+   "key": "q997859-38-story-n5942i",
+   "firstQueuedAtMs": 1796147647000,
+   "playedAtMs": 1796147647000
+  },
+  {
+   "key": "q997859-39-story-s31xop",
+   "firstQueuedAtMs": 1796147664000,
+   "playedAtMs": 1796147664000
+  },
+  {
+   "key": "q997859-40-story-auakky",
+   "firstQueuedAtMs": 1796147680000,
+   "playedAtMs": 1796147680000
+  },
+  {
+   "key": "q997859-41-story-7qppf6",
+   "firstQueuedAtMs": 1796147792000,
+   "playedAtMs": 1796147792000
+  },
+  {
+   "key": "q997859-42-story-1w9g8ki",
+   "firstQueuedAtMs": 1796147806000,
+   "playedAtMs": 1796147806000
+  },
+  {
+   "key": "q997859-43-story-6epxkr",
+   "firstQueuedAtMs": 1796147905000,
+   "playedAtMs": 1796147905000
   }
  ]
 }
