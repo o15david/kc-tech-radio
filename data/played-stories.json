@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T08:20:33.976Z",
- "lastSyncBucket": 997839,
- "lastSyncCarryInSeconds": 70.2000000000055,
+ "updatedAt": "2026-12-01T08:35:50.839Z",
+ "lastSyncBucket": 997840,
+ "lastSyncCarryInSeconds": 3.400000000005548,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -91764,6 +91764,316 @@
    "key": "q997839-36-story-7wk3es",
    "firstQueuedAtMs": 1796111831000,
    "playedAtMs": 1796111831000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251467",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/arts/television/late-night-jimmy-kimmel-fcc-trump.html",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193407",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "108561260",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316062",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "TheNextWeb=1d793fa54e73f237ebbc0b31829840ed",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-captured-with-robotic-arm/",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33885",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413203",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4653253&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://thehill.com/?p=6249771",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284850",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4652895&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://thehill.com/?p=6249791",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4653196&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p5#a261201p5",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4652956&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4653273&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4653359&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "8d6e0e4a-7859-4247-9331-3ee94547dd00",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-11-30/trump-administration-proposes-new-round-of-tariffs-raising-risks-of-price-hikes-across-texas",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084748",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/politics-news/congress-year-end-list-politics-desk-rcna612064",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4652824&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3246176",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "https://fortune.com/?p=4653358&showAdminBar=true",
+   "firstQueuedAtMs": 1796112000000,
+   "playedAtMs": 1796112000000
+  },
+  {
+   "key": "q997840-2-story-9ubt2m",
+   "firstQueuedAtMs": 1796112016000,
+   "playedAtMs": 1796112016000
+  },
+  {
+   "key": "q997840-3-story-a1j297",
+   "firstQueuedAtMs": 1796112110000,
+   "playedAtMs": 1796112110000
+  },
+  {
+   "key": "q997840-4-story-1igsfht",
+   "firstQueuedAtMs": 1796112221000,
+   "playedAtMs": 1796112221000
+  },
+  {
+   "key": "q997840-5-story-16od3ic",
+   "firstQueuedAtMs": 1796112226000,
+   "playedAtMs": 1796112226000
+  },
+  {
+   "key": "q997840-6-story-wvcvu0",
+   "firstQueuedAtMs": 1796112244000,
+   "playedAtMs": 1796112244000
+  },
+  {
+   "key": "q997840-7-story-1m7iwg2",
+   "firstQueuedAtMs": 1796112272000,
+   "playedAtMs": 1796112272000
+  },
+  {
+   "key": "q997840-8-story-qq2zra",
+   "firstQueuedAtMs": 1796112297000,
+   "playedAtMs": 1796112297000
+  },
+  {
+   "key": "q997840-9-story-1qpdxig",
+   "firstQueuedAtMs": 1796112383000,
+   "playedAtMs": 1796112383000
+  },
+  {
+   "key": "q997840-10-story-1138hfq",
+   "firstQueuedAtMs": 1796112496000,
+   "playedAtMs": 1796112496000
+  },
+  {
+   "key": "q997840-11-story-1l1bntt",
+   "firstQueuedAtMs": 1796112521000,
+   "playedAtMs": 1796112521000
+  },
+  {
+   "key": "q997840-12-story-efcugw",
+   "firstQueuedAtMs": 1796112536000,
+   "playedAtMs": 1796112536000
+  },
+  {
+   "key": "q997840-13-story-ra5cn7",
+   "firstQueuedAtMs": 1796112641000,
+   "playedAtMs": 1796112641000
+  },
+  {
+   "key": "q997840-14-story-7wk3es",
+   "firstQueuedAtMs": 1796112754000,
+   "playedAtMs": 1796112754000
+  },
+  {
+   "key": "q997840-15-story-1b6c6rj",
+   "firstQueuedAtMs": 1796112873000,
+   "playedAtMs": 1796112873000
+  },
+  {
+   "key": "q997840-16-story-1hrqe1t",
+   "firstQueuedAtMs": 1796112890000,
+   "playedAtMs": 1796112890000
+  },
+  {
+   "key": "q997840-17-story-ty4mao",
+   "firstQueuedAtMs": 1796112994000,
+   "playedAtMs": 1796112994000
+  },
+  {
+   "key": "q997840-18-story-111dkr6",
+   "firstQueuedAtMs": 1796113006000,
+   "playedAtMs": 1796113006000
+  },
+  {
+   "key": "q997840-19-story-14ap2ec",
+   "firstQueuedAtMs": 1796113025000,
+   "playedAtMs": 1796113025000
+  },
+  {
+   "key": "q997840-20-story-lelqmq",
+   "firstQueuedAtMs": 1796113048000,
+   "playedAtMs": 1796113048000
+  },
+  {
+   "key": "q997840-21-story-1425x81",
+   "firstQueuedAtMs": 1796113062000,
+   "playedAtMs": 1796113062000
+  },
+  {
+   "key": "q997840-22-story-gp4yxp",
+   "firstQueuedAtMs": 1796113074000,
+   "playedAtMs": 1796113074000
+  },
+  {
+   "key": "q997840-24-story-6ontxe",
+   "firstQueuedAtMs": 1796113189000,
+   "playedAtMs": 1796113189000
+  },
+  {
+   "key": "q997840-25-story-8uxsls",
+   "firstQueuedAtMs": 1796113201000,
+   "playedAtMs": 1796113201000
+  },
+  {
+   "key": "q997840-26-story-pbd2mg",
+   "firstQueuedAtMs": 1796113213000,
+   "playedAtMs": 1796113213000
+  },
+  {
+   "key": "q997840-27-story-iktayo",
+   "firstQueuedAtMs": 1796113227000,
+   "playedAtMs": 1796113227000
+  },
+  {
+   "key": "q997840-28-story-s3wlj3",
+   "firstQueuedAtMs": 1796113239000,
+   "playedAtMs": 1796113239000
+  },
+  {
+   "key": "q997840-29-story-2c9dat",
+   "firstQueuedAtMs": 1796113357000,
+   "playedAtMs": 1796113357000
+  },
+  {
+   "key": "q997840-30-story-1d0ztp9",
+   "firstQueuedAtMs": 1796113379000,
+   "playedAtMs": 1796113379000
+  },
+  {
+   "key": "q997840-31-story-19wydhg",
+   "firstQueuedAtMs": 1796113406000,
+   "playedAtMs": 1796113406000
+  },
+  {
+   "key": "q997840-32-story-1uk0mzf",
+   "firstQueuedAtMs": 1796113424000,
+   "playedAtMs": 1796113424000
+  },
+  {
+   "key": "q997840-33-story-e3fiqs",
+   "firstQueuedAtMs": 1796113549000,
+   "playedAtMs": 1796113549000
+  },
+  {
+   "key": "q997840-34-story-16g8mc7",
+   "firstQueuedAtMs": 1796113650000,
+   "playedAtMs": 1796113650000
+  },
+  {
+   "key": "q997840-35-story-uiatvj",
+   "firstQueuedAtMs": 1796113656000,
+   "playedAtMs": 1796113656000
   }
  ]
 }
