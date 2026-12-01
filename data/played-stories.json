@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T19:50:37.895Z",
- "lastSyncBucket": 997862,
- "lastSyncCarryInSeconds": 57.80000000000018,
+ "updatedAt": "2026-12-01T20:06:03.198Z",
+ "lastSyncBucket": 997863,
+ "lastSyncCarryInSeconds": 8.000000000000227,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -99449,6 +99449,396 @@
    "key": "q997862-42-story-11xqd71",
    "firstQueuedAtMs": 1796153228000,
    "playedAtMs": 1796153228000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/richard-drummie-80s-pop-duo-go-west-dies-bandmate-says/",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460546",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "93121f1d-0ddb-471d-8df0-029cc227b6c1",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "74579195",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "74579831",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3235235",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://arkansasadvocate.com/?post_type=republished&p=31248",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "74579678",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "74579757",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/supreme-court-hear-challenge-semiautomatic-rifle-bans/",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/why-schumers-concession-free-victory-may-not-last-long",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "74578543",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "74579247",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460410",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/montana-college-student-mauled-bear-suffers-extreme-facial-injuries-su-rcna612205",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "74578112",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "Yaoz477NcZkCRqFCxKZzHM",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://thebeaconnews.org/?p=36514",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339320",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://kansascitymag.com/?p=92230",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/us/politics/supreme-court-alaska-cessna-beer.html",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.therobotreport.com/?p=590392",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/01/apples-new-m6-macbook-pro-with-24gb-ram-falls-to-1949-with-cyber-week-coupon?utm_source=rss",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43501",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/business/trump-accounts-dell-money.html",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137910",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p44#a261201p44",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084987",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.exponentialview.co/p/the-substack-bears-are-wrong",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "78bcae39-1de3-476f-a3e0-57a8f05b90b2",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.govexec.com/pay-benefits/2026/12/most-tsp-funds-tumble-amid-market-turmoil/417482/",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/news/these-senators-voted-for-van-hollen-in-loss-to-schumer/",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "TheNextWeb=9fec441ff3c058f8663c36f510ab9411",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252818",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://9to5google.com/?p=741533",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137904",
+   "firstQueuedAtMs": 1796153400000,
+   "playedAtMs": 1796153400000
+  },
+  {
+   "key": "q997863-2-story-178pxwo",
+   "firstQueuedAtMs": 1796153412000,
+   "playedAtMs": 1796153412000
+  },
+  {
+   "key": "q997863-3-story-1ouqlzs",
+   "firstQueuedAtMs": 1796153434000,
+   "playedAtMs": 1796153434000
+  },
+  {
+   "key": "q997863-4-story-5b7a11",
+   "firstQueuedAtMs": 1796153454000,
+   "playedAtMs": 1796153454000
+  },
+  {
+   "key": "q997863-5-story-am2339",
+   "firstQueuedAtMs": 1796153468000,
+   "playedAtMs": 1796153468000
+  },
+  {
+   "key": "q997863-6-story-186zmsw",
+   "firstQueuedAtMs": 1796153486000,
+   "playedAtMs": 1796153486000
+  },
+  {
+   "key": "q997863-7-story-5jk1u9",
+   "firstQueuedAtMs": 1796153523000,
+   "playedAtMs": 1796153523000
+  },
+  {
+   "key": "q997863-8-story-ltdfg4",
+   "firstQueuedAtMs": 1796153566000,
+   "playedAtMs": 1796153566000
+  },
+  {
+   "key": "q997863-9-story-hw0fv2",
+   "firstQueuedAtMs": 1796153581000,
+   "playedAtMs": 1796153581000
+  },
+  {
+   "key": "q997863-10-story-qzay7j",
+   "firstQueuedAtMs": 1796153599000,
+   "playedAtMs": 1796153599000
+  },
+  {
+   "key": "q997863-11-story-1re7y7r",
+   "firstQueuedAtMs": 1796153639000,
+   "playedAtMs": 1796153639000
+  },
+  {
+   "key": "q997863-12-story-18v7vm2",
+   "firstQueuedAtMs": 1796153660000,
+   "playedAtMs": 1796153660000
+  },
+  {
+   "key": "q997863-13-story-ock3bu",
+   "firstQueuedAtMs": 1796153775000,
+   "playedAtMs": 1796153775000
+  },
+  {
+   "key": "q997863-14-story-1l04s4k",
+   "firstQueuedAtMs": 1796153795000,
+   "playedAtMs": 1796153795000
+  },
+  {
+   "key": "q997863-15-story-nk68c1",
+   "firstQueuedAtMs": 1796153877000,
+   "playedAtMs": 1796153877000
+  },
+  {
+   "key": "q997863-16-story-179rrd5",
+   "firstQueuedAtMs": 1796153890000,
+   "playedAtMs": 1796153890000
+  },
+  {
+   "key": "q997863-17-story-1an16w9",
+   "firstQueuedAtMs": 1796153908000,
+   "playedAtMs": 1796153908000
+  },
+  {
+   "key": "q997863-18-story-jto79h",
+   "firstQueuedAtMs": 1796153926000,
+   "playedAtMs": 1796153926000
+  },
+  {
+   "key": "q997863-19-story-2i5hm7",
+   "firstQueuedAtMs": 1796153945000,
+   "playedAtMs": 1796153945000
+  },
+  {
+   "key": "q997863-20-story-1obp5c9",
+   "firstQueuedAtMs": 1796154053000,
+   "playedAtMs": 1796154053000
+  },
+  {
+   "key": "q997863-21-story-1gl476b",
+   "firstQueuedAtMs": 1796154161000,
+   "playedAtMs": 1796154161000
+  },
+  {
+   "key": "q997863-22-story-b9szgo",
+   "firstQueuedAtMs": 1796154181000,
+   "playedAtMs": 1796154181000
+  },
+  {
+   "key": "q997863-23-story-1p10h8w",
+   "firstQueuedAtMs": 1796154202000,
+   "playedAtMs": 1796154202000
+  },
+  {
+   "key": "q997863-24-story-mfdlvo",
+   "firstQueuedAtMs": 1796154229000,
+   "playedAtMs": 1796154229000
+  },
+  {
+   "key": "q997863-25-story-1smxa6g",
+   "firstQueuedAtMs": 1796154242000,
+   "playedAtMs": 1796154242000
+  },
+  {
+   "key": "q997863-26-story-1q03g2i",
+   "firstQueuedAtMs": 1796154257000,
+   "playedAtMs": 1796154257000
+  },
+  {
+   "key": "q997863-27-story-1vzj9cc",
+   "firstQueuedAtMs": 1796154383000,
+   "playedAtMs": 1796154383000
+  },
+  {
+   "key": "q997863-28-story-zj6651",
+   "firstQueuedAtMs": 1796154499000,
+   "playedAtMs": 1796154499000
+  },
+  {
+   "key": "q997863-29-story-11xqd71",
+   "firstQueuedAtMs": 1796154518000,
+   "playedAtMs": 1796154518000
+  },
+  {
+   "key": "q997863-31-story-zsvru2",
+   "firstQueuedAtMs": 1796154644000,
+   "playedAtMs": 1796154644000
+  },
+  {
+   "key": "q997863-32-story-1bc85p3",
+   "firstQueuedAtMs": 1796154671000,
+   "playedAtMs": 1796154671000
+  },
+  {
+   "key": "q997863-33-story-zq62h0",
+   "firstQueuedAtMs": 1796154688000,
+   "playedAtMs": 1796154688000
+  },
+  {
+   "key": "q997863-34-story-1p9yewa",
+   "firstQueuedAtMs": 1796154706000,
+   "playedAtMs": 1796154706000
+  },
+  {
+   "key": "q997863-35-story-1cbuc6g",
+   "firstQueuedAtMs": 1796154782000,
+   "playedAtMs": 1796154782000
+  },
+  {
+   "key": "q997863-36-story-1es193t",
+   "firstQueuedAtMs": 1796154890000,
+   "playedAtMs": 1796154890000
+  },
+  {
+   "key": "q997863-37-story-1vrqcri",
+   "firstQueuedAtMs": 1796154908000,
+   "playedAtMs": 1796154908000
+  },
+  {
+   "key": "q997863-38-story-nosjqr",
+   "firstQueuedAtMs": 1796154934000,
+   "playedAtMs": 1796154934000
+  },
+  {
+   "key": "q997863-39-story-msdd9o",
+   "firstQueuedAtMs": 1796154966000,
+   "playedAtMs": 1796154966000
+  },
+  {
+   "key": "q997863-40-story-n5942i",
+   "firstQueuedAtMs": 1796155092000,
+   "playedAtMs": 1796155092000
+  },
+  {
+   "key": "q997863-41-story-6epxkr",
+   "firstQueuedAtMs": 1796155109000,
+   "playedAtMs": 1796155109000
   }
  ]
 }
