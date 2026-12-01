@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T15:51:21.459Z",
- "lastSyncBucket": 997854,
- "lastSyncCarryInSeconds": 0.8000000000001819,
+ "updatedAt": "2026-12-01T16:09:42.089Z",
+ "lastSyncBucket": 997855,
+ "lastSyncCarryInSeconds": 47.00000000000023,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -96764,6 +96764,361 @@
    "key": "q997854-42-story-2brniz",
    "firstQueuedAtMs": 1796138950000,
    "playedAtMs": 1796138950000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193532",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048107",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/sponsored-place-behind-scenes-sgf-airport-crew/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "2883720f-8c3d-48b3-8059-4c568865b0e8",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048085",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.engadget.com/2332198/ikea-kulturell-bluetooth-speaker-looks-like-a-question-mark-without-the-dot/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33905",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.engadget.com/2328556/ios-setting-exclude-apps-siri-search/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "WP-MKTW-0005374372",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554038",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "WP-MKTW-0005375320",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "108561455",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "WP-MKTW-0005375436",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "WP-MKTW-0005375103",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/storm-starts-pounding-southern-california-with-potential-for-deadly-flash-flooding",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "WP-MKTW-0005375206",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.royalsreview.com/108659/meet-josh-hansell-a-royals-reliever-in-the-arizona-fall-league",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.engadget.com/2328475/use-old-laptop-lcd-screen-raspberry-pi-display/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554042",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://gomodel.enterpilot.io/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1553486",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "108561451",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.engadget.com/2328391/what-different-5g-icons-mean-iphone/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/us/binance-drug-traffickers-iran-north-korea.html",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "108561391",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554044",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "108561386",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.engadget.com/2331982/boox-note-air6-c-review/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43484",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "74576173",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43476",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "74577252",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "725e9851-005c-4076-8d6c-c0d5764189db",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://kansascitymag.com/?p=92168",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "108561312",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.schneier.com/?p=73040",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/childrens-miracle-network-child-meet-maverick-gardner/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "9cd6af9a-9ab0-4a66-9c15-39b6f11fe2a7",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100197",
+   "firstQueuedAtMs": 1796139000000,
+   "playedAtMs": 1796139000000
+  },
+  {
+   "key": "q997855-2-story-1pei3bi",
+   "firstQueuedAtMs": 1796139012000,
+   "playedAtMs": 1796139012000
+  },
+  {
+   "key": "q997855-3-story-18nuwv8",
+   "firstQueuedAtMs": 1796139124000,
+   "playedAtMs": 1796139124000
+  },
+  {
+   "key": "q997855-4-story-6hm4w7",
+   "firstQueuedAtMs": 1796139143000,
+   "playedAtMs": 1796139143000
+  },
+  {
+   "key": "q997855-5-story-18etbc",
+   "firstQueuedAtMs": 1796139243000,
+   "playedAtMs": 1796139243000
+  },
+  {
+   "key": "q997855-6-story-1hooy1d",
+   "firstQueuedAtMs": 1796139345000,
+   "playedAtMs": 1796139345000
+  },
+  {
+   "key": "q997855-7-story-13ikaxt",
+   "firstQueuedAtMs": 1796139363000,
+   "playedAtMs": 1796139363000
+  },
+  {
+   "key": "q997855-8-story-13ingfs",
+   "firstQueuedAtMs": 1796139383000,
+   "playedAtMs": 1796139383000
+  },
+  {
+   "key": "q997855-9-story-1437sfc",
+   "firstQueuedAtMs": 1796139479000,
+   "playedAtMs": 1796139479000
+  },
+  {
+   "key": "q997855-10-story-1yc475g",
+   "firstQueuedAtMs": 1796139589000,
+   "playedAtMs": 1796139589000
+  },
+  {
+   "key": "q997855-11-story-oirfd",
+   "firstQueuedAtMs": 1796139608000,
+   "playedAtMs": 1796139608000
+  },
+  {
+   "key": "q997855-12-story-76q9bg",
+   "firstQueuedAtMs": 1796139715000,
+   "playedAtMs": 1796139715000
+  },
+  {
+   "key": "q997855-13-story-18m8nrf",
+   "firstQueuedAtMs": 1796139808000,
+   "playedAtMs": 1796139808000
+  },
+  {
+   "key": "q997855-14-story-6mr1xi",
+   "firstQueuedAtMs": 1796139918000,
+   "playedAtMs": 1796139918000
+  },
+  {
+   "key": "q997855-15-story-6wni4i",
+   "firstQueuedAtMs": 1796140016000,
+   "playedAtMs": 1796140016000
+  },
+  {
+   "key": "q997855-16-story-bcqlpz",
+   "firstQueuedAtMs": 1796140129000,
+   "playedAtMs": 1796140129000
+  },
+  {
+   "key": "q997855-18-story-3l4a3z",
+   "firstQueuedAtMs": 1796140165000,
+   "playedAtMs": 1796140165000
+  },
+  {
+   "key": "q997855-19-story-15l4gqa",
+   "firstQueuedAtMs": 1796140269000,
+   "playedAtMs": 1796140269000
+  },
+  {
+   "key": "q997855-20-story-3kmb0c",
+   "firstQueuedAtMs": 1796140374000,
+   "playedAtMs": 1796140374000
+  },
+  {
+   "key": "q997855-21-story-178mnlp",
+   "firstQueuedAtMs": 1796140472000,
+   "playedAtMs": 1796140472000
+  },
+  {
+   "key": "q997855-22-story-6ml350",
+   "firstQueuedAtMs": 1796140573000,
+   "playedAtMs": 1796140573000
+  },
+  {
+   "key": "q997855-23-story-16ytcwo",
+   "firstQueuedAtMs": 1796140679000,
+   "playedAtMs": 1796140679000
+  },
+  {
+   "key": "q997855-24-story-146r0z0",
+   "firstQueuedAtMs": 1796140792000,
+   "playedAtMs": 1796140792000
   }
  ]
 }
