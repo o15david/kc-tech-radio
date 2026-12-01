@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T01:20:32.503Z",
- "lastSyncBucket": 997825,
- "lastSyncCarryInSeconds": 71.40000000000487,
+ "updatedAt": "2026-12-01T01:35:45.142Z",
+ "lastSyncBucket": 997826,
+ "lastSyncCarryInSeconds": 28.60000000000491,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -86854,6 +86854,351 @@
    "key": "q997825-40-story-u14qf7",
    "firstQueuedAtMs": 1796086778000,
    "playedAtMs": 1796086778000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3196484",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91774",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "74568735",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "74569041",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "29b2a908-bb24-46d9-b45b-2e2302dac37f",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "74570302",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715270381",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p53#a261130p53",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/johnson-county/the-story-must-continue-steamboat-arabia-museum-closes-after-35-years-in-the-river-market-eyes-new-home",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.twz.com/?p=6611769",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "0de0fda0-c6b7-4593-9df6-58133b513562",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "e554add3-e1a0-48fb-a121-3c60589ce27b",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084743",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.earth.com/animals/monarch-butterflies-evolved-to-survive-milkweed-poison-but-the-protection-is-much-weaker-against-some-milkweeds/",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/willard-high-school-ffa-students-pack-holiday-boxes-service-members/",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4436031",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.sci.news/?p=112948",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "01M8QHTG2X8919VMG9FHJMCABJ",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "012b08c2-b31e-4d50-bf85-6eaf9955258f",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/overland-park-police-arrest-several-juveniles-package-thefts/",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715270298",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715250837",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://retrocomputing.stackexchange.com/questions/15611",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715267522",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715267098",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "f2f74799-8f49-449a-98d3-89b9c552f7b4",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715264103",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715280044",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "b123fecc-142f-4076-9cc4-5a740774b6a9",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715278121",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715262165",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715252489",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715277881",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/federal-approval-creates-new-investment-opportunities-springfield/",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "news715277126",
+   "firstQueuedAtMs": 1796086800000,
+   "playedAtMs": 1796086800000
+  },
+  {
+   "key": "q997826-2-story-8fy2ud",
+   "firstQueuedAtMs": 1796086811000,
+   "playedAtMs": 1796086811000
+  },
+  {
+   "key": "q997826-3-story-1a5emnn",
+   "firstQueuedAtMs": 1796086844000,
+   "playedAtMs": 1796086844000
+  },
+  {
+   "key": "q997826-4-story-1huy5dq",
+   "firstQueuedAtMs": 1796086860000,
+   "playedAtMs": 1796086860000
+  },
+  {
+   "key": "q997826-5-story-1u0u9hn",
+   "firstQueuedAtMs": 1796086882000,
+   "playedAtMs": 1796086882000
+  },
+  {
+   "key": "q997826-6-story-gxno4t",
+   "firstQueuedAtMs": 1796086902000,
+   "playedAtMs": 1796086902000
+  },
+  {
+   "key": "q997826-7-story-18fwudx",
+   "firstQueuedAtMs": 1796086931000,
+   "playedAtMs": 1796086931000
+  },
+  {
+   "key": "q997826-8-story-15yjdwm",
+   "firstQueuedAtMs": 1796086943000,
+   "playedAtMs": 1796086943000
+  },
+  {
+   "key": "q997826-9-story-9tiyr9",
+   "firstQueuedAtMs": 1796087039000,
+   "playedAtMs": 1796087039000
+  },
+  {
+   "key": "q997826-10-story-191a91h",
+   "firstQueuedAtMs": 1796087162000,
+   "playedAtMs": 1796087162000
+  },
+  {
+   "key": "q997826-11-story-a9gzet",
+   "firstQueuedAtMs": 1796087177000,
+   "playedAtMs": 1796087177000
+  },
+  {
+   "key": "q997826-12-story-wigxex",
+   "firstQueuedAtMs": 1796087204000,
+   "playedAtMs": 1796087204000
+  },
+  {
+   "key": "q997826-13-story-ttvmb0",
+   "firstQueuedAtMs": 1796087315000,
+   "playedAtMs": 1796087315000
+  },
+  {
+   "key": "q997826-14-story-2twk3e",
+   "firstQueuedAtMs": 1796087384000,
+   "playedAtMs": 1796087384000
+  },
+  {
+   "key": "q997826-15-story-1ooo04g",
+   "firstQueuedAtMs": 1796087405000,
+   "playedAtMs": 1796087405000
+  },
+  {
+   "key": "q997826-16-story-5l0dlm",
+   "firstQueuedAtMs": 1796087501000,
+   "playedAtMs": 1796087501000
+  },
+  {
+   "key": "q997826-17-story-ur3ai4",
+   "firstQueuedAtMs": 1796087527000,
+   "playedAtMs": 1796087527000
+  },
+  {
+   "key": "q997826-18-story-z3zj32",
+   "firstQueuedAtMs": 1796087628000,
+   "playedAtMs": 1796087628000
+  },
+  {
+   "key": "q997826-19-story-1y6j8yj",
+   "firstQueuedAtMs": 1796087744000,
+   "playedAtMs": 1796087744000
+  },
+  {
+   "key": "q997826-20-story-jgzhjf",
+   "firstQueuedAtMs": 1796087772000,
+   "playedAtMs": 1796087772000
+  },
+  {
+   "key": "q997826-21-story-1jjm49k",
+   "firstQueuedAtMs": 1796087872000,
+   "playedAtMs": 1796087872000
+  },
+  {
+   "key": "q997826-22-story-cymyco",
+   "firstQueuedAtMs": 1796087877000,
+   "playedAtMs": 1796087877000
+  },
+  {
+   "key": "q997826-24-story-13doxtq",
+   "firstQueuedAtMs": 1796088008000,
+   "playedAtMs": 1796088008000
+  },
+  {
+   "key": "q997826-25-story-1ysiupf",
+   "firstQueuedAtMs": 1796088027000,
+   "playedAtMs": 1796088027000
+  },
+  {
+   "key": "q997826-26-story-j9ye2k",
+   "firstQueuedAtMs": 1796088043000,
+   "playedAtMs": 1796088043000
+  },
+  {
+   "key": "q997826-27-story-yi8rel",
+   "firstQueuedAtMs": 1796088058000,
+   "playedAtMs": 1796088058000
+  },
+  {
+   "key": "q997826-28-story-143j2qp",
+   "firstQueuedAtMs": 1796088157000,
+   "playedAtMs": 1796088157000
+  },
+  {
+   "key": "q997826-29-story-1dgtvw4",
+   "firstQueuedAtMs": 1796088230000,
+   "playedAtMs": 1796088230000
+  },
+  {
+   "key": "q997826-30-story-1o60ma1",
+   "firstQueuedAtMs": 1796088248000,
+   "playedAtMs": 1796088248000
+  },
+  {
+   "key": "q997826-31-story-jfcwj9",
+   "firstQueuedAtMs": 1796088365000,
+   "playedAtMs": 1796088365000
+  },
+  {
+   "key": "q997826-32-story-1gz4ow7",
+   "firstQueuedAtMs": 1796088459000,
+   "playedAtMs": 1796088459000
+  },
+  {
+   "key": "q997826-33-story-u14qf7",
+   "firstQueuedAtMs": 1796088478000,
+   "playedAtMs": 1796088478000
   }
  ]
 }
