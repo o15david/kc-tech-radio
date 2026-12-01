@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T10:50:42.206Z",
- "lastSyncBucket": 997844,
- "lastSyncCarryInSeconds": 50.20000000000573,
+ "updatedAt": "2026-12-01T11:05:26.076Z",
+ "lastSyncBucket": 997845,
+ "lastSyncCarryInSeconds": 101.40000000000578,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -93454,6 +93454,351 @@
    "key": "q997844-43-story-1vzylz6",
    "firstQueuedAtMs": 1796120817000,
    "playedAtMs": 1796120817000
+  },
+  {
+   "key": "https://www.minnpost.com/?p=2244327",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218045/chiefs-news-andy-reid-on-dave-toubs-job-security-hes-okay",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.stlpr.org/education/2026-12-01/missouri-dolly-parton-imagination-library-budget-cuts",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "6ad90deddbd0f7e118135aba",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "6ad2a2c6ed537a678394d002",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230880",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313605",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "74574579",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://stratechery.com/?p=21469",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://spacenews.com/?p=630016",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601110-auto-draft/",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4253670/how-copilot-customers-are-navigating-the-shift-to-usage-based-billing.html",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p13#a261201p13",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "WP-MKTW-0005374844",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339128",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/01/china-pla-submarines-uuvs-indopacific",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p12#a261201p12",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75956",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.stlpr.org/culture-history/2026-12-01/heres-what-st-louis-restaurants-opened-and-closed-in-november-2026",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "news715323635",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p11#a261201p11",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://lobste.rs/s/toizt7",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "TPD3FSKGZAK200",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "000001a2-2fbf-d32f-a7fb-ffffad020000",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43473",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "TheNextWeb=08b19d27a9a2f0e8215ae60ec83aa9d9",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/01/legacy-media-elon-musk-wrong",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "6b0dc97646749f1431519999",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "news715323609",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100192",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100280",
+   "firstQueuedAtMs": 1796121000000,
+   "playedAtMs": 1796121000000
+  },
+  {
+   "key": "q997845-2-story-1ew5f65",
+   "firstQueuedAtMs": 1796121016000,
+   "playedAtMs": 1796121016000
+  },
+  {
+   "key": "q997845-3-story-levy9o",
+   "firstQueuedAtMs": 1796121027000,
+   "playedAtMs": 1796121027000
+  },
+  {
+   "key": "q997845-4-story-v4rozq",
+   "firstQueuedAtMs": 1796121141000,
+   "playedAtMs": 1796121141000
+  },
+  {
+   "key": "q997845-5-story-qcrq8f",
+   "firstQueuedAtMs": 1796121179000,
+   "playedAtMs": 1796121179000
+  },
+  {
+   "key": "q997845-6-story-1uxy6yc",
+   "firstQueuedAtMs": 1796121219000,
+   "playedAtMs": 1796121219000
+  },
+  {
+   "key": "q997845-7-story-4uqz09",
+   "firstQueuedAtMs": 1796121246000,
+   "playedAtMs": 1796121246000
+  },
+  {
+   "key": "q997845-8-story-mh9oja",
+   "firstQueuedAtMs": 1796121263000,
+   "playedAtMs": 1796121263000
+  },
+  {
+   "key": "q997845-9-story-tiumrj",
+   "firstQueuedAtMs": 1796121282000,
+   "playedAtMs": 1796121282000
+  },
+  {
+   "key": "q997845-10-story-inrt71",
+   "firstQueuedAtMs": 1796121376000,
+   "playedAtMs": 1796121376000
+  },
+  {
+   "key": "q997845-11-story-s4wmao",
+   "firstQueuedAtMs": 1796121472000,
+   "playedAtMs": 1796121472000
+  },
+  {
+   "key": "q997845-12-story-1dheaah",
+   "firstQueuedAtMs": 1796121566000,
+   "playedAtMs": 1796121566000
+  },
+  {
+   "key": "q997845-13-story-1lm4esc",
+   "firstQueuedAtMs": 1796121680000,
+   "playedAtMs": 1796121680000
+  },
+  {
+   "key": "q997845-14-story-1vhgvag",
+   "firstQueuedAtMs": 1796121716000,
+   "playedAtMs": 1796121716000
+  },
+  {
+   "key": "q997845-15-story-vypfi2",
+   "firstQueuedAtMs": 1796121729000,
+   "playedAtMs": 1796121729000
+  },
+  {
+   "key": "q997845-16-story-1wojao7",
+   "firstQueuedAtMs": 1796121742000,
+   "playedAtMs": 1796121742000
+  },
+  {
+   "key": "q997845-17-story-8lbn51",
+   "firstQueuedAtMs": 1796121852000,
+   "playedAtMs": 1796121852000
+  },
+  {
+   "key": "q997845-18-story-iiv4pw",
+   "firstQueuedAtMs": 1796121960000,
+   "playedAtMs": 1796121960000
+  },
+  {
+   "key": "q997845-19-story-1n97mmo",
+   "firstQueuedAtMs": 1796121987000,
+   "playedAtMs": 1796121987000
+  },
+  {
+   "key": "q997845-20-story-190i4p0",
+   "firstQueuedAtMs": 1796122077000,
+   "playedAtMs": 1796122077000
+  },
+  {
+   "key": "q997845-21-story-1ufb8aj",
+   "firstQueuedAtMs": 1796122096000,
+   "playedAtMs": 1796122096000
+  },
+  {
+   "key": "q997845-23-story-1gjuwdf",
+   "firstQueuedAtMs": 1796122216000,
+   "playedAtMs": 1796122216000
+  },
+  {
+   "key": "q997845-24-story-1em48y5",
+   "firstQueuedAtMs": 1796122231000,
+   "playedAtMs": 1796122231000
+  },
+  {
+   "key": "q997845-25-story-24knr8",
+   "firstQueuedAtMs": 1796122246000,
+   "playedAtMs": 1796122246000
+  },
+  {
+   "key": "q997845-26-story-1tpn8hd",
+   "firstQueuedAtMs": 1796122265000,
+   "playedAtMs": 1796122265000
+  },
+  {
+   "key": "q997845-27-story-kgm1kr",
+   "firstQueuedAtMs": 1796122287000,
+   "playedAtMs": 1796122287000
+  },
+  {
+   "key": "q997845-28-story-1l1bntt",
+   "firstQueuedAtMs": 1796122297000,
+   "playedAtMs": 1796122297000
+  },
+  {
+   "key": "q997845-29-story-efcugw",
+   "firstQueuedAtMs": 1796122312000,
+   "playedAtMs": 1796122312000
+  },
+  {
+   "key": "q997845-30-story-ref5ko",
+   "firstQueuedAtMs": 1796122417000,
+   "playedAtMs": 1796122417000
+  },
+  {
+   "key": "q997845-31-story-j0ge4z",
+   "firstQueuedAtMs": 1796122422000,
+   "playedAtMs": 1796122422000
+  },
+  {
+   "key": "q997845-32-story-ra5cn7",
+   "firstQueuedAtMs": 1796122440000,
+   "playedAtMs": 1796122440000
+  },
+  {
+   "key": "q997845-33-story-lakuno",
+   "firstQueuedAtMs": 1796122553000,
+   "playedAtMs": 1796122553000
+  },
+  {
+   "key": "q997845-34-story-1qcq9xk",
+   "firstQueuedAtMs": 1796122572000,
+   "playedAtMs": 1796122572000
+  },
+  {
+   "key": "q997845-35-story-7wk3es",
+   "firstQueuedAtMs": 1796122603000,
+   "playedAtMs": 1796122603000
+  },
+  {
+   "key": "q997845-36-story-otpas4",
+   "firstQueuedAtMs": 1796122722000,
+   "playedAtMs": 1796122722000
   }
  ]
 }
