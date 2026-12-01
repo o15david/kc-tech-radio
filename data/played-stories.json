@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T02:20:32.392Z",
- "lastSyncBucket": 997827,
- "lastSyncCarryInSeconds": 14.800000000004957,
+ "updatedAt": "2026-12-01T02:35:33.311Z",
+ "lastSyncBucket": 997828,
+ "lastSyncCarryInSeconds": 90.000000000005,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -87599,6 +87599,381 @@
    "key": "q997827-42-story-hrfadf",
    "firstQueuedAtMs": 1796090315000,
    "playedAtMs": 1796090315000
+  },
+  {
+   "key": "https://www.twz.com/?p=6611756",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "74571026",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/neighbors-ask-judge-overturn-greene-county-rezoning-near-willard-mo/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "74570804",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "d9bceefc-305f-470b-bdab-e349133442c5",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "news715252500",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338975",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/ku-soccer-is-elite-eight-bound-first-time-program-history/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/new-hampshire-road-rage-crash-officials-find-skeletal-remains-vehicle-rcna612110",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4436191",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/billionaire-michael-dell-says-90-trump-accounts-he-funded-remain-unclaimed/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "news715270689",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.inc.com/victoria-salves/rihanna-major-lingerie-brand-rejected-her-idea-built-billion-dollar-rival/91444183",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.inc.com/chase-feiger/openais-chief-scientist-just-issued-a-warning-that-biopharma-leaders-need-to-pay-attention-to-now/91443808",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "TPATYSKK3NY800",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://blog.cloudflare.com/pq-is-still-safe/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313545",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "98c9b4fb-59ad-46c2-8388-db3c0f5b475c",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313515",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/dave-toub-offers-insight-into-butkers-benching-tuckers-upcoming-start/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "TPC7QOKGIFPD00",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.therobotreport.com/?p=590388",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "c742880d-c7f6-46d8-969d-35565f972f68",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251656",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://usb2shell.com/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649963/why-roblox-fans-are-suddenly-shaving-their-heads-both-online-and-in-real-life",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251594",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.inc.com/lucia-auerbach/glp-1-users-food-cravings-given-way-costly-new-obsession/91443796",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "news715275421",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214650",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "news715260857",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://www.ciodive.com/news/AWS-quick-adds-office-tools-takes-aim-copilot/875926/",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338943",
+   "firstQueuedAtMs": 1796090400000,
+   "playedAtMs": 1796090400000
+  },
+  {
+   "key": "q997828-2-story-18be24w",
+   "firstQueuedAtMs": 1796090411000,
+   "playedAtMs": 1796090411000
+  },
+  {
+   "key": "q997828-3-story-1amcaxy",
+   "firstQueuedAtMs": 1796090460000,
+   "playedAtMs": 1796090460000
+  },
+  {
+   "key": "q997828-4-story-osc273",
+   "firstQueuedAtMs": 1796090471000,
+   "playedAtMs": 1796090471000
+  },
+  {
+   "key": "q997828-5-story-ue5fzl",
+   "firstQueuedAtMs": 1796090491000,
+   "playedAtMs": 1796090491000
+  },
+  {
+   "key": "q997828-6-story-19nm54w",
+   "firstQueuedAtMs": 1796090511000,
+   "playedAtMs": 1796090511000
+  },
+  {
+   "key": "q997828-7-story-cs6fzg",
+   "firstQueuedAtMs": 1796090606000,
+   "playedAtMs": 1796090606000
+  },
+  {
+   "key": "q997828-8-story-kjabar",
+   "firstQueuedAtMs": 1796090640000,
+   "playedAtMs": 1796090640000
+  },
+  {
+   "key": "q997828-9-story-jgzhjf",
+   "firstQueuedAtMs": 1796090668000,
+   "playedAtMs": 1796090668000
+  },
+  {
+   "key": "q997828-10-story-h2qgpk",
+   "firstQueuedAtMs": 1796090768000,
+   "playedAtMs": 1796090768000
+  },
+  {
+   "key": "q997828-11-story-1jjm49k",
+   "firstQueuedAtMs": 1796090786000,
+   "playedAtMs": 1796090786000
+  },
+  {
+   "key": "q997828-12-story-cymyco",
+   "firstQueuedAtMs": 1796090791000,
+   "playedAtMs": 1796090791000
+  },
+  {
+   "key": "q997828-13-story-1151td7",
+   "firstQueuedAtMs": 1796090910000,
+   "playedAtMs": 1796090910000
+  },
+  {
+   "key": "q997828-14-story-174cn6j",
+   "firstQueuedAtMs": 1796090935000,
+   "playedAtMs": 1796090935000
+  },
+  {
+   "key": "q997828-15-story-1ysiupf",
+   "firstQueuedAtMs": 1796090958000,
+   "playedAtMs": 1796090958000
+  },
+  {
+   "key": "q997828-16-story-1o60ma1",
+   "firstQueuedAtMs": 1796090974000,
+   "playedAtMs": 1796090974000
+  },
+  {
+   "key": "q997828-17-story-yk9rna",
+   "firstQueuedAtMs": 1796091091000,
+   "playedAtMs": 1796091091000
+  },
+  {
+   "key": "q997828-18-story-m8u8x7",
+   "firstQueuedAtMs": 1796091126000,
+   "playedAtMs": 1796091126000
+  },
+  {
+   "key": "q997828-19-story-rk6s0l",
+   "firstQueuedAtMs": 1796091149000,
+   "playedAtMs": 1796091149000
+  },
+  {
+   "key": "q997828-20-story-j9ye2k",
+   "firstQueuedAtMs": 1796091169000,
+   "playedAtMs": 1796091169000
+  },
+  {
+   "key": "q997828-21-story-yi8rel",
+   "firstQueuedAtMs": 1796091184000,
+   "playedAtMs": 1796091184000
+  },
+  {
+   "key": "q997828-22-story-jfcwj9",
+   "firstQueuedAtMs": 1796091283000,
+   "playedAtMs": 1796091283000
+  },
+  {
+   "key": "q997828-23-story-1xba24",
+   "firstQueuedAtMs": 1796091377000,
+   "playedAtMs": 1796091377000
+  },
+  {
+   "key": "q997828-24-story-1u0u9hn",
+   "firstQueuedAtMs": 1796091392000,
+   "playedAtMs": 1796091392000
+  },
+  {
+   "key": "q997828-25-story-1gz4ow7",
+   "firstQueuedAtMs": 1796091412000,
+   "playedAtMs": 1796091412000
+  },
+  {
+   "key": "q997828-26-story-onaanr",
+   "firstQueuedAtMs": 1796091431000,
+   "playedAtMs": 1796091431000
+  },
+  {
+   "key": "q997828-27-story-u14qf7",
+   "firstQueuedAtMs": 1796091454000,
+   "playedAtMs": 1796091454000
+  },
+  {
+   "key": "q997828-28-story-iqycuj",
+   "firstQueuedAtMs": 1796091525000,
+   "playedAtMs": 1796091525000
+  },
+  {
+   "key": "q997828-29-story-prs5wf",
+   "firstQueuedAtMs": 1796091542000,
+   "playedAtMs": 1796091542000
+  },
+  {
+   "key": "q997828-31-story-yxzusb",
+   "firstQueuedAtMs": 1796091568000,
+   "playedAtMs": 1796091568000
+  },
+  {
+   "key": "q997828-32-story-hrfadf",
+   "firstQueuedAtMs": 1796091683000,
+   "playedAtMs": 1796091683000
+  },
+  {
+   "key": "q997828-33-story-u5o9w4",
+   "firstQueuedAtMs": 1796091761000,
+   "playedAtMs": 1796091761000
+  },
+  {
+   "key": "q997828-34-story-2twk3e",
+   "firstQueuedAtMs": 1796091779000,
+   "playedAtMs": 1796091779000
+  },
+  {
+   "key": "q997828-35-story-1610sty",
+   "firstQueuedAtMs": 1796091800000,
+   "playedAtMs": 1796091800000
+  },
+  {
+   "key": "q997828-36-story-qmioc2",
+   "firstQueuedAtMs": 1796091832000,
+   "playedAtMs": 1796091832000
+  },
+  {
+   "key": "q997828-37-story-1i5u06x",
+   "firstQueuedAtMs": 1796091946000,
+   "playedAtMs": 1796091946000
+  },
+  {
+   "key": "q997828-38-story-1hbv740",
+   "firstQueuedAtMs": 1796091960000,
+   "playedAtMs": 1796091960000
+  },
+  {
+   "key": "q997828-39-story-1um226k",
+   "firstQueuedAtMs": 1796091974000,
+   "playedAtMs": 1796091974000
+  },
+  {
+   "key": "q997828-40-story-1y6j8yj",
+   "firstQueuedAtMs": 1796092098000,
+   "playedAtMs": 1796092098000
+  },
+  {
+   "key": "q997828-41-story-1lqf84x",
+   "firstQueuedAtMs": 1796092126000,
+   "playedAtMs": 1796092126000
   }
  ]
 }
