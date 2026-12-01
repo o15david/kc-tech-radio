@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T04:20:40.471Z",
- "lastSyncBucket": 997831,
- "lastSyncCarryInSeconds": 39.60000000000514,
+ "updatedAt": "2026-12-01T04:35:58.096Z",
+ "lastSyncBucket": 997832,
+ "lastSyncCarryInSeconds": 3.800000000005184,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -88984,6 +88984,421 @@
    "key": "q997831-39-story-og91xz",
    "firstQueuedAtMs": 1796097594000,
    "playedAtMs": 1796097594000
+  },
+  {
+   "key": "https://9to5google.com/?p=741362",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/time-test-traffic-detours-i-670-closure-is-here/",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "46a40255-5b9e-45fc-bdab-6a03b1feba3d",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://thehill.com/?p=6250040",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p59#a261130p59",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "news715258247",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p58#a261130p58",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214555",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://9to5google.com/?p=741363",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/enceladus-icy-plumes-reveal-secrets-beneath-its-surface",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552328&preview=true&preview_id=552328",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64264",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "TPCLL2T9NJLT00",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "108561226",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p57#a261130p57",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/suspect-said-was-grand-theft-auto-character-accused-dc-crime-spree-rcna612088",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://retractionwatch.com/?p=136786",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "74571712",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/myles-straw-royals-contract",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/report-royals-agree-deal-with-myles-straw/",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.inc.com/chloe-aiello/the-college-board-says-hackers-used-ai-to-breach-user-accounts-test-scores-werent-the-target/91444132",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://electrek.co/?p=497472",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "108560866",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "TPBWVET96OSG00",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "dbade7b3-3555-4b53-83fe-6e26c6c328f5",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/walmart-employee-run-of-the-mill-workplace-conflicts-didnt-show-bias/875904/",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/more-employers-say-ai-is-driving-not-reducing-job-growth/875893/",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125039",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://lobste.rs/s/jm6vtf",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.inc.com/jason-aten/kimi-antonelli-just-offered-to-give-away-an-f1-victory-george-russells-response-was-even-better/91444226",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/wyandotte-county/inside-the-kansas-prison-holding-the-fort-hood-shooter",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/two-major-restaurant-players-added-new-hr-leaders-in-november/875898/",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4435344",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "a5ZA7a2YqL2cEw5SSWPkN8",
+   "firstQueuedAtMs": 1796097600000,
+   "playedAtMs": 1796097600000
+  },
+  {
+   "key": "q997832-2-story-1rdkoj0",
+   "firstQueuedAtMs": 1796097614000,
+   "playedAtMs": 1796097614000
+  },
+  {
+   "key": "q997832-3-story-nf6czj",
+   "firstQueuedAtMs": 1796097738000,
+   "playedAtMs": 1796097738000
+  },
+  {
+   "key": "q997832-4-story-zhi1xy",
+   "firstQueuedAtMs": 1796097744000,
+   "playedAtMs": 1796097744000
+  },
+  {
+   "key": "q997832-5-story-1y6j8yj",
+   "firstQueuedAtMs": 1796097866000,
+   "playedAtMs": 1796097866000
+  },
+  {
+   "key": "q997832-6-story-1bq3j9a",
+   "firstQueuedAtMs": 1796097894000,
+   "playedAtMs": 1796097894000
+  },
+  {
+   "key": "q997832-7-story-1bl17k8",
+   "firstQueuedAtMs": 1796098009000,
+   "playedAtMs": 1796098009000
+  },
+  {
+   "key": "q997832-8-story-9nyas0",
+   "firstQueuedAtMs": 1796098027000,
+   "playedAtMs": 1796098027000
+  },
+  {
+   "key": "q997832-9-story-162coje",
+   "firstQueuedAtMs": 1796098059000,
+   "playedAtMs": 1796098059000
+  },
+  {
+   "key": "q997832-10-story-1ymq08c",
+   "firstQueuedAtMs": 1796098064000,
+   "playedAtMs": 1796098064000
+  },
+  {
+   "key": "q997832-11-story-j6njnc",
+   "firstQueuedAtMs": 1796098083000,
+   "playedAtMs": 1796098083000
+  },
+  {
+   "key": "q997832-12-story-1c3ikc6",
+   "firstQueuedAtMs": 1796098095000,
+   "playedAtMs": 1796098095000
+  },
+  {
+   "key": "q997832-13-story-1gbw4ef",
+   "firstQueuedAtMs": 1796098106000,
+   "playedAtMs": 1796098106000
+  },
+  {
+   "key": "q997832-14-story-1nl7i8f",
+   "firstQueuedAtMs": 1796098120000,
+   "playedAtMs": 1796098120000
+  },
+  {
+   "key": "q997832-15-story-1gg8xif",
+   "firstQueuedAtMs": 1796098143000,
+   "playedAtMs": 1796098143000
+  },
+  {
+   "key": "q997832-16-story-qvrjx",
+   "firstQueuedAtMs": 1796098159000,
+   "playedAtMs": 1796098159000
+  },
+  {
+   "key": "q997832-17-story-1w5qkbl",
+   "firstQueuedAtMs": 1796098181000,
+   "playedAtMs": 1796098181000
+  },
+  {
+   "key": "q997832-18-story-gh6wyd",
+   "firstQueuedAtMs": 1796098200000,
+   "playedAtMs": 1796098200000
+  },
+  {
+   "key": "q997832-19-story-jerrxn",
+   "firstQueuedAtMs": 1796098217000,
+   "playedAtMs": 1796098217000
+  },
+  {
+   "key": "q997832-20-story-1dgtvw4",
+   "firstQueuedAtMs": 1796098330000,
+   "playedAtMs": 1796098330000
+  },
+  {
+   "key": "q997832-21-story-1jrr17s",
+   "firstQueuedAtMs": 1796098348000,
+   "playedAtMs": 1796098348000
+  },
+  {
+   "key": "q997832-22-story-1u3o6y8",
+   "firstQueuedAtMs": 1796098463000,
+   "playedAtMs": 1796098463000
+  },
+  {
+   "key": "q997832-23-story-2vwc3l",
+   "firstQueuedAtMs": 1796098468000,
+   "playedAtMs": 1796098468000
+  },
+  {
+   "key": "q997832-24-story-19iptrm",
+   "firstQueuedAtMs": 1796098476000,
+   "playedAtMs": 1796098476000
+  },
+  {
+   "key": "q997832-25-story-og91xz",
+   "firstQueuedAtMs": 1796098487000,
+   "playedAtMs": 1796098487000
+  },
+  {
+   "key": "q997832-26-story-ic169y",
+   "firstQueuedAtMs": 1796098520000,
+   "playedAtMs": 1796098520000
+  },
+  {
+   "key": "q997832-27-story-hr0mw4",
+   "firstQueuedAtMs": 1796098540000,
+   "playedAtMs": 1796098540000
+  },
+  {
+   "key": "q997832-28-story-1oarv28",
+   "firstQueuedAtMs": 1796098669000,
+   "playedAtMs": 1796098669000
+  },
+  {
+   "key": "q997832-29-story-iuskjp",
+   "firstQueuedAtMs": 1796098684000,
+   "playedAtMs": 1796098684000
+  },
+  {
+   "key": "q997832-31-story-10pyq1i",
+   "firstQueuedAtMs": 1796098773000,
+   "playedAtMs": 1796098773000
+  },
+  {
+   "key": "q997832-32-story-1y50f87",
+   "firstQueuedAtMs": 1796098790000,
+   "playedAtMs": 1796098790000
+  },
+  {
+   "key": "q997832-33-story-1iiwo02",
+   "firstQueuedAtMs": 1796098801000,
+   "playedAtMs": 1796098801000
+  },
+  {
+   "key": "q997832-34-story-w9e8gv",
+   "firstQueuedAtMs": 1796098814000,
+   "playedAtMs": 1796098814000
+  },
+  {
+   "key": "q997832-35-story-1vpfdq9",
+   "firstQueuedAtMs": 1796098844000,
+   "playedAtMs": 1796098844000
+  },
+  {
+   "key": "q997832-36-story-tr54q8",
+   "firstQueuedAtMs": 1796098935000,
+   "playedAtMs": 1796098935000
+  },
+  {
+   "key": "q997832-37-story-1ojt3x3",
+   "firstQueuedAtMs": 1796098957000,
+   "playedAtMs": 1796098957000
+  },
+  {
+   "key": "q997832-38-story-1vq453k",
+   "firstQueuedAtMs": 1796098969000,
+   "playedAtMs": 1796098969000
+  },
+  {
+   "key": "q997832-39-story-iatd5r",
+   "firstQueuedAtMs": 1796098984000,
+   "playedAtMs": 1796098984000
+  },
+  {
+   "key": "q997832-40-story-1h671ec",
+   "firstQueuedAtMs": 1796099088000,
+   "playedAtMs": 1796099088000
+  },
+  {
+   "key": "q997832-41-story-1wradpy",
+   "firstQueuedAtMs": 1796099100000,
+   "playedAtMs": 1796099100000
+  },
+  {
+   "key": "q997832-42-story-hguk2u",
+   "firstQueuedAtMs": 1796099119000,
+   "playedAtMs": 1796099119000
+  },
+  {
+   "key": "q997832-43-story-hc73e0",
+   "firstQueuedAtMs": 1796099218000,
+   "playedAtMs": 1796099218000
+  },
+  {
+   "key": "q997832-44-story-otg54x",
+   "firstQueuedAtMs": 1796099237000,
+   "playedAtMs": 1796099237000
+  },
+  {
+   "key": "q997832-45-story-1msn4bf",
+   "firstQueuedAtMs": 1796099349000,
+   "playedAtMs": 1796099349000
   }
  ]
 }
