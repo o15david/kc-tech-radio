@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T23:20:56.658Z",
- "lastSyncBucket": 997869,
- "lastSyncCarryInSeconds": 42.2000000000005,
+ "updatedAt": "2026-12-01T23:35:35.590Z",
+ "lastSyncBucket": 997870,
+ "lastSyncCarryInSeconds": 30.400000000000546,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -102354,6 +102354,371 @@
    "key": "q997869-51-story-1p1vxd6",
    "firstQueuedAtMs": 1796165959000,
    "playedAtMs": 1796165959000
+  },
+  {
+   "key": "https://www.kosu.org/politics/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.kshb.com/obituaries/billionaire-investor-warren-buffett-dies-at-96",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554354",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339567",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "74581346",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194181",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "TPDZ2KT96OSI00",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/crime/epstein-files/house-passes-bill-to-compel-the-release-of-more-epstein-records",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "TPE3IOR24U8O00",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p54#a261201p54",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://thehill.com/?p=6252497",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552201",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137947",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://lobste.rs/s/uvohec",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100342",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=232076",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92707",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://thehill.com/?p=6252576",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.kshb.com/politics/immigration/8-year-old-venezuelan-girl-detained-by-ice-remains-in-government-custody-amid-texas-custody-battle",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "a84c6e29-bd02-498b-8431-ded57231b6dd",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137944",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.inc.com/sage-swaby/45-years-into-the-hiv-crisis-funding-is-shrinking-and-2-unexpected-companies-are-stepping-in/91444690",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report/",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253054",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.engadget.com/2329614/apple-tv-4k-blinking-white-light-meaning/",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://thehill.com/?p=6252570",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445658",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/price-cutter-west-commercial-street-springfield-close-dec-6/",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "108561842",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p53#a261201p53",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445656",
+   "firstQueuedAtMs": 1796166000000,
+   "playedAtMs": 1796166000000
+  },
+  {
+   "key": "q997870-2-story-v1lsew",
+   "firstQueuedAtMs": 1796166016000,
+   "playedAtMs": 1796166016000
+  },
+  {
+   "key": "q997870-3-story-1klzgws",
+   "firstQueuedAtMs": 1796166123000,
+   "playedAtMs": 1796166123000
+  },
+  {
+   "key": "q997870-4-story-1ntadn8",
+   "firstQueuedAtMs": 1796166233000,
+   "playedAtMs": 1796166233000
+  },
+  {
+   "key": "q997870-5-story-5mkcqz",
+   "firstQueuedAtMs": 1796166251000,
+   "playedAtMs": 1796166251000
+  },
+  {
+   "key": "q997870-6-story-11p8brz",
+   "firstQueuedAtMs": 1796166257000,
+   "playedAtMs": 1796166257000
+  },
+  {
+   "key": "q997870-7-story-j8cjxi",
+   "firstQueuedAtMs": 1796166275000,
+   "playedAtMs": 1796166275000
+  },
+  {
+   "key": "q997870-8-story-nrr2gh",
+   "firstQueuedAtMs": 1796166378000,
+   "playedAtMs": 1796166378000
+  },
+  {
+   "key": "q997870-9-story-1nqafrd",
+   "firstQueuedAtMs": 1796166395000,
+   "playedAtMs": 1796166395000
+  },
+  {
+   "key": "q997870-10-story-1pvzq0r",
+   "firstQueuedAtMs": 1796166416000,
+   "playedAtMs": 1796166416000
+  },
+  {
+   "key": "q997870-11-story-r4qhjq",
+   "firstQueuedAtMs": 1796166428000,
+   "playedAtMs": 1796166428000
+  },
+  {
+   "key": "q997870-12-story-153jif4",
+   "firstQueuedAtMs": 1796166442000,
+   "playedAtMs": 1796166442000
+  },
+  {
+   "key": "q997870-13-story-17xa6g0",
+   "firstQueuedAtMs": 1796166463000,
+   "playedAtMs": 1796166463000
+  },
+  {
+   "key": "q997870-14-story-17oeu4e",
+   "firstQueuedAtMs": 1796166481000,
+   "playedAtMs": 1796166481000
+  },
+  {
+   "key": "q997870-15-story-11lkgh6",
+   "firstQueuedAtMs": 1796166500000,
+   "playedAtMs": 1796166500000
+  },
+  {
+   "key": "q997870-16-story-stylun",
+   "firstQueuedAtMs": 1796166526000,
+   "playedAtMs": 1796166526000
+  },
+  {
+   "key": "q997870-17-story-1o0sh5f",
+   "firstQueuedAtMs": 1796166539000,
+   "playedAtMs": 1796166539000
+  },
+  {
+   "key": "q997870-18-story-1hpgfzd",
+   "firstQueuedAtMs": 1796166622000,
+   "playedAtMs": 1796166622000
+  },
+  {
+   "key": "q997870-19-story-14fkqyk",
+   "firstQueuedAtMs": 1796166737000,
+   "playedAtMs": 1796166737000
+  },
+  {
+   "key": "q997870-20-story-1xx4axc",
+   "firstQueuedAtMs": 1796166755000,
+   "playedAtMs": 1796166755000
+  },
+  {
+   "key": "q997870-21-story-1rwmwv1",
+   "firstQueuedAtMs": 1796166787000,
+   "playedAtMs": 1796166787000
+  },
+  {
+   "key": "q997870-22-story-l74cl4",
+   "firstQueuedAtMs": 1796166888000,
+   "playedAtMs": 1796166888000
+  },
+  {
+   "key": "q997870-23-story-1b5h53j",
+   "firstQueuedAtMs": 1796166905000,
+   "playedAtMs": 1796166905000
+  },
+  {
+   "key": "q997870-24-story-uh6mwg",
+   "firstQueuedAtMs": 1796166919000,
+   "playedAtMs": 1796166919000
+  },
+  {
+   "key": "q997870-25-story-15romjh",
+   "firstQueuedAtMs": 1796166991000,
+   "playedAtMs": 1796166991000
+  },
+  {
+   "key": "q997870-26-story-89loy1",
+   "firstQueuedAtMs": 1796167087000,
+   "playedAtMs": 1796167087000
+  },
+  {
+   "key": "q997870-27-story-1nia75w",
+   "firstQueuedAtMs": 1796167135000,
+   "playedAtMs": 1796167135000
+  },
+  {
+   "key": "q997870-29-story-14mfrsk",
+   "firstQueuedAtMs": 1796167173000,
+   "playedAtMs": 1796167173000
+  },
+  {
+   "key": "q997870-30-story-12zsr02",
+   "firstQueuedAtMs": 1796167186000,
+   "playedAtMs": 1796167186000
+  },
+  {
+   "key": "q997870-31-story-18u7eas",
+   "firstQueuedAtMs": 1796167201000,
+   "playedAtMs": 1796167201000
+  },
+  {
+   "key": "q997870-32-story-7zlwtk",
+   "firstQueuedAtMs": 1796167229000,
+   "playedAtMs": 1796167229000
+  },
+  {
+   "key": "q997870-33-story-92rjqx",
+   "firstQueuedAtMs": 1796167248000,
+   "playedAtMs": 1796167248000
+  },
+  {
+   "key": "q997870-34-story-1p8gzdx",
+   "firstQueuedAtMs": 1796167370000,
+   "playedAtMs": 1796167370000
+  },
+  {
+   "key": "q997870-35-story-1w730mn",
+   "firstQueuedAtMs": 1796167388000,
+   "playedAtMs": 1796167388000
+  },
+  {
+   "key": "q997870-36-story-9zic5l",
+   "firstQueuedAtMs": 1796167500000,
+   "playedAtMs": 1796167500000
+  },
+  {
+   "key": "q997870-37-story-12ae8fw",
+   "firstQueuedAtMs": 1796167515000,
+   "playedAtMs": 1796167515000
+  },
+  {
+   "key": "q997870-38-story-2v3a3q",
+   "firstQueuedAtMs": 1796167623000,
+   "playedAtMs": 1796167623000
+  },
+  {
+   "key": "q997870-39-story-1yqz4qk",
+   "firstQueuedAtMs": 1796167646000,
+   "playedAtMs": 1796167646000
+  },
+  {
+   "key": "q997870-40-story-x7xz33",
+   "firstQueuedAtMs": 1796167661000,
+   "playedAtMs": 1796167661000
+  },
+  {
+   "key": "q997870-41-story-4kum19",
+   "firstQueuedAtMs": 1796167692000,
+   "playedAtMs": 1796167692000
+  },
+  {
+   "key": "q997870-42-story-v71uyw",
+   "firstQueuedAtMs": 1796167711000,
+   "playedAtMs": 1796167711000
   }
  ]
 }
