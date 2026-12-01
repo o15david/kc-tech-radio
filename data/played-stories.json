@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T05:23:16.801Z",
- "lastSyncBucket": 997833,
- "lastSyncCarryInSeconds": 94.00000000000523,
+ "updatedAt": "2026-12-01T05:50:35.247Z",
+ "lastSyncBucket": 997834,
+ "lastSyncCarryInSeconds": 121.20000000000528,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -89679,6 +89679,376 @@
    "key": "q997833-31-story-uciolx",
    "firstQueuedAtMs": 1796101106000,
    "playedAtMs": 1796101106000
+  },
+  {
+   "key": "https://signalcleveland.org/?p=87616",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302861",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387027",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3234916",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=image-article&p=1529629",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://sifted.eu/articles/exclusive-reonic-raises-40-million-in-series-b-backed-by-lazard-elaia-capital-and-acton-capital/",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252017",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://sifted.eu/articles/atomico-thomas-wolf-sunrise-robotics/",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/297278",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://sifted.eu/articles/the-weird-vanishing-of-uk-seed-investors/",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://cirg.org/statements/1/",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.inc.com/annabel-burba/coca-cola-holiday-ad-enjoy-joy-human-made-no-ai/91443939",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://nautil.us/?p=1287189",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/the-largest-database-of-psychedelic-support-calls-reveals-what-actually-drives-caller-distress/",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252014",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302858",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251977",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.inc.com/tobi-opeyemi-amure/elevenlabs-ai-company-answer-startup-phone-founders/91443925",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650121/moneymaxxing-finances-social-media-trend",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251952",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/democrats-get-post-dlection-boost-as-americans-remain-negative-on-economy",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.inc.com/victoria-salves/workplace-note-taking-app-first-dates-matchmaker-real-risk-isnt-the-app/91443775",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.inc.com/bruce-crumley/office-holiday-parties-were-supposed-to-shrink-instead-96-of-managers-are-spending-as-much-or-more/91443508",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.inc.com/sam-blum/character-ai-bankruptcy-sale-could-include-21-million-users-chat-histories-state-ags-warn/91443786",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.inc.com/connor-jewiss/whoop-built-a-social-network-where-your-worst-days-get-more-attention-heres-why/91443887",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://thehill.com/?p=6249989",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=385997",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/5-walmart-employees-arrested-alleged-gift-card-scheme-worth-approximately-20000/",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/297532",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752555",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43469",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649869/milton-glaser-nyc-apartment-for-sale",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=960235",
+   "firstQueuedAtMs": 1796101200000,
+   "playedAtMs": 1796101200000
+  },
+  {
+   "key": "q997834-2-story-14060u5",
+   "firstQueuedAtMs": 1796101216000,
+   "playedAtMs": 1796101216000
+  },
+  {
+   "key": "q997834-3-story-1a3dgtr",
+   "firstQueuedAtMs": 1796101320000,
+   "playedAtMs": 1796101320000
+  },
+  {
+   "key": "q997834-4-story-13wz9pc",
+   "firstQueuedAtMs": 1796101433000,
+   "playedAtMs": 1796101433000
+  },
+  {
+   "key": "q997834-5-story-1no1f2a",
+   "firstQueuedAtMs": 1796101449000,
+   "playedAtMs": 1796101449000
+  },
+  {
+   "key": "q997834-6-story-1seuoz3",
+   "firstQueuedAtMs": 1796101460000,
+   "playedAtMs": 1796101460000
+  },
+  {
+   "key": "q997834-7-story-vz86i3",
+   "firstQueuedAtMs": 1796101476000,
+   "playedAtMs": 1796101476000
+  },
+  {
+   "key": "q997834-8-story-1b1oo96",
+   "firstQueuedAtMs": 1796101509000,
+   "playedAtMs": 1796101509000
+  },
+  {
+   "key": "q997834-9-story-1asss94",
+   "firstQueuedAtMs": 1796101529000,
+   "playedAtMs": 1796101529000
+  },
+  {
+   "key": "q997834-10-story-y5vpd6",
+   "firstQueuedAtMs": 1796101616000,
+   "playedAtMs": 1796101616000
+  },
+  {
+   "key": "q997834-11-story-ixzb1e",
+   "firstQueuedAtMs": 1796101636000,
+   "playedAtMs": 1796101636000
+  },
+  {
+   "key": "q997834-12-story-qi8bhd",
+   "firstQueuedAtMs": 1796101642000,
+   "playedAtMs": 1796101642000
+  },
+  {
+   "key": "q997834-13-story-d5pijw",
+   "firstQueuedAtMs": 1796101648000,
+   "playedAtMs": 1796101648000
+  },
+  {
+   "key": "q997834-14-story-1514m1h",
+   "firstQueuedAtMs": 1796101667000,
+   "playedAtMs": 1796101667000
+  },
+  {
+   "key": "q997834-15-story-10pyq1i",
+   "firstQueuedAtMs": 1796101672000,
+   "playedAtMs": 1796101672000
+  },
+  {
+   "key": "q997834-16-story-1f6z7ro",
+   "firstQueuedAtMs": 1796101689000,
+   "playedAtMs": 1796101689000
+  },
+  {
+   "key": "q997834-17-story-146gmvs",
+   "firstQueuedAtMs": 1796101702000,
+   "playedAtMs": 1796101702000
+  },
+  {
+   "key": "q997834-18-story-qv71q3",
+   "firstQueuedAtMs": 1796101816000,
+   "playedAtMs": 1796101816000
+  },
+  {
+   "key": "q997834-19-story-1cljckf",
+   "firstQueuedAtMs": 1796101921000,
+   "playedAtMs": 1796101921000
+  },
+  {
+   "key": "q997834-20-story-g2vnsh",
+   "firstQueuedAtMs": 1796101973000,
+   "playedAtMs": 1796101973000
+  },
+  {
+   "key": "q997834-21-story-1p6ave5",
+   "firstQueuedAtMs": 1796101992000,
+   "playedAtMs": 1796101992000
+  },
+  {
+   "key": "q997834-22-story-1j8zqub",
+   "firstQueuedAtMs": 1796102011000,
+   "playedAtMs": 1796102011000
+  },
+  {
+   "key": "q997834-23-story-uciolx",
+   "firstQueuedAtMs": 1796102026000,
+   "playedAtMs": 1796102026000
+  },
+  {
+   "key": "q997834-24-story-1jlbkto",
+   "firstQueuedAtMs": 1796102129000,
+   "playedAtMs": 1796102129000
+  },
+  {
+   "key": "q997834-25-story-1vpfdq9",
+   "firstQueuedAtMs": 1796102147000,
+   "playedAtMs": 1796102147000
+  },
+  {
+   "key": "q997834-26-story-1tbwdof",
+   "firstQueuedAtMs": 1796102238000,
+   "playedAtMs": 1796102238000
+  },
+  {
+   "key": "q997834-27-story-1wlx7b9",
+   "firstQueuedAtMs": 1796102257000,
+   "playedAtMs": 1796102257000
+  },
+  {
+   "key": "q997834-28-story-14ha2h4",
+   "firstQueuedAtMs": 1796102276000,
+   "playedAtMs": 1796102276000
+  },
+  {
+   "key": "q997834-29-story-19o2m0p",
+   "firstQueuedAtMs": 1796102292000,
+   "playedAtMs": 1796102292000
+  },
+  {
+   "key": "q997834-30-story-1gc8kv9",
+   "firstQueuedAtMs": 1796102324000,
+   "playedAtMs": 1796102324000
+  },
+  {
+   "key": "q997834-31-story-1i6pwtf",
+   "firstQueuedAtMs": 1796102344000,
+   "playedAtMs": 1796102344000
+  },
+  {
+   "key": "q997834-33-story-132d6l7",
+   "firstQueuedAtMs": 1796102377000,
+   "playedAtMs": 1796102377000
+  },
+  {
+   "key": "q997834-34-story-psvocg",
+   "firstQueuedAtMs": 1796102489000,
+   "playedAtMs": 1796102489000
+  },
+  {
+   "key": "q997834-35-story-qtlv3f",
+   "firstQueuedAtMs": 1796102528000,
+   "playedAtMs": 1796102528000
+  },
+  {
+   "key": "q997834-36-story-1msn4bf",
+   "firstQueuedAtMs": 1796102629000,
+   "playedAtMs": 1796102629000
+  },
+  {
+   "key": "q997834-37-story-qt8qrk",
+   "firstQueuedAtMs": 1796102757000,
+   "playedAtMs": 1796102757000
+  },
+  {
+   "key": "q997834-38-story-rzvjnz",
+   "firstQueuedAtMs": 1796102787000,
+   "playedAtMs": 1796102787000
+  },
+  {
+   "key": "q997834-39-story-17qsl3j",
+   "firstQueuedAtMs": 1796102887000,
+   "playedAtMs": 1796102887000
   }
  ]
 }
