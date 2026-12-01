@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T11:20:52.229Z",
- "lastSyncBucket": 997845,
- "lastSyncCarryInSeconds": 101.40000000000578,
+ "updatedAt": "2026-12-01T11:35:29.460Z",
+ "lastSyncBucket": 997846,
+ "lastSyncCarryInSeconds": 66.60000000000582,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -93799,6 +93799,326 @@
    "key": "q997845-36-story-otpas4",
    "firstQueuedAtMs": 1796122722000,
    "playedAtMs": 1796122722000
+  },
+  {
+   "key": "74574784",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "31730ee4-0195-4abf-9636-b9af9691c8de",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "74574845",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122108",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.rockmnation.com/165953/commute-sec-wednesday-night-injury-report-for-mizzou-vs-oklahoma",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122105",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.snexplores.org/?p=246184",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75967",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "TPD6IPKIP3IR00",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339040",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://abcnews.com/video/138558140/",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://insideevs.com/news/817355/mahle-autonomous-park-and-charge-ev/",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p16#a261201p16",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "news715323972",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91642965/the-10x-architect-and-the-vanishing-junior-how-ai-is-breaking-the-software-career-ladder-technology-ai-hiring",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "WP-MKTW-0005374849",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "108561278",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "54e70132-9524-41b4-8dfe-a1c000f1a4c1",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://sifted.eu/articles/hoxton-ventures-cofounders-legal-dispute/",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p15#a261201p15",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "TheNextWeb=ec297d8f733e0d545a7d74d93696d6ab",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://earthsky.org/?p=349438",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.stlpr.org/government-politics-issues/2026-12-01/can-ferguson-organizers-block-data-center-tax-breaks-by-putting-them-up-for-a-vote",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p14#a261201p14",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/openai-and-google-models-vanish-from-baidus-new-ai-marketplace",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.theverge.com/?post_type=vm_custom_story&p=1038425",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-government-netanyahu-eisenkot.html",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "108560894",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "news715323747",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91643105/holiday-gift-guide-best-home-gifts-2026",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649641/napster-is-back-again-this-time-its-an-ai-company",
+   "firstQueuedAtMs": 1796122800000,
+   "playedAtMs": 1796122800000
+  },
+  {
+   "key": "q997846-2-story-13jp3hs",
+   "firstQueuedAtMs": 1796122817000,
+   "playedAtMs": 1796122817000
+  },
+  {
+   "key": "q997846-3-story-98wjws",
+   "firstQueuedAtMs": 1796122849000,
+   "playedAtMs": 1796122849000
+  },
+  {
+   "key": "q997846-4-story-1sfy8nf",
+   "firstQueuedAtMs": 1796122868000,
+   "playedAtMs": 1796122868000
+  },
+  {
+   "key": "q997846-5-story-56uml5",
+   "firstQueuedAtMs": 1796122876000,
+   "playedAtMs": 1796122876000
+  },
+  {
+   "key": "q997846-6-story-1dknmxn",
+   "firstQueuedAtMs": 1796122901000,
+   "playedAtMs": 1796122901000
+  },
+  {
+   "key": "q997846-7-story-1kpyxdd",
+   "firstQueuedAtMs": 1796123020000,
+   "playedAtMs": 1796123020000
+  },
+  {
+   "key": "q997846-8-story-1ol8dw",
+   "firstQueuedAtMs": 1796123039000,
+   "playedAtMs": 1796123039000
+  },
+  {
+   "key": "q997846-9-story-1g489fm",
+   "firstQueuedAtMs": 1796123154000,
+   "playedAtMs": 1796123154000
+  },
+  {
+   "key": "q997846-10-story-39dxjl",
+   "firstQueuedAtMs": 1796123187000,
+   "playedAtMs": 1796123187000
+  },
+  {
+   "key": "q997846-11-story-chkp4i",
+   "firstQueuedAtMs": 1796123292000,
+   "playedAtMs": 1796123292000
+  },
+  {
+   "key": "q997846-12-story-1ppcn2r",
+   "firstQueuedAtMs": 1796123306000,
+   "playedAtMs": 1796123306000
+  },
+  {
+   "key": "q997846-13-story-4xyxke",
+   "firstQueuedAtMs": 1796123323000,
+   "playedAtMs": 1796123323000
+  },
+  {
+   "key": "q997846-14-story-1b2rkoe",
+   "firstQueuedAtMs": 1796123346000,
+   "playedAtMs": 1796123346000
+  },
+  {
+   "key": "q997846-15-story-pq8sxb",
+   "firstQueuedAtMs": 1796123375000,
+   "playedAtMs": 1796123375000
+  },
+  {
+   "key": "q997846-16-story-1w531o5",
+   "firstQueuedAtMs": 1796123389000,
+   "playedAtMs": 1796123389000
+  },
+  {
+   "key": "q997846-17-story-1nn0wn4",
+   "firstQueuedAtMs": 1796123402000,
+   "playedAtMs": 1796123402000
+  },
+  {
+   "key": "q997846-18-story-1lec4e",
+   "firstQueuedAtMs": 1796123455000,
+   "playedAtMs": 1796123455000
+  },
+  {
+   "key": "q997846-19-story-j0g8t5",
+   "firstQueuedAtMs": 1796123563000,
+   "playedAtMs": 1796123563000
+  },
+  {
+   "key": "q997846-20-story-1uit8m6",
+   "firstQueuedAtMs": 1796123671000,
+   "playedAtMs": 1796123671000
+  },
+  {
+   "key": "q997846-21-story-s4wmao",
+   "firstQueuedAtMs": 1796123679000,
+   "playedAtMs": 1796123679000
+  },
+  {
+   "key": "q997846-22-story-jdn0ye",
+   "firstQueuedAtMs": 1796123773000,
+   "playedAtMs": 1796123773000
+  },
+  {
+   "key": "q997846-23-story-1dheaah",
+   "firstQueuedAtMs": 1796123786000,
+   "playedAtMs": 1796123786000
+  },
+  {
+   "key": "q997846-24-story-frmkoi",
+   "firstQueuedAtMs": 1796123900000,
+   "playedAtMs": 1796123900000
+  },
+  {
+   "key": "q997846-25-story-fw1val",
+   "firstQueuedAtMs": 1796123913000,
+   "playedAtMs": 1796123913000
+  },
+  {
+   "key": "q997846-26-story-1vhgvag",
+   "firstQueuedAtMs": 1796123924000,
+   "playedAtMs": 1796123924000
+  },
+  {
+   "key": "q997846-27-story-vypfi2",
+   "firstQueuedAtMs": 1796123937000,
+   "playedAtMs": 1796123937000
+  },
+  {
+   "key": "q997846-28-story-1wojao7",
+   "firstQueuedAtMs": 1796123950000,
+   "playedAtMs": 1796123950000
+  },
+  {
+   "key": "q997846-30-story-st3gfw",
+   "firstQueuedAtMs": 1796124071000,
+   "playedAtMs": 1796124071000
+  },
+  {
+   "key": "q997846-31-story-8lbn51",
+   "firstQueuedAtMs": 1796124183000,
+   "playedAtMs": 1796124183000
+  },
+  {
+   "key": "q997846-32-story-1lm4esc",
+   "firstQueuedAtMs": 1796124291000,
+   "playedAtMs": 1796124291000
+  },
+  {
+   "key": "q997846-33-story-1n97mmo",
+   "firstQueuedAtMs": 1796124327000,
+   "playedAtMs": 1796124327000
+  },
+  {
+   "key": "q997846-34-story-190i4p0",
+   "firstQueuedAtMs": 1796124417000,
+   "playedAtMs": 1796124417000
+  },
+  {
+   "key": "q997846-35-story-1ufb8aj",
+   "firstQueuedAtMs": 1796124436000,
+   "playedAtMs": 1796124436000
   }
  ]
 }
