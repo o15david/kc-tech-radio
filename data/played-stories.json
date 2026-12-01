@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T20:20:42.109Z",
- "lastSyncBucket": 997863,
- "lastSyncCarryInSeconds": 8.000000000000227,
+ "updatedAt": "2026-12-01T20:35:29.751Z",
+ "lastSyncBucket": 997864,
+ "lastSyncCarryInSeconds": 90.20000000000027,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -99839,6 +99839,416 @@
    "key": "q997863-41-story-6epxkr",
    "firstQueuedAtMs": 1796155109000,
    "playedAtMs": 1796155109000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961279",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "74580105",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197292",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/opinion/international-world/china-ai-jensen-huang-nvidia.html",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/coroners-office-identifies-child-found-unresponsive-pool-cover-thanksgiving-day/",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3192700",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://startlandnews.com/?p=723109",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/listen-supreme-court-hears-arguments-about-excessive-fines-over-seized-plane",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197275",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "TPDVIDKGZANS00",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "TPDVBJR24UA400",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125129",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "74579517",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "6ee7527c-288e-4bac-a98d-7b3b1bff99c8",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/crime/driver-pleads-guilty-to-killing-nhl-player-johnny-gaudreau-and-his-brother-matthew",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://9to5google.com/?p=741569",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://thehill.com/?p=6252100",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339546",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64285",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "news715349489",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "news715345318",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "urn:latent-space:post:pod_ep_01a23329-d529-7187-b6a0-53461ed9b728",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048365",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://thehill.com/?p=6249829",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313783",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/getting-paid-learn-trade/",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194139",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/4-year-old-starves-death-home-after-father-dies-more-than-week-earlier-police-say/",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/moelis-hires-henneman-and-rasmussen-to-lead-ag-advisory-business",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://lobste.rs/s/ayjx8b",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "TPDUT2R24UBE00",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752923",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "9e0ddfb7-dae3-486c-b62e-6d91608f0e61",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194095",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "WP-MKTW-0005376320",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "TPDUP5VTTD0800",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "TheNextWeb=1dc8ab32f225455361ad4f3f6fc31a1d",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/news/2026/12/01/us-forces-respond-to-unauthorized-drone-activity-at-raf-lakenheath/",
+   "firstQueuedAtMs": 1796155200000,
+   "playedAtMs": 1796155200000
+  },
+  {
+   "key": "q997864-2-story-th4a7e",
+   "firstQueuedAtMs": 1796155216000,
+   "playedAtMs": 1796155216000
+  },
+  {
+   "key": "q997864-3-story-ibyvfc",
+   "firstQueuedAtMs": 1796155333000,
+   "playedAtMs": 1796155333000
+  },
+  {
+   "key": "q997864-4-story-15sb0c3",
+   "firstQueuedAtMs": 1796155451000,
+   "playedAtMs": 1796155451000
+  },
+  {
+   "key": "q997864-5-story-emk24m",
+   "firstQueuedAtMs": 1796155468000,
+   "playedAtMs": 1796155468000
+  },
+  {
+   "key": "q997864-6-story-5b7a11",
+   "firstQueuedAtMs": 1796155485000,
+   "playedAtMs": 1796155485000
+  },
+  {
+   "key": "q997864-7-story-10btq3s",
+   "firstQueuedAtMs": 1796155499000,
+   "playedAtMs": 1796155499000
+  },
+  {
+   "key": "q997864-8-story-gd9q1p",
+   "firstQueuedAtMs": 1796155517000,
+   "playedAtMs": 1796155517000
+  },
+  {
+   "key": "q997864-9-story-1uc7wsa",
+   "firstQueuedAtMs": 1796155550000,
+   "playedAtMs": 1796155550000
+  },
+  {
+   "key": "q997864-10-story-gh0vo6",
+   "firstQueuedAtMs": 1796155570000,
+   "playedAtMs": 1796155570000
+  },
+  {
+   "key": "q997864-11-story-hw0fv2",
+   "firstQueuedAtMs": 1796155603000,
+   "playedAtMs": 1796155603000
+  },
+  {
+   "key": "q997864-12-story-1g7x1np",
+   "firstQueuedAtMs": 1796155621000,
+   "playedAtMs": 1796155621000
+  },
+  {
+   "key": "q997864-13-story-1ur0ks6",
+   "firstQueuedAtMs": 1796155643000,
+   "playedAtMs": 1796155643000
+  },
+  {
+   "key": "q997864-14-story-jmpxjc",
+   "firstQueuedAtMs": 1796155751000,
+   "playedAtMs": 1796155751000
+  },
+  {
+   "key": "q997864-15-story-94ksoq",
+   "firstQueuedAtMs": 1796155774000,
+   "playedAtMs": 1796155774000
+  },
+  {
+   "key": "q997864-16-story-2t3x0o",
+   "firstQueuedAtMs": 1796155802000,
+   "playedAtMs": 1796155802000
+  },
+  {
+   "key": "q997864-17-story-i61w6n",
+   "firstQueuedAtMs": 1796155826000,
+   "playedAtMs": 1796155826000
+  },
+  {
+   "key": "q997864-18-story-10btdpb",
+   "firstQueuedAtMs": 1796155851000,
+   "playedAtMs": 1796155851000
+  },
+  {
+   "key": "q997864-19-story-kf2skf",
+   "firstQueuedAtMs": 1796155974000,
+   "playedAtMs": 1796155974000
+  },
+  {
+   "key": "q997864-20-story-196lzcn",
+   "firstQueuedAtMs": 1796156009000,
+   "playedAtMs": 1796156009000
+  },
+  {
+   "key": "q997864-21-story-nk68c1",
+   "firstQueuedAtMs": 1796156033000,
+   "playedAtMs": 1796156033000
+  },
+  {
+   "key": "q997864-22-story-1juczre",
+   "firstQueuedAtMs": 1796156046000,
+   "playedAtMs": 1796156046000
+  },
+  {
+   "key": "q997864-23-story-ehvhkj",
+   "firstQueuedAtMs": 1796156079000,
+   "playedAtMs": 1796156079000
+  },
+  {
+   "key": "q997864-24-story-a6okn6",
+   "firstQueuedAtMs": 1796156098000,
+   "playedAtMs": 1796156098000
+  },
+  {
+   "key": "q997864-25-story-lnyej6",
+   "firstQueuedAtMs": 1796156115000,
+   "playedAtMs": 1796156115000
+  },
+  {
+   "key": "q997864-26-story-jto79h",
+   "firstQueuedAtMs": 1796156135000,
+   "playedAtMs": 1796156135000
+  },
+  {
+   "key": "q997864-27-story-s48v56",
+   "firstQueuedAtMs": 1796156154000,
+   "playedAtMs": 1796156154000
+  },
+  {
+   "key": "q997864-28-story-qoqimh",
+   "firstQueuedAtMs": 1796156176000,
+   "playedAtMs": 1796156176000
+  },
+  {
+   "key": "q997864-29-story-19ngrg0",
+   "firstQueuedAtMs": 1796156199000,
+   "playedAtMs": 1796156199000
+  },
+  {
+   "key": "q997864-30-story-1juw0s1",
+   "firstQueuedAtMs": 1796156248000,
+   "playedAtMs": 1796156248000
+  },
+  {
+   "key": "q997864-31-story-1gl476b",
+   "firstQueuedAtMs": 1796156333000,
+   "playedAtMs": 1796156333000
+  },
+  {
+   "key": "q997864-32-story-13lso0o",
+   "firstQueuedAtMs": 1796156353000,
+   "playedAtMs": 1796156353000
+  },
+  {
+   "key": "q997864-34-story-1101rml",
+   "firstQueuedAtMs": 1796156465000,
+   "playedAtMs": 1796156465000
+  },
+  {
+   "key": "q997864-35-story-k431vd",
+   "firstQueuedAtMs": 1796156483000,
+   "playedAtMs": 1796156483000
+  },
+  {
+   "key": "q997864-36-story-uz0p2q",
+   "firstQueuedAtMs": 1796156497000,
+   "playedAtMs": 1796156497000
+  },
+  {
+   "key": "q997864-37-story-1d24i8v",
+   "firstQueuedAtMs": 1796156609000,
+   "playedAtMs": 1796156609000
+  },
+  {
+   "key": "q997864-38-story-395gfx",
+   "firstQueuedAtMs": 1796156638000,
+   "playedAtMs": 1796156638000
+  },
+  {
+   "key": "q997864-39-story-zj6651",
+   "firstQueuedAtMs": 1796156659000,
+   "playedAtMs": 1796156659000
+  },
+  {
+   "key": "q997864-40-story-143is74",
+   "firstQueuedAtMs": 1796156678000,
+   "playedAtMs": 1796156678000
+  },
+  {
+   "key": "q997864-41-story-occuf8",
+   "firstQueuedAtMs": 1796156797000,
+   "playedAtMs": 1796156797000
+  },
+  {
+   "key": "q997864-42-story-1cbuc6g",
+   "firstQueuedAtMs": 1796156813000,
+   "playedAtMs": 1796156813000
+  },
+  {
+   "key": "q997864-43-story-g3ly09",
+   "firstQueuedAtMs": 1796156921000,
+   "playedAtMs": 1796156921000
+  },
+  {
+   "key": "q997864-44-story-1b963s5",
+   "firstQueuedAtMs": 1796156939000,
+   "playedAtMs": 1796156939000
+  },
+  {
+   "key": "q997864-45-story-15ucuej",
+   "firstQueuedAtMs": 1796156960000,
+   "playedAtMs": 1796156960000
+  },
+  {
+   "key": "q997864-46-story-11vcerl",
+   "firstQueuedAtMs": 1796156977000,
+   "playedAtMs": 1796156977000
   }
  ]
 }
