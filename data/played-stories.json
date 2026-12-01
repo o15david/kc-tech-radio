@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T13:51:18.102Z",
- "lastSyncBucket": 997850,
- "lastSyncCarryInSeconds": 0,
+ "updatedAt": "2026-12-01T14:06:10.050Z",
+ "lastSyncBucket": 997851,
+ "lastSyncCarryInSeconds": 19.200000000000045,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -95199,6 +95199,236 @@
    "key": "q997850-33-story-1tl7gw0",
    "firstQueuedAtMs": 1796131649000,
    "playedAtMs": 1796131649000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64270",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/books/review/10-best-books-2026.html",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193271",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193596",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193347",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193425",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "6b0db39236ddeb589ef175c5",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p22#a261201p22",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125086",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "WP-MKTW-0005375175",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125083",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p21#a261201p21",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108561127",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125080",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/us/politics/schumer-van-hollen-senate-majority-leader-contest.html",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://martincitytelegraph.com/?p=82168",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193699",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125077",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "WP-MKTW-0005370933",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337499",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/opinion/ezra-klein-podcast-kazuo-ishiguro.html",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.engadget.com/2328378/foreign-made-ev-ban-in-united-states-connect-car-rule/",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/man-shot-by-independence-police-officer-after-allegedly-running-from-traffic-stop",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.purdue.edu/newsroom/?p=25494",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.engadget.com/2331973/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p20#a261201p20",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108561385",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108561371",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108561419",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "WP-MKTW-0005375128",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108557460",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.engadget.com/2331283/ios-accessibility-features-everyone-should-know/",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108561147",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108561367",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302619",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p19#a261201p19",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/boil-advisory-effect-mountain-view-mo/",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.technologyreview.com/?p=1150269",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193683",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/us/frederick-douglass-henry-raymond-slavery.html",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108561369",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.engadget.com/2327703/insta360-toast-color-e-ink-photo-frame/",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "108560303",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125060",
+   "firstQueuedAtMs": 1796131800000,
+   "playedAtMs": 1796131800000
   }
  ]
 }
