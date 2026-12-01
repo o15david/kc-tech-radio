@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T02:50:44.120Z",
- "lastSyncBucket": 997828,
- "lastSyncCarryInSeconds": 90.000000000005,
+ "updatedAt": "2026-12-01T03:05:59.486Z",
+ "lastSyncBucket": 997829,
+ "lastSyncCarryInSeconds": 67.20000000000505,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -87974,6 +87974,381 @@
    "key": "q997828-41-story-1lqf84x",
    "firstQueuedAtMs": 1796092126000,
    "playedAtMs": 1796092126000
+  },
+  {
+   "key": "74571063",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251863",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/foreign-policy/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "64b555bb-a730-40bc-968e-a70311c6fb33",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://thehill.com/?p=6250076",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214781",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4254965/trojanized-ai-coding-skills-steal-credentials-and-propagate-malware-2.html",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251561",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "108561146",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338986",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/supreme-court-considers-employment-cases/",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214828",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://thehill.com/?p=6250074",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1047327",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084755",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.inc.com/sneha-saigal/cambridge-dictionary-just-named-its-2026-word-of-the-year-and-its-bad-news-for-ai-only-startups/91443853",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "news715270818",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "108561125",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3234631",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387112",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "TPCBEKT96OSG00",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "TPCG4CT9NJLS00",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.inc.com/amaya-nichole/coreweave-borrowing-against-meta-chips-4-billion-dollar-bet-depends-2-things/91444061",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.comentr.com/",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "108561025",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "d97bd180-444b-4aa9-8cfb-96a2459ce946",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125055",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "55be850e-ce59-40a9-8258-5cac2eba2111",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/independence-square-parking-dispute-continues-after-court-lifts-restraining-order/",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193488",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084660",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214622",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "108560691",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "67191fbf6528f427186f6982",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125053",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251701",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "7a901dda-0e79-4f99-a28a-af87951118c8",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://www.techmeme.com/261130/p45#a261130p45",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338762",
+   "firstQueuedAtMs": 1796092200000,
+   "playedAtMs": 1796092200000
+  },
+  {
+   "key": "q997829-2-story-jfcwj9",
+   "firstQueuedAtMs": 1796092212000,
+   "playedAtMs": 1796092212000
+  },
+  {
+   "key": "q997829-3-story-4f7qf8",
+   "firstQueuedAtMs": 1796092306000,
+   "playedAtMs": 1796092306000
+  },
+  {
+   "key": "q997829-4-story-osc273",
+   "firstQueuedAtMs": 1796092322000,
+   "playedAtMs": 1796092322000
+  },
+  {
+   "key": "q997829-5-story-vbtfci",
+   "firstQueuedAtMs": 1796092342000,
+   "playedAtMs": 1796092342000
+  },
+  {
+   "key": "q997829-6-story-1llv4d7",
+   "firstQueuedAtMs": 1796092366000,
+   "playedAtMs": 1796092366000
+  },
+  {
+   "key": "q997829-7-story-1gz4ow7",
+   "firstQueuedAtMs": 1796092476000,
+   "playedAtMs": 1796092476000
+  },
+  {
+   "key": "q997829-8-story-u14qf7",
+   "firstQueuedAtMs": 1796092495000,
+   "playedAtMs": 1796092495000
+  },
+  {
+   "key": "q997829-9-story-h2qgpk",
+   "firstQueuedAtMs": 1796092566000,
+   "playedAtMs": 1796092566000
+  },
+  {
+   "key": "q997829-10-story-iqycuj",
+   "firstQueuedAtMs": 1796092584000,
+   "playedAtMs": 1796092584000
+  },
+  {
+   "key": "q997829-11-story-prs5wf",
+   "firstQueuedAtMs": 1796092601000,
+   "playedAtMs": 1796092601000
+  },
+  {
+   "key": "q997829-12-story-hrfadf",
+   "firstQueuedAtMs": 1796092615000,
+   "playedAtMs": 1796092615000
+  },
+  {
+   "key": "q997829-13-story-1151td7",
+   "firstQueuedAtMs": 1796092693000,
+   "playedAtMs": 1796092693000
+  },
+  {
+   "key": "q997829-14-story-1610sty",
+   "firstQueuedAtMs": 1796092718000,
+   "playedAtMs": 1796092718000
+  },
+  {
+   "key": "q997829-15-story-uru7yk",
+   "firstQueuedAtMs": 1796092750000,
+   "playedAtMs": 1796092750000
+  },
+  {
+   "key": "q997829-16-story-qmioc2",
+   "firstQueuedAtMs": 1796092770000,
+   "playedAtMs": 1796092770000
+  },
+  {
+   "key": "q997829-17-story-m8u8x7",
+   "firstQueuedAtMs": 1796092884000,
+   "playedAtMs": 1796092884000
+  },
+  {
+   "key": "q997829-18-story-yxzusb",
+   "firstQueuedAtMs": 1796092907000,
+   "playedAtMs": 1796092907000
+  },
+  {
+   "key": "q997829-19-story-1um226k",
+   "firstQueuedAtMs": 1796093022000,
+   "playedAtMs": 1796093022000
+  },
+  {
+   "key": "q997829-20-story-1xba24",
+   "firstQueuedAtMs": 1796093146000,
+   "playedAtMs": 1796093146000
+  },
+  {
+   "key": "q997829-21-story-174cn6j",
+   "firstQueuedAtMs": 1796093161000,
+   "playedAtMs": 1796093161000
+  },
+  {
+   "key": "q997829-22-story-i1ew2e",
+   "firstQueuedAtMs": 1796093184000,
+   "playedAtMs": 1796093184000
+  },
+  {
+   "key": "q997829-23-story-onaanr",
+   "firstQueuedAtMs": 1796093296000,
+   "playedAtMs": 1796093296000
+  },
+  {
+   "key": "q997829-24-story-1p472nk",
+   "firstQueuedAtMs": 1796093319000,
+   "playedAtMs": 1796093319000
+  },
+  {
+   "key": "q997829-26-story-1h2ojm0",
+   "firstQueuedAtMs": 1796093363000,
+   "playedAtMs": 1796093363000
+  },
+  {
+   "key": "q997829-27-story-u5o9w4",
+   "firstQueuedAtMs": 1796093467000,
+   "playedAtMs": 1796093467000
+  },
+  {
+   "key": "q997829-28-story-181b8tj",
+   "firstQueuedAtMs": 1796093485000,
+   "playedAtMs": 1796093485000
+  },
+  {
+   "key": "q997829-29-story-95kupx",
+   "firstQueuedAtMs": 1796093586000,
+   "playedAtMs": 1796093586000
+  },
+  {
+   "key": "q997829-30-story-1u0u9hn",
+   "firstQueuedAtMs": 1796093600000,
+   "playedAtMs": 1796093600000
+  },
+  {
+   "key": "q997829-31-story-15wi4b1",
+   "firstQueuedAtMs": 1796093620000,
+   "playedAtMs": 1796093620000
+  },
+  {
+   "key": "q997829-32-story-frqt49",
+   "firstQueuedAtMs": 1796093636000,
+   "playedAtMs": 1796093636000
+  },
+  {
+   "key": "q997829-33-story-1i5u06x",
+   "firstQueuedAtMs": 1796093737000,
+   "playedAtMs": 1796093737000
+  },
+  {
+   "key": "q997829-34-story-xx0his",
+   "firstQueuedAtMs": 1796093751000,
+   "playedAtMs": 1796093751000
+  },
+  {
+   "key": "q997829-35-story-1hbv740",
+   "firstQueuedAtMs": 1796093766000,
+   "playedAtMs": 1796093766000
+  },
+  {
+   "key": "q997829-36-story-lxch9z",
+   "firstQueuedAtMs": 1796093780000,
+   "playedAtMs": 1796093780000
+  },
+  {
+   "key": "q997829-37-story-1lqf84x",
+   "firstQueuedAtMs": 1796093882000,
+   "playedAtMs": 1796093882000
   }
  ]
 }
