@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-11-30T12:43:40.671Z",
+  "generatedAt": "2026-12-01T00:44:00.042Z",
   "source": "kc-tech-radio newsletter processor",
   "items": [
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fbedrock%2Fagentcore%2F%3Ftrk=e42ab25e-7938-413e-a7c5-b000d0a4499c/2/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/x6qXZw3-X16KWMmeQNG4XzRzcAzM777v4uAofLMNLOs=452",
+      "title": "TLDR AI 2026-11-30",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fbedrock%2Fagentcore%2F%3Ftrk=e42ab25e-7938-413e-a7c5-b000d0a4499c/2/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/x6qXZw3-X16KWMmeQNG4XzRzcAzM777v4uAofLMNLOs=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796051707000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fflaviocopes.com%2Fgoogle-ai-account-bans%2F%3Futm_source=tldrai/1/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/kB5TLoT-N8tYY6cgehQh_Dy3SHBQL81ykhZnWfWUtRg=452",
+      "title": "Headlines & Launches",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fflaviocopes.com%2Fgoogle-ai-account-bans%2F%3Futm_source=tldrai/1/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/kB5TLoT-N8tYY6cgehQh_Dy3SHBQL81ykhZnWfWUtRg=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796051707000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.lesswrong.com%2Fposts%2FpGey3PcpSkEhoKrnW%2Fcomments-on-anthropic-s-strategy%3Futm_source=tldrai/1/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/7iEFbbEFRFB0UVhY6XdFr0MXPvGdgPCKKbvPcbLsDE0=452",
+      "title": "Deep Dives & Analysis",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.lesswrong.com%2Fposts%2FpGey3PcpSkEhoKrnW%2Fcomments-on-anthropic-s-strategy%3Futm_source=tldrai/1/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/7iEFbbEFRFB0UVhY6XdFr0MXPvGdgPCKKbvPcbLsDE0=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796051707000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fbedrock%2Fagentcore%2F%3Ftrk=e42ab25e-7938-413e-a7c5-b000d0a4499c/5/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/ZLMZtVU3eGD6jFu38pwaeioyQEt-6m7UPB6iiGXFo8c=452",
+      "title": "Engineering & Research",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fbedrock%2Fagentcore%2F%3Ftrk=e42ab25e-7938-413e-a7c5-b000d0a4499c/5/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/ZLMZtVU3eGD6jFu38pwaeioyQEt-6m7UPB6iiGXFo8c=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796051707000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.lesswrong.com%2Fposts%2FnckWncJFtxyWddEeq%2Freflections-from-vibecheck-the-formal-methods-hackathon%3Futm_source=tldrai/1/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/wNnhKL2EE97asIIUm4gNjggsZgna12g0ekW2OC2cDH8=452",
+      "title": "Miscellaneous",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.lesswrong.com%2Fposts%2FnckWncJFtxyWddEeq%2Freflections-from-vibecheck-the-formal-methods-hackathon%3Futm_source=tldrai/1/010001a22d06255b-3fa36284-9242-4303-9841-350f0746a9c7-000000/wNnhKL2EE97asIIUm4gNjggsZgna12g0ekW2OC2cDH8=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796051707000
+    },
+    {
+      "id": "https://substack.com/app-link/post?publication_id=1317673&post_id=227103553&isFreemail=true&r=9hh1ve&token=eyJ1c2VyX2lkIjo1NzM1NDQ2MzQsInBvc3RfaWQiOjIyNzEwMzU1MywiaWF0IjoxNzk2MDQ1NzEzLCJleHAiOjE3OTg2Mzc3MTMsImlzcyI6InB1Yi0xMzE3NjczIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.3sKpVn7vzvb3tvlzdPUiOH7RIvwuniAj1ynYlFbzmaM",
+      "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+      "link": "https://substack.com/app-link/post?publication_id=1317673&post_id=227103553&isFreemail=true&r=9hh1ve&token=eyJ1c2VyX2lkIjo1NzM1NDQ2MzQsInBvc3RfaWQiOjIyNzEwMzU1MywiaWF0IjoxNzk2MDQ1NzEzLCJleHAiOjE3OTg2Mzc3MTMsImlzcyI6InB1Yi0xMzE3NjczIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.3sKpVn7vzvb3tvlzdPUiOH7RIvwuniAj1ynYlFbzmaM",
+      "summary": "",
+      "source": "Import AI",
+      "publishedAt": 1796045496000
+    },
     {
       "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fevents%2Freinvent%2Flivestream%2F%3Ftrk=f82c0c1a-f3b6-4342-94d4-28a699808d34/2/010001a22c49ac1d-a6b0d7a6-f3de-4cfc-98aa-506acaa7929b-000000/SUNttdbCkaEN1GE5cnJkYXVODa4KhY1z45oqxLMdojA=452",
       "title": "TLDR 2026-11-30",
@@ -353,54 +401,6 @@
       "summary": "",
       "source": "TLDR Tech",
       "publishedAt": 1795693898000
-    },
-    {
-      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fmhdempsey.substack.com%2Fp%2Fthe-business-of-anthropic%3Futm_source=tldrnewsletter/1/010001a217b26b39-781e521f-e11a-4877-898c-86304966b10b-000000/uDmBxm-AAF2q4_V97JUf7Om3DotOhQidQvbdKc_mACw=452",
-      "title": "Miscellaneous",
-      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fmhdempsey.substack.com%2Fp%2Fthe-business-of-anthropic%3Futm_source=tldrnewsletter/1/010001a217b26b39-781e521f-e11a-4877-898c-86304966b10b-000000/uDmBxm-AAF2q4_V97JUf7Om3DotOhQidQvbdKc_mACw=452",
-      "summary": "",
-      "source": "TLDR Tech",
-      "publishedAt": 1795693898000
-    },
-    {
-      "id": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf_DKThdpaPaB9_aROy42m3-QkrpXFAupeHADtSyezHztzSRqfdI5KA69nA7xk0zTSXEmevCz9Jn_3XGqFo9_wa9heqdjYA7koSefo0645oHtZUTxAXvsPPxgCxH7dLfyFNn7rja821DkQty80ehypp0-z-SJV48jATlPoz7j6NChv4i1hlvPjtlR-L3AeYY-p6NZGPjqLQCBgJ_MX0SYZD8/4w2/YEdyooqoSPm8XA_xaij4Iw/h30/h001.QVO0sfNCb5xMD9HGnvwscOoT-Ktx5OKAIWcwl6Jask8",
-      "title": "🛠️ Trending AI Tools",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf_DKThdpaPaB9_aROy42m3-QkrpXFAupeHADtSyezHztzSRqfdI5KA69nA7xk0zTSXEmevCz9Jn_3XGqFo9_wa9heqdjYA7koSefo0645oHtZUTxAXvsPPxgCxH7dLfyFNn7rja821DkQty80ehypp0-z-SJV48jATlPoz7j6NChv4i1hlvPjtlR-L3AeYY-p6NZGPjqLQCBgJ_MX0SYZD8/4w2/YEdyooqoSPm8XA_xaij4Iw/h30/h001.QVO0sfNCb5xMD9HGnvwscOoT-Ktx5OKAIWcwl6Jask8",
-      "summary": "🖥️ Install as App - Claude beta that installs artifacts as Mac and PC apps",
-      "source": "The Rundown AI",
-      "publishedAt": 1795691168000
-    },
-    {
-      "id": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf0gyeM8tESkQ4qmvKtcxeZ9Sf8FWzyiEWE10HHsJrV5cblVac8sPVuUw3gneLIw3rtqW6_4IEyEyGCvBdTH6tfKtx4hRcRZzrew8RfHWk9lJYhE7qhWf23ISlzVNOGbSJkrfPTOiLdYTiui61G-oOp4ElUAuUPJ7vy8Ul1d_QRXmleJniuDgfNR_fiTjLJBzrrtKWVP4QKcZdv_35e0CD1w/4w2/YEdyooqoSPm8XA_xaij4Iw/h35/h001.Y-yCmLqeU-k3nNlIf37COtsRMn2D3ACR5JzjN-h18KI",
-      "title": "📰 Everything else in AI today",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf0gyeM8tESkQ4qmvKtcxeZ9Sf8FWzyiEWE10HHsJrV5cblVac8sPVuUw3gneLIw3rtqW6_4IEyEyGCvBdTH6tfKtx4hRcRZzrew8RfHWk9lJYhE7qhWf23ISlzVNOGbSJkrfPTOiLdYTiui61G-oOp4ElUAuUPJ7vy8Ul1d_QRXmleJniuDgfNR_fiTjLJBzrrtKWVP4QKcZdv_35e0CD1w/4w2/YEdyooqoSPm8XA_xaij4Iw/h35/h001.Y-yCmLqeU-k3nNlIf37COtsRMn2D3ACR5JzjN-h18KI",
-      "summary": "OpenAI published research showing its GPT-6 class models can invent new proteins with just reasoning and code, matching or beating biology-specific AI models.",
-      "source": "The Rundown AI",
-      "publishedAt": 1795691168000
-    },
-    {
-      "id": "https://link.mail.beehiiv.com/ss/c/u001.Q334NVcZU4O6L6VKRz8ijB1TBWraWSjSa1EgItxTfJGLIvJAG36TdoN_RcL5Qcb4l-TTKJ7kJ40VnFns1HNbTrS7dbLgPHI8dLrwXl8iOfb2ljYNEeE0q2TWET6YxEhgc6wA30v1AH50GDP_JrWdpTPq70hZISXHvpwjA_kPGR5AW9w13VXaMChyvsbToJrCYVcO3Nneo-K3b4-mF3qtHgZWjOSdzG9QWZQOGrDDEAs/4w2/YEdyooqoSPm8XA_xaij4Iw/h42/h001.c5MWflNATYnUpeN4bzjvXH_6lUU59D9Hj6Es8SVeWvg",
-      "title": "🎓 Highlights: News, Guides & Events",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.Q334NVcZU4O6L6VKRz8ijB1TBWraWSjSa1EgItxTfJGLIvJAG36TdoN_RcL5Qcb4l-TTKJ7kJ40VnFns1HNbTrS7dbLgPHI8dLrwXl8iOfb2ljYNEeE0q2TWET6YxEhgc6wA30v1AH50GDP_JrWdpTPq70hZISXHvpwjA_kPGR5AW9w13VXaMChyvsbToJrCYVcO3Nneo-K3b4-mF3qtHgZWjOSdzG9QWZQOGrDDEAs/4w2/YEdyooqoSPm8XA_xaij4Iw/h42/h001.c5MWflNATYnUpeN4bzjvXH_6lUU59D9Hj6Es8SVeWvg",
-      "summary": "Read our last AI newsletter: Three xAI founders want AI to predict the future",
-      "source": "The Rundown AI",
-      "publishedAt": 1795691168000
-    },
-    {
-      "id": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xupywTByilB7vBf1gbeXMnd8Hof3Ca4zliYIk5t4pKnVtdKtfjcRsdlABoWM1f2xRqbFtEoijeNFSOo3EBbFrZB1XKqphW1kM9RnumyVI2_CuOmz8zLiYB5dWao-VuirZlms-6Wdbl7cE3LjWXCKHxYWHx5NcIQiGL-B2rNvIqals4lD2g72Ls0PoEvnzNGZRty2U5zflINC10CkNwy8iDaHjbmeoWxyQT3VWgSggqPzt4QfU3DE7Pkco-quxG5P50R3tQrvNa8GaFzR_U1-ZW5BKWLxy3NoWJemG5cM2rSAEc5lehGfGmt4VeCYDeeMJcyo3hYlFkmXff_Z7D7dTSWkcryVYC-_0tJ5bydkvNkQd4NRwJUkPaFZjmwsA95cTeVujxi3FI6RiKepgqcyRFGsD4CQQo1xq_tpCwI41MM0MZwSTZlzNfWOFIXbJzOasCcyoTKHib696tDafx5kbuexaqA2oM_G3u_qz6JJxJYC48UqafIUzeivqY3fxl1Lfh5bQIbFVEMIpZCFXSXgLmh7E70Y9ZUMt_dZ0tTExjfy4ZL3k5hTHGTpNxjVd8k_TdQ5EYG354eSfZbSi1gQVAlllJETqQNHDFfsSrj5WcoU-lV6ZCApwyAKuAZq2P9D5aQ5En_4t7bkhs34Ptec15IvF--oT3r2sId4l8URqfuXdjbyUS6jmneRtj-g98sVjX8hIzkmLjJVE6MJV2CyKJptLPuYfQKXxY3eOgtYALmAdEJAaOUqrejTs-g4qJBET955ESkaswQ2KUuS986dxv9L5LsHyNRZw65v2A1gh7_cJPBg-xNuyqrv_OTIYVYvHtL9X_BVvezi-uJB-zaB65YwQdqbQ43-MAuPHV6MzdjHQAzjA-YEQ6Zm8VHr1a0_usykeYkD0BlWGNOv7v9YOFRw_PjlW_hq1guYLSH4-mAixU7nYET70jtnGXil0iW2DP8aZaWA9MFP_624YZQniQxXjyeOn-q8b9Z9uttGIp_b1dUzL888Ztub71iyRvZ_U8w/4w2/YEdyooqoSPm8XA_xaij4Iw/h48/h001.DSQ8zuSfZwgPRAU4W272v7L0UqlWhC5WnunxJQHrEZQ",
-      "title": "That's it for today!",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xupywTByilB7vBf1gbeXMnd8Hof3Ca4zliYIk5t4pKnVtdKtfjcRsdlABoWM1f2xRqbFtEoijeNFSOo3EBbFrZB1XKqphW1kM9RnumyVI2_CuOmz8zLiYB5dWao-VuirZlms-6Wdbl7cE3LjWXCKHxYWHx5NcIQiGL-B2rNvIqals4lD2g72Ls0PoEvnzNGZRty2U5zflINC10CkNwy8iDaHjbmeoWxyQT3VWgSggqPzt4QfU3DE7Pkco-quxG5P50R3tQrvNa8GaFzR_U1-ZW5BKWLxy3NoWJemG5cM2rSAEc5lehGfGmt4VeCYDeeMJcyo3hYlFkmXff_Z7D7dTSWkcryVYC-_0tJ5bydkvNkQd4NRwJUkPaFZjmwsA95cTeVujxi3FI6RiKepgqcyRFGsD4CQQo1xq_tpCwI41MM0MZwSTZlzNfWOFIXbJzOasCcyoTKHib696tDafx5kbuexaqA2oM_G3u_qz6JJxJYC48UqafIUzeivqY3fxl1Lfh5bQIbFVEMIpZCFXSXgLmh7E70Y9ZUMt_dZ0tTExjfy4ZL3k5hTHGTpNxjVd8k_TdQ5EYG354eSfZbSi1gQVAlllJETqQNHDFfsSrj5WcoU-lV6ZCApwyAKuAZq2P9D5aQ5En_4t7bkhs34Ptec15IvF--oT3r2sId4l8URqfuXdjbyUS6jmneRtj-g98sVjX8hIzkmLjJVE6MJV2CyKJptLPuYfQKXxY3eOgtYALmAdEJAaOUqrejTs-g4qJBET955ESkaswQ2KUuS986dxv9L5LsHyNRZw65v2A1gh7_cJPBg-xNuyqrv_OTIYVYvHtL9X_BVvezi-uJB-zaB65YwQdqbQ43-MAuPHV6MzdjHQAzjA-YEQ6Zm8VHr1a0_usykeYkD0BlWGNOv7v9YOFRw_PjlW_hq1guYLSH4-mAixU7nYET70jtnGXil0iW2DP8aZaWA9MFP_624YZQniQxXjyeOn-q8b9Z9uttGIp_b1dUzL888Ztub71iyRvZ_U8w/4w2/YEdyooqoSPm8XA_xaij4Iw/h48/h001.DSQ8zuSfZwgPRAU4W272v7L0UqlWhC5WnunxJQHrEZQ",
-      "summary": "Before you go we’d love to know what you thought of today's newsletter to help us improve The Rundown experience for you.",
-      "source": "The Rundown AI",
-      "publishedAt": 1795691168000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=001a_wN8DdtpZmR7wem3zYORf9kE2fzXyVS1pdKmW_inBMZdcA5ubffMmSee-J6fMrFxBMZjsKnQvJJEKA23qwelsI51EU3-shCSYtdRkA_ZgDTxCnSPNfDxMF-Xu-FxsWfft8-76OuS_Vm6acmV0N6--kewjJZ3-Y7pHy6oGP4jrUHu-oZIllGggqFd9p_VCv7OxI9YS-yv3k=&c=6LRIpnfuWbJvrYhQFxX-A1RH9Fhe2OuyA62xQXxXqhncMKUyTFwYug==&ch=GVnYh1_3kIBnHuUE9dZr4W7SsiA7kG1qjfx4F7eapLEcYd7HSXN12A==",
-      "title": "‘It’s more than a dollar to us’: Soul food served by family (with a heaping side of faith)",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=001a_wN8DdtpZmR7wem3zYORf9kE2fzXyVS1pdKmW_inBMZdcA5ubffMmSee-J6fMrFxBMZjsKnQvJJEKA23qwelsI51EU3-shCSYtdRkA_ZgDTxCnSPNfDxMF-Xu-FxsWfft8-76OuS_Vm6acmV0N6--kewjJZ3-Y7pHy6oGP4jrUHu-oZIllGggqFd9p_VCv7OxI9YS-yv3k=&c=6LRIpnfuWbJvrYhQFxX-A1RH9Fhe2OuyA62xQXxXqhncMKUyTFwYug==&ch=GVnYh1_3kIBnHuUE9dZr4W7SsiA7kG1qjfx4F7eapLEcYd7HSXN12A==",
-      "summary": "“People will find a safe place at PeachTree,” said Derrick Wilmore Jr. “We want people to understand it’s more than a dollar to us. You’re not a customer to us. You’re a guest. You’re family. Everybody that plays a role at PeachTree understands you don’t have to be blood to be…",
-      "source": "Startland News",
-      "publishedAt": 1795622673000
     }
   ]
 }
