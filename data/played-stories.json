@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T11:50:39.144Z",
- "lastSyncBucket": 997846,
- "lastSyncCarryInSeconds": 66.60000000000582,
+ "updatedAt": "2026-12-01T12:05:23.716Z",
+ "lastSyncBucket": 997847,
+ "lastSyncCarryInSeconds": 6.800000000005866,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -94119,6 +94119,301 @@
    "key": "q997846-35-story-1ufb8aj",
    "firstQueuedAtMs": 1796124436000,
    "playedAtMs": 1796124436000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=321971",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://thebeaconnews.org/?p=36498",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33887",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/december-starts-warm-first-warns-rain-ahead/",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "74574981",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302710",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://thehill.com/?p=6248913",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1046365",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "Sb3HdGqRMM8i5ztTxpr5wn",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "a71b4295-d588-45cb-ae79-f798b9b5c79f",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://208.96.63.114/?p=13996",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33893",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "74574917",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.nbcnews.com/world/middle-east/trump-israel-eisenkot-call-netanyahu-iran-attack-rcna612141",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302895",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.defensenews.com/news/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://abcnews.com/video/138558594/",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.earth.com/science/your-brain-washes-itself-every-night-but-after-60-that-cleanup-may-not-work-as-well-mit-scans-show/",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.ciodive.com/news/costs-hold-back-AI-risk-intelligence/875917/",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655/",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/briefing/boat-attacks-military.html",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://yaleclimateconnections.org/?p=145160",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.chinatalk.media/p/winners-from-the-chinatalk-essay",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133495",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://lobste.rs/s/owumrh",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "https://www.feedstuffs.com/agribusiness-news/cbs-bio-platforms-expands-sales-team-in-canada-and-u-s-",
+   "firstQueuedAtMs": 1796124600000,
+   "playedAtMs": 1796124600000
+  },
+  {
+   "key": "q997847-2-story-1uugyo0",
+   "firstQueuedAtMs": 1796124612000,
+   "playedAtMs": 1796124612000
+  },
+  {
+   "key": "q997847-3-story-1pkd8r1",
+   "firstQueuedAtMs": 1796124645000,
+   "playedAtMs": 1796124645000
+  },
+  {
+   "key": "q997847-4-story-fw1val",
+   "firstQueuedAtMs": 1796124657000,
+   "playedAtMs": 1796124657000
+  },
+  {
+   "key": "q997847-5-story-wxx9s9",
+   "firstQueuedAtMs": 1796124668000,
+   "playedAtMs": 1796124668000
+  },
+  {
+   "key": "q997847-6-story-1052isa",
+   "firstQueuedAtMs": 1796124680000,
+   "playedAtMs": 1796124680000
+  },
+  {
+   "key": "q997847-7-story-dvsz9g",
+   "firstQueuedAtMs": 1796124695000,
+   "playedAtMs": 1796124695000
+  },
+  {
+   "key": "q997847-8-story-90czia",
+   "firstQueuedAtMs": 1796124817000,
+   "playedAtMs": 1796124817000
+  },
+  {
+   "key": "q997847-9-story-45l9oa",
+   "firstQueuedAtMs": 1796124932000,
+   "playedAtMs": 1796124932000
+  },
+  {
+   "key": "q997847-10-story-avf1s6",
+   "firstQueuedAtMs": 1796125056000,
+   "playedAtMs": 1796125056000
+  },
+  {
+   "key": "q997847-11-story-zy9l1x",
+   "firstQueuedAtMs": 1796125068000,
+   "playedAtMs": 1796125068000
+  },
+  {
+   "key": "q997847-12-story-v7ajsh",
+   "firstQueuedAtMs": 1796125183000,
+   "playedAtMs": 1796125183000
+  },
+  {
+   "key": "q997847-13-story-1430qo0",
+   "firstQueuedAtMs": 1796125201000,
+   "playedAtMs": 1796125201000
+  },
+  {
+   "key": "q997847-14-story-1b2rkoe",
+   "firstQueuedAtMs": 1796125219000,
+   "playedAtMs": 1796125219000
+  },
+  {
+   "key": "q997847-15-story-8bxwgu",
+   "firstQueuedAtMs": 1796125248000,
+   "playedAtMs": 1796125248000
+  },
+  {
+   "key": "q997847-16-story-pq8sxb",
+   "firstQueuedAtMs": 1796125313000,
+   "playedAtMs": 1796125313000
+  },
+  {
+   "key": "q997847-17-story-1gqf5te",
+   "firstQueuedAtMs": 1796125327000,
+   "playedAtMs": 1796125327000
+  },
+  {
+   "key": "q997847-18-story-1whzca",
+   "firstQueuedAtMs": 1796125447000,
+   "playedAtMs": 1796125447000
+  },
+  {
+   "key": "q997847-19-story-1w531o5",
+   "firstQueuedAtMs": 1796125462000,
+   "playedAtMs": 1796125462000
+  },
+  {
+   "key": "q997847-20-story-1nn0wn4",
+   "firstQueuedAtMs": 1796125475000,
+   "playedAtMs": 1796125475000
+  },
+  {
+   "key": "q997847-21-story-1lec4e",
+   "firstQueuedAtMs": 1796125528000,
+   "playedAtMs": 1796125528000
+  },
+  {
+   "key": "q997847-22-story-1avjpdt",
+   "firstQueuedAtMs": 1796125636000,
+   "playedAtMs": 1796125636000
+  },
+  {
+   "key": "q997847-23-story-j0g8t5",
+   "firstQueuedAtMs": 1796125648000,
+   "playedAtMs": 1796125648000
+  },
+  {
+   "key": "q997847-25-story-s4wmao",
+   "firstQueuedAtMs": 1796125768000,
+   "playedAtMs": 1796125768000
+  },
+  {
+   "key": "q997847-26-story-1sfy8nf",
+   "firstQueuedAtMs": 1796125862000,
+   "playedAtMs": 1796125862000
+  },
+  {
+   "key": "q997847-27-story-kuwuon",
+   "firstQueuedAtMs": 1796125870000,
+   "playedAtMs": 1796125870000
+  },
+  {
+   "key": "q997847-28-story-1dheaah",
+   "firstQueuedAtMs": 1796125966000,
+   "playedAtMs": 1796125966000
+  },
+  {
+   "key": "q997847-29-story-r0yyz6",
+   "firstQueuedAtMs": 1796126080000,
+   "playedAtMs": 1796126080000
+  },
+  {
+   "key": "q997847-30-story-1vhgvag",
+   "firstQueuedAtMs": 1796126099000,
+   "playedAtMs": 1796126099000
+  },
+  {
+   "key": "q997847-31-story-vypfi2",
+   "firstQueuedAtMs": 1796126112000,
+   "playedAtMs": 1796126112000
+  },
+  {
+   "key": "q997847-32-story-1wojao7",
+   "firstQueuedAtMs": 1796126125000,
+   "playedAtMs": 1796126125000
+  },
+  {
+   "key": "q997847-33-story-8lbn51",
+   "firstQueuedAtMs": 1796126235000,
+   "playedAtMs": 1796126235000
   }
  ]
 }
