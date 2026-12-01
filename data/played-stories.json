@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T08:50:30.630Z",
- "lastSyncBucket": 997840,
- "lastSyncCarryInSeconds": 3.400000000005548,
+ "updatedAt": "2026-12-01T09:05:26.954Z",
+ "lastSyncBucket": 997841,
+ "lastSyncCarryInSeconds": 13.600000000005593,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -92074,6 +92074,341 @@
    "key": "q997840-35-story-uiatvj",
    "firstQueuedAtMs": 1796113656000,
    "playedAtMs": 1796113656000
+  },
+  {
+   "key": "https://www.kcur.org/podcast/kansas-city-today/2026-12-01/why-a-missouri-town-ended-its-ice-deal-and-suspended-its-marshal",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.kmuw.org/local-news/2026-12-01/kansas-cities-are-losing-trees-but-communities-are-trying-to-save-their-urban-canopies",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/20-year-old-stopped-gas-his-way-thanksgiving-dinner-he-never-made-it-table/",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/11/30/2-dogs-euthanized-after-deadly-attack-north-carolina-officials-say/",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.semafor.com/article/11/30/2026/switzerland-votes-to-loosen-weapons-exports",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "6b0dac54101de0e191a5d007",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230337",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179618//",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91767",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/carney-blasts-shameful-world-aquatics-move-to-strip-canada-of-events-over-russian-athlete-ban",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4254187/anthropic-underscores-the-need-for-open-source-ai.html",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4254904/government-intervenes-in-cloud-architecture.html",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-11-30/whats-it-take-to-just-be-legal-in-kansas-what-online-immigration-discourse-might-overlook",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689608",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://scienceblog.com/?p=606178",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.northernpublicradio.org/wnij-news/2026-12-01/illinois-launched-an-initiative-to-boost-math-scores-what-can-we-learn-from-schools-already-seeing-the-most-growth",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "news715319909",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "TPCZBCKIP3II00",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/how-the-nvidia-scandal-heightens-scrutiny-of-chinese-access-to-american-chip-technology",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p6#a261201p6",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75948",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://ohiocapitaljournal.com/?post_type=republished&p=43332",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337469",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "TheNextWeb=9ef588439bbcc936dd4125b79fdd50d5",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "108561262",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "108561181",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.lightreading.com/5g/huawei-has-ai-ran-options-that-ericsson-and-nokia-lack",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.earth.com/plants/scientists-pinpoint-the-genes-and-rotting-flesh-chemical-behind-the-corpse-flowers-heat-and-stink/",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "e2eeb2ab-de81-442a-a48d-7c8f71075bbb",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84115",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/thomas-noguchi-coroner-who-probed-deaths-of-marilyn-monroe-rfk-and-other-stars-dies-at-99",
+   "firstQueuedAtMs": 1796113800000,
+   "playedAtMs": 1796113800000
+  },
+  {
+   "key": "q997841-2-story-1by3b5j",
+   "firstQueuedAtMs": 1796113816000,
+   "playedAtMs": 1796113816000
+  },
+  {
+   "key": "q997841-3-story-2c9dat",
+   "firstQueuedAtMs": 1796113834000,
+   "playedAtMs": 1796113834000
+  },
+  {
+   "key": "q997841-4-story-1d0ztp9",
+   "firstQueuedAtMs": 1796113856000,
+   "playedAtMs": 1796113856000
+  },
+  {
+   "key": "q997841-5-story-aywhlk",
+   "firstQueuedAtMs": 1796113883000,
+   "playedAtMs": 1796113883000
+  },
+  {
+   "key": "q997841-6-story-vfbcpq",
+   "firstQueuedAtMs": 1796113902000,
+   "playedAtMs": 1796113902000
+  },
+  {
+   "key": "q997841-7-story-18z75pi",
+   "firstQueuedAtMs": 1796113915000,
+   "playedAtMs": 1796113915000
+  },
+  {
+   "key": "q997841-8-story-1facd7k",
+   "firstQueuedAtMs": 1796113931000,
+   "playedAtMs": 1796113931000
+  },
+  {
+   "key": "q997841-9-story-r3v13p",
+   "firstQueuedAtMs": 1796113936000,
+   "playedAtMs": 1796113936000
+  },
+  {
+   "key": "q997841-10-story-v3owyr",
+   "firstQueuedAtMs": 1796114052000,
+   "playedAtMs": 1796114052000
+  },
+  {
+   "key": "q997841-11-story-jgk0h9",
+   "firstQueuedAtMs": 1796114178000,
+   "playedAtMs": 1796114178000
+  },
+  {
+   "key": "q997841-12-story-l48tlo",
+   "firstQueuedAtMs": 1796114290000,
+   "playedAtMs": 1796114290000
+  },
+  {
+   "key": "q997841-13-story-gdlj53",
+   "firstQueuedAtMs": 1796114391000,
+   "playedAtMs": 1796114391000
+  },
+  {
+   "key": "q997841-14-story-qq2zra",
+   "firstQueuedAtMs": 1796114404000,
+   "playedAtMs": 1796114404000
+  },
+  {
+   "key": "q997841-15-story-1qpdxig",
+   "firstQueuedAtMs": 1796114490000,
+   "playedAtMs": 1796114490000
+  },
+  {
+   "key": "q997841-16-story-12y00oo",
+   "firstQueuedAtMs": 1796114603000,
+   "playedAtMs": 1796114603000
+  },
+  {
+   "key": "q997841-17-story-1l1bntt",
+   "firstQueuedAtMs": 1796114621000,
+   "playedAtMs": 1796114621000
+  },
+  {
+   "key": "q997841-18-story-efcugw",
+   "firstQueuedAtMs": 1796114636000,
+   "playedAtMs": 1796114636000
+  },
+  {
+   "key": "q997841-19-story-1tjio7a",
+   "firstQueuedAtMs": 1796114741000,
+   "playedAtMs": 1796114741000
+  },
+  {
+   "key": "q997841-20-story-ra5cn7",
+   "firstQueuedAtMs": 1796114756000,
+   "playedAtMs": 1796114756000
+  },
+  {
+   "key": "q997841-21-story-7wk3es",
+   "firstQueuedAtMs": 1796114869000,
+   "playedAtMs": 1796114869000
+  },
+  {
+   "key": "q997841-23-story-ejp39r",
+   "firstQueuedAtMs": 1796115004000,
+   "playedAtMs": 1796115004000
+  },
+  {
+   "key": "q997841-24-story-1hrqe1t",
+   "firstQueuedAtMs": 1796115027000,
+   "playedAtMs": 1796115027000
+  },
+  {
+   "key": "q997841-25-story-1wiwk47",
+   "firstQueuedAtMs": 1796115131000,
+   "playedAtMs": 1796115131000
+  },
+  {
+   "key": "q997841-26-story-lelqmq",
+   "firstQueuedAtMs": 1796115243000,
+   "playedAtMs": 1796115243000
+  },
+  {
+   "key": "q997841-27-story-1425x81",
+   "firstQueuedAtMs": 1796115257000,
+   "playedAtMs": 1796115257000
+  },
+  {
+   "key": "q997841-28-story-gp4yxp",
+   "firstQueuedAtMs": 1796115269000,
+   "playedAtMs": 1796115269000
+  },
+  {
+   "key": "q997841-29-story-1riqkkr",
+   "firstQueuedAtMs": 1796115370000,
+   "playedAtMs": 1796115370000
+  },
+  {
+   "key": "q997841-30-story-6ontxe",
+   "firstQueuedAtMs": 1796115381000,
+   "playedAtMs": 1796115381000
+  },
+  {
+   "key": "q997841-31-story-pbd2mg",
+   "firstQueuedAtMs": 1796115393000,
+   "playedAtMs": 1796115393000
+  },
+  {
+   "key": "q997841-32-story-iktayo",
+   "firstQueuedAtMs": 1796115407000,
+   "playedAtMs": 1796115407000
+  },
+  {
+   "key": "q997841-33-story-s3wlj3",
+   "firstQueuedAtMs": 1796115419000,
+   "playedAtMs": 1796115419000
+  },
+  {
+   "key": "q997841-34-story-1u26c4a",
+   "firstQueuedAtMs": 1796115537000,
+   "playedAtMs": 1796115537000
+  },
+  {
+   "key": "q997841-35-story-19wydhg",
+   "firstQueuedAtMs": 1796115554000,
+   "playedAtMs": 1796115554000
+  },
+  {
+   "key": "q997841-36-story-1uk0mzf",
+   "firstQueuedAtMs": 1796115572000,
+   "playedAtMs": 1796115572000
   }
  ]
 }
