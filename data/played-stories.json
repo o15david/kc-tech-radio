@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T06:21:04.356Z",
- "lastSyncBucket": 997835,
- "lastSyncCarryInSeconds": 14.40000000000532,
+ "updatedAt": "2026-12-01T06:35:28.413Z",
+ "lastSyncBucket": 997836,
+ "lastSyncCarryInSeconds": 30.600000000005366,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -90389,6 +90389,381 @@
    "key": "q997835-38-story-16v8arv",
    "firstQueuedAtMs": 1796104657000,
    "playedAtMs": 1796104657000
+  },
+  {
+   "key": "6f7e79e8-4e6b-4c07-ba80-1a28079c954a",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "74572062",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "0aabb912-d83d-4f44-a8f5-739e2127a93c",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "aef6774f-4ec8-444c-8178-7e6241dd3028",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "3191493e-13f6-4712-8183-02a2e3312b80",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129101",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "c021bfef-7d15-4b39-829d-ecb357deb962",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75943",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64259",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129099",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "5647ca0c-453c-4adf-a33c-67c5b0606033",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129081",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133473",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "75aa0b63-558b-42cc-80e0-92d8fc94936b",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84112",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129082",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p2#a261201p2",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133462",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75942",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129086",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129090",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179013//",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129088",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431531",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122134",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122139",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "108559078",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "689106ddb62bf4a139ca3cca",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122129",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91645251/4-habits-to-drop-once-you-become-a-leader",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129078",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.govexec.com/workforce/2026/11/bureau-prisons-appeals-rulings-blocking-termination-union-contracts/417470/",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649312/say-no-to-your-ai-three-times",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "541d1380-b7fe-4285-9544-5a79676007be",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.kshb.com/obituaries/denver-broncos-defensive-line-coach-jamar-cain-dies-suddenly-at-the-age-of-46",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.kshb.com/sports/lsu-hires-antitrust-lawyer-as-the-sec-weighs-expulsion-over-player-eligibility",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "https://www.therobotreport.com/?p=590385",
+   "firstQueuedAtMs": 1796104800000,
+   "playedAtMs": 1796104800000
+  },
+  {
+   "key": "q997836-2-story-4h6xrp",
+   "firstQueuedAtMs": 1796104814000,
+   "playedAtMs": 1796104814000
+  },
+  {
+   "key": "q997836-3-story-1o25vjc",
+   "firstQueuedAtMs": 1796104829000,
+   "playedAtMs": 1796104829000
+  },
+  {
+   "key": "q997836-4-story-zhlajm",
+   "firstQueuedAtMs": 1796104849000,
+   "playedAtMs": 1796104849000
+  },
+  {
+   "key": "q997836-5-story-qhcbrk",
+   "firstQueuedAtMs": 1796104865000,
+   "playedAtMs": 1796104865000
+  },
+  {
+   "key": "q997836-6-story-fxtytg",
+   "firstQueuedAtMs": 1796104877000,
+   "playedAtMs": 1796104877000
+  },
+  {
+   "key": "q997836-7-story-17zierg",
+   "firstQueuedAtMs": 1796104904000,
+   "playedAtMs": 1796104904000
+  },
+  {
+   "key": "q997836-8-story-1plx6wx",
+   "firstQueuedAtMs": 1796104922000,
+   "playedAtMs": 1796104922000
+  },
+  {
+   "key": "q997836-9-story-4uugt4",
+   "firstQueuedAtMs": 1796104943000,
+   "playedAtMs": 1796104943000
+  },
+  {
+   "key": "q997836-10-story-1po0myd",
+   "firstQueuedAtMs": 1796104959000,
+   "playedAtMs": 1796104959000
+  },
+  {
+   "key": "q997836-11-story-16v8arv",
+   "firstQueuedAtMs": 1796105064000,
+   "playedAtMs": 1796105064000
+  },
+  {
+   "key": "q997836-12-story-i31h2k",
+   "firstQueuedAtMs": 1796105184000,
+   "playedAtMs": 1796105184000
+  },
+  {
+   "key": "q997836-13-story-1ppshra",
+   "firstQueuedAtMs": 1796105294000,
+   "playedAtMs": 1796105294000
+  },
+  {
+   "key": "q997836-14-story-1t9g1ns",
+   "firstQueuedAtMs": 1796105305000,
+   "playedAtMs": 1796105305000
+  },
+  {
+   "key": "q997836-15-story-x4bxiw",
+   "firstQueuedAtMs": 1796105382000,
+   "playedAtMs": 1796105382000
+  },
+  {
+   "key": "q997836-16-story-w9b4it",
+   "firstQueuedAtMs": 1796105402000,
+   "playedAtMs": 1796105402000
+  },
+  {
+   "key": "q997836-17-story-xvpvgv",
+   "firstQueuedAtMs": 1796105512000,
+   "playedAtMs": 1796105512000
+  },
+  {
+   "key": "q997836-18-story-q61vz0",
+   "firstQueuedAtMs": 1796105620000,
+   "playedAtMs": 1796105620000
+  },
+  {
+   "key": "q997836-19-story-rzvjnz",
+   "firstQueuedAtMs": 1796105637000,
+   "playedAtMs": 1796105637000
+  },
+  {
+   "key": "q997836-20-story-3cxc9t",
+   "firstQueuedAtMs": 1796105737000,
+   "playedAtMs": 1796105737000
+  },
+  {
+   "key": "q997836-21-story-xs7823",
+   "firstQueuedAtMs": 1796105765000,
+   "playedAtMs": 1796105765000
+  },
+  {
+   "key": "q997836-22-story-1bczz5o",
+   "firstQueuedAtMs": 1796105770000,
+   "playedAtMs": 1796105770000
+  },
+  {
+   "key": "q997836-23-story-mal1l1",
+   "firstQueuedAtMs": 1796105775000,
+   "playedAtMs": 1796105775000
+  },
+  {
+   "key": "q997836-24-story-qymhok",
+   "firstQueuedAtMs": 1796105890000,
+   "playedAtMs": 1796105890000
+  },
+  {
+   "key": "q997836-25-story-997zd3",
+   "firstQueuedAtMs": 1796105913000,
+   "playedAtMs": 1796105913000
+  },
+  {
+   "key": "q997836-26-story-1fsopgw",
+   "firstQueuedAtMs": 1796105932000,
+   "playedAtMs": 1796105932000
+  },
+  {
+   "key": "q997836-28-story-af123l",
+   "firstQueuedAtMs": 1796105960000,
+   "playedAtMs": 1796105960000
+  },
+  {
+   "key": "q997836-29-story-10rx2r5",
+   "firstQueuedAtMs": 1796106077000,
+   "playedAtMs": 1796106077000
+  },
+  {
+   "key": "q997836-30-story-almrli",
+   "firstQueuedAtMs": 1796106203000,
+   "playedAtMs": 1796106203000
+  },
+  {
+   "key": "q997836-31-story-v58sak",
+   "firstQueuedAtMs": 1796106329000,
+   "playedAtMs": 1796106329000
+  },
+  {
+   "key": "q997836-32-story-1s4aiyj",
+   "firstQueuedAtMs": 1796106340000,
+   "playedAtMs": 1796106340000
+  },
+  {
+   "key": "q997836-33-story-1c1fcb9",
+   "firstQueuedAtMs": 1796106367000,
+   "playedAtMs": 1796106367000
+  },
+  {
+   "key": "q997836-34-story-1eta45n",
+   "firstQueuedAtMs": 1796106379000,
+   "playedAtMs": 1796106379000
+  },
+  {
+   "key": "q997836-35-story-128a8ub",
+   "firstQueuedAtMs": 1796106479000,
+   "playedAtMs": 1796106479000
+  },
+  {
+   "key": "q997836-36-story-zwq4uz",
+   "firstQueuedAtMs": 1796106507000,
+   "playedAtMs": 1796106507000
+  },
+  {
+   "key": "q997836-37-story-1bs0ffn",
+   "firstQueuedAtMs": 1796106524000,
+   "playedAtMs": 1796106524000
   }
  ]
 }
