@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T05:50:35.247Z",
- "lastSyncBucket": 997834,
- "lastSyncCarryInSeconds": 121.20000000000528,
+ "updatedAt": "2026-12-01T06:05:29.742Z",
+ "lastSyncBucket": 997835,
+ "lastSyncCarryInSeconds": 14.40000000000532,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -90049,6 +90049,346 @@
    "key": "q997834-39-story-17qsl3j",
    "firstQueuedAtMs": 1796102887000,
    "playedAtMs": 1796102887000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252027",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193090",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "694592ca332d8945ef80edae",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "74572020",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "69f4cdc2c54e28406496ce9b",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "69a9a8ed48195f1e9629ff6f",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "69e797cacf619515a9f2476a",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "e79bc453-9a33-4be9-a64b-67863843cd7c",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4459528",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "671aae969d2d2bafd3d3cba6",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218007",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "696a9f4eb35feb809a8fe080",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "677f0080a86ecfa76ad4a290",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231253",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3251029",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601517-auto-draft/",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "ca09041e-1580-4d4a-8fb8-04e5b9a60f08",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.kmuw.org/2026-11-30/jeopardy-kansas-city-ku-abigail-swanson",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75941",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75940",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-11-30/how-are-local-colorado-merchants-competing-with-ai-this-holiday-theyre-not",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133455",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/crane-falls-on-johnson-county-homes-no-injuries-reported",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64258",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313574",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/spains-election-results-reflect-europes-growing-shift-to-the-right",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/artificial-intelligence/anthropic-is-pausing-the-release-of-advanced-ai-models-to-improve-safety",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "108561238",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p1#a261201p1",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91646929/scam-link-check",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "https://fortune.com/?p=4652530&showAdminBar=true",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "TP440KT96OSG00",
+   "firstQueuedAtMs": 1796103000000,
+   "playedAtMs": 1796103000000
+  },
+  {
+   "key": "q997835-2-story-rzvjnz",
+   "firstQueuedAtMs": 1796103012000,
+   "playedAtMs": 1796103012000
+  },
+  {
+   "key": "q997835-3-story-lbnqfs",
+   "firstQueuedAtMs": 1796103112000,
+   "playedAtMs": 1796103112000
+  },
+  {
+   "key": "q997835-4-story-17qsl3j",
+   "firstQueuedAtMs": 1796103126000,
+   "playedAtMs": 1796103126000
+  },
+  {
+   "key": "q997835-5-story-qt8qrk",
+   "firstQueuedAtMs": 1796103145000,
+   "playedAtMs": 1796103145000
+  },
+  {
+   "key": "q997835-6-story-zxy9o8",
+   "firstQueuedAtMs": 1796103175000,
+   "playedAtMs": 1796103175000
+  },
+  {
+   "key": "q997835-7-story-3cxc9t",
+   "firstQueuedAtMs": 1796103299000,
+   "playedAtMs": 1796103299000
+  },
+  {
+   "key": "q997835-8-story-l5r73h",
+   "firstQueuedAtMs": 1796103327000,
+   "playedAtMs": 1796103327000
+  },
+  {
+   "key": "q997835-9-story-xs7823",
+   "firstQueuedAtMs": 1796103350000,
+   "playedAtMs": 1796103350000
+  },
+  {
+   "key": "q997835-10-story-1bczz5o",
+   "firstQueuedAtMs": 1796103355000,
+   "playedAtMs": 1796103355000
+  },
+  {
+   "key": "q997835-11-story-mal1l1",
+   "firstQueuedAtMs": 1796103360000,
+   "playedAtMs": 1796103360000
+  },
+  {
+   "key": "q997835-12-story-af123l",
+   "firstQueuedAtMs": 1796103475000,
+   "playedAtMs": 1796103475000
+  },
+  {
+   "key": "q997835-13-story-rxm9on",
+   "firstQueuedAtMs": 1796103592000,
+   "playedAtMs": 1796103592000
+  },
+  {
+   "key": "q997835-14-story-1pe119e",
+   "firstQueuedAtMs": 1796103607000,
+   "playedAtMs": 1796103607000
+  },
+  {
+   "key": "q997835-15-story-v58sak",
+   "firstQueuedAtMs": 1796103708000,
+   "playedAtMs": 1796103708000
+  },
+  {
+   "key": "q997835-16-story-1s4aiyj",
+   "firstQueuedAtMs": 1796103719000,
+   "playedAtMs": 1796103719000
+  },
+  {
+   "key": "q997835-17-story-q61vz0",
+   "firstQueuedAtMs": 1796103746000,
+   "playedAtMs": 1796103746000
+  },
+  {
+   "key": "q997835-18-story-1c1fcb9",
+   "firstQueuedAtMs": 1796103763000,
+   "playedAtMs": 1796103763000
+  },
+  {
+   "key": "q997835-19-story-1eta45n",
+   "firstQueuedAtMs": 1796103775000,
+   "playedAtMs": 1796103775000
+  },
+  {
+   "key": "q997835-20-story-vthn97",
+   "firstQueuedAtMs": 1796103875000,
+   "playedAtMs": 1796103875000
+  },
+  {
+   "key": "q997835-21-story-zwq4uz",
+   "firstQueuedAtMs": 1796103922000,
+   "playedAtMs": 1796103922000
+  },
+  {
+   "key": "q997835-22-story-1bs0ffn",
+   "firstQueuedAtMs": 1796103939000,
+   "playedAtMs": 1796103939000
+  },
+  {
+   "key": "q997835-23-story-qymhok",
+   "firstQueuedAtMs": 1796104051000,
+   "playedAtMs": 1796104051000
+  },
+  {
+   "key": "q997835-24-story-nxn3nu",
+   "firstQueuedAtMs": 1796104074000,
+   "playedAtMs": 1796104074000
+  },
+  {
+   "key": "q997835-26-story-zo93zi",
+   "firstQueuedAtMs": 1796104192000,
+   "playedAtMs": 1796104192000
+  },
+  {
+   "key": "q997835-27-story-11em1y2",
+   "firstQueuedAtMs": 1796104204000,
+   "playedAtMs": 1796104204000
+  },
+  {
+   "key": "q997835-28-story-1iya0hl",
+   "firstQueuedAtMs": 1796104232000,
+   "playedAtMs": 1796104232000
+  },
+  {
+   "key": "q997835-29-story-qpy1u3",
+   "firstQueuedAtMs": 1796104344000,
+   "playedAtMs": 1796104344000
+  },
+  {
+   "key": "q997835-30-story-jwunny",
+   "firstQueuedAtMs": 1796104360000,
+   "playedAtMs": 1796104360000
+  },
+  {
+   "key": "q997835-31-story-1cp2six",
+   "firstQueuedAtMs": 1796104372000,
+   "playedAtMs": 1796104372000
+  },
+  {
+   "key": "q997835-32-story-1tq4zeh",
+   "firstQueuedAtMs": 1796104387000,
+   "playedAtMs": 1796104387000
+  },
+  {
+   "key": "q997835-33-story-128a8ub",
+   "firstQueuedAtMs": 1796104502000,
+   "playedAtMs": 1796104502000
+  },
+  {
+   "key": "q997835-34-story-4uugt4",
+   "firstQueuedAtMs": 1796104530000,
+   "playedAtMs": 1796104530000
+  },
+  {
+   "key": "q997835-35-story-azbcn6",
+   "firstQueuedAtMs": 1796104546000,
+   "playedAtMs": 1796104546000
+  },
+  {
+   "key": "q997835-36-story-1skojx9",
+   "firstQueuedAtMs": 1796104553000,
+   "playedAtMs": 1796104553000
+  },
+  {
+   "key": "q997835-37-story-1k1hmhx",
+   "firstQueuedAtMs": 1796104563000,
+   "playedAtMs": 1796104563000
+  },
+  {
+   "key": "q997835-38-story-16v8arv",
+   "firstQueuedAtMs": 1796104657000,
+   "playedAtMs": 1796104657000
   }
  ]
 }
