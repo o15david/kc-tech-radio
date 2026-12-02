@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T01:21:04.308Z",
- "lastSyncBucket": 997873,
- "lastSyncCarryInSeconds": 60.00000000000068,
+ "updatedAt": "2026-12-02T01:35:43.567Z",
+ "lastSyncBucket": 997874,
+ "lastSyncCarryInSeconds": 2.2000000000007276,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -103804,6 +103804,356 @@
    "key": "q997873-45-story-1ccwgn6",
    "firstQueuedAtMs": 1796173141000,
    "playedAtMs": 1796173141000
+  },
+  {
+   "key": "https://fortune.com/?p=4654592&showAdminBar=true",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "74582352",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197436",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "42e02596-b550-4f94-9a64-7857610d6a12",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/kansas-city-business-prints-t-shirts-support-family-fallen-raytown-officer/",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215831",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387246",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4440054",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://lobste.rs/s/kqzeib",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100367",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215800",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "6b0f51b4b150f6e687588302",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387243",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215832",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322364",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197585",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/lutnick-reverses-will-testify-before-congress-after-white-house-directive",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/young-girl-calls-911-help-because-her-family-was-running-out-food-heres-how-police-responded/",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4440022",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.engadget.com/2329619/waze-vs-google-maps-which-more-reliable-depends-on-user-location/",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.youtube.com/watch?v=YZGHp5j-UgY",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://fortune.com/?p=4654544&showAdminBar=true",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253215",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.nbcnews.com/business/business-news/warren-buffett-tributes-gates-dimon-cook-rcna612272",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "TPDYRLKK3NYE00",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/01/disney-hulu-app-merged/",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166007",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/business/economy/lutnick-nvidia-testify.html",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://electrek.co/?p=497856",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.engadget.com/2329618/what-to-look-for-before-buying-used-anker-power-station/",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "TPE580T96OSJ00",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/jackson-county-prosecutor-says-proposed-31-budget-cut-would-essentially-defund-her-office/",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "ab7dbe7f-c641-4c31-843d-b42b6e2b1acd",
+   "firstQueuedAtMs": 1796173200000,
+   "playedAtMs": 1796173200000
+  },
+  {
+   "key": "q997874-2-story-1gxcv9a",
+   "firstQueuedAtMs": 1796173214000,
+   "playedAtMs": 1796173214000
+  },
+  {
+   "key": "q997874-3-story-e7j0lv",
+   "firstQueuedAtMs": 1796173232000,
+   "playedAtMs": 1796173232000
+  },
+  {
+   "key": "q997874-4-story-1odupms",
+   "firstQueuedAtMs": 1796173351000,
+   "playedAtMs": 1796173351000
+  },
+  {
+   "key": "q997874-5-story-1fd5r2c",
+   "firstQueuedAtMs": 1796173368000,
+   "playedAtMs": 1796173368000
+  },
+  {
+   "key": "q997874-6-story-1nqq9sr",
+   "firstQueuedAtMs": 1796173378000,
+   "playedAtMs": 1796173378000
+  },
+  {
+   "key": "q997874-7-story-uy24vs",
+   "firstQueuedAtMs": 1796173509000,
+   "playedAtMs": 1796173509000
+  },
+  {
+   "key": "q997874-8-story-1nmmm0v",
+   "firstQueuedAtMs": 1796173528000,
+   "playedAtMs": 1796173528000
+  },
+  {
+   "key": "q997874-9-story-1gizma5",
+   "firstQueuedAtMs": 1796173550000,
+   "playedAtMs": 1796173550000
+  },
+  {
+   "key": "q997874-10-story-1vr2y7u",
+   "firstQueuedAtMs": 1796173573000,
+   "playedAtMs": 1796173573000
+  },
+  {
+   "key": "q997874-11-story-mwf2v7",
+   "firstQueuedAtMs": 1796173644000,
+   "playedAtMs": 1796173644000
+  },
+  {
+   "key": "q997874-12-story-1jmuyzx",
+   "firstQueuedAtMs": 1796173662000,
+   "playedAtMs": 1796173662000
+  },
+  {
+   "key": "q997874-13-story-10hv3rr",
+   "firstQueuedAtMs": 1796173681000,
+   "playedAtMs": 1796173681000
+  },
+  {
+   "key": "q997874-14-story-1f2juhy",
+   "firstQueuedAtMs": 1796173699000,
+   "playedAtMs": 1796173699000
+  },
+  {
+   "key": "q997874-15-story-wvzdkg",
+   "firstQueuedAtMs": 1796173715000,
+   "playedAtMs": 1796173715000
+  },
+  {
+   "key": "q997874-16-story-1pqics0",
+   "firstQueuedAtMs": 1796173832000,
+   "playedAtMs": 1796173832000
+  },
+  {
+   "key": "q997874-17-story-1mnyc27",
+   "firstQueuedAtMs": 1796173847000,
+   "playedAtMs": 1796173847000
+  },
+  {
+   "key": "q997874-18-story-1nspj9s",
+   "firstQueuedAtMs": 1796173969000,
+   "playedAtMs": 1796173969000
+  },
+  {
+   "key": "q997874-19-story-yklhhu",
+   "firstQueuedAtMs": 1796173989000,
+   "playedAtMs": 1796173989000
+  },
+  {
+   "key": "q997874-20-story-vs0xyp",
+   "firstQueuedAtMs": 1796174104000,
+   "playedAtMs": 1796174104000
+  },
+  {
+   "key": "q997874-21-story-1onos1o",
+   "firstQueuedAtMs": 1796174119000,
+   "playedAtMs": 1796174119000
+  },
+  {
+   "key": "q997874-22-story-ievang",
+   "firstQueuedAtMs": 1796174137000,
+   "playedAtMs": 1796174137000
+  },
+  {
+   "key": "q997874-23-story-1k3t0vy",
+   "firstQueuedAtMs": 1796174261000,
+   "playedAtMs": 1796174261000
+  },
+  {
+   "key": "q997874-25-story-emk24m",
+   "firstQueuedAtMs": 1796174405000,
+   "playedAtMs": 1796174405000
+  },
+  {
+   "key": "q997874-26-story-a2ugvr",
+   "firstQueuedAtMs": 1796174419000,
+   "playedAtMs": 1796174419000
+  },
+  {
+   "key": "q997874-27-story-azng59",
+   "firstQueuedAtMs": 1796174437000,
+   "playedAtMs": 1796174437000
+  },
+  {
+   "key": "q997874-28-story-1aaqrsr",
+   "firstQueuedAtMs": 1796174547000,
+   "playedAtMs": 1796174547000
+  },
+  {
+   "key": "q997874-29-story-5ck7mo",
+   "firstQueuedAtMs": 1796174567000,
+   "playedAtMs": 1796174567000
+  },
+  {
+   "key": "q997874-30-story-wa85lo",
+   "firstQueuedAtMs": 1796174602000,
+   "playedAtMs": 1796174602000
+  },
+  {
+   "key": "q997874-31-story-1nlk2ba",
+   "firstQueuedAtMs": 1796174707000,
+   "playedAtMs": 1796174707000
+  },
+  {
+   "key": "q997874-32-story-1yxmhvy",
+   "firstQueuedAtMs": 1796174723000,
+   "playedAtMs": 1796174723000
+  },
+  {
+   "key": "q997874-33-story-nau8pq",
+   "firstQueuedAtMs": 1796174728000,
+   "playedAtMs": 1796174728000
+  },
+  {
+   "key": "q997874-34-story-1gh8j1p",
+   "firstQueuedAtMs": 1796174776000,
+   "playedAtMs": 1796174776000
+  },
+  {
+   "key": "q997874-35-story-cqc8wq",
+   "firstQueuedAtMs": 1796174795000,
+   "playedAtMs": 1796174795000
+  },
+  {
+   "key": "q997874-36-story-1o2sr6e",
+   "firstQueuedAtMs": 1796174811000,
+   "playedAtMs": 1796174811000
+  },
+  {
+   "key": "q997874-37-story-1klzgws",
+   "firstQueuedAtMs": 1796174827000,
+   "playedAtMs": 1796174827000
+  },
+  {
+   "key": "q997874-38-story-652k5w",
+   "firstQueuedAtMs": 1796174937000,
+   "playedAtMs": 1796174937000
   }
  ]
 }
