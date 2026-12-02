@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T01:50:35.842Z",
- "lastSyncBucket": 997874,
- "lastSyncCarryInSeconds": 2.2000000000007276,
+ "updatedAt": "2026-12-02T02:05:49.671Z",
+ "lastSyncBucket": 997875,
+ "lastSyncCarryInSeconds": 2.400000000000773,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -104154,6 +104154,466 @@
    "key": "q997874-38-story-652k5w",
    "firstQueuedAtMs": 1796174937000,
    "playedAtMs": 1796174937000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460775",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://abcnews.com/International/china-tested-space-weapon-october-sources/story?id=138582735",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://electrek.co/?p=497939",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387249",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/viewers-asked-about-i-670-closure-here-are-top-5-questions-answers/",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.inc.com/inc-video/how-to-listen-to-your-customers-according-to-omar-bailey-of-fctry-lab-and-ben-van-leeuwen-of-van-leeuwen-ice-cream/91444818",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.inc.com/inc-video/ben-van-leeuwen-the-best-collabs-start-with-real-customer-buy-in-heres-how-to-get-it/91444816",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.inc.com/inc-video/why-van-leeuwen-ice-creams-founder-doesnt-chase-trends/91444817",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4255504/google-authenticator-outage-is-a-stark-reminder-of-the-hazards-of-dependence-on-a-single-source-2.html",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "bcde9ba2-cd13-408b-acbf-5f74a097b082",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.inc.com/chris-morris/warren-buffetts-best-bets-had-1-thing-in-common-and-it-wasnt-fast-growth/91445227",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "1474324",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://fortune.com/?p=4654527&showAdminBar=true",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/second-homicide-this-year-at-11th-and-grand-prompts-calls-for-long-term-safety-solutions",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://fortune.com/?p=4654488&showAdminBar=true",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://thehill.com/?p=6252925",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.engadget.com/2329616/fitbit-apple-watch-sleep-tracker-accuracy-study/",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253294",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p55#a261201p55",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651119/congress-permitting-bill-divided-climate-movement",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "7b431ace-66a2-4497-ba66-ef2db4354bb9",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/california-airport-to-drop-john-waynes-name-over-racist-remarks-in-1971",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://thehill.com/?p=6252976",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://lobste.rs/s/olmjh7",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "TPE411KGIFPO00",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "70b0c29a-5dfa-40d8-a755-05957e1bde0a",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.engadget.com/2329615/purpose-of-three-dots-on-back-ipad/",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://nautil.us/?p=1287262",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "108559573",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554504",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253002",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://thehill.com/?p=6252897",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048474",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215819",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://9to5google.com/?p=741620",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "5f7b6765126693e1dc256c36",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "TPE013KGIFPO00",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/news/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
+   "firstQueuedAtMs": 1796175000000,
+   "playedAtMs": 1796175000000
+  },
+  {
+   "key": "q997875-2-story-3rivla",
+   "firstQueuedAtMs": 1796175012000,
+   "playedAtMs": 1796175012000
+  },
+  {
+   "key": "q997875-3-story-1klzgws",
+   "firstQueuedAtMs": 1796175026000,
+   "playedAtMs": 1796175026000
+  },
+  {
+   "key": "q997875-4-story-1mbr1ex",
+   "firstQueuedAtMs": 1796175136000,
+   "playedAtMs": 1796175136000
+  },
+  {
+   "key": "q997875-5-story-cvrcwh",
+   "firstQueuedAtMs": 1796175150000,
+   "playedAtMs": 1796175150000
+  },
+  {
+   "key": "q997875-6-story-wvzdkg",
+   "firstQueuedAtMs": 1796175178000,
+   "playedAtMs": 1796175178000
+  },
+  {
+   "key": "q997875-7-story-mwf2v7",
+   "firstQueuedAtMs": 1796175295000,
+   "playedAtMs": 1796175295000
+  },
+  {
+   "key": "q997875-8-story-yklhhu",
+   "firstQueuedAtMs": 1796175313000,
+   "playedAtMs": 1796175313000
+  },
+  {
+   "key": "q997875-9-story-15e5bka",
+   "firstQueuedAtMs": 1796175428000,
+   "playedAtMs": 1796175428000
+  },
+  {
+   "key": "q997875-10-story-ievang",
+   "firstQueuedAtMs": 1796175440000,
+   "playedAtMs": 1796175440000
+  },
+  {
+   "key": "q997875-11-story-1tcgcam",
+   "firstQueuedAtMs": 1796175564000,
+   "playedAtMs": 1796175564000
+  },
+  {
+   "key": "q997875-12-story-1fbr21c",
+   "firstQueuedAtMs": 1796175580000,
+   "playedAtMs": 1796175580000
+  },
+  {
+   "key": "q997875-13-story-1hpgfzd",
+   "firstQueuedAtMs": 1796175606000,
+   "playedAtMs": 1796175606000
+  },
+  {
+   "key": "q997875-14-story-l4eshk",
+   "firstQueuedAtMs": 1796175721000,
+   "playedAtMs": 1796175721000
+  },
+  {
+   "key": "q997875-15-story-a2ugvr",
+   "firstQueuedAtMs": 1796175741000,
+   "playedAtMs": 1796175741000
+  },
+  {
+   "key": "q997875-16-story-5ck7mo",
+   "firstQueuedAtMs": 1796175759000,
+   "playedAtMs": 1796175759000
+  },
+  {
+   "key": "q997875-17-story-wa85lo",
+   "firstQueuedAtMs": 1796175794000,
+   "playedAtMs": 1796175794000
+  },
+  {
+   "key": "q997875-18-story-1o3d4u6",
+   "firstQueuedAtMs": 1796175899000,
+   "playedAtMs": 1796175899000
+  },
+  {
+   "key": "q997875-19-story-1yxmhvy",
+   "firstQueuedAtMs": 1796175912000,
+   "playedAtMs": 1796175912000
+  },
+  {
+   "key": "q997875-20-story-nau8pq",
+   "firstQueuedAtMs": 1796175917000,
+   "playedAtMs": 1796175917000
+  },
+  {
+   "key": "q997875-21-story-yn1boh",
+   "firstQueuedAtMs": 1796175965000,
+   "playedAtMs": 1796175965000
+  },
+  {
+   "key": "q997875-22-story-1gh8j1p",
+   "firstQueuedAtMs": 1796175978000,
+   "playedAtMs": 1796175978000
+  },
+  {
+   "key": "q997875-23-story-cqc8wq",
+   "firstQueuedAtMs": 1796175997000,
+   "playedAtMs": 1796175997000
+  },
+  {
+   "key": "q997875-24-story-1o2sr6e",
+   "firstQueuedAtMs": 1796176013000,
+   "playedAtMs": 1796176013000
+  },
+  {
+   "key": "q997875-25-story-652k5w",
+   "firstQueuedAtMs": 1796176029000,
+   "playedAtMs": 1796176029000
+  },
+  {
+   "key": "q997875-26-story-e1sym9",
+   "firstQueuedAtMs": 1796176047000,
+   "playedAtMs": 1796176047000
+  },
+  {
+   "key": "q997875-27-story-uh6mwg",
+   "firstQueuedAtMs": 1796176073000,
+   "playedAtMs": 1796176073000
+  },
+  {
+   "key": "q997875-28-story-glkww",
+   "firstQueuedAtMs": 1796176145000,
+   "playedAtMs": 1796176145000
+  },
+  {
+   "key": "q997875-30-story-89loy1",
+   "firstQueuedAtMs": 1796176177000,
+   "playedAtMs": 1796176177000
+  },
+  {
+   "key": "q997875-31-story-1w730mn",
+   "firstQueuedAtMs": 1796176225000,
+   "playedAtMs": 1796176225000
+  },
+  {
+   "key": "q997875-32-story-14mfrsk",
+   "firstQueuedAtMs": 1796176337000,
+   "playedAtMs": 1796176337000
+  },
+  {
+   "key": "q997875-33-story-12zsr02",
+   "firstQueuedAtMs": 1796176350000,
+   "playedAtMs": 1796176350000
+  },
+  {
+   "key": "q997875-34-story-18u7eas",
+   "firstQueuedAtMs": 1796176365000,
+   "playedAtMs": 1796176365000
+  },
+  {
+   "key": "q997875-35-story-jwu6uo",
+   "firstQueuedAtMs": 1796176393000,
+   "playedAtMs": 1796176393000
+  },
+  {
+   "key": "q997875-36-story-7zlwtk",
+   "firstQueuedAtMs": 1796176404000,
+   "playedAtMs": 1796176404000
+  },
+  {
+   "key": "q997875-37-story-1fd5r2c",
+   "firstQueuedAtMs": 1796176423000,
+   "playedAtMs": 1796176423000
+  },
+  {
+   "key": "q997875-38-story-9zic5l",
+   "firstQueuedAtMs": 1796176433000,
+   "playedAtMs": 1796176433000
+  },
+  {
+   "key": "q997875-39-story-12ae8fw",
+   "firstQueuedAtMs": 1796176448000,
+   "playedAtMs": 1796176448000
+  },
+  {
+   "key": "q997875-40-story-1g30m3f",
+   "firstQueuedAtMs": 1796176556000,
+   "playedAtMs": 1796176556000
+  },
+  {
+   "key": "q997875-41-story-1nmmm0v",
+   "firstQueuedAtMs": 1796176576000,
+   "playedAtMs": 1796176576000
+  },
+  {
+   "key": "q997875-42-story-1yqz4qk",
+   "firstQueuedAtMs": 1796176598000,
+   "playedAtMs": 1796176598000
+  },
+  {
+   "key": "q997875-43-story-x7xz33",
+   "firstQueuedAtMs": 1796176613000,
+   "playedAtMs": 1796176613000
+  },
+  {
+   "key": "q997875-44-story-1bnvntp",
+   "firstQueuedAtMs": 1796176644000,
+   "playedAtMs": 1796176644000
+  },
+  {
+   "key": "q997875-45-story-4kum19",
+   "firstQueuedAtMs": 1796176659000,
+   "playedAtMs": 1796176659000
+  },
+  {
+   "key": "q997875-46-story-19akw61",
+   "firstQueuedAtMs": 1796176678000,
+   "playedAtMs": 1796176678000
+  },
+  {
+   "key": "q997875-47-story-4rpn1j",
+   "firstQueuedAtMs": 1796176684000,
+   "playedAtMs": 1796176684000
+  },
+  {
+   "key": "q997875-48-story-3odg8k",
+   "firstQueuedAtMs": 1796176693000,
+   "playedAtMs": 1796176693000
+  },
+  {
+   "key": "q997875-49-story-1mn5vbg",
+   "firstQueuedAtMs": 1796176698000,
+   "playedAtMs": 1796176698000
+  },
+  {
+   "key": "q997875-50-story-1dw8nnz",
+   "firstQueuedAtMs": 1796176703000,
+   "playedAtMs": 1796176703000
+  },
+  {
+   "key": "q997875-51-story-1b5zo8n",
+   "firstQueuedAtMs": 1796176708000,
+   "playedAtMs": 1796176708000
+  },
+  {
+   "key": "q997875-52-story-tx2c9d",
+   "firstQueuedAtMs": 1796176720000,
+   "playedAtMs": 1796176720000
+  },
+  {
+   "key": "q997875-53-story-1xdhsud",
+   "firstQueuedAtMs": 1796176728000,
+   "playedAtMs": 1796176728000
   }
  ]
 }
