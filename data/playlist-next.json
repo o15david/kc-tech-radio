@@ -3,18 +3,18 @@
   "timeZone": "America/Chicago",
   "bucket": 997888,
   "generatedAt": "2026-12-02T08:00:00.000Z",
-  "queueSeconds": 13671.099999999999,
-  "bufferSeconds": 13671.099999999999,
-  "bufferMinutes": 227.9,
+  "queueSeconds": 13699.099999999999,
+  "bufferSeconds": 13699.099999999999,
+  "bufferMinutes": 228.3,
   "callerCount": 0,
   "topicGuardSkipped": 9,
   "entityBudgetSkipped": 5,
   "expiredStories": 0,
   "expiredPerformances": 0,
   "ageCappedStories": 0,
-  "neverAiredStories": 282,
+  "neverAiredStories": 283,
   "recycledStories": 0,
-  "poolNeverAired": 2518,
+  "poolNeverAired": 2520,
   "poolRecycled": 3399,
   "playedExcludedStories": 3399,
   "playedStoreSize": 21681,
@@ -33,9 +33,9 @@
   "mix": {
     "tech": {
       "targetPct": 65,
-      "stories": 205,
-      "countPct": 72.7,
-      "seconds": 10553,
+      "stories": 206,
+      "countPct": 72.8,
+      "seconds": 10571,
       "airtimePct": 81.9,
       "poolCandidates": 1112,
       "shortfall": false
@@ -52,7 +52,7 @@
     "state": {
       "targetPct": 10,
       "stories": 38,
-      "countPct": 13.5,
+      "countPct": 13.4,
       "seconds": 1546,
       "airtimePct": 12,
       "poolCandidates": 967,
@@ -64,7 +64,7 @@
       "countPct": 13.8,
       "seconds": 786,
       "airtimePct": 6.1,
-      "poolCandidates": 439,
+      "poolCandidates": 441,
       "shortfall": false
     }
   },
@@ -778,10 +778,10 @@
       "title": "Surface Conditions",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "Surface conditions in Kansas City: currently 38 degrees with mostly clear skies, and winds around 6 miles per hour.",
+      "script": "Surface conditions in Kansas City: currently 38 degrees with clear skies, and winds around 6 miles per hour.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+mostly+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-48-weather"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-48-weather"
     },
     {
       "id": "q997888-49-story-1h1rv4u",
@@ -1572,10 +1572,10 @@
       "title": "Surface Conditions",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "Surface conditions in Kansas City: currently 38 degrees with mostly clear skies, and winds around 6 miles per hour.",
+      "script": "Surface conditions in Kansas City: currently 38 degrees with clear skies, and winds around 6 miles per hour.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+mostly+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-127-weather"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-127-weather"
     },
     {
       "id": "q997888-128-story-1w9g8ki",
@@ -2433,10 +2433,10 @@
       "title": "Surface Conditions",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "Surface conditions in Kansas City: currently 38 degrees with mostly clear skies, and winds around 6 miles per hour.",
+      "script": "Surface conditions in Kansas City: currently 38 degrees with clear skies, and winds around 6 miles per hour.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+mostly+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-218-weather"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-218-weather"
     },
     {
       "id": "q997888-219-story-1x7uop3",
@@ -3087,10 +3087,10 @@
       "title": "Surface Conditions",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "Surface conditions in Kansas City: currently 38 degrees with mostly clear skies, and winds around 6 miles per hour.",
+      "script": "Surface conditions in Kansas City: currently 38 degrees with clear skies, and winds around 6 miles per hour.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+mostly+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-300-weather"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-300-weather"
     },
     {
       "id": "q997888-301-story-1opbz4n",
@@ -3192,10 +3192,10 @@
       "headline": "Nvidia partners with colleges, universities to develop training courses",
       "source": "Manufacturing Dive",
       "link": "https://www.manufacturingdive.com/news/nvidia-data-center-course-work-training-supply-chain-jobs/875965/",
-      "script": "Nvidia partners with colleges, universities to develop training courses. The classes aim to train people in trade careers such as electrician and maintenance, as the entity and its suppliers including TSMC and Micron, build out the U.S. chip supply chain. From Manufacturing Dive.",
-      "estSeconds": 19,
+      "script": "Nvidia partners with colleges, universities to develop training courses. The classes aim to train new and potential trades people in careers such as electrician and maintenance, as the entity and its suppliers including TSMC and Micron, build out the chip supply chain. From Manufacturing Dive.",
+      "estSeconds": 20,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Nvidia+partners+with+colleges%2C+universities+to+develop+training+courses.+The+classes+aim+to+train+people+in+trade+careers+such+as+electrician+and+maintenance%2C+as+the+entity+and+its+suppliers+including+TSMC+and+Micron%2C+build+out+the+U.S.+chip+supply+chain.+From+Manufacturing+Dive.&s=q997888-313-story-buh267"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Nvidia+partners+with+colleges%2C+universities+to+develop+training+courses.+The+classes+aim+to+train+new+and+potential+trades+people+in+careers+such+as+electrician+and+maintenance%2C+as+the+entity+and+its+suppliers+including+TSMC+and+Micron%2C+build+out+the+chip+supply+chain.+From+Manufacturing+Dive.&s=q997888-313-story-buh267"
     },
     {
       "id": "q997888-315-story-14s9vxy",
@@ -3333,22 +3333,7 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Grab+a+MacBook+Pro+for+as+low+as+%241%2C699+with+holiday+savings.+MacBook+Pro+deals+are+plentiful%2C+even+after+Cyber+Monday%2C+with+exclusive+and+instant+discounts+driving+prices+as+low+as+%241%2C699.+Pick+up+a+MacBook+Pro+for+as+low+as+%241%2C699+for+the+holidays+-+Image+credit%3A+Apple+From+closeout+savings+on+Apple%27s+M5+MacBook+Pro+that%27s+down+to+%241%2C699+exclusively+for+AppleInsider+readers+to+triple-digit+markdowns+on+Late+2026+PROLED+models%2C+there+are+discounts+for+a+wide+range+of+budgets.+To+activate+the+M5+14-inch+MacBook+Pro+%241%2C699+deal+%2C+you+must+shop+through+the+special+pricing+links+in+this+post+or+in+our+M5+14-inch+MacBook+Pro+Price+Guide+from+a+laptop+or+desktop+computer.+We%27re+sorry%2C+but+the+offer+cannot+be+activated+in+the+B%26H+mobile+app+at+this+time.+From+AppleInsider.&s=q997888-331-story-elqavl"
     },
     {
-      "id": "q997888-333-story-1bilj7p",
-      "kind": "story",
-      "blockKey": "tech-headlines",
-      "category": "tech",
-      "mixBand": "tech",
-      "title": "Tech Headlines",
-      "headline": "Threads revives the best part of Google+ with big ‘Communities’ push",
-      "source": "9to5Google",
-      "link": "https://9to5google.com/2026/12/01/threads-communities-new-features/",
-      "script": "Threads revives the best part of Google+ with big ‘Communities’ push. Meta’s Threads platform may have started as a Twitter competitor, but it’s grown into something more, and Meta is now embracing that with a big push around “Communities” on the platform – Google+ users, sound familiar? From 9to5Google.",
-      "estSeconds": 22,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Threads+revives+the+best+part+of+Google%2B+with+big+%E2%80%98Communities%E2%80%99+push.+Meta%E2%80%99s+Threads+platform+may+have+started+as+a+Twitter+competitor%2C+but+it%E2%80%99s+grown+into+something+more%2C+and+Meta+is+now+embracing+that+with+a+big+push+around+%E2%80%9CCommunities%E2%80%9D+on+the+platform+%E2%80%93+Google%2B+users%2C+sound+familiar%3F+From+9to5Google.&s=q997888-333-story-1bilj7p"
-    },
-    {
-      "id": "q997888-335-story-7k43jf",
+      "id": "q997888-333-story-7k43jf",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -3360,7 +3345,22 @@
       "script": "Howard Jacobson: Did American Publishers Boycott My October 7 Novel? ‘Howl’ was a hit in Britain, but no one wanted to touch it in America. One year later, it’s found a home with a new imprint dedicated to highlighting Jewish voices, writes Howard Jacobson. From The Free Press.",
       "estSeconds": 21,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Howard+Jacobson%3A+Did+American+Publishers+Boycott+My+October+7+Novel%3F+%E2%80%98Howl%E2%80%99+was+a+hit+in+Britain%2C+but+no+one+wanted+to+touch+it+in+America.+One+year+later%2C+it%E2%80%99s+found+a+home+with+a+new+imprint+dedicated+to+highlighting+Jewish+voices%2C+writes+Howard+Jacobson.+From+The+Free+Press.&s=q997888-335-story-7k43jf"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Howard+Jacobson%3A+Did+American+Publishers+Boycott+My+October+7+Novel%3F+%E2%80%98Howl%E2%80%99+was+a+hit+in+Britain%2C+but+no+one+wanted+to+touch+it+in+America.+One+year+later%2C+it%E2%80%99s+found+a+home+with+a+new+imprint+dedicated+to+highlighting+Jewish+voices%2C+writes+Howard+Jacobson.+From+The+Free+Press.&s=q997888-333-story-7k43jf"
+    },
+    {
+      "id": "q997888-335-story-1bilj7p",
+      "kind": "story",
+      "blockKey": "tech-headlines",
+      "category": "tech",
+      "mixBand": "tech",
+      "title": "Tech Headlines",
+      "headline": "Threads revives the best part of Google+ with big ‘Communities’ push",
+      "source": "9to5Google",
+      "link": "https://9to5google.com/2026/12/01/threads-communities-new-features/",
+      "script": "Threads revives the best part of Google+ with big ‘Communities’ push. Meta’s Threads platform may have started as a Twitter competitor, but it’s grown into something more, and Meta is now embracing that with a big push around “Communities” on the platform – Google+ users, sound familiar? From 9to5Google.",
+      "estSeconds": 22,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Threads+revives+the+best+part+of+Google%2B+with+big+%E2%80%98Communities%E2%80%99+push.+Meta%E2%80%99s+Threads+platform+may+have+started+as+a+Twitter+competitor%2C+but+it%E2%80%99s+grown+into+something+more%2C+and+Meta+is+now+embracing+that+with+a+big+push+around+%E2%80%9CCommunities%E2%80%9D+on+the+platform+%E2%80%93+Google%2B+users%2C+sound+familiar%3F+From+9to5Google.&s=q997888-335-story-1bilj7p"
     },
     {
       "id": "q997888-337-story-jlfw8r",
@@ -3997,10 +3997,10 @@
       "headline": "Superior Grocers names new CIO",
       "source": "Grocery Dive",
       "link": "https://www.grocerydive.com/news/superior-grocers-cio-gary-zorko/875982/",
-      "script": "Superior Grocers names new CIO. Gary Zorko has joined the California-based independent grocery chain to oversee its information technology team. From Grocery Dive.",
+      "script": "Superior Grocers names new CIO. Gary Zorko has joined the California independent grocery chain to oversee its information technology team. From Grocery Dive.",
       "estSeconds": 10,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Superior+Grocers+names+new+CIO.+Gary+Zorko+has+joined+the+California-based+independent+grocery+chain+to+oversee+its+information+technology+team.+From+Grocery+Dive.&s=q997888-400-story-1ddaf9s"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Superior+Grocers+names+new+CIO.+Gary+Zorko+has+joined+the+California+independent+grocery+chain+to+oversee+its+information+technology+team.+From+Grocery+Dive.&s=q997888-400-story-1ddaf9s"
     },
     {
       "id": "q997888-402-story-15vlp6r",
@@ -4040,10 +4040,10 @@
       "title": "Surface Conditions",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "Surface conditions in Kansas City: currently 38 degrees with mostly clear skies, and winds around 6 miles per hour.",
+      "script": "Surface conditions in Kansas City: currently 38 degrees with clear skies, and winds around 6 miles per hour.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+mostly+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-405-weather"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-405-weather"
     },
     {
       "id": "q997888-406-story-hatd8i",
@@ -4269,7 +4269,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Grain+Weevil+launches+Dual+Robot+Package+for+commercial+grain+facilities.+Synchronized+two-robot+system+is+purpose-built+for+high-capacity+commercial+storage+operations.+From+Feedstuffs.&s=q997888-432-story-1nc3n9c"
     },
     {
-      "id": "q997888-434-story-10xka3t",
+      "id": "q997888-434-story-le121c",
+      "kind": "story",
+      "blockKey": "tech-headlines",
+      "category": "tech",
+      "mixBand": "tech",
+      "title": "Tech Headlines",
+      "headline": "Cities win lawsuit barring DOJ from tying police grants to Trump priorities",
+      "source": "Smart Cities Dive",
+      "link": "https://www.smartcitiesdive.com/news/cities-win-lawsuit-barring-doj-from-tying-police-grants-to-trump-priorities/875991/",
+      "script": "Cities win lawsuit barring DOJ from tying police grants to Trump priorities. The ruling prohibits the DOJ from conditioning funds on immigration enforcement and DEI policies. A day earlier, the agency announced $150M in grants favoring agencies that advance the federal agenda. From Smart Cities Dive.",
+      "estSeconds": 20,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Cities+win+lawsuit+barring+DOJ+from+tying+police+grants+to+Trump+priorities.+The+ruling+prohibits+the+DOJ+from+conditioning+funds+on+immigration+enforcement+and+DEI+policies.+A+day+earlier%2C+the+agency+announced+%24150M+in+grants+favoring+agencies+that+advance+the+federal+agenda.+From+Smart+Cities+Dive.&s=q997888-434-story-le121c"
+    },
+    {
+      "id": "q997888-436-story-10xka3t",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4281,10 +4296,10 @@
       "script": "Are manufacturers in sensitive industries prepared for AI risks? Companies in critical industries trying to implement artificial intelligence in their operations and workflows need to be mindful of data integrity, unpredictability and other hazards, experts say. From Manufacturing Dive.",
       "estSeconds": 17,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Are+manufacturers+in+sensitive+industries+prepared+for+AI+risks%3F+Companies+in+critical+industries+trying+to+implement+artificial+intelligence+in+their+operations+and+workflows+need+to+be+mindful+of+data+integrity%2C+unpredictability+and+other+hazards%2C+experts+say.+From+Manufacturing+Dive.&s=q997888-434-story-10xka3t"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Are+manufacturers+in+sensitive+industries+prepared+for+AI+risks%3F+Companies+in+critical+industries+trying+to+implement+artificial+intelligence+in+their+operations+and+workflows+need+to+be+mindful+of+data+integrity%2C+unpredictability+and+other+hazards%2C+experts+say.+From+Manufacturing+Dive.&s=q997888-436-story-10xka3t"
     },
     {
-      "id": "q997888-436-story-19ttk1s",
+      "id": "q997888-438-story-19ttk1s",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4296,10 +4311,10 @@
       "script": "Chinese Truckmakers Challenge Europe on Home Turf with Zero-Emission Haulers. Last year it was still under control. HANNOVER, Germany — For years, European fleet buyers treated Chinese commercial vehicle exhibits at the Hannover trade grounds as curiosities, checking out bargain-rate diesel cabs that felt far removed from the strict emissions standards and driver comfort demands of Western Europe. Walking the ... [continued] The post Chinese Truckmakers Challenge Europe on Home Turf with Zero-Emission Haulers appeared first on CleanTechnica . From CleanTechnica.",
       "estSeconds": 33,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Chinese+Truckmakers+Challenge+Europe+on+Home+Turf+with+Zero-Emission+Haulers.+Last+year+it+was+still+under+control.+HANNOVER%2C+Germany+%E2%80%94+For+years%2C+European+fleet+buyers+treated+Chinese+commercial+vehicle+exhibits+at+the+Hannover+trade+grounds+as+curiosities%2C+checking+out+bargain-rate+diesel+cabs+that+felt+far+removed+from+the+strict+emissions+standards+and+driver+comfort+demands+of+Western+Europe.+Walking+the+...+%5Bcontinued%5D+The+post+Chinese+Truckmakers+Challenge+Europe+on+Home+Turf+with+Zero-Emission+Haulers+appeared+first+on+CleanTechnica+.+From+CleanTechnica.&s=q997888-436-story-19ttk1s"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Chinese+Truckmakers+Challenge+Europe+on+Home+Turf+with+Zero-Emission+Haulers.+Last+year+it+was+still+under+control.+HANNOVER%2C+Germany+%E2%80%94+For+years%2C+European+fleet+buyers+treated+Chinese+commercial+vehicle+exhibits+at+the+Hannover+trade+grounds+as+curiosities%2C+checking+out+bargain-rate+diesel+cabs+that+felt+far+removed+from+the+strict+emissions+standards+and+driver+comfort+demands+of+Western+Europe.+Walking+the+...+%5Bcontinued%5D+The+post+Chinese+Truckmakers+Challenge+Europe+on+Home+Turf+with+Zero-Emission+Haulers+appeared+first+on+CleanTechnica+.+From+CleanTechnica.&s=q997888-438-story-19ttk1s"
     },
     {
-      "id": "q997888-438-story-1oml5gs",
+      "id": "q997888-440-story-1oml5gs",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4311,10 +4326,10 @@
       "script": "HSBC buys ib vogt’s Australian business with 4 GW pipeline. SBC Asset Management (HSBC AM) has signed an agreement to acquire German renewables developer ib vogt’s Australian renewable energy business, assuming ownership of more than 2 GW of advanced solar, BESS and hybrid projects. The portfolio spans a mix of renewable energy projects in New South Wales, Victoria and Tasmania, at stages from early to late development. About 2 GW are advanced projects positioned for a near-term notice to proceed (NTP). ib vogt said another 2 GW are early-stage assets that the local team will continue to develop. Among the late-stage projects are the 120 MW/480 MWh Wagga North BESS in New South Wales and the 288 MW Cimitiere Plains Solar Farm planned for Tasmania. The pipeline also includes the 360 MW/1,440 MWh Giddi BESS and the Trafalgar East hybrid solar and battery project in Victoria. The Trafalgar East project comprises 200 MW of solar paired with 200 MW/800 MWh of storage. HSBC AM said the acquisition will underpin the launch of Vantura Energy, a new renewables platform focused on the Australian market. Vantura aims to become a scaled, integrated renewable energy developer and independent power producer (IPP), HSBC AM said, pursuing growth through delivery of its seed portfolio, strategic acquisitions and new project development. “Vantura Energy offers an attractive opportunity to invest in Australia’s energy transition through an established platform, an experienced team, and a diversified seed portfolio of renewable generation and storage projects,” said Rowan te Kloot, a managing principal in HSBC’s Asia-Pacific energy transition infrastructure team, headquartered in London. From PV Magazine.",
       "estSeconds": 109,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=HSBC+buys+ib+vogt%E2%80%99s+Australian+business+with+4+GW+pipeline.+SBC+Asset+Management+%28HSBC+AM%29+has+signed+an+agreement+to+acquire+German+renewables+developer+ib+vogt%E2%80%99s+Australian+renewable+energy+business%2C+assuming+ownership+of+more+than+2+GW+of+advanced+solar%2C+BESS+and+hybrid+projects.+The+portfolio+spans+a+mix+of+renewable+energy+projects+in+New+South+Wales%2C+Victoria+and+Tasmania%2C+at+stages+from+early+to+late+development.+About+2+GW+are+advanced+projects+positioned+for+a+near-term+notice+to+proceed+%28NTP%29.+ib+vogt+said+another+2+GW+are+early-stage+assets+that+the+local+team+will+continue+to+develop.+Among+the+late-stage+projects+are+the+120+MW%2F480+MWh+Wagga+North+BESS+in+New+South+Wales+and+the+288+MW+Cimitiere+Plains+Solar+Farm+planned+for+Tasmania.+The+pipeline+also+includes+the+360+MW%2F1%2C440+MWh+Giddi+BESS+and+the+Trafalgar+East+hybrid+solar+and+battery+project+in+Victoria.+The+Trafalgar+East+project+comprises+200+MW+of+solar+paired+with+200+MW%2F800+MWh+of+storage.+HSBC+AM+said+the+acquisition+will+underpin+the+launch+of+Vantura+Energy%2C+a+new+renewables+platform+focused+on+the+Australian+market.+Vantura+aims+to+become+a+scaled%2C+integrated+renewable+energy+developer+and+independent+power+producer+%28IPP%29%2C+HSBC+AM+said%2C+pursuing+growth+through+delivery+of+its+seed+portfolio%2C+strategic+acquisitions+and+new+project+development.+%E2%80%9CVantura+Energy+offers+an+attractive+opportunity+to+invest+in+Australia%E2%80%99s+energy+transition+through+an+established+platform%2C+an+experienced+team%2C+and+a+diversified+seed+portfolio+of+renewable+generation+and+storage+projects%2C%E2%80%9D+said+Rowan+te+Kloot%2C+a+managing+principal+in+HSBC%E2%80%99s+Asia-Pacific+energy+transition+infrastructure+team%2C+headquartered+in+London.+From+PV+Magazine.&s=q997888-438-story-1oml5gs"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=HSBC+buys+ib+vogt%E2%80%99s+Australian+business+with+4+GW+pipeline.+SBC+Asset+Management+%28HSBC+AM%29+has+signed+an+agreement+to+acquire+German+renewables+developer+ib+vogt%E2%80%99s+Australian+renewable+energy+business%2C+assuming+ownership+of+more+than+2+GW+of+advanced+solar%2C+BESS+and+hybrid+projects.+The+portfolio+spans+a+mix+of+renewable+energy+projects+in+New+South+Wales%2C+Victoria+and+Tasmania%2C+at+stages+from+early+to+late+development.+About+2+GW+are+advanced+projects+positioned+for+a+near-term+notice+to+proceed+%28NTP%29.+ib+vogt+said+another+2+GW+are+early-stage+assets+that+the+local+team+will+continue+to+develop.+Among+the+late-stage+projects+are+the+120+MW%2F480+MWh+Wagga+North+BESS+in+New+South+Wales+and+the+288+MW+Cimitiere+Plains+Solar+Farm+planned+for+Tasmania.+The+pipeline+also+includes+the+360+MW%2F1%2C440+MWh+Giddi+BESS+and+the+Trafalgar+East+hybrid+solar+and+battery+project+in+Victoria.+The+Trafalgar+East+project+comprises+200+MW+of+solar+paired+with+200+MW%2F800+MWh+of+storage.+HSBC+AM+said+the+acquisition+will+underpin+the+launch+of+Vantura+Energy%2C+a+new+renewables+platform+focused+on+the+Australian+market.+Vantura+aims+to+become+a+scaled%2C+integrated+renewable+energy+developer+and+independent+power+producer+%28IPP%29%2C+HSBC+AM+said%2C+pursuing+growth+through+delivery+of+its+seed+portfolio%2C+strategic+acquisitions+and+new+project+development.+%E2%80%9CVantura+Energy+offers+an+attractive+opportunity+to+invest+in+Australia%E2%80%99s+energy+transition+through+an+established+platform%2C+an+experienced+team%2C+and+a+diversified+seed+portfolio+of+renewable+generation+and+storage+projects%2C%E2%80%9D+said+Rowan+te+Kloot%2C+a+managing+principal+in+HSBC%E2%80%99s+Asia-Pacific+energy+transition+infrastructure+team%2C+headquartered+in+London.+From+PV+Magazine.&s=q997888-440-story-1oml5gs"
     },
     {
-      "id": "q997888-440-story-knzj2",
+      "id": "q997888-442-story-knzj2",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -4326,22 +4341,7 @@
       "script": "Two found dead in Shawnee County identified. Law enforcement has identified two people who were found dead following a reported domestic disturbance Sunday morning. From KSNT Topeka.",
       "estSeconds": 12,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Two+found+dead+in+Shawnee+County+identified.+Law+enforcement+has+identified+two+people+who+were+found+dead+following+a+reported+domestic+disturbance+Sunday+morning.+From+KSNT+Topeka.&s=q997888-440-story-knzj2"
-    },
-    {
-      "id": "q997888-442-story-1bp7ap8",
-      "kind": "story",
-      "blockKey": "business-headlines",
-      "category": "business",
-      "mixBand": "tech",
-      "title": "Business & Markets",
-      "headline": "Workers using AI say they feel like managers — without the training",
-      "source": "HR Dive",
-      "link": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
-      "script": "Workers using AI say they feel like managers — without the training. Employers may fail to provide proper development opportunities due to a lack of visibility into how employees work, a JobAssist survey said. From HR Dive.",
-      "estSeconds": 16,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Workers+using+AI+say+they+feel+like+managers+%E2%80%94+without+the+training.+Employers+may+fail+to+provide+proper+development+opportunities+due+to+a+lack+of+visibility+into+how+employees+work%2C+a+JobAssist+survey+said.+From+HR+Dive.&s=q997888-442-story-1bp7ap8"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Two+found+dead+in+Shawnee+County+identified.+Law+enforcement+has+identified+two+people+who+were+found+dead+following+a+reported+domestic+disturbance+Sunday+morning.+From+KSNT+Topeka.&s=q997888-442-story-knzj2"
     },
     {
       "id": "q997888-444-story-1n3vk0e",
@@ -4359,7 +4359,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Supreme+Court+Hears+Case+of+Alaska+Man+Whose+Airplane+Was+Seized+Over+a+Six-Pack+of+Beer.+The+Supreme+Court+justices+appeared+split+over+whether+states+can+impose+fines+and+seize+property+without+considering+the+gravity+of+the+individual+offense.+From+Reason.&s=q997888-444-story-1n3vk0e"
     },
     {
-      "id": "q997888-446-story-1292it9",
+      "id": "q997888-446-story-1bp7ap8",
+      "kind": "story",
+      "blockKey": "business-headlines",
+      "category": "business",
+      "mixBand": "tech",
+      "title": "Business & Markets",
+      "headline": "Workers using AI say they feel like managers — without the training",
+      "source": "HR Dive",
+      "link": "https://www.hrdive.com/news/workers-using-ai-say-they-feel-like-managers-without-the-training/875977/",
+      "script": "Workers using AI say they feel like managers — without the training. Employers may fail to provide proper development opportunities due to a lack of visibility into how employees work, a JobAssist survey said. From HR Dive.",
+      "estSeconds": 16,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Workers+using+AI+say+they+feel+like+managers+%E2%80%94+without+the+training.+Employers+may+fail+to+provide+proper+development+opportunities+due+to+a+lack+of+visibility+into+how+employees+work%2C+a+JobAssist+survey+said.+From+HR+Dive.&s=q997888-446-story-1bp7ap8"
+    },
+    {
+      "id": "q997888-448-story-1292it9",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4371,10 +4386,10 @@
       "script": "Voyager 1 keeps going and going and going. The Voyager 1 spacecraft has held Wayne Schlingman’s attention since he was a child. “Voyager 1 launched before I was born,” said Schlingman , director of the Arne Slettebak Planetarium at The Ohio State University, “but I remember seeing the planets on TV.” It remains a moment he wishes he could live again. Luckily, the probe has provided plenty of exciting discoveries since. Earlier this month, the car-sized spacecraft reached one light-day from Earth. While it’s been the most distant human-made object since 1998, this milestone is astounding. One light-day, or the distance a radio signal moving at the speed of light would cover in 24 hours, is roughly 16 billion miles. Even Schlingman struggles to put that into a digestible context, he said. The best way to think about it is this: It takes about one second for a radio transmission to reach our moon. A message to Mars takes can take 14 minutes. Farther planets will take hours. A message sent to Voyager 1 would take 24 hours to be received. “And if I want to hear back, I’m going to have to wait another 24 hours,” he said. Voyager 1’s physical travel isn’t its only accomplishment. Launched in 1977, Voyager 1 and its sister probe Voyager 2 were built to last five years. They’ve lasted nearly 10 times that. Schlingman isn’t surprised by that, though. “NASA is really good at [building things],” he said. “NASA can’t fail, right? When you build something, you have to build it right. We know space is a high-radiation environment, and so these spacecraft have to be hardened against that. From Ohio State News.",
       "estSeconds": 115,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Voyager+1+keeps+going+and+going+and+going.+The+Voyager+1+spacecraft+has+held+Wayne+Schlingman%E2%80%99s+attention+since+he+was+a+child.+%E2%80%9CVoyager+1+launched+before+I+was+born%2C%E2%80%9D+said+Schlingman+%2C+director+of+the+Arne+Slettebak+Planetarium+at+The+Ohio+State+University%2C+%E2%80%9Cbut+I+remember+seeing+the+planets+on+TV.%E2%80%9D+It+remains+a+moment+he+wishes+he+could+live+again.+Luckily%2C+the+probe+has+provided+plenty+of+exciting+discoveries+since.+Earlier+this+month%2C+the+car-sized+spacecraft+reached+one+light-day+from+Earth.+While+it%E2%80%99s+been+the+most+distant+human-made+object+since+1998%2C+this+milestone+is+astounding.+One+light-day%2C+or+the+distance+a+radio+signal+moving+at+the+speed+of+light+would+cover+in+24+hours%2C+is+roughly+16+billion+miles.+Even+Schlingman+struggles+to+put+that+into+a+digestible+context%2C+he+said.+The+best+way+to+think+about+it+is+this%3A+It+takes+about+one+second+for+a+radio+transmission+to+reach+our+moon.+A+message+to+Mars+takes+can+take+14+minutes.+Farther+planets+will+take+hours.+A+message+sent+to+Voyager+1+would+take+24+hours+to+be+received.+%E2%80%9CAnd+if+I+want+to+hear+back%2C+I%E2%80%99m+going+to+have+to+wait+another+24+hours%2C%E2%80%9D+he+said.+Voyager+1%E2%80%99s+physical+travel+isn%E2%80%99t+its+only+accomplishment.+Launched+in+1977%2C+Voyager+1+and+its+sister+probe+Voyager+2+were+built+to+last+five+years.+They%E2%80%99ve+lasted+nearly+10+times+that.+Schlingman+isn%E2%80%99t+surprised+by+that%2C+though.+%E2%80%9CNASA+is+really+good+at+%5Bbuilding+things%5D%2C%E2%80%9D+he+said.+%E2%80%9CNASA+can%E2%80%99t+fail%2C+right%3F+When+you+build+something%2C+you+have+to+build+it+right.+We+know+space+is+a+high-radiation+environment%2C+and+so+these+spacecraft+have+to+be+hardened+against+that.+From+Ohio+State+News.&s=q997888-446-story-1292it9"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Voyager+1+keeps+going+and+going+and+going.+The+Voyager+1+spacecraft+has+held+Wayne+Schlingman%E2%80%99s+attention+since+he+was+a+child.+%E2%80%9CVoyager+1+launched+before+I+was+born%2C%E2%80%9D+said+Schlingman+%2C+director+of+the+Arne+Slettebak+Planetarium+at+The+Ohio+State+University%2C+%E2%80%9Cbut+I+remember+seeing+the+planets+on+TV.%E2%80%9D+It+remains+a+moment+he+wishes+he+could+live+again.+Luckily%2C+the+probe+has+provided+plenty+of+exciting+discoveries+since.+Earlier+this+month%2C+the+car-sized+spacecraft+reached+one+light-day+from+Earth.+While+it%E2%80%99s+been+the+most+distant+human-made+object+since+1998%2C+this+milestone+is+astounding.+One+light-day%2C+or+the+distance+a+radio+signal+moving+at+the+speed+of+light+would+cover+in+24+hours%2C+is+roughly+16+billion+miles.+Even+Schlingman+struggles+to+put+that+into+a+digestible+context%2C+he+said.+The+best+way+to+think+about+it+is+this%3A+It+takes+about+one+second+for+a+radio+transmission+to+reach+our+moon.+A+message+to+Mars+takes+can+take+14+minutes.+Farther+planets+will+take+hours.+A+message+sent+to+Voyager+1+would+take+24+hours+to+be+received.+%E2%80%9CAnd+if+I+want+to+hear+back%2C+I%E2%80%99m+going+to+have+to+wait+another+24+hours%2C%E2%80%9D+he+said.+Voyager+1%E2%80%99s+physical+travel+isn%E2%80%99t+its+only+accomplishment.+Launched+in+1977%2C+Voyager+1+and+its+sister+probe+Voyager+2+were+built+to+last+five+years.+They%E2%80%99ve+lasted+nearly+10+times+that.+Schlingman+isn%E2%80%99t+surprised+by+that%2C+though.+%E2%80%9CNASA+is+really+good+at+%5Bbuilding+things%5D%2C%E2%80%9D+he+said.+%E2%80%9CNASA+can%E2%80%99t+fail%2C+right%3F+When+you+build+something%2C+you+have+to+build+it+right.+We+know+space+is+a+high-radiation+environment%2C+and+so+these+spacecraft+have+to+be+hardened+against+that.+From+Ohio+State+News.&s=q997888-448-story-1292it9"
     },
     {
-      "id": "q997888-448-story-1nf03lg",
+      "id": "q997888-450-story-1nf03lg",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4386,10 +4401,10 @@
       "script": "The promises of AGI are looking an awful lot like medieval theology. Whether it takes five or 50 years, it seems likely to me that we will get intelligent machines that match and then quickly exceed human intelligence. It would be one final conceit of humanity to imagine that there is something unique about human intelligence. We too are machines — biological machines. And computers have many advantages over us, such as greater speed and more capacious and persistent memory. Yet, there is something unmistakably theological about the way many AI researchers speak of AGI [artificial general intelligence]. It often sounds less like an engineering project and more like a religious movement. Baldur Bjarnason, author of The Intelligence Illusion , a critical examination of the tech industry, described it well: “They like to think they’re sensible people making sage comments, but they sound more like monks in the year 1,000 talking about the Rapture. It’s a bit frightening.” Whether it’s the promise of digital immortality, the creation of digital consciousness or the crossing of the singularity into the digital nirvana that lies beyond, the AI evangelists are not just talking about code. They are talking about what some see as a sort of transcendence. Anthropic’s Dario Amodei provides a good example of this in his 2024 essay “ Machines of Loving Grace .” The title of his essay signals his belief in the divine promise of superintelligence. It is borrowed from a popular poem from 1967 by Richard Brautigan, “ All Watched Over by Machines of Loving Grace .” In just 99 words, Brautigan describes a technological utopia in which machines improve and protect the lives of humans. From Big Think.",
       "estSeconds": 115,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+promises+of+AGI+are+looking+an+awful+lot+like+medieval+theology.+Whether+it+takes+five+or+50+years%2C+it+seems+likely+to+me+that+we+will+get+intelligent+machines+that+match+and+then+quickly+exceed+human+intelligence.+It+would+be+one+final+conceit+of+humanity+to+imagine+that+there+is+something+unique+about+human+intelligence.+We+too+are+machines+%E2%80%94+biological+machines.+And+computers+have+many+advantages+over+us%2C+such+as+greater+speed+and+more+capacious+and+persistent+memory.+Yet%2C+there+is+something+unmistakably+theological+about+the+way+many+AI+researchers+speak+of+AGI+%5Bartificial+general+intelligence%5D.+It+often+sounds+less+like+an+engineering+project+and+more+like+a+religious+movement.+Baldur+Bjarnason%2C+author+of+The+Intelligence+Illusion+%2C+a+critical+examination+of+the+tech+industry%2C+described+it+well%3A+%E2%80%9CThey+like+to+think+they%E2%80%99re+sensible+people+making+sage+comments%2C+but+they+sound+more+like+monks+in+the+year+1%2C000+talking+about+the+Rapture.+It%E2%80%99s+a+bit+frightening.%E2%80%9D+Whether+it%E2%80%99s+the+promise+of+digital+immortality%2C+the+creation+of+digital+consciousness+or+the+crossing+of+the+singularity+into+the+digital+nirvana+that+lies+beyond%2C+the+AI+evangelists+are+not+just+talking+about+code.+They+are+talking+about+what+some+see+as+a+sort+of+transcendence.+Anthropic%E2%80%99s+Dario+Amodei+provides+a+good+example+of+this+in+his+2024+essay+%E2%80%9C+Machines+of+Loving+Grace+.%E2%80%9D+The+title+of+his+essay+signals+his+belief+in+the+divine+promise+of+superintelligence.+It+is+borrowed+from+a+popular+poem+from+1967+by+Richard+Brautigan%2C+%E2%80%9C+All+Watched+Over+by+Machines+of+Loving+Grace+.%E2%80%9D+In+just+99+words%2C+Brautigan+describes+a+technological+utopia+in+which+machines+improve+and+protect+the+lives+of+humans.+From+Big+Think.&s=q997888-448-story-1nf03lg"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+promises+of+AGI+are+looking+an+awful+lot+like+medieval+theology.+Whether+it+takes+five+or+50+years%2C+it+seems+likely+to+me+that+we+will+get+intelligent+machines+that+match+and+then+quickly+exceed+human+intelligence.+It+would+be+one+final+conceit+of+humanity+to+imagine+that+there+is+something+unique+about+human+intelligence.+We+too+are+machines+%E2%80%94+biological+machines.+And+computers+have+many+advantages+over+us%2C+such+as+greater+speed+and+more+capacious+and+persistent+memory.+Yet%2C+there+is+something+unmistakably+theological+about+the+way+many+AI+researchers+speak+of+AGI+%5Bartificial+general+intelligence%5D.+It+often+sounds+less+like+an+engineering+project+and+more+like+a+religious+movement.+Baldur+Bjarnason%2C+author+of+The+Intelligence+Illusion+%2C+a+critical+examination+of+the+tech+industry%2C+described+it+well%3A+%E2%80%9CThey+like+to+think+they%E2%80%99re+sensible+people+making+sage+comments%2C+but+they+sound+more+like+monks+in+the+year+1%2C000+talking+about+the+Rapture.+It%E2%80%99s+a+bit+frightening.%E2%80%9D+Whether+it%E2%80%99s+the+promise+of+digital+immortality%2C+the+creation+of+digital+consciousness+or+the+crossing+of+the+singularity+into+the+digital+nirvana+that+lies+beyond%2C+the+AI+evangelists+are+not+just+talking+about+code.+They+are+talking+about+what+some+see+as+a+sort+of+transcendence.+Anthropic%E2%80%99s+Dario+Amodei+provides+a+good+example+of+this+in+his+2024+essay+%E2%80%9C+Machines+of+Loving+Grace+.%E2%80%9D+The+title+of+his+essay+signals+his+belief+in+the+divine+promise+of+superintelligence.+It+is+borrowed+from+a+popular+poem+from+1967+by+Richard+Brautigan%2C+%E2%80%9C+All+Watched+Over+by+Machines+of+Loving+Grace+.%E2%80%9D+In+just+99+words%2C+Brautigan+describes+a+technological+utopia+in+which+machines+improve+and+protect+the+lives+of+humans.+From+Big+Think.&s=q997888-450-story-1nf03lg"
     },
     {
-      "id": "q997888-450-story-1fomfrg",
+      "id": "q997888-452-story-1fomfrg",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -4401,10 +4416,10 @@
       "script": "Trump’s GAO pick advanced by committee as Senate tees up year-end confirmation vote. Retiring Sen. Thom Tillis, R-N.C., is barring Eric Ueland’s nomination to lead GAO from inclusion in an en bloc confirmation vote on the Senate floor. From Government Executive.",
       "estSeconds": 18,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Trump%E2%80%99s+GAO+pick+advanced+by+committee+as+Senate+tees+up+year-end+confirmation+vote.+Retiring+Sen.+Thom+Tillis%2C+R-N.C.%2C+is+barring+Eric+Ueland%E2%80%99s+nomination+to+lead+GAO+from+inclusion+in+an+en+bloc+confirmation+vote+on+the+Senate+floor.+From+Government+Executive.&s=q997888-450-story-1fomfrg"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Trump%E2%80%99s+GAO+pick+advanced+by+committee+as+Senate+tees+up+year-end+confirmation+vote.+Retiring+Sen.+Thom+Tillis%2C+R-N.C.%2C+is+barring+Eric+Ueland%E2%80%99s+nomination+to+lead+GAO+from+inclusion+in+an+en+bloc+confirmation+vote+on+the+Senate+floor.+From+Government+Executive.&s=q997888-452-story-1fomfrg"
     },
     {
-      "id": "q997888-452-story-1kmiprn",
+      "id": "q997888-454-story-1kmiprn",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4416,10 +4431,10 @@
       "script": "Stellantis Wants To Build Even More Hemis In 2027 While Working On Its Next-Gen V8. Plus Honda is dropping gas-only versions of models in an effort to go mostly hybrid in the 2030s, Ford is ending production at its factory in Cologne, and more. From Jalopnik.",
       "estSeconds": 20,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Stellantis+Wants+To+Build+Even+More+Hemis+In+2027+While+Working+On+Its+Next-Gen+V8.+Plus+Honda+is+dropping+gas-only+versions+of+models+in+an+effort+to+go+mostly+hybrid+in+the+2030s%2C+Ford+is+ending+production+at+its+factory+in+Cologne%2C+and+more.+From+Jalopnik.&s=q997888-452-story-1kmiprn"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Stellantis+Wants+To+Build+Even+More+Hemis+In+2027+While+Working+On+Its+Next-Gen+V8.+Plus+Honda+is+dropping+gas-only+versions+of+models+in+an+effort+to+go+mostly+hybrid+in+the+2030s%2C+Ford+is+ending+production+at+its+factory+in+Cologne%2C+and+more.+From+Jalopnik.&s=q997888-454-story-1kmiprn"
     },
     {
-      "id": "q997888-454-story-24owlz",
+      "id": "q997888-456-story-24owlz",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4431,10 +4446,10 @@
       "script": "iOS 27.3: Three new changes just arrived in beta 3. iOS 27.3 beta 3 arrived this week , and while it was fairly light on user-facing updates, three new changes have been discovered so far. From 9to5Mac.",
       "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=iOS+27.3%3A+Three+new+changes+just+arrived+in+beta+3.+iOS+27.3+beta+3+arrived+this+week+%2C+and+while+it+was+fairly+light+on+user-facing+updates%2C+three+new+changes+have+been+discovered+so+far.+From+9to5Mac.&s=q997888-454-story-24owlz"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=iOS+27.3%3A+Three+new+changes+just+arrived+in+beta+3.+iOS+27.3+beta+3+arrived+this+week+%2C+and+while+it+was+fairly+light+on+user-facing+updates%2C+three+new+changes+have+been+discovered+so+far.+From+9to5Mac.&s=q997888-456-story-24owlz"
     },
     {
-      "id": "q997888-456-story-4u86z2",
+      "id": "q997888-458-story-4u86z2",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4446,10 +4461,10 @@
       "script": "BT payments site still offline after days-long down time. If you want to pay your BT bill online, you may have problems right now. The telecom's payments portal has been offline for days now, prompting speculation that it may have been the latest victim of a \"cyber incident,\" though there is no evidence to suggest that is the case. The UK's former state-owned telecoms monopoly says only that \"technical issues\" might affect those attempting to log into their accounts. Some customers of the UK’s former state-owned telecoms monopoly have found out they are unable to access their online account management facilities in order to pay outstanding bills. The Register understands that this began sometime last week, with the outage lasting over the weekend, and is still ongoing at the time of writing. One reader contacted us to say that it also seems to be affecting BT’s automated phone payments line, with calls being diverted to human agents. \"Been trying to pay (business) bill for days,\" the frustrated Reg reader says. \"Auto payment tel number gets right though to card verification with CVV and then diverts to an 'agent' every time (tried 5+ times now) rather than finishing. Agents say give them the details, but don't want to disclose card info to a remote call centre worker, hence using auto payment!\" Those agents are directing people that don't want to divulge their card or account details to pay online at bt.com or secure.bt.com, but the latter page could not be reached by browser when we tried it, and the first returns a \"Sorry, this page is currently unavailable\" placeholder. From The Register.",
       "estSeconds": 112,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=BT+payments+site+still+offline+after+days-long+down+time.+If+you+want+to+pay+your+BT+bill+online%2C+you+may+have+problems+right+now.+The+telecom%27s+payments+portal+has+been+offline+for+days+now%2C+prompting+speculation+that+it+may+have+been+the+latest+victim+of+a+%22cyber+incident%2C%22+though+there+is+no+evidence+to+suggest+that+is+the+case.+The+UK%27s+former+state-owned+telecoms+monopoly+says+only+that+%22technical+issues%22+might+affect+those+attempting+to+log+into+their+accounts.+Some+customers+of+the+UK%E2%80%99s+former+state-owned+telecoms+monopoly+have+found+out+they+are+unable+to+access+their+online+account+management+facilities+in+order+to+pay+outstanding+bills.+The+Register+understands+that+this+began+sometime+last+week%2C+with+the+outage+lasting+over+the+weekend%2C+and+is+still+ongoing+at+the+time+of+writing.+One+reader+contacted+us+to+say+that+it+also+seems+to+be+affecting+BT%E2%80%99s+automated+phone+payments+line%2C+with+calls+being+diverted+to+human+agents.+%22Been+trying+to+pay+%28business%29+bill+for+days%2C%22+the+frustrated+Reg+reader+says.+%22Auto+payment+tel+number+gets+right+though+to+card+verification+with+CVV+and+then+diverts+to+an+%27agent%27+every+time+%28tried+5%2B+times+now%29+rather+than+finishing.+Agents+say+give+them+the+details%2C+but+don%27t+want+to+disclose+card+info+to+a+remote+call+centre+worker%2C+hence+using+auto+payment%21%22+Those+agents+are+directing+people+that+don%27t+want+to+divulge+their+card+or+account+details+to+pay+online+at+bt.com+or+secure.bt.com%2C+but+the+latter+page+could+not+be+reached+by+browser+when+we+tried+it%2C+and+the+first+returns+a+%22Sorry%2C+this+page+is+currently+unavailable%22+placeholder.+From+The+Register.&s=q997888-456-story-4u86z2"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=BT+payments+site+still+offline+after+days-long+down+time.+If+you+want+to+pay+your+BT+bill+online%2C+you+may+have+problems+right+now.+The+telecom%27s+payments+portal+has+been+offline+for+days+now%2C+prompting+speculation+that+it+may+have+been+the+latest+victim+of+a+%22cyber+incident%2C%22+though+there+is+no+evidence+to+suggest+that+is+the+case.+The+UK%27s+former+state-owned+telecoms+monopoly+says+only+that+%22technical+issues%22+might+affect+those+attempting+to+log+into+their+accounts.+Some+customers+of+the+UK%E2%80%99s+former+state-owned+telecoms+monopoly+have+found+out+they+are+unable+to+access+their+online+account+management+facilities+in+order+to+pay+outstanding+bills.+The+Register+understands+that+this+began+sometime+last+week%2C+with+the+outage+lasting+over+the+weekend%2C+and+is+still+ongoing+at+the+time+of+writing.+One+reader+contacted+us+to+say+that+it+also+seems+to+be+affecting+BT%E2%80%99s+automated+phone+payments+line%2C+with+calls+being+diverted+to+human+agents.+%22Been+trying+to+pay+%28business%29+bill+for+days%2C%22+the+frustrated+Reg+reader+says.+%22Auto+payment+tel+number+gets+right+though+to+card+verification+with+CVV+and+then+diverts+to+an+%27agent%27+every+time+%28tried+5%2B+times+now%29+rather+than+finishing.+Agents+say+give+them+the+details%2C+but+don%27t+want+to+disclose+card+info+to+a+remote+call+centre+worker%2C+hence+using+auto+payment%21%22+Those+agents+are+directing+people+that+don%27t+want+to+divulge+their+card+or+account+details+to+pay+online+at+bt.com+or+secure.bt.com%2C+but+the+latter+page+could+not+be+reached+by+browser+when+we+tried+it%2C+and+the+first+returns+a+%22Sorry%2C+this+page+is+currently+unavailable%22+placeholder.+From+The+Register.&s=q997888-458-story-4u86z2"
     },
     {
-      "id": "q997888-458-story-s5muwa",
+      "id": "q997888-460-story-s5muwa",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4461,10 +4476,10 @@
       "script": "Airwallex creates chief AI post. The business payments and finance firm is tasking Lance Co Ting Keh with expanding artificial intelligence capabilities across its software products. From Banking Dive.",
       "estSeconds": 13,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Airwallex+creates+chief+AI+post.+The+business+payments+and+finance+firm+is+tasking+Lance+Co+Ting+Keh+with+expanding+artificial+intelligence+capabilities+across+its+software+products.+From+Banking+Dive.&s=q997888-458-story-s5muwa"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Airwallex+creates+chief+AI+post.+The+business+payments+and+finance+firm+is+tasking+Lance+Co+Ting+Keh+with+expanding+artificial+intelligence+capabilities+across+its+software+products.+From+Banking+Dive.&s=q997888-460-story-s5muwa"
     },
     {
-      "id": "q997888-460-story-2fn7fa",
+      "id": "q997888-462-story-2fn7fa",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4476,22 +4491,7 @@
       "script": "These Are The Cars You'd Buy With A 40% Black Friday Discount. It's a real bummer that deals like this don't really exist. From Jalopnik.",
       "estSeconds": 11,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=These+Are+The+Cars+You%27d+Buy+With+A+40%25+Black+Friday+Discount.+It%27s+a+real+bummer+that+deals+like+this+don%27t+really+exist.+From+Jalopnik.&s=q997888-460-story-2fn7fa"
-    },
-    {
-      "id": "q997888-462-story-fv3puo",
-      "kind": "story",
-      "blockKey": "science",
-      "category": "science",
-      "mixBand": "tech",
-      "title": "Science & Discovery",
-      "headline": "The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin",
-      "source": "Retraction Watch",
-      "link": "https://retractionwatch.com/2026/12/01/in-referees-we-trust-history-peer-review-baldwin/",
-      "script": "The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin. For many researchers submitting their work to journals in 2026, peer review as we know it seems as old as science itself. But the truth, as is often the case, is much more complicated, as historian Melinda Baldwin recounts in In Referees We Trust? , published earlier this fall by MIT Press. And the reasons why it developed, and at what pace, might also surprise you. We asked Baldwin what she learned when she dug into that history. The oft-repeated origin story of peer review begins in 1665 with Henry Oldenburg, founding editor of the Royal Society’s Philosophical Transactions . But you argue that’s a misreading of the evidence by scholars like Robert Merton and Harriet Zuckerman. What is a more accurate narrative of how peer review – of professional credentials, grant applications and manuscripts – developed, and what countries played a role? Which editors, at which journals, had the most impact, and when did peer review as it’s practiced today really become standard procedure? The modern system of “peer review” — by which I mean a system where peer review is central to scientific credibility and is an expected part of publication, grant funding, tenure and promotion, and more — did not really take shape until the Cold War. Well into the late twentieth century, especially outside the United States, it was considered acceptable to publish an unrefereed paper — a fact that legitimately startled me when I was studying the history of Nature ! From Retraction Watch.",
-      "estSeconds": 109,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+surprising+%28and+brief%29+history+of+peer+review+as+we+know+it%3A+A+Q%26A+with+Melinda+Baldwin.+For+many+researchers+submitting+their+work+to+journals+in+2026%2C+peer+review+as+we+know+it+seems+as+old+as+science+itself.+But+the+truth%2C+as+is+often+the+case%2C+is+much+more+complicated%2C+as+historian+Melinda+Baldwin+recounts+in+In+Referees+We+Trust%3F+%2C+published+earlier+this+fall+by+MIT+Press.+And+the+reasons+why+it+developed%2C+and+at+what+pace%2C+might+also+surprise+you.+We+asked+Baldwin+what+she+learned+when+she+dug+into+that+history.+The+oft-repeated+origin+story+of+peer+review+begins+in+1665+with+Henry+Oldenburg%2C+founding+editor+of+the+Royal+Society%E2%80%99s+Philosophical+Transactions+.+But+you+argue+that%E2%80%99s+a+misreading+of+the+evidence+by+scholars+like+Robert+Merton+and+Harriet+Zuckerman.+What+is+a+more+accurate+narrative+of+how+peer+review+%E2%80%93+of+professional+credentials%2C+grant+applications+and+manuscripts+%E2%80%93+developed%2C+and+what+countries+played+a+role%3F+Which+editors%2C+at+which+journals%2C+had+the+most+impact%2C+and+when+did+peer+review+as+it%E2%80%99s+practiced+today+really+become+standard+procedure%3F+The+modern+system+of+%E2%80%9Cpeer+review%E2%80%9D+%E2%80%94+by+which+I+mean+a+system+where+peer+review+is+central+to+scientific+credibility+and+is+an+expected+part+of+publication%2C+grant+funding%2C+tenure+and+promotion%2C+and+more+%E2%80%94+did+not+really+take+shape+until+the+Cold+War.+Well+into+the+late+twentieth+century%2C+especially+outside+the+United+States%2C+it+was+considered+acceptable+to+publish+an+unrefereed+paper+%E2%80%94+a+fact+that+legitimately+startled+me+when+I+was+studying+the+history+of+Nature+%21+From+Retraction+Watch.&s=q997888-462-story-fv3puo"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=These+Are+The+Cars+You%27d+Buy+With+A+40%25+Black+Friday+Discount.+It%27s+a+real+bummer+that+deals+like+this+don%27t+really+exist.+From+Jalopnik.&s=q997888-462-story-2fn7fa"
     },
     {
       "id": "q997888-464-story-tdpes",
@@ -4509,7 +4509,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Trump%2C+after+call%2C+says+he%E2%80%99s+on+%E2%80%98same+wavelength%E2%80%99+on+Iran+as+Israel%E2%80%99s+Gadi+Eisenkot.+President+Trump+said+Tuesday+he+is+on+the+%E2%80%9Csame+wavelength%E2%80%9D+over+the+threat+posed+by+Iran+with+Gadi+Eisenkot%2C+who+is+expected+to+become+Israel%E2%80%99s+next+prime+minister.+Trump+made+the+remarks+in+the+Oval+Office+where+he+was+holding+a+meeting+with+Azerbaijan%E2%80%99s+President+Ilham+Aliyev.+From+The+Hill.&s=q997888-464-story-tdpes"
     },
     {
-      "id": "q997888-466-story-6rt5cz",
+      "id": "q997888-466-story-fv3puo",
+      "kind": "story",
+      "blockKey": "science",
+      "category": "science",
+      "mixBand": "tech",
+      "title": "Science & Discovery",
+      "headline": "The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin",
+      "source": "Retraction Watch",
+      "link": "https://retractionwatch.com/2026/12/01/in-referees-we-trust-history-peer-review-baldwin/",
+      "script": "The surprising (and brief) history of peer review as we know it: A Q&A with Melinda Baldwin. For many researchers submitting their work to journals in 2026, peer review as we know it seems as old as science itself. But the truth, as is often the case, is much more complicated, as historian Melinda Baldwin recounts in In Referees We Trust? , published earlier this fall by MIT Press. And the reasons why it developed, and at what pace, might also surprise you. We asked Baldwin what she learned when she dug into that history. The oft-repeated origin story of peer review begins in 1665 with Henry Oldenburg, founding editor of the Royal Society’s Philosophical Transactions . But you argue that’s a misreading of the evidence by scholars like Robert Merton and Harriet Zuckerman. What is a more accurate narrative of how peer review – of professional credentials, grant applications and manuscripts – developed, and what countries played a role? Which editors, at which journals, had the most impact, and when did peer review as it’s practiced today really become standard procedure? The modern system of “peer review” — by which I mean a system where peer review is central to scientific credibility and is an expected part of publication, grant funding, tenure and promotion, and more — did not really take shape until the Cold War. Well into the late twentieth century, especially outside the United States, it was considered acceptable to publish an unrefereed paper — a fact that legitimately startled me when I was studying the history of Nature ! From Retraction Watch.",
+      "estSeconds": 109,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+surprising+%28and+brief%29+history+of+peer+review+as+we+know+it%3A+A+Q%26A+with+Melinda+Baldwin.+For+many+researchers+submitting+their+work+to+journals+in+2026%2C+peer+review+as+we+know+it+seems+as+old+as+science+itself.+But+the+truth%2C+as+is+often+the+case%2C+is+much+more+complicated%2C+as+historian+Melinda+Baldwin+recounts+in+In+Referees+We+Trust%3F+%2C+published+earlier+this+fall+by+MIT+Press.+And+the+reasons+why+it+developed%2C+and+at+what+pace%2C+might+also+surprise+you.+We+asked+Baldwin+what+she+learned+when+she+dug+into+that+history.+The+oft-repeated+origin+story+of+peer+review+begins+in+1665+with+Henry+Oldenburg%2C+founding+editor+of+the+Royal+Society%E2%80%99s+Philosophical+Transactions+.+But+you+argue+that%E2%80%99s+a+misreading+of+the+evidence+by+scholars+like+Robert+Merton+and+Harriet+Zuckerman.+What+is+a+more+accurate+narrative+of+how+peer+review+%E2%80%93+of+professional+credentials%2C+grant+applications+and+manuscripts+%E2%80%93+developed%2C+and+what+countries+played+a+role%3F+Which+editors%2C+at+which+journals%2C+had+the+most+impact%2C+and+when+did+peer+review+as+it%E2%80%99s+practiced+today+really+become+standard+procedure%3F+The+modern+system+of+%E2%80%9Cpeer+review%E2%80%9D+%E2%80%94+by+which+I+mean+a+system+where+peer+review+is+central+to+scientific+credibility+and+is+an+expected+part+of+publication%2C+grant+funding%2C+tenure+and+promotion%2C+and+more+%E2%80%94+did+not+really+take+shape+until+the+Cold+War.+Well+into+the+late+twentieth+century%2C+especially+outside+the+United+States%2C+it+was+considered+acceptable+to+publish+an+unrefereed+paper+%E2%80%94+a+fact+that+legitimately+startled+me+when+I+was+studying+the+history+of+Nature+%21+From+Retraction+Watch.&s=q997888-466-story-fv3puo"
+    },
+    {
+      "id": "q997888-468-story-6rt5cz",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4521,23 +4536,23 @@
       "script": "iOS 27.3 Will Let You Buy App Subscriptions for Groups. Apple is preparing to let App Store users buy app subscriptions for groups of up to 100 people, with new developer tools coming in iOS 27.3. According to Apple's developer documentation , the feature, called \"Group Purchases,\" lets one person pay for a subscription covering themselves and others they invite. The buyer chooses how many places, or \"seats,\" to purchase and pays the full bill. Invited members pay nothing, but the buyer is still charged for any unused seats. Developers can charge the normal subscription price for each person or offer discounts for larger groups. They can set up to five pricing tiers, making additional seats cheaper as the group grows. The buyer can add more seats at any time, paying for the remaining days before the subscription renews. They can also choose to pay for fewer seats from the next renewal. Removing a member simply makes their place available for someone else; it does not reduce the bill. Apple can handle invitations and let the buyer manage members in their subscription settings. With this option, everyone must have an Apple Account set to the same App Store country or region. Developers can instead build their own invitation system, which can support people in other regions or on other platforms, depending on the service. If the app also supports Family Sharing, the buyer can share their own access with family members. The main new developer tools require iOS 27.3, iPadOS 27.3, or macOS 27.3. However, Apple has made the basic group purchasing feature compatible with iOS 15, iPadOS 15, and macOS 12 or later, so some functionality can work on older devices. From MacRumors.",
       "estSeconds": 116,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=iOS+27.3+Will+Let+You+Buy+App+Subscriptions+for+Groups.+Apple+is+preparing+to+let+App+Store+users+buy+app+subscriptions+for+groups+of+up+to+100+people%2C+with+new+developer+tools+coming+in+iOS+27.3.+According+to+Apple%27s+developer+documentation+%2C+the+feature%2C+called+%22Group+Purchases%2C%22+lets+one+person+pay+for+a+subscription+covering+themselves+and+others+they+invite.+The+buyer+chooses+how+many+places%2C+or+%22seats%2C%22+to+purchase+and+pays+the+full+bill.+Invited+members+pay+nothing%2C+but+the+buyer+is+still+charged+for+any+unused+seats.+Developers+can+charge+the+normal+subscription+price+for+each+person+or+offer+discounts+for+larger+groups.+They+can+set+up+to+five+pricing+tiers%2C+making+additional+seats+cheaper+as+the+group+grows.+The+buyer+can+add+more+seats+at+any+time%2C+paying+for+the+remaining+days+before+the+subscription+renews.+They+can+also+choose+to+pay+for+fewer+seats+from+the+next+renewal.+Removing+a+member+simply+makes+their+place+available+for+someone+else%3B+it+does+not+reduce+the+bill.+Apple+can+handle+invitations+and+let+the+buyer+manage+members+in+their+subscription+settings.+With+this+option%2C+everyone+must+have+an+Apple+Account+set+to+the+same+App+Store+country+or+region.+Developers+can+instead+build+their+own+invitation+system%2C+which+can+support+people+in+other+regions+or+on+other+platforms%2C+depending+on+the+service.+If+the+app+also+supports+Family+Sharing%2C+the+buyer+can+share+their+own+access+with+family+members.+The+main+new+developer+tools+require+iOS+27.3%2C+iPadOS+27.3%2C+or+macOS+27.3.+However%2C+Apple+has+made+the+basic+group+purchasing+feature+compatible+with+iOS+15%2C+iPadOS+15%2C+and+macOS+12+or+later%2C+so+some+functionality+can+work+on+older+devices.+From+MacRumors.&s=q997888-466-story-6rt5cz"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=iOS+27.3+Will+Let+You+Buy+App+Subscriptions+for+Groups.+Apple+is+preparing+to+let+App+Store+users+buy+app+subscriptions+for+groups+of+up+to+100+people%2C+with+new+developer+tools+coming+in+iOS+27.3.+According+to+Apple%27s+developer+documentation+%2C+the+feature%2C+called+%22Group+Purchases%2C%22+lets+one+person+pay+for+a+subscription+covering+themselves+and+others+they+invite.+The+buyer+chooses+how+many+places%2C+or+%22seats%2C%22+to+purchase+and+pays+the+full+bill.+Invited+members+pay+nothing%2C+but+the+buyer+is+still+charged+for+any+unused+seats.+Developers+can+charge+the+normal+subscription+price+for+each+person+or+offer+discounts+for+larger+groups.+They+can+set+up+to+five+pricing+tiers%2C+making+additional+seats+cheaper+as+the+group+grows.+The+buyer+can+add+more+seats+at+any+time%2C+paying+for+the+remaining+days+before+the+subscription+renews.+They+can+also+choose+to+pay+for+fewer+seats+from+the+next+renewal.+Removing+a+member+simply+makes+their+place+available+for+someone+else%3B+it+does+not+reduce+the+bill.+Apple+can+handle+invitations+and+let+the+buyer+manage+members+in+their+subscription+settings.+With+this+option%2C+everyone+must+have+an+Apple+Account+set+to+the+same+App+Store+country+or+region.+Developers+can+instead+build+their+own+invitation+system%2C+which+can+support+people+in+other+regions+or+on+other+platforms%2C+depending+on+the+service.+If+the+app+also+supports+Family+Sharing%2C+the+buyer+can+share+their+own+access+with+family+members.+The+main+new+developer+tools+require+iOS+27.3%2C+iPadOS+27.3%2C+or+macOS+27.3.+However%2C+Apple+has+made+the+basic+group+purchasing+feature+compatible+with+iOS+15%2C+iPadOS+15%2C+and+macOS+12+or+later%2C+so+some+functionality+can+work+on+older+devices.+From+MacRumors.&s=q997888-468-story-6rt5cz"
     },
     {
-      "id": "q997888-467-station-id",
+      "id": "q997888-469-station-id",
       "kind": "station-id",
       "blockKey": "station-id",
       "category": "station",
       "title": "Station ID",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "This is the Bunker beneath Union Station, K-B-U-N-K-C, KC Tech Radio. We monitor the wires so you can monitor your life. Signal strong, coffee weak, facts straight.",
-      "estSeconds": 12,
+      "script": "You have reached KC Tech Radio. If this were an actual emergency, we would interrupt the tech news. It is not. It is a product launch. There is a difference, and this station exists to enforce it.",
+      "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=This+is+the+Bunker+beneath+Union+Station%2C+K-B-U-N-K-C%2C+KC+Tech+Radio.+We+monitor+the+wires+so+you+can+monitor+your+life.+Signal+strong%2C+coffee+weak%2C+facts+straight.&s=q997888-467-station-id"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=You+have+reached+KC+Tech+Radio.+If+this+were+an+actual+emergency%2C+we+would+interrupt+the+tech+news.+It+is+not.+It+is+a+product+launch.+There+is+a+difference%2C+and+this+station+exists+to+enforce+it.&s=q997888-469-station-id"
     },
     {
-      "id": "q997888-468-story-78h7af",
+      "id": "q997888-470-story-78h7af",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4549,10 +4564,10 @@
       "script": "CISA shares advice for repelling agentic AI–fueled cyberattacks. The cyber agency said many of its longstanding best practices remained critical to fighting hackers who are adopting powerful new tools. From Cybersecurity Dive.",
       "estSeconds": 14,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=CISA+shares+advice+for+repelling+agentic+AI%E2%80%93fueled+cyberattacks.+The+cyber+agency+said+many+of+its+longstanding+best+practices+remained+critical+to+fighting+hackers+who+are+adopting+powerful+new+tools.+From+Cybersecurity+Dive.&s=q997888-468-story-78h7af"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=CISA+shares+advice+for+repelling+agentic+AI%E2%80%93fueled+cyberattacks.+The+cyber+agency+said+many+of+its+longstanding+best+practices+remained+critical+to+fighting+hackers+who+are+adopting+powerful+new+tools.+From+Cybersecurity+Dive.&s=q997888-470-story-78h7af"
     },
     {
-      "id": "q997888-470-story-19egg37",
+      "id": "q997888-472-story-19egg37",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4564,10 +4579,10 @@
       "script": "The Meta Quest 3S is sold out at Best Buy, but two retailers still have the Cyber Monday deal going strong on Tuesday. Get $52 off the remaining Meta Quest 3S SKU, even after Cyber Monday, with this deal. From 9to5Google.",
       "estSeconds": 18,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Meta+Quest+3S+is+sold+out+at+Best+Buy%2C+but+two+retailers+still+have+the+Cyber+Monday+deal+going+strong+on+Tuesday.+Get+%2452+off+the+remaining+Meta+Quest+3S+SKU%2C+even+after+Cyber+Monday%2C+with+this+deal.+From+9to5Google.&s=q997888-470-story-19egg37"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Meta+Quest+3S+is+sold+out+at+Best+Buy%2C+but+two+retailers+still+have+the+Cyber+Monday+deal+going+strong+on+Tuesday.+Get+%2452+off+the+remaining+Meta+Quest+3S+SKU%2C+even+after+Cyber+Monday%2C+with+this+deal.+From+9to5Google.&s=q997888-472-story-19egg37"
     },
     {
-      "id": "q997888-472-story-5z4ff8",
+      "id": "q997888-474-story-5z4ff8",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4579,10 +4594,10 @@
       "script": "Militarily neutral Switzerland loosens arms-export regime. The change could be a boon to Ukraine, opening up potential third-party transfers of weapons without express Swiss permission. From Breaking Defense.",
       "estSeconds": 12,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Militarily+neutral+Switzerland+loosens+arms-export+regime.+The+change+could+be+a+boon+to+Ukraine%2C+opening+up+potential+third-party+transfers+of+weapons+without+express+Swiss+permission.+From+Breaking+Defense.&s=q997888-472-story-5z4ff8"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Militarily+neutral+Switzerland+loosens+arms-export+regime.+The+change+could+be+a+boon+to+Ukraine%2C+opening+up+potential+third-party+transfers+of+weapons+without+express+Swiss+permission.+From+Breaking+Defense.&s=q997888-474-story-5z4ff8"
     },
     {
-      "id": "q997888-474-story-1uy7g53",
+      "id": "q997888-476-story-1uy7g53",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -4594,10 +4609,10 @@
       "script": "'Seized,' an HBO documentary on the raid of Kansas newspaper, out today. \"Seized,\" a documentary about the 2023 raid of the Marion County Record, premieres tonight on HBO Max at 8 p.m. From KSN Wichita.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%27Seized%2C%27+an+HBO+documentary+on+the+raid+of+Kansas+newspaper%2C+out+today.+%22Seized%2C%22+a+documentary+about+the+2023+raid+of+the+Marion+County+Record%2C+premieres+tonight+on+HBO+Max+at+8+p.m.+From+KSN+Wichita.&s=q997888-474-story-1uy7g53"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%27Seized%2C%27+an+HBO+documentary+on+the+raid+of+Kansas+newspaper%2C+out+today.+%22Seized%2C%22+a+documentary+about+the+2023+raid+of+the+Marion+County+Record%2C+premieres+tonight+on+HBO+Max+at+8+p.m.+From+KSN+Wichita.&s=q997888-476-story-1uy7g53"
     },
     {
-      "id": "q997888-476-story-19nuosq",
+      "id": "q997888-478-story-19nuosq",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -4609,10 +4624,10 @@
       "script": "‘Always Take the Shot’ looks back on a life behind the lens. J.B. Forbes ’ long career in photojournalism began in Kansas and Florida, but it took root in St. Louis. Forbes worked behind the lens for the St. Louis Post-Dispatch for 45 years, first as a photojournalist and later as director of photography and chief photographer. He made photographs across the U.S. and in 27 nations around the world. He’s shot triumphant athletes and ragged armies, tragic shootings and peaceful snowy nights. This expansive life and body of work is captured in Forbes’ new book, Always Take the Shot , out now and available online and via select local retailers. Featuring more than 600 images and fascinating stories about just what it was like to be on the other side of the camera when they were made, Always Take the Shot is a beautifully crafted look back on a career and some of the biggest stories of the past 50 years. Recently, SLM caught up with Forbes to talk about the process of reflecting on a decades-long career and what it has meant to see Always Take the Shot make its way to readers. When did you first consider putting a book together, and what has that editorial process been for you? It really started after I retired [in 2020]—maybe in the last year or two before I retired. I started putting together a list of stories that I thought were part of my life and that I thought other people might think were interesting. But still there wasn’t that spark of, Okay, I’m going to write a book now. I was just sort of gathering story ideas. And then I retired and put a couple of the stories on Facebook and had a great response for people saying, “Well, you ought to write a book.” From St. Louis Magazine.",
       "estSeconds": 127,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%E2%80%98Always+Take+the+Shot%E2%80%99+looks+back+on+a+life+behind+the+lens.+J.B.+Forbes+%E2%80%99+long+career+in+photojournalism+began+in+Kansas+and+Florida%2C+but+it+took+root+in+St.+Louis.+Forbes+worked+behind+the+lens+for+the+St.+Louis+Post-Dispatch+for+45+years%2C+first+as+a+photojournalist+and+later+as+director+of+photography+and+chief+photographer.+He+made+photographs+across+the+U.S.+and+in+27+nations+around+the+world.+He%E2%80%99s+shot+triumphant+athletes+and+ragged+armies%2C+tragic+shootings+and+peaceful+snowy+nights.+This+expansive+life+and+body+of+work+is+captured+in+Forbes%E2%80%99+new+book%2C+Always+Take+the+Shot+%2C+out+now+and+available+online+and+via+select+local+retailers.+Featuring+more+than+600+images+and+fascinating+stories+about+just+what+it+was+like+to+be+on+the+other+side+of+the+camera+when+they+were+made%2C+Always+Take+the+Shot+is+a+beautifully+crafted+look+back+on+a+career+and+some+of+the+biggest+stories+of+the+past+50+years.+Recently%2C+SLM+caught+up+with+Forbes+to+talk+about+the+process+of+reflecting+on+a+decades-long+career+and+what+it+has+meant+to+see+Always+Take+the+Shot+make+its+way+to+readers.+When+did+you+first+consider+putting+a+book+together%2C+and+what+has+that+editorial+process+been+for+you%3F+It+really+started+after+I+retired+%5Bin+2020%5D%E2%80%94maybe+in+the+last+year+or+two+before+I+retired.+I+started+putting+together+a+list+of+stories+that+I+thought+were+part+of+my+life+and+that+I+thought+other+people+might+think+were+interesting.+But+still+there+wasn%E2%80%99t+that+spark+of%2C+Okay%2C+I%E2%80%99m+going+to+write+a+book+now.+I+was+just+sort+of+gathering+story+ideas.+And+then+I+retired+and+put+a+couple+of+the+stories+on+Facebook+and+had+a+great+response+for+people+saying%2C+%E2%80%9CWell%2C+you+ought+to+write+a+book.%E2%80%9D+From+St.+Louis+Magazine.&s=q997888-476-story-19nuosq"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%E2%80%98Always+Take+the+Shot%E2%80%99+looks+back+on+a+life+behind+the+lens.+J.B.+Forbes+%E2%80%99+long+career+in+photojournalism+began+in+Kansas+and+Florida%2C+but+it+took+root+in+St.+Louis.+Forbes+worked+behind+the+lens+for+the+St.+Louis+Post-Dispatch+for+45+years%2C+first+as+a+photojournalist+and+later+as+director+of+photography+and+chief+photographer.+He+made+photographs+across+the+U.S.+and+in+27+nations+around+the+world.+He%E2%80%99s+shot+triumphant+athletes+and+ragged+armies%2C+tragic+shootings+and+peaceful+snowy+nights.+This+expansive+life+and+body+of+work+is+captured+in+Forbes%E2%80%99+new+book%2C+Always+Take+the+Shot+%2C+out+now+and+available+online+and+via+select+local+retailers.+Featuring+more+than+600+images+and+fascinating+stories+about+just+what+it+was+like+to+be+on+the+other+side+of+the+camera+when+they+were+made%2C+Always+Take+the+Shot+is+a+beautifully+crafted+look+back+on+a+career+and+some+of+the+biggest+stories+of+the+past+50+years.+Recently%2C+SLM+caught+up+with+Forbes+to+talk+about+the+process+of+reflecting+on+a+decades-long+career+and+what+it+has+meant+to+see+Always+Take+the+Shot+make+its+way+to+readers.+When+did+you+first+consider+putting+a+book+together%2C+and+what+has+that+editorial+process+been+for+you%3F+It+really+started+after+I+retired+%5Bin+2020%5D%E2%80%94maybe+in+the+last+year+or+two+before+I+retired.+I+started+putting+together+a+list+of+stories+that+I+thought+were+part+of+my+life+and+that+I+thought+other+people+might+think+were+interesting.+But+still+there+wasn%E2%80%99t+that+spark+of%2C+Okay%2C+I%E2%80%99m+going+to+write+a+book+now.+I+was+just+sort+of+gathering+story+ideas.+And+then+I+retired+and+put+a+couple+of+the+stories+on+Facebook+and+had+a+great+response+for+people+saying%2C+%E2%80%9CWell%2C+you+ought+to+write+a+book.%E2%80%9D+From+St.+Louis+Magazine.&s=q997888-478-story-19nuosq"
     },
     {
-      "id": "q997888-478-story-xcsbik",
+      "id": "q997888-480-story-xcsbik",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4624,10 +4639,10 @@
       "script": "AFGA gives $40M to support Mississippi State poultry feed mill. Alabama Feed & Grain Association gift will go toward mill construction and student scholarships. From Feedstuffs.",
       "estSeconds": 11,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=AFGA+gives+%2440M+to+support+Mississippi+State+poultry+feed+mill.+Alabama+Feed+%26+Grain+Association+gift+will+go+toward+mill+construction+and+student+scholarships.+From+Feedstuffs.&s=q997888-478-story-xcsbik"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=AFGA+gives+%2440M+to+support+Mississippi+State+poultry+feed+mill.+Alabama+Feed+%26+Grain+Association+gift+will+go+toward+mill+construction+and+student+scholarships.+From+Feedstuffs.&s=q997888-480-story-xcsbik"
     },
     {
-      "id": "q997888-480-story-8ujwn4",
+      "id": "q997888-482-story-8ujwn4",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4639,10 +4654,10 @@
       "script": "Anthropic research raises questions about security of post-quantum encryption. The theoretical findings don’t threaten current systems, but industry experts say they underscore the need to accelerate the transition to quantum-resistant cryptography. From Nextgov.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Anthropic+research+raises+questions+about+security+of+post-quantum+encryption.+The+theoretical+findings+don%E2%80%99t+threaten+current+systems%2C+but+industry+experts+say+they+underscore+the+need+to+accelerate+the+transition+to+quantum-resistant+cryptography.+From+Nextgov.&s=q997888-480-story-8ujwn4"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Anthropic+research+raises+questions+about+security+of+post-quantum+encryption.+The+theoretical+findings+don%E2%80%99t+threaten+current+systems%2C+but+industry+experts+say+they+underscore+the+need+to+accelerate+the+transition+to+quantum-resistant+cryptography.+From+Nextgov.&s=q997888-482-story-8ujwn4"
     },
     {
-      "id": "q997888-482-story-w6k0l9",
+      "id": "q997888-484-story-w6k0l9",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4654,10 +4669,10 @@
       "script": "Are employees retailers’ best brand ambassadors? Companies like Gap Inc. are leveraging their own staff to connect with customers on social media. From Retail Dive.",
       "estSeconds": 11,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Are+employees+retailers%E2%80%99+best+brand+ambassadors%3F+Companies+like+Gap+Inc.+are+leveraging+their+own+staff+to+connect+with+customers+on+social+media.+From+Retail+Dive.&s=q997888-482-story-w6k0l9"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Are+employees+retailers%E2%80%99+best+brand+ambassadors%3F+Companies+like+Gap+Inc.+are+leveraging+their+own+staff+to+connect+with+customers+on+social+media.+From+Retail+Dive.&s=q997888-484-story-w6k0l9"
     },
     {
-      "id": "q997888-484-story-ufidmo",
+      "id": "q997888-486-story-ufidmo",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4669,25 +4684,25 @@
       "script": "Banks should prepare now for quantum future: BMO exec. ;I think people are choosing to ignore quantum because that hardware moment has not arrived yet, and that, s a mistake, said BMO, s chief AI and quantum officer. From Banking Dive.",
       "estSeconds": 18,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Banks+should+prepare+now+for+quantum+future%3A+BMO+exec.+%3BI+think+people+are+choosing+to+ignore+quantum+because+that+hardware+moment+has+not+arrived+yet%2C+and+that%2C+s+a+mistake%2C+said+BMO%2C+s+chief+AI+and+quantum+officer.+From+Banking+Dive.&s=q997888-484-story-ufidmo"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Banks+should+prepare+now+for+quantum+future%3A+BMO+exec.+%3BI+think+people+are+choosing+to+ignore+quantum+because+that+hardware+moment+has+not+arrived+yet%2C+and+that%2C+s+a+mistake%2C+said+BMO%2C+s+chief+AI+and+quantum+officer.+From+Banking+Dive.&s=q997888-486-story-ufidmo"
     },
     {
-      "id": "q997888-486-story-13h1jap",
+      "id": "q997888-488-story-13h1jap",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
       "mixBand": "tech",
       "title": "Business & Markets",
-      "headline": "Multicultural grocers grow as rivals remain stuck in the ‘ethnic aisle’",
+      "headline": "Multicultural grocer growth continues to advance",
       "source": "Grocery Dive",
       "link": "https://www.grocerydive.com/news/multicultural-international-grocery-growth-specialty-expansion/875927/",
-      "script": "Multicultural grocers grow as rivals remain stuck in the ‘ethnic aisle’. International food retailers are expanding their footprints as they tap into consumer demand for global flavors and ingredients. From Grocery Dive.",
-      "estSeconds": 14,
+      "script": "Multicultural grocer growth continues to advance. International food retailers are expanding their footprints and tapping into consumer demand for global flavors and ingredients. From Grocery Dive.",
+      "estSeconds": 11,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Multicultural+grocers+grow+as+rivals+remain+stuck+in+the+%E2%80%98ethnic+aisle%E2%80%99.+International+food+retailers+are+expanding+their+footprints+as+they+tap+into+consumer+demand+for+global+flavors+and+ingredients.+From+Grocery+Dive.&s=q997888-486-story-13h1jap"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Multicultural+grocer+growth+continues+to+advance.+International+food+retailers+are+expanding+their+footprints+and+tapping+into+consumer+demand+for+global+flavors+and+ingredients.+From+Grocery+Dive.&s=q997888-488-story-13h1jap"
     },
     {
-      "id": "q997888-488-story-b34hgd",
+      "id": "q997888-490-story-b34hgd",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4699,10 +4714,10 @@
       "script": "'The Studio' season two is star-studded, and coming very soon. Amongst the returning cast, season two of \"The Studio\" has appearances by Madonna, Julia Garner, Michael Keaton, Donald Glover, Paul Rudd, Emma Stone, Danny McBride, A$AP Rocky, Channing Tatum, and more. The first episode debuts on Wednesday, March 17, 2027, followed by one new episode every Wednesday through May 19, 2027. From AppleInsider.",
       "estSeconds": 28,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%27The+Studio%27+season+two+is+star-studded%2C+and+coming+very+soon.+Amongst+the+returning+cast%2C+season+two+of+%22The+Studio%22+has+appearances+by+Madonna%2C+Julia+Garner%2C+Michael+Keaton%2C+Donald+Glover%2C+Paul+Rudd%2C+Emma+Stone%2C+Danny+McBride%2C+A%24AP+Rocky%2C+Channing+Tatum%2C+and+more.+The+first+episode+debuts+on+Wednesday%2C+March+17%2C+2027%2C+followed+by+one+new+episode+every+Wednesday+through+May+19%2C+2027.+From+AppleInsider.&s=q997888-488-story-b34hgd"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%27The+Studio%27+season+two+is+star-studded%2C+and+coming+very+soon.+Amongst+the+returning+cast%2C+season+two+of+%22The+Studio%22+has+appearances+by+Madonna%2C+Julia+Garner%2C+Michael+Keaton%2C+Donald+Glover%2C+Paul+Rudd%2C+Emma+Stone%2C+Danny+McBride%2C+A%24AP+Rocky%2C+Channing+Tatum%2C+and+more.+The+first+episode+debuts+on+Wednesday%2C+March+17%2C+2027%2C+followed+by+one+new+episode+every+Wednesday+through+May+19%2C+2027.+From+AppleInsider.&s=q997888-490-story-b34hgd"
     },
     {
-      "id": "q997888-490-story-urwd3b",
+      "id": "q997888-492-story-urwd3b",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4714,10 +4729,10 @@
       "script": "Google Authenticator is working again on iOS 27 after an App Store update. Google has fixed the Google Authenticator crash on iOS 27, and iPhone users can restore access to their two-factor codes by updating the app. Google Authenticator update fixes iOS 27 crash On Monday, Google released the 5.2.2 update to Google Authenticator, its multi-factor authentication tool. The update resulted in a persistent bug that caused the app to crash when opened on a device running iOS 27 . Fortunately, Google issued an update late Monday night that has resolved the issue. From AppleInsider.",
       "estSeconds": 39,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Google+Authenticator+is+working+again+on+iOS+27+after+an+App+Store+update.+Google+has+fixed+the+Google+Authenticator+crash+on+iOS+27%2C+and+iPhone+users+can+restore+access+to+their+two-factor+codes+by+updating+the+app.+Google+Authenticator+update+fixes+iOS+27+crash+On+Monday%2C+Google+released+the+5.2.2+update+to+Google+Authenticator%2C+its+multi-factor+authentication+tool.+The+update+resulted+in+a+persistent+bug+that+caused+the+app+to+crash+when+opened+on+a+device+running+iOS+27+.+Fortunately%2C+Google+issued+an+update+late+Monday+night+that+has+resolved+the+issue.+From+AppleInsider.&s=q997888-490-story-urwd3b"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Google+Authenticator+is+working+again+on+iOS+27+after+an+App+Store+update.+Google+has+fixed+the+Google+Authenticator+crash+on+iOS+27%2C+and+iPhone+users+can+restore+access+to+their+two-factor+codes+by+updating+the+app.+Google+Authenticator+update+fixes+iOS+27+crash+On+Monday%2C+Google+released+the+5.2.2+update+to+Google+Authenticator%2C+its+multi-factor+authentication+tool.+The+update+resulted+in+a+persistent+bug+that+caused+the+app+to+crash+when+opened+on+a+device+running+iOS+27+.+Fortunately%2C+Google+issued+an+update+late+Monday+night+that+has+resolved+the+issue.+From+AppleInsider.&s=q997888-492-story-urwd3b"
     },
     {
-      "id": "q997888-492-story-12i90lx",
+      "id": "q997888-494-story-12i90lx",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4729,10 +4744,10 @@
       "script": "The Great Greek Mediterranean Grill opens 100th restaurant. The chain has leveraged franchising, strong sales growth and mounting demand for Mediterranean food to triple its unit count in three years. From Restaurant Dive.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Great+Greek+Mediterranean+Grill+opens+100th+restaurant.+The+chain+has+leveraged+franchising%2C+strong+sales+growth+and+mounting+demand+for+Mediterranean+food+to+triple+its+unit+count+in+three+years.+From+Restaurant+Dive.&s=q997888-492-story-12i90lx"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Great+Greek+Mediterranean+Grill+opens+100th+restaurant.+The+chain+has+leveraged+franchising%2C+strong+sales+growth+and+mounting+demand+for+Mediterranean+food+to+triple+its+unit+count+in+three+years.+From+Restaurant+Dive.&s=q997888-494-story-12i90lx"
     },
     {
-      "id": "q997888-494-story-9748e3",
+      "id": "q997888-496-story-9748e3",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4744,22 +4759,7 @@
       "script": "Why the Service Desk Must Rethink Identity Verification. AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. From BleepingComputer.",
       "estSeconds": 20,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Why+the+Service+Desk+Must+Rethink+Identity+Verification.+AI-powered+voice+cloning+and+deepfakes+are+making+traditional+identity+verification+methods+increasingly+unreliable+for+IT+service+desks.+Specops+Software+explains+how+mandatory+identity+verification+and+stronger+account+recovery+controls+can+help+defend+against+impersonation+attacks.+From+BleepingComputer.&s=q997888-494-story-9748e3"
-    },
-    {
-      "id": "q997888-496-story-16kn8ru",
-      "kind": "story",
-      "blockKey": "business-headlines",
-      "category": "business",
-      "mixBand": "tech",
-      "title": "Business & Markets",
-      "headline": "Coca-Cola hires pharma vet for CFO",
-      "source": "Food Dive",
-      "link": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
-      "script": "Coca-Cola hires pharma vet for CFO. The beverage giant is breaking from its typical practice of appointing insiders, analysts noted. From Food Dive.",
-      "estSeconds": 10,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Coca-Cola+hires+pharma+vet+for+CFO.+The+beverage+giant+is+breaking+from+its+typical+practice+of+appointing+insiders%2C+analysts+noted.+From+Food+Dive.&s=q997888-496-story-16kn8ru"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Why+the+Service+Desk+Must+Rethink+Identity+Verification.+AI-powered+voice+cloning+and+deepfakes+are+making+traditional+identity+verification+methods+increasingly+unreliable+for+IT+service+desks.+Specops+Software+explains+how+mandatory+identity+verification+and+stronger+account+recovery+controls+can+help+defend+against+impersonation+attacks.+From+BleepingComputer.&s=q997888-496-story-9748e3"
     },
     {
       "id": "q997888-498-story-1exyx6x",
@@ -4777,7 +4777,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=White+House+says+Howard+Lutnick+to+testify+after+subpoena+threat+from+GOP+senator.+Senate+Banking+Committee+Chair+Tim+Scott+had+threatened+to+subpoena+the+commerce+secretary+after+he+appeared+to+back+out+of+a+Dec.+10+hearing+on+Nvidia+chips.+From+NBC+News.&s=q997888-498-story-1exyx6x"
     },
     {
-      "id": "q997888-500-story-15hlsx4",
+      "id": "q997888-500-story-16kn8ru",
+      "kind": "story",
+      "blockKey": "business-headlines",
+      "category": "business",
+      "mixBand": "tech",
+      "title": "Business & Markets",
+      "headline": "Coca-Cola hires pharma vet for CFO",
+      "source": "Food Dive",
+      "link": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
+      "script": "Coca-Cola hires pharma vet for CFO. The beverage giant is breaking from its typical practice of appointing insiders, analysts noted. From Food Dive.",
+      "estSeconds": 10,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Coca-Cola+hires+pharma+vet+for+CFO.+The+beverage+giant+is+breaking+from+its+typical+practice+of+appointing+insiders%2C+analysts+noted.+From+Food+Dive.&s=q997888-500-story-16kn8ru"
+    },
+    {
+      "id": "q997888-502-story-15hlsx4",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4789,10 +4804,10 @@
       "script": "How Red Lobster turns transaction data into customer insights. The chain is using transaction matching to connect anonymous tickets with semi-anonymous customer profiles, enriching its loyalty acquisition strategy. From Restaurant Dive.",
       "estSeconds": 14,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=How+Red+Lobster+turns+transaction+data+into+customer+insights.+The+chain+is+using+transaction+matching+to+connect+anonymous+tickets+with+semi-anonymous+customer+profiles%2C+enriching+its+loyalty+acquisition+strategy.+From+Restaurant+Dive.&s=q997888-500-story-15hlsx4"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=How+Red+Lobster+turns+transaction+data+into+customer+insights.+The+chain+is+using+transaction+matching+to+connect+anonymous+tickets+with+semi-anonymous+customer+profiles%2C+enriching+its+loyalty+acquisition+strategy.+From+Restaurant+Dive.&s=q997888-502-story-15hlsx4"
     },
     {
-      "id": "q997888-502-story-rx8h4h",
+      "id": "q997888-504-story-rx8h4h",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4804,23 +4819,23 @@
       "script": "Djay Pro 6 Debuts With TrackSense Music Intelligence Features. Algoriddim today is launching the latest version of its award-winning djay Pro app for Mac and Windows, djay Pro 6. The headlining feature for the new update is TrackSense, which quickly and automatically breaks down every song in your DJ set into its component parts, using on-device AI to identify each section of a song such as the intro, chorus, bridge, and more. It all happens within just a few seconds of initial load, displaying all of the sections in easy-to-follow color-coded waveforms. TrackSense makes it simple to pick out specific sections of songs for looping, queuing, and mixing audio as you build your DJ set. The same technology powers a revamped Automix 2.0, which intelligently orders songs in a playlist and creates transitions between them that align with each song's structure. It also powers Magic Cue Points, which automatically places cue points at key moments within each song and learns the user's preferences over time. Key innovations include: Song Structure Waveforms: Every song shows its structure directly in the waveform, with intros, verses, choruses, buildups and drops color-coded and labeled. Magic Cue Points™: Cue points are placed automatically at key musical moments. DJs can fine-tune placement with custom rules, or let djay learn their preferences from existing playlists and apply them to new songs. Phrase Sync: Goes beyond beatmatching by aligning musical phrases between two songs, so transitions start and end where the music does. Pre-Triggering: DJs call the move in advance, and djay lands it exactly on the next phrase. From MacRumors.",
       "estSeconds": 108,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Djay+Pro+6+Debuts+With+TrackSense+Music+Intelligence+Features.+Algoriddim+today+is+launching+the+latest+version+of+its+award-winning+djay+Pro+app+for+Mac+and+Windows%2C+djay+Pro+6.+The+headlining+feature+for+the+new+update+is+TrackSense%2C+which+quickly+and+automatically+breaks+down+every+song+in+your+DJ+set+into+its+component+parts%2C+using+on-device+AI+to+identify+each+section+of+a+song+such+as+the+intro%2C+chorus%2C+bridge%2C+and+more.+It+all+happens+within+just+a+few+seconds+of+initial+load%2C+displaying+all+of+the+sections+in+easy-to-follow+color-coded+waveforms.+TrackSense+makes+it+simple+to+pick+out+specific+sections+of+songs+for+looping%2C+queuing%2C+and+mixing+audio+as+you+build+your+DJ+set.+The+same+technology+powers+a+revamped+Automix+2.0%2C+which+intelligently+orders+songs+in+a+playlist+and+creates+transitions+between+them+that+align+with+each+song%27s+structure.+It+also+powers+Magic+Cue+Points%2C+which+automatically+places+cue+points+at+key+moments+within+each+song+and+learns+the+user%27s+preferences+over+time.+Key+innovations+include%3A+Song+Structure+Waveforms%3A+Every+song+shows+its+structure+directly+in+the+waveform%2C+with+intros%2C+verses%2C+choruses%2C+buildups+and+drops+color-coded+and+labeled.+Magic+Cue+Points%E2%84%A2%3A+Cue+points+are+placed+automatically+at+key+musical+moments.+DJs+can+fine-tune+placement+with+custom+rules%2C+or+let+djay+learn+their+preferences+from+existing+playlists+and+apply+them+to+new+songs.+Phrase+Sync%3A+Goes+beyond+beatmatching+by+aligning+musical+phrases+between+two+songs%2C+so+transitions+start+and+end+where+the+music+does.+Pre-Triggering%3A+DJs+call+the+move+in+advance%2C+and+djay+lands+it+exactly+on+the+next+phrase.+From+MacRumors.&s=q997888-502-story-rx8h4h"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Djay+Pro+6+Debuts+With+TrackSense+Music+Intelligence+Features.+Algoriddim+today+is+launching+the+latest+version+of+its+award-winning+djay+Pro+app+for+Mac+and+Windows%2C+djay+Pro+6.+The+headlining+feature+for+the+new+update+is+TrackSense%2C+which+quickly+and+automatically+breaks+down+every+song+in+your+DJ+set+into+its+component+parts%2C+using+on-device+AI+to+identify+each+section+of+a+song+such+as+the+intro%2C+chorus%2C+bridge%2C+and+more.+It+all+happens+within+just+a+few+seconds+of+initial+load%2C+displaying+all+of+the+sections+in+easy-to-follow+color-coded+waveforms.+TrackSense+makes+it+simple+to+pick+out+specific+sections+of+songs+for+looping%2C+queuing%2C+and+mixing+audio+as+you+build+your+DJ+set.+The+same+technology+powers+a+revamped+Automix+2.0%2C+which+intelligently+orders+songs+in+a+playlist+and+creates+transitions+between+them+that+align+with+each+song%27s+structure.+It+also+powers+Magic+Cue+Points%2C+which+automatically+places+cue+points+at+key+moments+within+each+song+and+learns+the+user%27s+preferences+over+time.+Key+innovations+include%3A+Song+Structure+Waveforms%3A+Every+song+shows+its+structure+directly+in+the+waveform%2C+with+intros%2C+verses%2C+choruses%2C+buildups+and+drops+color-coded+and+labeled.+Magic+Cue+Points%E2%84%A2%3A+Cue+points+are+placed+automatically+at+key+musical+moments.+DJs+can+fine-tune+placement+with+custom+rules%2C+or+let+djay+learn+their+preferences+from+existing+playlists+and+apply+them+to+new+songs.+Phrase+Sync%3A+Goes+beyond+beatmatching+by+aligning+musical+phrases+between+two+songs%2C+so+transitions+start+and+end+where+the+music+does.+Pre-Triggering%3A+DJs+call+the+move+in+advance%2C+and+djay+lands+it+exactly+on+the+next+phrase.+From+MacRumors.&s=q997888-504-story-rx8h4h"
     },
     {
-      "id": "q997888-503-weather",
+      "id": "q997888-505-weather",
       "kind": "weather",
       "blockKey": "weather",
       "category": "station",
       "title": "Surface Conditions",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "Surface conditions in Kansas City: currently 38 degrees with mostly clear skies, and winds around 6 miles per hour.",
+      "script": "Surface conditions in Kansas City: currently 38 degrees with clear skies, and winds around 6 miles per hour.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+mostly+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-503-weather"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+38+degrees+with+clear+skies%2C+and+winds+around+6+miles+per+hour.&s=q997888-505-weather"
     },
     {
-      "id": "q997888-504-story-xbnddf",
+      "id": "q997888-506-story-xbnddf",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4832,10 +4847,10 @@
       "script": "The Inventor of the Erector Set Believed Toys Were Transformative. Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 Gilbert U-238 Atomic Energy Lab included four small jars of uranium ore! RELATED: Fun—and Uranium—for the Whole Family in This 1950s Science Kit In 1938, the company began selling model trains under the American Flyer brand. According to the Museum of American Heritage, by 1941 it was the largest toy manufacturer in the world. To diversify its product line, it also made small, non-toy appliances, such as the Polar Cub electric fan and Whirlbeater electric mixer. The technology behind the Gilbert Electric Eye Gilbert wasn’t just a toy magnate. He also loved magic. Indeed, before he became a businessman, he’d worked part-time as a magician while studying medicine at Yale. Graduating in 1909, he opted not to become a doctor and instead founded the Mysto Manufacturing Co. to sell magic sets. (The company was renamed the A.C. Gilbert Co. in 1916.) In the 1930s, Gilbert returned to his magical roots with the Gilbert Electric Eye, marketing it as “the scientific sensation that mystifies everyone.” From IEEE Spectrum.",
       "estSeconds": 113,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Inventor+of+the+Erector+Set+Believed+Toys+Were+Transformative.+Alfred+Carlton+Gilbert+was+a+businessman+and+inventor+whose+toy+company+became+synonymous+with+making+science+and+engineering+fun.+In+1913%2C+Gilbert+introduced+the+product+that+made+the+company+famous%3A+the+Erector+Set.+The+kit+included+small+metal+beams%2C+gears%2C+pulleys%2C+and+other+components+that+could+be+assembled+and+reassembled+into+an+endless+variety+of+structures.+Over+the+next+few+decades%2C+the+catalog+of+the+A.C.+Gilbert+Co.+expanded+to+include+a+range+of+educational+kits+that+taught+the+principles+of+science%E2%80%94electricity%2C+force+and+motion%2C+light%2C+magnetism%2C+simple+machines.+In+1922%2C+the+company+began+offering+chemistry+sets%3B+the+1950+Gilbert+U-238+Atomic+Energy+Lab+included+four+small+jars+of+uranium+ore%21+RELATED%3A+Fun%E2%80%94and+Uranium%E2%80%94for+the+Whole+Family+in+This+1950s+Science+Kit+In+1938%2C+the+company+began+selling+model+trains+under+the+American+Flyer+brand.+According+to+the+Museum+of+American+Heritage%2C+by+1941+it+was+the+largest+toy+manufacturer+in+the+world.+To+diversify+its+product+line%2C+it+also+made+small%2C+non-toy+appliances%2C+such+as+the+Polar+Cub+electric+fan+and+Whirlbeater+electric+mixer.+The+technology+behind+the+Gilbert+Electric+Eye+Gilbert+wasn%E2%80%99t+just+a+toy+magnate.+He+also+loved+magic.+Indeed%2C+before+he+became+a+businessman%2C+he%E2%80%99d+worked+part-time+as+a+magician+while+studying+medicine+at+Yale.+Graduating+in+1909%2C+he+opted+not+to+become+a+doctor+and+instead+founded+the+Mysto+Manufacturing+Co.+to+sell+magic+sets.+%28The+company+was+renamed+the+A.C.+Gilbert+Co.+in+1916.%29+In+the+1930s%2C+Gilbert+returned+to+his+magical+roots+with+the+Gilbert+Electric+Eye%2C+marketing+it+as+%E2%80%9Cthe+scientific+sensation+that+mystifies+everyone.%E2%80%9D+From+IEEE+Spectrum.&s=q997888-504-story-xbnddf"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Inventor+of+the+Erector+Set+Believed+Toys+Were+Transformative.+Alfred+Carlton+Gilbert+was+a+businessman+and+inventor+whose+toy+company+became+synonymous+with+making+science+and+engineering+fun.+In+1913%2C+Gilbert+introduced+the+product+that+made+the+company+famous%3A+the+Erector+Set.+The+kit+included+small+metal+beams%2C+gears%2C+pulleys%2C+and+other+components+that+could+be+assembled+and+reassembled+into+an+endless+variety+of+structures.+Over+the+next+few+decades%2C+the+catalog+of+the+A.C.+Gilbert+Co.+expanded+to+include+a+range+of+educational+kits+that+taught+the+principles+of+science%E2%80%94electricity%2C+force+and+motion%2C+light%2C+magnetism%2C+simple+machines.+In+1922%2C+the+company+began+offering+chemistry+sets%3B+the+1950+Gilbert+U-238+Atomic+Energy+Lab+included+four+small+jars+of+uranium+ore%21+RELATED%3A+Fun%E2%80%94and+Uranium%E2%80%94for+the+Whole+Family+in+This+1950s+Science+Kit+In+1938%2C+the+company+began+selling+model+trains+under+the+American+Flyer+brand.+According+to+the+Museum+of+American+Heritage%2C+by+1941+it+was+the+largest+toy+manufacturer+in+the+world.+To+diversify+its+product+line%2C+it+also+made+small%2C+non-toy+appliances%2C+such+as+the+Polar+Cub+electric+fan+and+Whirlbeater+electric+mixer.+The+technology+behind+the+Gilbert+Electric+Eye+Gilbert+wasn%E2%80%99t+just+a+toy+magnate.+He+also+loved+magic.+Indeed%2C+before+he+became+a+businessman%2C+he%E2%80%99d+worked+part-time+as+a+magician+while+studying+medicine+at+Yale.+Graduating+in+1909%2C+he+opted+not+to+become+a+doctor+and+instead+founded+the+Mysto+Manufacturing+Co.+to+sell+magic+sets.+%28The+company+was+renamed+the+A.C.+Gilbert+Co.+in+1916.%29+In+the+1930s%2C+Gilbert+returned+to+his+magical+roots+with+the+Gilbert+Electric+Eye%2C+marketing+it+as+%E2%80%9Cthe+scientific+sensation+that+mystifies+everyone.%E2%80%9D+From+IEEE+Spectrum.&s=q997888-506-story-xbnddf"
     },
     {
-      "id": "q997888-506-story-9oco91",
+      "id": "q997888-508-story-9oco91",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -4847,10 +4862,10 @@
       "script": "Senate Democrats demand investigation into Trump administration’s handling of campus sexual assault complaints. Nearly two dozen Democratic senators are demanding an investigation into the Trump administration’s enforcement of Title IX protections. From NBC News.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Senate+Democrats+demand+investigation+into+Trump+administration%E2%80%99s+handling+of+campus+sexual+assault+complaints.+Nearly+two+dozen+Democratic+senators+are+demanding+an+investigation+into+the+Trump+administration%E2%80%99s+enforcement+of+Title+IX+protections.+From+NBC+News.&s=q997888-506-story-9oco91"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Senate+Democrats+demand+investigation+into+Trump+administration%E2%80%99s+handling+of+campus+sexual+assault+complaints.+Nearly+two+dozen+Democratic+senators+are+demanding+an+investigation+into+the+Trump+administration%E2%80%99s+enforcement+of+Title+IX+protections.+From+NBC+News.&s=q997888-508-story-9oco91"
     },
     {
-      "id": "q997888-508-story-14feyjl",
+      "id": "q997888-510-story-14feyjl",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4862,10 +4877,10 @@
       "script": "Direct 800V-to-6V Conversion for AI Compute Infrastructure. AI’s rapid expansion is transforming the electrical architecture of data centers as demands from all components are driving rack power levels beyond what can be served by coventional server infrastrucutures. Read how a direct 800V to 6V conversion solution eliminates intermediate 48V and 12V stages from the xPU power chain, retains the benefits of high-voltage  The post Direct 800V-to-6V Conversion for AI Compute Infrastructure appeared first on EE Times . From EE Times.",
       "estSeconds": 33,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Direct+800V-to-6V+Conversion+for+AI+Compute+Infrastructure.+AI%E2%80%99s+rapid+expansion+is+transforming+the+electrical+architecture+of+data+centers+as+demands+from+all+components+are+driving+rack+power+levels+beyond+what+can+be+served+by+coventional+server+infrastrucutures.+Read+how+a+direct+800V+to+6V+conversion+solution+eliminates+intermediate+48V+and+12V+stages+from+the+xPU+power+chain%2C+retains+the+benefits+of+high-voltage++The+post+Direct+800V-to-6V+Conversion+for+AI+Compute+Infrastructure+appeared+first+on+EE+Times+.+From+EE+Times.&s=q997888-508-story-14feyjl"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Direct+800V-to-6V+Conversion+for+AI+Compute+Infrastructure.+AI%E2%80%99s+rapid+expansion+is+transforming+the+electrical+architecture+of+data+centers+as+demands+from+all+components+are+driving+rack+power+levels+beyond+what+can+be+served+by+coventional+server+infrastrucutures.+Read+how+a+direct+800V+to+6V+conversion+solution+eliminates+intermediate+48V+and+12V+stages+from+the+xPU+power+chain%2C+retains+the+benefits+of+high-voltage++The+post+Direct+800V-to-6V+Conversion+for+AI+Compute+Infrastructure+appeared+first+on+EE+Times+.+From+EE+Times.&s=q997888-510-story-14feyjl"
     },
     {
-      "id": "q997888-510-story-38t23c",
+      "id": "q997888-512-story-38t23c",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4877,10 +4892,10 @@
       "script": "Accelerating LLM Inference for Physical AI with Speculative Decoding. For Physical AI applications, responsive on-device intelligence is essential, yet traditional Large Language Model (LLM) inference can struggle to deliver fast responses within tight power and memory constraints. Accelerating LLM inference without increasing power consumption is critical for enabling more capable Physical AI systems. This paper explores how SiMa.ai has implemented speculative decoding on its […] The post Accelerating LLM Inference for Physical AI with Speculative Decoding appeared first on EE Times . From EE Times.",
       "estSeconds": 35,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Accelerating+LLM+Inference+for+Physical+AI+with+Speculative+Decoding.+For+Physical+AI+applications%2C+responsive+on-device+intelligence+is+essential%2C+yet+traditional+Large+Language+Model+%28LLM%29+inference+can+struggle+to+deliver+fast+responses+within+tight+power+and+memory+constraints.+Accelerating+LLM+inference+without+increasing+power+consumption+is+critical+for+enabling+more+capable+Physical+AI+systems.+This+paper+explores+how+SiMa.ai+has+implemented+speculative+decoding+on+its+%5B%E2%80%A6%5D+The+post+Accelerating+LLM+Inference+for+Physical+AI+with+Speculative+Decoding+appeared+first+on+EE+Times+.+From+EE+Times.&s=q997888-510-story-38t23c"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Accelerating+LLM+Inference+for+Physical+AI+with+Speculative+Decoding.+For+Physical+AI+applications%2C+responsive+on-device+intelligence+is+essential%2C+yet+traditional+Large+Language+Model+%28LLM%29+inference+can+struggle+to+deliver+fast+responses+within+tight+power+and+memory+constraints.+Accelerating+LLM+inference+without+increasing+power+consumption+is+critical+for+enabling+more+capable+Physical+AI+systems.+This+paper+explores+how+SiMa.ai+has+implemented+speculative+decoding+on+its+%5B%E2%80%A6%5D+The+post+Accelerating+LLM+Inference+for+Physical+AI+with+Speculative+Decoding+appeared+first+on+EE+Times+.+From+EE+Times.&s=q997888-512-story-38t23c"
     },
     {
-      "id": "q997888-512-story-7n1rdc",
+      "id": "q997888-514-story-7n1rdc",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4892,10 +4907,10 @@
       "script": "2027 AI outlook: 10 predictions for 2027. COMMENTARY | The technology will become more deeply embedded in numerous aspects of everyday life, but can we afford it, depend on it and ensure it is accountable? From Route Fifty.",
       "estSeconds": 17,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=2027+AI+outlook%3A+10+predictions+for+2027.+COMMENTARY+%7C+The+technology+will+become+more+deeply+embedded+in+numerous+aspects+of+everyday+life%2C+but+can+we+afford+it%2C+depend+on+it+and+ensure+it+is+accountable%3F+From+Route+Fifty.&s=q997888-512-story-7n1rdc"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=2027+AI+outlook%3A+10+predictions+for+2027.+COMMENTARY+%7C+The+technology+will+become+more+deeply+embedded+in+numerous+aspects+of+everyday+life%2C+but+can+we+afford+it%2C+depend+on+it+and+ensure+it+is+accountable%3F+From+Route+Fifty.&s=q997888-514-story-7n1rdc"
     },
     {
-      "id": "q997888-514-story-1p4mzcz",
+      "id": "q997888-516-story-1p4mzcz",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4907,10 +4922,10 @@
       "script": "2026 Volvo EX90 Pros and Cons Review: All the Elegance of an Off-Brand Smartphone. The 2026 Volvo EX90 feels good. It’s not exciting to drive, per se, even with its snappy EV acceleration, but the steering is satisfyingly responsive, and overall handling has a pleasant neutrality that makes it an ideal daily driver. But man, all the old-school craftsmanship and quirky aura I’ve loved about Volvos has been completely scrubbed from this car. An electric powertrain is objectively excellent for a get-around car like this—the smoothness and silence are simply spectacular here. I’m not even opposed to minimalism in the right context, but my issue with the EX90 experience is that it feels stripped rather than streamlined inside. Swipe through these photos to get a full tour of the EX90’s interior; you’ll see everything I’ve referenced. The electric EX90 Twin Motor Performance Ultra is a tough one to rate. I rather enjoyed driving it, but hated using it. If that doesn’t make sense, what I mean is, all the complex aspects of being a car (handling, driving dynamics) seemed properly sorted out, but basic functions like unlocking the doors and changing the climate temperature never stopped being annoying. I’d be willing to spend even more time learning the interface, except the interior was designed with the grace and elegance of an off-brand smartphone. If you’re a minimalism extremist, you might love the EX90. It’s abandoned a lot of what made Volvos worth considering over German and Japanese alternatives, but it drives well enough that screen lovers should test-drive it. Got a story tip? Drop us a line at tips@thedrive.com. From The Drive.",
       "estSeconds": 112,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=2026+Volvo+EX90+Pros+and+Cons+Review%3A+All+the+Elegance+of+an+Off-Brand+Smartphone.+The+2026+Volvo+EX90+feels+good.+It%E2%80%99s+not+exciting+to+drive%2C+per+se%2C+even+with+its+snappy+EV+acceleration%2C+but+the+steering+is+satisfyingly+responsive%2C+and+overall+handling+has+a+pleasant+neutrality+that+makes+it+an+ideal+daily+driver.+But+man%2C+all+the+old-school+craftsmanship+and+quirky+aura+I%E2%80%99ve+loved+about+Volvos+has+been+completely+scrubbed+from+this+car.+An+electric+powertrain+is+objectively+excellent+for+a+get-around+car+like+this%E2%80%94the+smoothness+and+silence+are+simply+spectacular+here.+I%E2%80%99m+not+even+opposed+to+minimalism+in+the+right+context%2C+but+my+issue+with+the+EX90+experience+is+that+it+feels+stripped+rather+than+streamlined+inside.+Swipe+through+these+photos+to+get+a+full+tour+of+the+EX90%E2%80%99s+interior%3B+you%E2%80%99ll+see+everything+I%E2%80%99ve+referenced.+The+electric+EX90+Twin+Motor+Performance+Ultra+is+a+tough+one+to+rate.+I+rather+enjoyed+driving+it%2C+but+hated+using+it.+If+that+doesn%E2%80%99t+make+sense%2C+what+I+mean+is%2C+all+the+complex+aspects+of+being+a+car+%28handling%2C+driving+dynamics%29+seemed+properly+sorted+out%2C+but+basic+functions+like+unlocking+the+doors+and+changing+the+climate+temperature+never+stopped+being+annoying.+I%E2%80%99d+be+willing+to+spend+even+more+time+learning+the+interface%2C+except+the+interior+was+designed+with+the+grace+and+elegance+of+an+off-brand+smartphone.+If+you%E2%80%99re+a+minimalism+extremist%2C+you+might+love+the+EX90.+It%E2%80%99s+abandoned+a+lot+of+what+made+Volvos+worth+considering+over+German+and+Japanese+alternatives%2C+but+it+drives+well+enough+that+screen+lovers+should+test-drive+it.+Got+a+story+tip%3F+Drop+us+a+line+at+tips%40thedrive.com.+From+The+Drive.&s=q997888-514-story-1p4mzcz"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=2026+Volvo+EX90+Pros+and+Cons+Review%3A+All+the+Elegance+of+an+Off-Brand+Smartphone.+The+2026+Volvo+EX90+feels+good.+It%E2%80%99s+not+exciting+to+drive%2C+per+se%2C+even+with+its+snappy+EV+acceleration%2C+but+the+steering+is+satisfyingly+responsive%2C+and+overall+handling+has+a+pleasant+neutrality+that+makes+it+an+ideal+daily+driver.+But+man%2C+all+the+old-school+craftsmanship+and+quirky+aura+I%E2%80%99ve+loved+about+Volvos+has+been+completely+scrubbed+from+this+car.+An+electric+powertrain+is+objectively+excellent+for+a+get-around+car+like+this%E2%80%94the+smoothness+and+silence+are+simply+spectacular+here.+I%E2%80%99m+not+even+opposed+to+minimalism+in+the+right+context%2C+but+my+issue+with+the+EX90+experience+is+that+it+feels+stripped+rather+than+streamlined+inside.+Swipe+through+these+photos+to+get+a+full+tour+of+the+EX90%E2%80%99s+interior%3B+you%E2%80%99ll+see+everything+I%E2%80%99ve+referenced.+The+electric+EX90+Twin+Motor+Performance+Ultra+is+a+tough+one+to+rate.+I+rather+enjoyed+driving+it%2C+but+hated+using+it.+If+that+doesn%E2%80%99t+make+sense%2C+what+I+mean+is%2C+all+the+complex+aspects+of+being+a+car+%28handling%2C+driving+dynamics%29+seemed+properly+sorted+out%2C+but+basic+functions+like+unlocking+the+doors+and+changing+the+climate+temperature+never+stopped+being+annoying.+I%E2%80%99d+be+willing+to+spend+even+more+time+learning+the+interface%2C+except+the+interior+was+designed+with+the+grace+and+elegance+of+an+off-brand+smartphone.+If+you%E2%80%99re+a+minimalism+extremist%2C+you+might+love+the+EX90.+It%E2%80%99s+abandoned+a+lot+of+what+made+Volvos+worth+considering+over+German+and+Japanese+alternatives%2C+but+it+drives+well+enough+that+screen+lovers+should+test-drive+it.+Got+a+story+tip%3F+Drop+us+a+line+at+tips%40thedrive.com.+From+The+Drive.&s=q997888-516-story-1p4mzcz"
     },
     {
-      "id": "q997888-516-story-nzu5eg",
+      "id": "q997888-518-story-nzu5eg",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -4922,10 +4937,10 @@
       "script": "Vance urges Republicans to stop 'skulking' after midterm election losses. During his remarks in Alabama, Vice President JD Vance admitted he and other Republicans had been \"skulking\" after the results of the midterm elections, but that voters did not want the party to \"fight amongst ourselves.\" From NBC News.",
       "estSeconds": 22,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Vance+urges+Republicans+to+stop+%27skulking%27+after+midterm+election+losses.+During+his+remarks+in+Alabama%2C+Vice+President+JD+Vance+admitted+he+and+other+Republicans+had+been+%22skulking%22+after+the+results+of+the+midterm+elections%2C+but+that+voters+did+not+want+the+party+to+%22fight+amongst+ourselves.%22+From+NBC+News.&s=q997888-516-story-nzu5eg"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Vance+urges+Republicans+to+stop+%27skulking%27+after+midterm+election+losses.+During+his+remarks+in+Alabama%2C+Vice+President+JD+Vance+admitted+he+and+other+Republicans+had+been+%22skulking%22+after+the+results+of+the+midterm+elections%2C+but+that+voters+did+not+want+the+party+to+%22fight+amongst+ourselves.%22+From+NBC+News.&s=q997888-518-story-nzu5eg"
     },
     {
-      "id": "q997888-518-story-14mzkqy",
+      "id": "q997888-520-story-14mzkqy",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4937,10 +4952,10 @@
       "script": "Galaxies collide in a heart-shaped meet cute | Space photo of the day for Dec. 1, 2026. In the far reaches of the universe, gravity has pulled two galaxies close to one another into a cosmic heart. The spiral galaxies NGC 4038 and NGC 4039, together nicknamed the Antennae Galaxies for the \"antennae\" that stretch away from them, are a pair that through cosmic time and the incredible power of gravity are twisted together. Together, this galactic pair form what appears to be a heart some 65 million light-years away from us. In this snapshot, we can see the \"hearts\" of the two galaxies, each lobe swirling around the other into the recognizable shape. Swirling away from the galaxies, two tidal tails, or \"antennae,\" swoop across the view. This wide field image was captured by the Dark Energy Camera (DECam) which is mounted on the National Science Foundation's Victor M. Blanco 4-meter Telescope located in Chile. While the pair were discovered by the astronomer (and composer) William Herschel in 1785, the two galaxies have been morphing into this brilliant shape for over a billion years. It was about 1.2 billion years ago that this galactic pairing was actually two separate galaxies. 900 million years ago, the two started to get close to one another, about to cross paths. Then a few hundred million years ago, gravity tugged at the stars and gas in the outer disks of the galaxies, pulling material out into the tails, or \"antennae\" that we see today. These two galaxies have been morphing into the pairing that we see today for hundreds upon hundreds of millions of years. And the collision has created more than just a striking shape. From Space.com.",
       "estSeconds": 117,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Galaxies+collide+in+a+heart-shaped+meet+cute+%7C+Space+photo+of+the+day+for+Dec.+1%2C+2026.+In+the+far+reaches+of+the+universe%2C+gravity+has+pulled+two+galaxies+close+to+one+another+into+a+cosmic+heart.+The+spiral+galaxies+NGC+4038+and+NGC+4039%2C+together+nicknamed+the+Antennae+Galaxies+for+the+%22antennae%22+that+stretch+away+from+them%2C+are+a+pair+that+through+cosmic+time+and+the+incredible+power+of+gravity+are+twisted+together.+Together%2C+this+galactic+pair+form+what+appears+to+be+a+heart+some+65+million+light-years+away+from+us.+In+this+snapshot%2C+we+can+see+the+%22hearts%22+of+the+two+galaxies%2C+each+lobe+swirling+around+the+other+into+the+recognizable+shape.+Swirling+away+from+the+galaxies%2C+two+tidal+tails%2C+or+%22antennae%2C%22+swoop+across+the+view.+This+wide+field+image+was+captured+by+the+Dark+Energy+Camera+%28DECam%29+which+is+mounted+on+the+National+Science+Foundation%27s+Victor+M.+Blanco+4-meter+Telescope+located+in+Chile.+While+the+pair+were+discovered+by+the+astronomer+%28and+composer%29+William+Herschel+in+1785%2C+the+two+galaxies+have+been+morphing+into+this+brilliant+shape+for+over+a+billion+years.+It+was+about+1.2+billion+years+ago+that+this+galactic+pairing+was+actually+two+separate+galaxies.+900+million+years+ago%2C+the+two+started+to+get+close+to+one+another%2C+about+to+cross+paths.+Then+a+few+hundred+million+years+ago%2C+gravity+tugged+at+the+stars+and+gas+in+the+outer+disks+of+the+galaxies%2C+pulling+material+out+into+the+tails%2C+or+%22antennae%22+that+we+see+today.+These+two+galaxies+have+been+morphing+into+the+pairing+that+we+see+today+for+hundreds+upon+hundreds+of+millions+of+years.+And+the+collision+has+created+more+than+just+a+striking+shape.+From+Space.com.&s=q997888-518-story-14mzkqy"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Galaxies+collide+in+a+heart-shaped+meet+cute+%7C+Space+photo+of+the+day+for+Dec.+1%2C+2026.+In+the+far+reaches+of+the+universe%2C+gravity+has+pulled+two+galaxies+close+to+one+another+into+a+cosmic+heart.+The+spiral+galaxies+NGC+4038+and+NGC+4039%2C+together+nicknamed+the+Antennae+Galaxies+for+the+%22antennae%22+that+stretch+away+from+them%2C+are+a+pair+that+through+cosmic+time+and+the+incredible+power+of+gravity+are+twisted+together.+Together%2C+this+galactic+pair+form+what+appears+to+be+a+heart+some+65+million+light-years+away+from+us.+In+this+snapshot%2C+we+can+see+the+%22hearts%22+of+the+two+galaxies%2C+each+lobe+swirling+around+the+other+into+the+recognizable+shape.+Swirling+away+from+the+galaxies%2C+two+tidal+tails%2C+or+%22antennae%2C%22+swoop+across+the+view.+This+wide+field+image+was+captured+by+the+Dark+Energy+Camera+%28DECam%29+which+is+mounted+on+the+National+Science+Foundation%27s+Victor+M.+Blanco+4-meter+Telescope+located+in+Chile.+While+the+pair+were+discovered+by+the+astronomer+%28and+composer%29+William+Herschel+in+1785%2C+the+two+galaxies+have+been+morphing+into+this+brilliant+shape+for+over+a+billion+years.+It+was+about+1.2+billion+years+ago+that+this+galactic+pairing+was+actually+two+separate+galaxies.+900+million+years+ago%2C+the+two+started+to+get+close+to+one+another%2C+about+to+cross+paths.+Then+a+few+hundred+million+years+ago%2C+gravity+tugged+at+the+stars+and+gas+in+the+outer+disks+of+the+galaxies%2C+pulling+material+out+into+the+tails%2C+or+%22antennae%22+that+we+see+today.+These+two+galaxies+have+been+morphing+into+the+pairing+that+we+see+today+for+hundreds+upon+hundreds+of+millions+of+years.+And+the+collision+has+created+more+than+just+a+striking+shape.+From+Space.com.&s=q997888-520-story-14mzkqy"
     },
     {
-      "id": "q997888-520-story-1auu04k",
+      "id": "q997888-522-story-1auu04k",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4952,10 +4967,10 @@
       "script": "There’s a Cosmic “Cat’s Tail” Stretching Across 93 Billion Miles of Space. That’s a long tail The post There’s a Cosmic “Cat’s Tail” Stretching Across 93 Billion Miles of Space appeared first on Nautilus . From Nautilus.",
       "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=There%E2%80%99s+a+Cosmic+%E2%80%9CCat%E2%80%99s+Tail%E2%80%9D+Stretching+Across+93+Billion+Miles+of+Space.+That%E2%80%99s+a+long+tail+The+post+There%E2%80%99s+a+Cosmic+%E2%80%9CCat%E2%80%99s+Tail%E2%80%9D+Stretching+Across+93+Billion+Miles+of+Space+appeared+first+on+Nautilus+.+From+Nautilus.&s=q997888-520-story-1auu04k"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=There%E2%80%99s+a+Cosmic+%E2%80%9CCat%E2%80%99s+Tail%E2%80%9D+Stretching+Across+93+Billion+Miles+of+Space.+That%E2%80%99s+a+long+tail+The+post+There%E2%80%99s+a+Cosmic+%E2%80%9CCat%E2%80%99s+Tail%E2%80%9D+Stretching+Across+93+Billion+Miles+of+Space+appeared+first+on+Nautilus+.+From+Nautilus.&s=q997888-522-story-1auu04k"
     },
     {
-      "id": "q997888-522-story-45diev",
+      "id": "q997888-524-story-45diev",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4967,23 +4982,23 @@
       "script": "68 ways to define life. SpudCells — the oddly named, synthetic cell-like entities made in a lab at the University of Minnesota — can grow, replicate their genes, and divide into something like copies of themselves. Yet no one really thinks SpudCells are alive — they don’t represent the creation of life from scratch. But why not? What more do you have to do to be considered a living organism? The disconcerting truth is that no one really knows. Ask a bunch of folks who have pondered the question “What is life?” to define it, and you will get as many definitions as you do responses. That’s not hyperbole; biologist Michael Levin and his colleagues did precisely that recently , and they obtained that result. (Full disclosure: I was one of those they asked.) Levin and colleagues say their findings “illuminate fundamental tensions and convergences in contemporary understandings of life” — a polite way of saying no one agrees about what the heck life is. The matter gets even thornier: We don’t even agree on what the question means. For example, NASA feels the need to define life because it is interested in exploring other worlds, such as Mars, Jupiter’s moon Europa, and Saturn’s moon Titan, for signs of it. The U.S. space agency says life is “a self-sustaining chemical system capable of Darwinian evolution.” But this definition cannot be comprehensive. A mule is incapable of Darwinian evolution because it is unable to breed, yet no one doubts that a mule is alive. So are we talking here about the nature of all life as we know it — say, the life found within the Earth’s biosphere? Or are we asking what makes an individual organism different from a rock? Both are good questions, but they are not the same question. From Big Think.",
       "estSeconds": 125,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=68+ways+to+define+life.+SpudCells+%E2%80%94+the+oddly+named%2C+synthetic+cell-like+entities+made+in+a+lab+at+the+University+of+Minnesota+%E2%80%94+can+grow%2C+replicate+their+genes%2C+and+divide+into+something+like+copies+of+themselves.+Yet+no+one+really+thinks+SpudCells+are+alive+%E2%80%94+they+don%E2%80%99t+represent+the+creation+of+life+from+scratch.+But+why+not%3F+What+more+do+you+have+to+do+to+be+considered+a+living+organism%3F+The+disconcerting+truth+is+that+no+one+really+knows.+Ask+a+bunch+of+folks+who+have+pondered+the+question+%E2%80%9CWhat+is+life%3F%E2%80%9D+to+define+it%2C+and+you+will+get+as+many+definitions+as+you+do+responses.+That%E2%80%99s+not+hyperbole%3B+biologist+Michael+Levin+and+his+colleagues+did+precisely+that+recently+%2C+and+they+obtained+that+result.+%28Full+disclosure%3A+I+was+one+of+those+they+asked.%29+Levin+and+colleagues+say+their+findings+%E2%80%9Cilluminate+fundamental+tensions+and+convergences+in+contemporary+understandings+of+life%E2%80%9D+%E2%80%94+a+polite+way+of+saying+no+one+agrees+about+what+the+heck+life+is.+The+matter+gets+even+thornier%3A+We+don%E2%80%99t+even+agree+on+what+the+question+means.+For+example%2C+NASA+feels+the+need+to+define+life+because+it+is+interested+in+exploring+other+worlds%2C+such+as+Mars%2C+Jupiter%E2%80%99s+moon+Europa%2C+and+Saturn%E2%80%99s+moon+Titan%2C+for+signs+of+it.+The+U.S.+space+agency+says+life+is+%E2%80%9Ca+self-sustaining+chemical+system+capable+of+Darwinian+evolution.%E2%80%9D+But+this+definition+cannot+be+comprehensive.+A+mule+is+incapable+of+Darwinian+evolution+because+it+is+unable+to+breed%2C+yet+no+one+doubts+that+a+mule+is+alive.+So+are+we+talking+here+about+the+nature+of+all+life+as+we+know+it+%E2%80%94+say%2C+the+life+found+within+the+Earth%E2%80%99s+biosphere%3F+Or+are+we+asking+what+makes+an+individual+organism+different+from+a+rock%3F+Both+are+good+questions%2C+but+they+are+not+the+same+question.+From+Big+Think.&s=q997888-522-story-45diev"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=68+ways+to+define+life.+SpudCells+%E2%80%94+the+oddly+named%2C+synthetic+cell-like+entities+made+in+a+lab+at+the+University+of+Minnesota+%E2%80%94+can+grow%2C+replicate+their+genes%2C+and+divide+into+something+like+copies+of+themselves.+Yet+no+one+really+thinks+SpudCells+are+alive+%E2%80%94+they+don%E2%80%99t+represent+the+creation+of+life+from+scratch.+But+why+not%3F+What+more+do+you+have+to+do+to+be+considered+a+living+organism%3F+The+disconcerting+truth+is+that+no+one+really+knows.+Ask+a+bunch+of+folks+who+have+pondered+the+question+%E2%80%9CWhat+is+life%3F%E2%80%9D+to+define+it%2C+and+you+will+get+as+many+definitions+as+you+do+responses.+That%E2%80%99s+not+hyperbole%3B+biologist+Michael+Levin+and+his+colleagues+did+precisely+that+recently+%2C+and+they+obtained+that+result.+%28Full+disclosure%3A+I+was+one+of+those+they+asked.%29+Levin+and+colleagues+say+their+findings+%E2%80%9Cilluminate+fundamental+tensions+and+convergences+in+contemporary+understandings+of+life%E2%80%9D+%E2%80%94+a+polite+way+of+saying+no+one+agrees+about+what+the+heck+life+is.+The+matter+gets+even+thornier%3A+We+don%E2%80%99t+even+agree+on+what+the+question+means.+For+example%2C+NASA+feels+the+need+to+define+life+because+it+is+interested+in+exploring+other+worlds%2C+such+as+Mars%2C+Jupiter%E2%80%99s+moon+Europa%2C+and+Saturn%E2%80%99s+moon+Titan%2C+for+signs+of+it.+The+U.S.+space+agency+says+life+is+%E2%80%9Ca+self-sustaining+chemical+system+capable+of+Darwinian+evolution.%E2%80%9D+But+this+definition+cannot+be+comprehensive.+A+mule+is+incapable+of+Darwinian+evolution+because+it+is+unable+to+breed%2C+yet+no+one+doubts+that+a+mule+is+alive.+So+are+we+talking+here+about+the+nature+of+all+life+as+we+know+it+%E2%80%94+say%2C+the+life+found+within+the+Earth%E2%80%99s+biosphere%3F+Or+are+we+asking+what+makes+an+individual+organism+different+from+a+rock%3F+Both+are+good+questions%2C+but+they+are+not+the+same+question.+From+Big+Think.&s=q997888-524-story-45diev"
     },
     {
-      "id": "q997888-524-intro",
+      "id": "q997888-526-intro",
       "kind": "intro",
       "blockKey": "kc-stage",
       "category": "performance",
       "title": "The Marquee",
       "headline": "The Marquee",
       "source": "KC Tech Radio",
-      "script": "Time to check The Marquee: the plays, musicals, and stand-up worth leaving the bunker for.",
-      "estSeconds": 7,
+      "script": "Now, The Marquee, on KC Tech Radio. Kansas City stages and comedy rooms, read straight off the venue calendars, because a night out beats another night of scrolling. Here is what is playing.",
+      "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Time+to+check+The+Marquee%3A+the+plays%2C+musicals%2C+and+stand-up+worth+leaving+the+bunker+for.&s=q997888-524-intro"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Now%2C+The+Marquee%2C+on+KC+Tech+Radio.+Kansas+City+stages+and+comedy+rooms%2C+read+straight+off+the+venue+calendars%2C+because+a+night+out+beats+another+night+of+scrolling.+Here+is+what+is+playing.&s=q997888-526-intro"
     },
     {
-      "id": "q997888-525-performance-12497lk",
+      "id": "q997888-527-performance-12497lk",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -4996,13 +5011,13 @@
       "startDate": "2026-11-10",
       "endDate": "2026-12-31",
       "eventDate": "2026-12-02",
-      "script": "On stage: The Pigeon Gets a Big Time Holiday Extravaganza! at The Coterie Theatre, now playing through Thursday, December 31. Mo Willems' Pigeon tries to run the holidays single-handedly and learns he cannot do it alone. Silly songs and big laughs for young kids and their grown-ups.",
+      "script": "Curtain up: The Pigeon Gets a Big Time Holiday Extravaganza! at The Coterie Theatre, now playing through Thursday, December 31. Mo Willems' Pigeon tries to run the holidays single-handedly and learns he cannot do it alone. Silly songs and big laughs for young kids and their grown-ups.",
       "estSeconds": 21,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+stage%3A+The+Pigeon+Gets+a+Big+Time+Holiday+Extravaganza%21+at+The+Coterie+Theatre%2C+now+playing+through+Thursday%2C+December+31.+Mo+Willems%27+Pigeon+tries+to+run+the+holidays+single-handedly+and+learns+he+cannot+do+it+alone.+Silly+songs+and+big+laughs+for+young+kids+and+their+grown-ups.&s=q997888-525-performance-12497lk"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Curtain+up%3A+The+Pigeon+Gets+a+Big+Time+Holiday+Extravaganza%21+at+The+Coterie+Theatre%2C+now+playing+through+Thursday%2C+December+31.+Mo+Willems%27+Pigeon+tries+to+run+the+holidays+single-handedly+and+learns+he+cannot+do+it+alone.+Silly+songs+and+big+laughs+for+young+kids+and+their+grown-ups.&s=q997888-527-performance-12497lk"
     },
     {
-      "id": "q997888-526-performance-eo1yn",
+      "id": "q997888-528-performance-eo1yn",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -5015,13 +5030,13 @@
       "startDate": "2026-11-19",
       "endDate": "2027-01-31",
       "eventDate": "2026-12-02",
-      "script": "From the theatre beat: Always... Patsy Cline at New Theatre & Restaurant, now playing through Sunday, January 31. Dinner-theatre favorite: superfan Louise tells how she met Patsy Cline, woven through 27 songs including 'Crazy,' 'I Fall to Pieces' and 'Walkin' After Midnight,' all over dinner.",
-      "estSeconds": 20,
+      "script": "On the boards: Always... Patsy Cline at New Theatre & Restaurant, now playing through Sunday, January 31. Dinner-theatre favorite: superfan Louise tells how she met Patsy Cline, woven through 27 songs including 'Crazy,' 'I Fall to Pieces' and 'Walkin' After Midnight,' all over dinner.",
+      "estSeconds": 19,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=From+the+theatre+beat%3A+Always...+Patsy+Cline+at+New+Theatre+%26+Restaurant%2C+now+playing+through+Sunday%2C+January+31.+Dinner-theatre+favorite%3A+superfan+Louise+tells+how+she+met+Patsy+Cline%2C+woven+through+27+songs+including+%27Crazy%2C%27+%27I+Fall+to+Pieces%27+and+%27Walkin%27+After+Midnight%2C%27+all+over+dinner.&s=q997888-526-performance-eo1yn"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+the+boards%3A+Always...+Patsy+Cline+at+New+Theatre+%26+Restaurant%2C+now+playing+through+Sunday%2C+January+31.+Dinner-theatre+favorite%3A+superfan+Louise+tells+how+she+met+Patsy+Cline%2C+woven+through+27+songs+including+%27Crazy%2C%27+%27I+Fall+to+Pieces%27+and+%27Walkin%27+After+Midnight%2C%27+all+over+dinner.&s=q997888-528-performance-eo1yn"
     },
     {
-      "id": "q997888-527-performance-12y4v6i",
+      "id": "q997888-529-performance-12y4v6i",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -5034,13 +5049,13 @@
       "startDate": "2026-11-21",
       "endDate": "2026-12-24",
       "eventDate": "2026-12-02",
-      "script": "On the boards: A Christmas Carol at KC Rep, now playing through Thursday, December 24. KC Rep's beloved holiday tradition: Ebenezer Scrooge, three ghosts and a big-hearted redemption story. The classic Dickens tale staged for the whole family.",
+      "script": "From the theatre beat: A Christmas Carol at KC Rep, now playing through Thursday, December 24. KC Rep's beloved holiday tradition: Ebenezer Scrooge, three ghosts and a big-hearted redemption story. The classic Dickens tale staged for the whole family.",
       "estSeconds": 17,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+the+boards%3A+A+Christmas+Carol+at+KC+Rep%2C+now+playing+through+Thursday%2C+December+24.+KC+Rep%27s+beloved+holiday+tradition%3A+Ebenezer+Scrooge%2C+three+ghosts+and+a+big-hearted+redemption+story.+The+classic+Dickens+tale+staged+for+the+whole+family.&s=q997888-527-performance-12y4v6i"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=From+the+theatre+beat%3A+A+Christmas+Carol+at+KC+Rep%2C+now+playing+through+Thursday%2C+December+24.+KC+Rep%27s+beloved+holiday+tradition%3A+Ebenezer+Scrooge%2C+three+ghosts+and+a+big-hearted+redemption+story.+The+classic+Dickens+tale+staged+for+the+whole+family.&s=q997888-529-performance-12y4v6i"
     },
     {
-      "id": "q997888-528-performance-1387mdg",
+      "id": "q997888-530-performance-1387mdg",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -5053,13 +5068,13 @@
       "startDate": "2026-12-02",
       "endDate": "2026-12-13",
       "eventDate": "2026-12-02",
-      "script": "Curtain up: The Phantom of the Opera at Kansas City Music Hall, now playing through Sunday, December 13. Andrew Lloyd Webber's gothic blockbuster: a masked composer haunts the Paris Opera and falls for young singer Christine.",
+      "script": "On the boards: The Phantom of the Opera at Kansas City Music Hall, now playing through Sunday, December 13. Andrew Lloyd Webber's gothic blockbuster: a masked composer haunts the Paris Opera and falls for young singer Christine.",
       "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Curtain+up%3A+The+Phantom+of+the+Opera+at+Kansas+City+Music+Hall%2C+now+playing+through+Sunday%2C+December+13.+Andrew+Lloyd+Webber%27s+gothic+blockbuster%3A+a+masked+composer+haunts+the+Paris+Opera+and+falls+for+young+singer+Christine.&s=q997888-528-performance-1387mdg"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+the+boards%3A+The+Phantom+of+the+Opera+at+Kansas+City+Music+Hall%2C+now+playing+through+Sunday%2C+December+13.+Andrew+Lloyd+Webber%27s+gothic+blockbuster%3A+a+masked+composer+haunts+the+Paris+Opera+and+falls+for+young+singer+Christine.&s=q997888-530-performance-1387mdg"
     },
     {
-      "id": "q997888-529-performance-er7gm",
+      "id": "q997888-531-performance-er7gm",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -5072,13 +5087,13 @@
       "startDate": "2026-12-03",
       "endDate": "2026-12-05",
       "eventDate": "2026-12-03",
-      "script": "For a laugh: Ron Funches at The Comedy Club of Kansas City, Thursday, December 3, Thu 7:00 PM · Fri & Sat 6:00 & 8:30 PM. The gentle giant of comedy, voice of Cooper in Trolls and a Bob's Burgers regular, with a soft delivery and joyful, weird takes on fatherhood, gaming and kindness. Lovably offbeat.",
-      "estSeconds": 25,
+      "script": "Comedy pick: Ron Funches at The Comedy Club of Kansas City, Thursday, December 3, Thu 7:00 PM · Fri & Sat 6:00 & 8:30 PM. The gentle giant of comedy, voice of Cooper in Trolls and a Bob's Burgers regular, with a soft delivery and joyful, weird takes on fatherhood, gaming and kindness. Lovably offbeat.",
+      "estSeconds": 24,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+a+laugh%3A+Ron+Funches+at+The+Comedy+Club+of+Kansas+City%2C+Thursday%2C+December+3%2C+Thu+7%3A00+PM+%C2%B7+Fri+%26+Sat+6%3A00+%26+8%3A30+PM.+The+gentle+giant+of+comedy%2C+voice+of+Cooper+in+Trolls+and+a+Bob%27s+Burgers+regular%2C+with+a+soft+delivery+and+joyful%2C+weird+takes+on+fatherhood%2C+gaming+and+kindness.+Lovably+offbeat.&s=q997888-529-performance-er7gm"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Comedy+pick%3A+Ron+Funches+at+The+Comedy+Club+of+Kansas+City%2C+Thursday%2C+December+3%2C+Thu+7%3A00+PM+%C2%B7+Fri+%26+Sat+6%3A00+%26+8%3A30+PM.+The+gentle+giant+of+comedy%2C+voice+of+Cooper+in+Trolls+and+a+Bob%27s+Burgers+regular%2C+with+a+soft+delivery+and+joyful%2C+weird+takes+on+fatherhood%2C+gaming+and+kindness.+Lovably+offbeat.&s=q997888-531-performance-er7gm"
     },
     {
-      "id": "q997888-530-performance-cmyvzl",
+      "id": "q997888-532-performance-cmyvzl",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -5091,13 +5106,13 @@
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
       "eventDate": "2026-12-03",
-      "script": "Stand-up alert: Training Center Fall 2026 Showcase at The Bird Comedy Theater, Thursday, December 3, 7:00 PM. Students from The Bird's improv classes show what they have learned. A raw, supportive graduation show that is often surprisingly funny.",
+      "script": "Comedy pick: Training Center Fall 2026 Showcase at The Bird Comedy Theater, Thursday, December 3, 7:00 PM. Students from The Bird's improv classes show what they have learned. A raw, supportive graduation show that is often surprisingly funny.",
       "estSeconds": 17,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Stand-up+alert%3A+Training+Center+Fall+2026+Showcase+at+The+Bird+Comedy+Theater%2C+Thursday%2C+December+3%2C+7%3A00+PM.+Students+from+The+Bird%27s+improv+classes+show+what+they+have+learned.+A+raw%2C+supportive+graduation+show+that+is+often+surprisingly+funny.&s=q997888-530-performance-cmyvzl"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Comedy+pick%3A+Training+Center+Fall+2026+Showcase+at+The+Bird+Comedy+Theater%2C+Thursday%2C+December+3%2C+7%3A00+PM.+Students+from+The+Bird%27s+improv+classes+show+what+they+have+learned.+A+raw%2C+supportive+graduation+show+that+is+often+surprisingly+funny.&s=q997888-532-performance-cmyvzl"
     },
     {
-      "id": "q997888-531-story-1pdsi26",
+      "id": "q997888-533-story-1pdsi26",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -5109,10 +5124,10 @@
       "script": "Manhattan woman dies after rollover crash in Pottawatomie County. A Manhattan woman is dead following a crash in Pottawatomie County Monday night. From KSNT Topeka.",
       "estSeconds": 11,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Manhattan+woman+dies+after+rollover+crash+in+Pottawatomie+County.+A+Manhattan+woman+is+dead+following+a+crash+in+Pottawatomie+County+Monday+night.+From+KSNT+Topeka.&s=q997888-531-story-1pdsi26"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Manhattan+woman+dies+after+rollover+crash+in+Pottawatomie+County.+A+Manhattan+woman+is+dead+following+a+crash+in+Pottawatomie+County+Monday+night.+From+KSNT+Topeka.&s=q997888-533-story-1pdsi26"
     },
     {
-      "id": "q997888-532-station-id",
+      "id": "q997888-534-station-id",
       "kind": "jingle",
       "blockKey": "station-id",
       "category": "station",
@@ -5125,7 +5140,7 @@
       "voice": "en-US-ChristopherNeural"
     },
     {
-      "id": "q997888-533-jingle",
+      "id": "q997888-535-jingle",
       "kind": "jingle",
       "blockKey": "station-id",
       "category": "station",
@@ -5138,20 +5153,20 @@
       "voice": "en-US-ChristopherNeural"
     },
     {
-      "id": "q997888-534-intro",
+      "id": "q997888-536-intro",
       "kind": "intro",
       "blockKey": "kc-music",
       "category": "music",
       "title": "The Wasteland Jukebox",
       "headline": "The Wasteland Jukebox",
       "source": "KC Tech Radio",
-      "script": "Time to feed the Wasteland Jukebox: Kansas City live music, from dive bars to the big rooms, read straight off the venue calendars.",
-      "estSeconds": 10,
+      "script": "The Wasteland Jukebox. Somewhere tonight there is a drummer earning every penny the hard way. This is where, and when.",
+      "estSeconds": 9,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Time+to+feed+the+Wasteland+Jukebox%3A+Kansas+City+live+music%2C+from+dive+bars+to+the+big+rooms%2C+read+straight+off+the+venue+calendars.&s=q997888-534-intro"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Wasteland+Jukebox.+Somewhere+tonight+there+is+a+drummer+earning+every+penny+the+hard+way.+This+is+where%2C+and+when.&s=q997888-536-intro"
     },
     {
-      "id": "q997888-535-music-z7udq8",
+      "id": "q997888-537-music-z7udq8",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -5164,13 +5179,13 @@
       "when": "Thursday, December 3",
       "eventDate": "2026-12-03",
       "musicKind": "announced",
-      "script": "Just added: TRSH at recordBar, Thursday, December 3.",
+      "script": "New on the calendar: TRSH at recordBar, Thursday, December 3.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Just+added%3A+TRSH+at+recordBar%2C+Thursday%2C+December+3.&s=q997888-535-music-z7udq8"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=New+on+the+calendar%3A+TRSH+at+recordBar%2C+Thursday%2C+December+3.&s=q997888-537-music-z7udq8"
     },
     {
-      "id": "q997888-536-music-marhct",
+      "id": "q997888-538-music-marhct",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -5183,13 +5198,13 @@
       "when": "Friday, December 4",
       "eventDate": "2026-12-04",
       "musicKind": "weekend",
-      "script": "This weekend: Agga Dagga at miniBar, Friday, December 4.",
+      "script": "For the weekend warriors: Agga Dagga at miniBar, Friday, December 4.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=This+weekend%3A+Agga+Dagga+at+miniBar%2C+Friday%2C+December+4.&s=q997888-536-music-marhct"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+the+weekend+warriors%3A+Agga+Dagga+at+miniBar%2C+Friday%2C+December+4.&s=q997888-538-music-marhct"
     },
     {
-      "id": "q997888-537-music-1mr4hw6",
+      "id": "q997888-539-music-1mr4hw6",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -5202,13 +5217,13 @@
       "when": "Friday, December 4",
       "eventDate": "2026-12-04",
       "musicKind": "weekend",
-      "script": "Coming up this weekend: Common Room at Replay Lounge, Friday, December 4.",
+      "script": "Weekend pick: Common Room at Replay Lounge, Friday, December 4.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Coming+up+this+weekend%3A+Common+Room+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997888-537-music-1mr4hw6"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Weekend+pick%3A+Common+Room+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997888-539-music-1mr4hw6"
     },
     {
-      "id": "q997888-538-music-1yh03d3",
+      "id": "q997888-540-music-1yh03d3",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -5221,13 +5236,13 @@
       "when": "Friday, December 4",
       "eventDate": "2026-12-04",
       "musicKind": "weekend",
-      "script": "Weekend pick: Doobie NM at Replay Lounge, Friday, December 4.",
+      "script": "For the weekend warriors: Doobie NM at Replay Lounge, Friday, December 4.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Weekend+pick%3A+Doobie+NM+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997888-538-music-1yh03d3"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+the+weekend+warriors%3A+Doobie+NM+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997888-540-music-1yh03d3"
     },
     {
-      "id": "q997888-539-music-1ddyeaf",
+      "id": "q997888-541-music-1ddyeaf",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -5240,13 +5255,13 @@
       "when": "Friday, December 4, 8:00 PM",
       "eventDate": "2026-12-04",
       "musicKind": "jazz",
-      "script": "From the jazz watch: Victor Wooten and The Wooten Brothers at Granada Theater, Friday, December 4, 8:00 PM.",
+      "script": "For the jazz heads: Victor Wooten and The Wooten Brothers at Granada Theater, Friday, December 4, 8:00 PM.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=From+the+jazz+watch%3A+Victor+Wooten+and+The+Wooten+Brothers+at+Granada+Theater%2C+Friday%2C+December+4%2C+8%3A00+PM.&s=q997888-539-music-1ddyeaf"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+the+jazz+heads%3A+Victor+Wooten+and+The+Wooten+Brothers+at+Granada+Theater%2C+Friday%2C+December+4%2C+8%3A00+PM.&s=q997888-541-music-1ddyeaf"
     },
     {
-      "id": "q997888-540-music-73wt79",
+      "id": "q997888-542-music-73wt79",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -5259,13 +5274,13 @@
       "when": "Friday, December 4, 8:30 PM and 10:00 PM",
       "eventDate": "2026-12-04",
       "musicKind": "jazz",
-      "script": "For the jazz heads: Eboni Fondren at The Blue Room, Friday, December 4, 8:30 PM and 10:00 PM.",
-      "estSeconds": 8,
+      "script": "And for the big band faithful: Eboni Fondren at The Blue Room, Friday, December 4, 8:30 PM and 10:00 PM.",
+      "estSeconds": 9,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+the+jazz+heads%3A+Eboni+Fondren+at+The+Blue+Room%2C+Friday%2C+December+4%2C+8%3A30+PM+and+10%3A00+PM.&s=q997888-540-music-73wt79"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=And+for+the+big+band+faithful%3A+Eboni+Fondren+at+The+Blue+Room%2C+Friday%2C+December+4%2C+8%3A30+PM+and+10%3A00+PM.&s=q997888-542-music-73wt79"
     },
     {
-      "id": "q997888-543-story-1qudu92",
+      "id": "q997888-545-story-1qudu92",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -5277,10 +5292,10 @@
       "script": "GOP senator says Lutnick pulled out of scheduled hearing. Commerce Secretary Howard Lutnick is “no longer willing” to testify before Congress next week about his agency’s role in regulating advanced AI chip sales, a topic that has come under intense scrutiny amid the evolving Nvidia scandal, according to Sen. John Kennedy (R-La.). From The Hill.",
       "estSeconds": 24,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=GOP+senator+says+Lutnick+pulled+out+of+scheduled+hearing.+Commerce+Secretary+Howard+Lutnick+is+%E2%80%9Cno+longer+willing%E2%80%9D+to+testify+before+Congress+next+week+about+his+agency%E2%80%99s+role+in+regulating+advanced+AI+chip+sales%2C+a+topic+that+has+come+under+intense+scrutiny+amid+the+evolving+Nvidia+scandal%2C+according+to+Sen.+John+Kennedy+%28R-La.%29.+From+The+Hill.&s=q997888-543-story-1qudu92"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=GOP+senator+says+Lutnick+pulled+out+of+scheduled+hearing.+Commerce+Secretary+Howard+Lutnick+is+%E2%80%9Cno+longer+willing%E2%80%9D+to+testify+before+Congress+next+week+about+his+agency%E2%80%99s+role+in+regulating+advanced+AI+chip+sales%2C+a+topic+that+has+come+under+intense+scrutiny+amid+the+evolving+Nvidia+scandal%2C+according+to+Sen.+John+Kennedy+%28R-La.%29.+From+The+Hill.&s=q997888-545-story-1qudu92"
     },
     {
-      "id": "q997888-545-story-1bemjmb",
+      "id": "q997888-547-story-1bemjmb",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -5292,22 +5307,7 @@
       "script": "Dole Packaged Foods to close plants to streamline supply chain. The company, owned by Japan-based Itochu, will shutter, two California facilities next March, resulting in more than 400 layoffs. From Supply Chain Dive.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Dole+Packaged+Foods+to+close+plants+to+streamline+supply+chain.+The+company%2C+owned+by+Japan-based+Itochu%2C+will+shutter%2C+two+California+facilities+next+March%2C+resulting+in+more+than+400+layoffs.+From+Supply+Chain+Dive.&s=q997888-545-story-1bemjmb"
-    },
-    {
-      "id": "q997888-547-story-nhud88",
-      "kind": "story",
-      "blockKey": "business-headlines",
-      "category": "business",
-      "mixBand": "tech",
-      "title": "Business & Markets",
-      "headline": "XPO sets eyes on growth through greater AI use",
-      "source": "Transport Dive",
-      "link": "https://www.truckingdive.com/news/xpo-sets-eyes-on-growth-through-greater-ai-use/875899/",
-      "script": "XPO sets eyes on growth through greater AI use. Opportunities to boost efficiencies around the company with the tech are still ;in the very early innings, Chief Strategy Officer Ali Faghri said. From Transport Dive.",
-      "estSeconds": 15,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=XPO+sets+eyes+on+growth+through+greater+AI+use.+Opportunities+to+boost+efficiencies+around+the+company+with+the+tech+are+still+%3Bin+the+very+early+innings%2C+Chief+Strategy+Officer+Ali+Faghri+said.+From+Transport+Dive.&s=q997888-547-story-nhud88"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Dole+Packaged+Foods+to+close+plants+to+streamline+supply+chain.+The+company%2C+owned+by+Japan-based+Itochu%2C+will+shutter%2C+two+California+facilities+next+March%2C+resulting+in+more+than+400+layoffs.+From+Supply+Chain+Dive.&s=q997888-547-story-1bemjmb"
     },
     {
       "id": "q997888-549-story-1tu5vv8",
@@ -5325,7 +5325,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Controlled+burns+to+be+conducted+at+Sedgwick+County+Park.+The+burns+are+being+conducted+to+eliminate+overgrowth+and+weeds+on+the+property%2C+with+the+shorelines+and+sledding+hill+serving+as+the+main+target+area.+From+KSN+Wichita.&s=q997888-549-story-1tu5vv8"
     },
     {
-      "id": "q997888-551-story-b6fd3o",
+      "id": "q997888-551-story-nhud88",
+      "kind": "story",
+      "blockKey": "business-headlines",
+      "category": "business",
+      "mixBand": "tech",
+      "title": "Business & Markets",
+      "headline": "XPO sets eyes on growth through greater AI use",
+      "source": "Transport Dive",
+      "link": "https://www.truckingdive.com/news/xpo-sets-eyes-on-growth-through-greater-ai-use/875899/",
+      "script": "XPO sets eyes on growth through greater AI use. Opportunities to boost efficiencies around the company with the tech are still ;in the very early innings, Chief Strategy Officer Ali Faghri said. From Transport Dive.",
+      "estSeconds": 15,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=XPO+sets+eyes+on+growth+through+greater+AI+use.+Opportunities+to+boost+efficiencies+around+the+company+with+the+tech+are+still+%3Bin+the+very+early+innings%2C+Chief+Strategy+Officer+Ali+Faghri+said.+From+Transport+Dive.&s=q997888-551-story-nhud88"
+    },
+    {
+      "id": "q997888-553-story-b6fd3o",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -5337,10 +5352,10 @@
       "script": "age and post-quantum cryptography. Comments. From Lobsters.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=age+and+post-quantum+cryptography.+Comments.+From+Lobsters.&s=q997888-551-story-b6fd3o"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=age+and+post-quantum+cryptography.+Comments.+From+Lobsters.&s=q997888-553-story-b6fd3o"
     },
     {
-      "id": "q997888-553-story-5yqv2b",
+      "id": "q997888-555-story-5yqv2b",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -5352,10 +5367,10 @@
       "script": "ADM turns to biotechnology to navigate protein supply risks. The Archer-Daniels-Midland Company is undertaking multiple projects, such as formulating whey protein substitutes, to ensure more reliable supply of the macronutrient. From Supply Chain Dive.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=ADM+turns+to+biotechnology+to+navigate+protein+supply+risks.+The+Archer-Daniels-Midland+Company+is+undertaking+multiple+projects%2C+such+as+formulating+whey+protein+substitutes%2C+to+ensure+more+reliable+supply+of+the+macronutrient.+From+Supply+Chain+Dive.&s=q997888-553-story-5yqv2b"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=ADM+turns+to+biotechnology+to+navigate+protein+supply+risks.+The+Archer-Daniels-Midland+Company+is+undertaking+multiple+projects%2C+such+as+formulating+whey+protein+substitutes%2C+to+ensure+more+reliable+supply+of+the+macronutrient.+From+Supply+Chain+Dive.&s=q997888-555-story-5yqv2b"
     },
     {
-      "id": "q997888-555-story-1v5htsm",
+      "id": "q997888-557-story-1v5htsm",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -5367,10 +5382,10 @@
       "script": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools. The FBI launched a national cybersecurity campaign Monday focused on how quickly attackers can gain control of computer systems and how organizations can contain an intrusion without interrupting essential services. The effort, called Countershift , follows the FBI’s warning earlier this month about ARTEX, an artificial intelligence tool that has helped attackers gain elevated access in organizations and been responsible for several security incidents in the past few weeks. The FBI said in its advisory that multiple groups had used it in attacks since at least August. The 90-day campaign builds on the bureau’s Operation Winter Shield and covers six developments, including stolen software credentials, tampered updates, impersonation, the risks of connecting AI tools to sensitive systems and outages that disable recovery systems. In a video introducing the campaign, Brett Leatherman, the assistant director of the bureau’s Cyber Division, said attackers using ARTEX went from targeting an organization to gaining privileged access in less than three hours. The announcement did not say how common that timetable was. “No defense stops every intrusion. So, if you suspect one, contact your local FBI field office or report it at ic3.gov ,” Leatherman says in the video. “The sooner we hear from you, the sooner we can warn others and go after the people responsible.” The recent breaches at the CIA , Department of Treasury and the nonprofit College Board have all been linked to use of ARTEX. From CyberScoop.",
       "estSeconds": 102,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=FBI%E2%80%99s+Countershift+cyber+campaign+focuses+on+thwarting+attackers%E2%80%99+use+of+AI+tools.+The+FBI+launched+a+national+cybersecurity+campaign+Monday+focused+on+how+quickly+attackers+can+gain+control+of+computer+systems+and+how+organizations+can+contain+an+intrusion+without+interrupting+essential+services.+The+effort%2C+called+Countershift+%2C+follows+the+FBI%E2%80%99s+warning+earlier+this+month+about+ARTEX%2C+an+artificial+intelligence+tool+that+has+helped+attackers+gain+elevated+access+in+organizations+and+been+responsible+for+several+security+incidents+in+the+past+few+weeks.+The+FBI+said+in+its+advisory+that+multiple+groups+had+used+it+in+attacks+since+at+least+August.+The+90-day+campaign+builds+on+the+bureau%E2%80%99s+Operation+Winter+Shield+and+covers+six+developments%2C+including+stolen+software+credentials%2C+tampered+updates%2C+impersonation%2C+the+risks+of+connecting+AI+tools+to+sensitive+systems+and+outages+that+disable+recovery+systems.+In+a+video+introducing+the+campaign%2C+Brett+Leatherman%2C+the+assistant+director+of+the+bureau%E2%80%99s+Cyber+Division%2C+said+attackers+using+ARTEX+went+from+targeting+an+organization+to+gaining+privileged+access+in+less+than+three+hours.+The+announcement+did+not+say+how+common+that+timetable+was.+%E2%80%9CNo+defense+stops+every+intrusion.+So%2C+if+you+suspect+one%2C+contact+your+local+FBI+field+office+or+report+it+at+ic3.gov+%2C%E2%80%9D+Leatherman+says+in+the+video.+%E2%80%9CThe+sooner+we+hear+from+you%2C+the+sooner+we+can+warn+others+and+go+after+the+people+responsible.%E2%80%9D+The+recent+breaches+at+the+CIA+%2C+Department+of+Treasury+and+the+nonprofit+College+Board+have+all+been+linked+to+use+of+ARTEX.+From+CyberScoop.&s=q997888-555-story-1v5htsm"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=FBI%E2%80%99s+Countershift+cyber+campaign+focuses+on+thwarting+attackers%E2%80%99+use+of+AI+tools.+The+FBI+launched+a+national+cybersecurity+campaign+Monday+focused+on+how+quickly+attackers+can+gain+control+of+computer+systems+and+how+organizations+can+contain+an+intrusion+without+interrupting+essential+services.+The+effort%2C+called+Countershift+%2C+follows+the+FBI%E2%80%99s+warning+earlier+this+month+about+ARTEX%2C+an+artificial+intelligence+tool+that+has+helped+attackers+gain+elevated+access+in+organizations+and+been+responsible+for+several+security+incidents+in+the+past+few+weeks.+The+FBI+said+in+its+advisory+that+multiple+groups+had+used+it+in+attacks+since+at+least+August.+The+90-day+campaign+builds+on+the+bureau%E2%80%99s+Operation+Winter+Shield+and+covers+six+developments%2C+including+stolen+software+credentials%2C+tampered+updates%2C+impersonation%2C+the+risks+of+connecting+AI+tools+to+sensitive+systems+and+outages+that+disable+recovery+systems.+In+a+video+introducing+the+campaign%2C+Brett+Leatherman%2C+the+assistant+director+of+the+bureau%E2%80%99s+Cyber+Division%2C+said+attackers+using+ARTEX+went+from+targeting+an+organization+to+gaining+privileged+access+in+less+than+three+hours.+The+announcement+did+not+say+how+common+that+timetable+was.+%E2%80%9CNo+defense+stops+every+intrusion.+So%2C+if+you+suspect+one%2C+contact+your+local+FBI+field+office+or+report+it+at+ic3.gov+%2C%E2%80%9D+Leatherman+says+in+the+video.+%E2%80%9CThe+sooner+we+hear+from+you%2C+the+sooner+we+can+warn+others+and+go+after+the+people+responsible.%E2%80%9D+The+recent+breaches+at+the+CIA+%2C+Department+of+Treasury+and+the+nonprofit+College+Board+have+all+been+linked+to+use+of+ARTEX.+From+CyberScoop.&s=q997888-557-story-1v5htsm"
     },
     {
-      "id": "q997888-557-story-1mcua3y",
+      "id": "q997888-559-story-1mcua3y",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -5382,10 +5397,10 @@
       "script": "10 things to do this month for the design and home enthusiast. Dec. 4, 5, 6: Holiday Weekend at Maypop & Marshall House Dec. 2: The Hill Antique Market Christmas Extravaganza Dec. 3: Holiday Market at the EuroTrash Atelier Dec. 5: The 19th Annual Print Bazaar on Cherokee Street Dec. 6: The Hill Night Market Now until Dec. 25: St. Charles Christmas Traditions Dec. 11: KINDLE: Wintermarkt at  The post 10 things to do this month for the design and home enthusiast appeared first on St. Louis Magazine . From St. Louis Magazine.",
       "estSeconds": 38,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=10+things+to+do+this+month+for+the+design+and+home+enthusiast.+Dec.+4%2C+5%2C+6%3A+Holiday+Weekend+at+Maypop+%26+Marshall+House+Dec.+2%3A+The+Hill+Antique+Market+Christmas+Extravaganza+Dec.+3%3A+Holiday+Market+at+the+EuroTrash+Atelier+Dec.+5%3A+The+19th+Annual+Print+Bazaar+on+Cherokee+Street+Dec.+6%3A+The+Hill+Night+Market+Now+until+Dec.+25%3A+St.+Charles+Christmas+Traditions+Dec.+11%3A+KINDLE%3A+Wintermarkt+at++The+post+10+things+to+do+this+month+for+the+design+and+home+enthusiast+appeared+first+on+St.+Louis+Magazine+.+From+St.+Louis+Magazine.&s=q997888-557-story-1mcua3y"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=10+things+to+do+this+month+for+the+design+and+home+enthusiast.+Dec.+4%2C+5%2C+6%3A+Holiday+Weekend+at+Maypop+%26+Marshall+House+Dec.+2%3A+The+Hill+Antique+Market+Christmas+Extravaganza+Dec.+3%3A+Holiday+Market+at+the+EuroTrash+Atelier+Dec.+5%3A+The+19th+Annual+Print+Bazaar+on+Cherokee+Street+Dec.+6%3A+The+Hill+Night+Market+Now+until+Dec.+25%3A+St.+Charles+Christmas+Traditions+Dec.+11%3A+KINDLE%3A+Wintermarkt+at++The+post+10+things+to+do+this+month+for+the+design+and+home+enthusiast+appeared+first+on+St.+Louis+Magazine+.+From+St.+Louis+Magazine.&s=q997888-559-story-1mcua3y"
     },
     {
-      "id": "q997888-559-story-10yrn9j",
+      "id": "q997888-561-story-10yrn9j",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -5397,10 +5412,10 @@
       "script": "iOS 27 gave Apple Photos a new feature photographers have long wanted. iOS 27 is packed with new features for Apple Photos, including a hidden addition photographers have long wanted: star ratings. From 9to5Mac.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=iOS+27+gave+Apple+Photos+a+new+feature+photographers+have+long+wanted.+iOS+27+is+packed+with+new+features+for+Apple+Photos%2C+including+a+hidden+addition+photographers+have+long+wanted%3A+star+ratings.+From+9to5Mac.&s=q997888-559-story-10yrn9j"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=iOS+27+gave+Apple+Photos+a+new+feature+photographers+have+long+wanted.+iOS+27+is+packed+with+new+features+for+Apple+Photos%2C+including+a+hidden+addition+photographers+have+long+wanted%3A+star+ratings.+From+9to5Mac.&s=q997888-561-story-10yrn9j"
     },
     {
-      "id": "q997888-561-story-hgf5al",
+      "id": "q997888-563-story-hgf5al",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -5412,10 +5427,10 @@
       "script": "Can parasitic wasps really get rid of clothes moths? Here’s the science. Who among us hasn’t considered releasing tens of thousands of tiny wasps in their closet to fight moths? Okay, probably most of us. But that’s what a thrift store enthusiast named Julia does in a TikTok video with over a million views. The wasps in question, Trichogramma evanescens , aren’t the ones you’ve dealt with outside. They’re tiny (a half-millimeter long) and you can buy them on Amazon —their eggs come on strips of paper you can hang in your closet. The idea is that the eggs will hatch and the tiny wasps will seek out and lay their eggs in moth eggs, preventing them from hatching and damaging your clothes. It’s the perfect fodder for a viral video, but does it actually work? I emailed David Lowenstein , a Consumer Horticulture Educator at Michigan State University, to find out. I’d found a post on Extension.org where he discussed this question, so I figured he’d be a good person to talk to. He watched the video, then told me that the premise, at least, is accurate. “The Trichogramma parasitoids she chose will lay eggs in a variety of species of moth eggs,” he told me. “I love seeing recognition for parasitoids, but the influencer’s release of parasitoid wasps in her closet is more of an experiment than a solution to the moth issue.” He then listed all the things that needed to happen in order for the wasps to find and kill moths. “The clothes moths must also be laying eggs that are present,” he stated. “Then the Trichogramma wasps need to find the moth eggs. Ideally, these wasps would have a source of sugar water in a small bowl or cup—this provides them energy. From Popular Science.",
       "estSeconds": 123,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Can+parasitic+wasps+really+get+rid+of+clothes+moths%3F+Here%E2%80%99s+the+science.+Who+among+us+hasn%E2%80%99t+considered+releasing+tens+of+thousands+of+tiny+wasps+in+their+closet+to+fight+moths%3F+Okay%2C+probably+most+of+us.+But+that%E2%80%99s+what+a+thrift+store+enthusiast+named+Julia+does+in+a+TikTok+video+with+over+a+million+views.+The+wasps+in+question%2C+Trichogramma+evanescens+%2C+aren%E2%80%99t+the+ones+you%E2%80%99ve+dealt+with+outside.+They%E2%80%99re+tiny+%28a+half-millimeter+long%29+and+you+can+buy+them+on+Amazon+%E2%80%94their+eggs+come+on+strips+of+paper+you+can+hang+in+your+closet.+The+idea+is+that+the+eggs+will+hatch+and+the+tiny+wasps+will+seek+out+and+lay+their+eggs+in+moth+eggs%2C+preventing+them+from+hatching+and+damaging+your+clothes.+It%E2%80%99s+the+perfect+fodder+for+a+viral+video%2C+but+does+it+actually+work%3F+I+emailed+David+Lowenstein+%2C+a+Consumer+Horticulture+Educator+at+Michigan+State+University%2C+to+find+out.+I%E2%80%99d+found+a+post+on+Extension.org+where+he+discussed+this+question%2C+so+I+figured+he%E2%80%99d+be+a+good+person+to+talk+to.+He+watched+the+video%2C+then+told+me+that+the+premise%2C+at+least%2C+is+accurate.+%E2%80%9CThe+Trichogramma+parasitoids+she+chose+will+lay+eggs+in+a+variety+of+species+of+moth+eggs%2C%E2%80%9D+he+told+me.+%E2%80%9CI+love+seeing+recognition+for+parasitoids%2C+but+the+influencer%E2%80%99s+release+of+parasitoid+wasps+in+her+closet+is+more+of+an+experiment+than+a+solution+to+the+moth+issue.%E2%80%9D+He+then+listed+all+the+things+that+needed+to+happen+in+order+for+the+wasps+to+find+and+kill+moths.+%E2%80%9CThe+clothes+moths+must+also+be+laying+eggs+that+are+present%2C%E2%80%9D+he+stated.+%E2%80%9CThen+the+Trichogramma+wasps+need+to+find+the+moth+eggs.+Ideally%2C+these+wasps+would+have+a+source+of+sugar+water+in+a+small+bowl+or+cup%E2%80%94this+provides+them+energy.+From+Popular+Science.&s=q997888-561-story-hgf5al"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Can+parasitic+wasps+really+get+rid+of+clothes+moths%3F+Here%E2%80%99s+the+science.+Who+among+us+hasn%E2%80%99t+considered+releasing+tens+of+thousands+of+tiny+wasps+in+their+closet+to+fight+moths%3F+Okay%2C+probably+most+of+us.+But+that%E2%80%99s+what+a+thrift+store+enthusiast+named+Julia+does+in+a+TikTok+video+with+over+a+million+views.+The+wasps+in+question%2C+Trichogramma+evanescens+%2C+aren%E2%80%99t+the+ones+you%E2%80%99ve+dealt+with+outside.+They%E2%80%99re+tiny+%28a+half-millimeter+long%29+and+you+can+buy+them+on+Amazon+%E2%80%94their+eggs+come+on+strips+of+paper+you+can+hang+in+your+closet.+The+idea+is+that+the+eggs+will+hatch+and+the+tiny+wasps+will+seek+out+and+lay+their+eggs+in+moth+eggs%2C+preventing+them+from+hatching+and+damaging+your+clothes.+It%E2%80%99s+the+perfect+fodder+for+a+viral+video%2C+but+does+it+actually+work%3F+I+emailed+David+Lowenstein+%2C+a+Consumer+Horticulture+Educator+at+Michigan+State+University%2C+to+find+out.+I%E2%80%99d+found+a+post+on+Extension.org+where+he+discussed+this+question%2C+so+I+figured+he%E2%80%99d+be+a+good+person+to+talk+to.+He+watched+the+video%2C+then+told+me+that+the+premise%2C+at+least%2C+is+accurate.+%E2%80%9CThe+Trichogramma+parasitoids+she+chose+will+lay+eggs+in+a+variety+of+species+of+moth+eggs%2C%E2%80%9D+he+told+me.+%E2%80%9CI+love+seeing+recognition+for+parasitoids%2C+but+the+influencer%E2%80%99s+release+of+parasitoid+wasps+in+her+closet+is+more+of+an+experiment+than+a+solution+to+the+moth+issue.%E2%80%9D+He+then+listed+all+the+things+that+needed+to+happen+in+order+for+the+wasps+to+find+and+kill+moths.+%E2%80%9CThe+clothes+moths+must+also+be+laying+eggs+that+are+present%2C%E2%80%9D+he+stated.+%E2%80%9CThen+the+Trichogramma+wasps+need+to+find+the+moth+eggs.+Ideally%2C+these+wasps+would+have+a+source+of+sugar+water+in+a+small+bowl+or+cup%E2%80%94this+provides+them+energy.+From+Popular+Science.&s=q997888-563-story-hgf5al"
     },
     {
-      "id": "q997888-563-story-1eyscqx",
+      "id": "q997888-565-story-1eyscqx",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -5427,10 +5442,10 @@
       "script": "Rubio indicates ongoing probe into Nvidia chip diversion to Chinese entities. Secretary of State Marco Rubio indicated on Tuesday the government is investigating the potential diversion of U.S.-made advanced AI chips to restricted countries, following mixed messaging from the Trump administration over its probe into the diversion of Nvidia’s chips. From The Hill.",
       "estSeconds": 23,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Rubio+indicates+ongoing+probe+into+Nvidia+chip+diversion+to+Chinese+entities.+Secretary+of+State+Marco+Rubio+indicated+on+Tuesday+the+government+is+investigating+the+potential+diversion+of+U.S.-made+advanced+AI+chips+to+restricted+countries%2C+following+mixed+messaging+from+the+Trump+administration+over+its+probe+into+the+diversion+of+Nvidia%E2%80%99s+chips.+From+The+Hill.&s=q997888-563-story-1eyscqx"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Rubio+indicates+ongoing+probe+into+Nvidia+chip+diversion+to+Chinese+entities.+Secretary+of+State+Marco+Rubio+indicated+on+Tuesday+the+government+is+investigating+the+potential+diversion+of+U.S.-made+advanced+AI+chips+to+restricted+countries%2C+following+mixed+messaging+from+the+Trump+administration+over+its+probe+into+the+diversion+of+Nvidia%E2%80%99s+chips.+From+The+Hill.&s=q997888-565-story-1eyscqx"
     },
     {
-      "id": "q997888-565-story-19yfnh5",
+      "id": "q997888-567-story-19yfnh5",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -5442,10 +5457,10 @@
       "script": "Batman: Arkham Shadow and 3 other top-rated games just joined Meta’s Game Pass-like service. Meta Horizon+ keeps growing, but the $7.99-per-month price is still the same. Here’s what’s new on the service. From 9to5Google.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Batman%3A+Arkham+Shadow+and+3+other+top-rated+games+just+joined+Meta%E2%80%99s+Game+Pass-like+service.+Meta+Horizon%2B+keeps+growing%2C+but+the+%247.99-per-month+price+is+still+the+same.+Here%E2%80%99s+what%E2%80%99s+new+on+the+service.+From+9to5Google.&s=q997888-565-story-19yfnh5"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Batman%3A+Arkham+Shadow+and+3+other+top-rated+games+just+joined+Meta%E2%80%99s+Game+Pass-like+service.+Meta+Horizon%2B+keeps+growing%2C+but+the+%247.99-per-month+price+is+still+the+same.+Here%E2%80%99s+what%E2%80%99s+new+on+the+service.+From+9to5Google.&s=q997888-567-story-19yfnh5"
     },
     {
-      "id": "q997888-567-story-1wzan2x",
+      "id": "q997888-569-story-1wzan2x",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -5457,10 +5472,10 @@
       "script": "Russia’s VK returns to the App Store disguised as a pet app [U]. Back in June, Apple pulled VKontakte from the App Store. From 9to5Mac.",
       "estSeconds": 11,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Russia%E2%80%99s+VK+returns+to+the+App+Store+disguised+as+a+pet+app+%5BU%5D.+Back+in+June%2C+Apple+pulled+VKontakte+from+the+App+Store.+From+9to5Mac.&s=q997888-567-story-1wzan2x"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Russia%E2%80%99s+VK+returns+to+the+App+Store+disguised+as+a+pet+app+%5BU%5D.+Back+in+June%2C+Apple+pulled+VKontakte+from+the+App+Store.+From+9to5Mac.&s=q997888-569-story-1wzan2x"
     },
     {
-      "id": "q997888-569-story-1nimqow",
+      "id": "q997888-571-story-1nimqow",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -5472,7 +5487,7 @@
       "script": "Enerparc insolvency proceedings open as investor talks advance. The Hamburg District Court opened insolvency proceedings against Enerparc AG last week and appointed lawyer Stefan Denkhaus as insolvency administrator, according to a public notice. Denkhaus had previously served as provisional insolvency administrator for the Hamburg-based solar company and initiated an investor search. More than 10 nonbinding offers have been submitted, a spokesperson for the insolvency administrator told pv magazine Deutschland . A small number of bidders have been or are being selected for the second phase of the investor process. “We continue to expect to notarize the sale of the solar park portfolios, the project pipeline and stakes in, for example, the non-insolvent subsidiaries Sunnic Lighthouse and Enerparc Service, in December 2026,” said the spokesperson. The insolvency administrator declined to comment on individual media reports. Bloomberg, citing people familiar with the matter, reported that French energy company TotalEnergies could acquire Enerparc, a Hamburg-based solar project developer and independent power producer. Negotiations were reportedly advanced but could still fall through. Preparations for a debtor-in-possession loan began in October. The financing is intended to fund business operations until an investor takes over. Employee insolvency benefits, which covered staff salaries for three months, ended with the conclusion of the provisional insolvency proceedings. The spokesperson said Enerparc AG had resumed paying all employee salaries from the date formal insolvency proceedings opened and that payments were secure. The source of the funds was not initially disclosed. From PV Magazine.",
       "estSeconds": 100,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Enerparc+insolvency+proceedings+open+as+investor+talks+advance.+The+Hamburg+District+Court+opened+insolvency+proceedings+against+Enerparc+AG+last+week+and+appointed+lawyer+Stefan+Denkhaus+as+insolvency+administrator%2C+according+to+a+public+notice.+Denkhaus+had+previously+served+as+provisional+insolvency+administrator+for+the+Hamburg-based+solar+company+and+initiated+an+investor+search.+More+than+10+nonbinding+offers+have+been+submitted%2C+a+spokesperson+for+the+insolvency+administrator+told+pv+magazine+Deutschland+.+A+small+number+of+bidders+have+been+or+are+being+selected+for+the+second+phase+of+the+investor+process.+%E2%80%9CWe+continue+to+expect+to+notarize+the+sale+of+the+solar+park+portfolios%2C+the+project+pipeline+and+stakes+in%2C+for+example%2C+the+non-insolvent+subsidiaries+Sunnic+Lighthouse+and+Enerparc+Service%2C+in+December+2026%2C%E2%80%9D+said+the+spokesperson.+The+insolvency+administrator+declined+to+comment+on+individual+media+reports.+Bloomberg%2C+citing+people+familiar+with+the+matter%2C+reported+that+French+energy+company+TotalEnergies+could+acquire+Enerparc%2C+a+Hamburg-based+solar+project+developer+and+independent+power+producer.+Negotiations+were+reportedly+advanced+but+could+still+fall+through.+Preparations+for+a+debtor-in-possession+loan+began+in+October.+The+financing+is+intended+to+fund+business+operations+until+an+investor+takes+over.+Employee+insolvency+benefits%2C+which+covered+staff+salaries+for+three+months%2C+ended+with+the+conclusion+of+the+provisional+insolvency+proceedings.+The+spokesperson+said+Enerparc+AG+had+resumed+paying+all+employee+salaries+from+the+date+formal+insolvency+proceedings+opened+and+that+payments+were+secure.+The+source+of+the+funds+was+not+initially+disclosed.+From+PV+Magazine.&s=q997888-569-story-1nimqow"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Enerparc+insolvency+proceedings+open+as+investor+talks+advance.+The+Hamburg+District+Court+opened+insolvency+proceedings+against+Enerparc+AG+last+week+and+appointed+lawyer+Stefan+Denkhaus+as+insolvency+administrator%2C+according+to+a+public+notice.+Denkhaus+had+previously+served+as+provisional+insolvency+administrator+for+the+Hamburg-based+solar+company+and+initiated+an+investor+search.+More+than+10+nonbinding+offers+have+been+submitted%2C+a+spokesperson+for+the+insolvency+administrator+told+pv+magazine+Deutschland+.+A+small+number+of+bidders+have+been+or+are+being+selected+for+the+second+phase+of+the+investor+process.+%E2%80%9CWe+continue+to+expect+to+notarize+the+sale+of+the+solar+park+portfolios%2C+the+project+pipeline+and+stakes+in%2C+for+example%2C+the+non-insolvent+subsidiaries+Sunnic+Lighthouse+and+Enerparc+Service%2C+in+December+2026%2C%E2%80%9D+said+the+spokesperson.+The+insolvency+administrator+declined+to+comment+on+individual+media+reports.+Bloomberg%2C+citing+people+familiar+with+the+matter%2C+reported+that+French+energy+company+TotalEnergies+could+acquire+Enerparc%2C+a+Hamburg-based+solar+project+developer+and+independent+power+producer.+Negotiations+were+reportedly+advanced+but+could+still+fall+through.+Preparations+for+a+debtor-in-possession+loan+began+in+October.+The+financing+is+intended+to+fund+business+operations+until+an+investor+takes+over.+Employee+insolvency+benefits%2C+which+covered+staff+salaries+for+three+months%2C+ended+with+the+conclusion+of+the+provisional+insolvency+proceedings.+The+spokesperson+said+Enerparc+AG+had+resumed+paying+all+employee+salaries+from+the+date+formal+insolvency+proceedings+opened+and+that+payments+were+secure.+The+source+of+the+funds+was+not+initially+disclosed.+From+PV+Magazine.&s=q997888-571-story-1nimqow"
     }
   ]
 }
