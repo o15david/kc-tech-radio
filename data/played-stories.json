@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T07:47:12.220Z",
- "lastSyncBucket": 997886,
- "lastSyncCarryInSeconds": 84.60000000000127,
+ "updatedAt": "2026-12-02T08:03:53.734Z",
+ "lastSyncBucket": 997887,
+ "lastSyncCarryInSeconds": 37.80000000000132,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -108409,6 +108409,396 @@
    "key": "q997886-44-story-1qad5ym",
    "firstQueuedAtMs": 1796196461000,
    "playedAtMs": 1796196461000
+  },
+  {
+   "key": "74581698",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253364",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133578",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75976",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/huang-tells-congress-he-didnt-believe-affair-partner-was-chinese-spy",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "75afae57-e2ee-474b-b7e8-19f6bd6b316e",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "TPER6JN3N08W00",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://lobste.rs/s/jim9kp",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.inc.com/moses-jeanfrancois/tried-to-revive-radioshack-pier-1-now-entrepreneurs-must-pay-sec-6-million-dollars/91443821",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.nextgov.com/artificial-intelligence/2026/12/salesforce-debuts-platform-allow-agencies-build-ai-models-they-control/417478/",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253069",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650570/chaotic-rollout-anthropic-cryptographic-breakthrough",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129370",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91647790/russian-exile-mikhail-kokorich-destinus-ukraine",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3235637",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164849",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "07b395d8-f008-4b7b-9a4b-2bfc8da91170",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://thehill.com/?p=6252756",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387220",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197381",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://yaleclimateconnections.org/?p=145438",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/a-30-year-movie-of-tychos-supernovas-expanding-blast-wave",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084947",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "28b88dc7-21e9-46a4-ae6c-24c36a04ee54",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.inc.com/marc-berman/michael-caine-dead-93-obituary/91444812",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313745",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "ae03765d-ea8c-4649-92ac-cbb4c4980bb3",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/news-wrap-powerful-storm-brings-flash-floods-to-southern-california",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.krcu.org/news/2026-12-01/cape-girardeau-hosts-christmas-and-holiday-events-to-ring-in-the-season",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.engadget.com/2332495/heres-the-first-trailer-for-the-live-action-voltron-movie-coming-to-prime-video-may-5/",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.inc.com/aaron-mok/anthropics-encryption-discovery-sparked-rumors-and-panic-it-just-set-the-record-straight/91444565",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100273",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://www.stlpr.org/show/st-louis-on-the-air/2026-12-01/washu-scholar-james-bond-robert-pattinson-shaken-stirred-washington-university",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431320",
+   "firstQueuedAtMs": 1796196600000,
+   "playedAtMs": 1796196600000
+  },
+  {
+   "key": "q997887-2-story-nler9a",
+   "firstQueuedAtMs": 1796196616000,
+   "playedAtMs": 1796196616000
+  },
+  {
+   "key": "q997887-3-story-1dv3sjn",
+   "firstQueuedAtMs": 1796196726000,
+   "playedAtMs": 1796196726000
+  },
+  {
+   "key": "q997887-4-story-oz3m8d",
+   "firstQueuedAtMs": 1796196743000,
+   "playedAtMs": 1796196743000
+  },
+  {
+   "key": "q997887-5-story-pnlp28",
+   "firstQueuedAtMs": 1796196773000,
+   "playedAtMs": 1796196773000
+  },
+  {
+   "key": "q997887-6-story-kw9dnh",
+   "firstQueuedAtMs": 1796196782000,
+   "playedAtMs": 1796196782000
+  },
+  {
+   "key": "q997887-7-story-1dhlm18",
+   "firstQueuedAtMs": 1796196889000,
+   "playedAtMs": 1796196889000
+  },
+  {
+   "key": "q997887-8-story-hdocv0",
+   "firstQueuedAtMs": 1796196903000,
+   "playedAtMs": 1796196903000
+  },
+  {
+   "key": "q997887-9-story-1k42msz",
+   "firstQueuedAtMs": 1796196937000,
+   "playedAtMs": 1796196937000
+  },
+  {
+   "key": "q997887-10-story-1xuxo19",
+   "firstQueuedAtMs": 1796196965000,
+   "playedAtMs": 1796196965000
+  },
+  {
+   "key": "q997887-11-story-17nidf",
+   "firstQueuedAtMs": 1796196978000,
+   "playedAtMs": 1796196978000
+  },
+  {
+   "key": "q997887-12-story-1x3nm81",
+   "firstQueuedAtMs": 1796196991000,
+   "playedAtMs": 1796196991000
+  },
+  {
+   "key": "q997887-13-story-182oqzl",
+   "firstQueuedAtMs": 1796197025000,
+   "playedAtMs": 1796197025000
+  },
+  {
+   "key": "q997887-14-story-1pxiyjf",
+   "firstQueuedAtMs": 1796197043000,
+   "playedAtMs": 1796197043000
+  },
+  {
+   "key": "q997887-15-story-lqobl7",
+   "firstQueuedAtMs": 1796197143000,
+   "playedAtMs": 1796197143000
+  },
+  {
+   "key": "q997887-16-story-1gjfg1g",
+   "firstQueuedAtMs": 1796197170000,
+   "playedAtMs": 1796197170000
+  },
+  {
+   "key": "q997887-17-story-26l9s9",
+   "firstQueuedAtMs": 1796197182000,
+   "playedAtMs": 1796197182000
+  },
+  {
+   "key": "q997887-18-story-139wkhp",
+   "firstQueuedAtMs": 1796197194000,
+   "playedAtMs": 1796197194000
+  },
+  {
+   "key": "q997887-19-story-17ix2q7",
+   "firstQueuedAtMs": 1796197200000,
+   "playedAtMs": 1796197200000
+  },
+  {
+   "key": "q997887-20-story-1fxin43",
+   "firstQueuedAtMs": 1796197321000,
+   "playedAtMs": 1796197321000
+  },
+  {
+   "key": "q997887-21-story-rtlfxu",
+   "firstQueuedAtMs": 1796197336000,
+   "playedAtMs": 1796197336000
+  },
+  {
+   "key": "q997887-22-story-16029ad",
+   "firstQueuedAtMs": 1796197351000,
+   "playedAtMs": 1796197351000
+  },
+  {
+   "key": "q997887-23-story-1qx5kzn",
+   "firstQueuedAtMs": 1796197475000,
+   "playedAtMs": 1796197475000
+  },
+  {
+   "key": "q997887-24-story-huaz7r",
+   "firstQueuedAtMs": 1796197488000,
+   "playedAtMs": 1796197488000
+  },
+  {
+   "key": "q997887-25-story-1qad5ym",
+   "firstQueuedAtMs": 1796197587000,
+   "playedAtMs": 1796197587000
+  },
+  {
+   "key": "q997887-26-story-yqi8ch",
+   "firstQueuedAtMs": 1796197706000,
+   "playedAtMs": 1796197706000
+  },
+  {
+   "key": "q997887-27-story-14pfhnw",
+   "firstQueuedAtMs": 1796197737000,
+   "playedAtMs": 1796197737000
+  },
+  {
+   "key": "q997887-29-story-pnsqrh",
+   "firstQueuedAtMs": 1796197762000,
+   "playedAtMs": 1796197762000
+  },
+  {
+   "key": "q997887-30-story-kcugby",
+   "firstQueuedAtMs": 1796197772000,
+   "playedAtMs": 1796197772000
+  },
+  {
+   "key": "q997887-31-story-1vto3td",
+   "firstQueuedAtMs": 1796197786000,
+   "playedAtMs": 1796197786000
+  },
+  {
+   "key": "q997887-32-story-9dmyvs",
+   "firstQueuedAtMs": 1796197805000,
+   "playedAtMs": 1796197805000
+  },
+  {
+   "key": "q997887-33-story-1ap7uqe",
+   "firstQueuedAtMs": 1796197810000,
+   "playedAtMs": 1796197810000
+  },
+  {
+   "key": "q997887-34-story-1kv1zxu",
+   "firstQueuedAtMs": 1796197839000,
+   "playedAtMs": 1796197839000
+  },
+  {
+   "key": "q997887-35-story-fybdzk",
+   "firstQueuedAtMs": 1796197943000,
+   "playedAtMs": 1796197943000
+  },
+  {
+   "key": "q997887-36-story-14600rd",
+   "firstQueuedAtMs": 1796197959000,
+   "playedAtMs": 1796197959000
+  },
+  {
+   "key": "q997887-37-story-1xxgh75",
+   "firstQueuedAtMs": 1796197971000,
+   "playedAtMs": 1796197971000
+  },
+  {
+   "key": "q997887-38-story-6irbux",
+   "firstQueuedAtMs": 1796198093000,
+   "playedAtMs": 1796198093000
+  },
+  {
+   "key": "q997887-39-story-1noxeaw",
+   "firstQueuedAtMs": 1796198121000,
+   "playedAtMs": 1796198121000
+  },
+  {
+   "key": "q997887-40-story-1oq7xoz",
+   "firstQueuedAtMs": 1796198150000,
+   "playedAtMs": 1796198150000
+  },
+  {
+   "key": "q997887-41-story-5eecfm",
+   "firstQueuedAtMs": 1796198262000,
+   "playedAtMs": 1796198262000
+  },
+  {
+   "key": "q997887-42-story-6zofq8",
+   "firstQueuedAtMs": 1796198290000,
+   "playedAtMs": 1796198290000
+  },
+  {
+   "key": "q997887-43-story-1pthk4j",
+   "firstQueuedAtMs": 1796198304000,
+   "playedAtMs": 1796198304000
   }
  ]
 }
