@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T22:22:49.620Z",
- "lastSyncBucket": 997915,
- "lastSyncCarryInSeconds": 44.40000000000259,
+ "updatedAt": "2026-12-02T22:35:46.526Z",
+ "lastSyncBucket": 997916,
+ "lastSyncCarryInSeconds": 5.6000000000026375,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -116714,6 +116714,361 @@
    "key": "https://www.nasa.gov/history/history-publications-and-resources/oral-histories/odsi-oral-histories/",
    "firstQueuedAtMs": 1796247000000,
    "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58410",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/president-trump-says-john-waynes-name-should-stay-california-airport/",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/springfield-greene-county-emergency-officials-urge-residents-prepare-winter-outages/",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "TPFVH5RKV2TS00",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "vDQaRjueC7rmzuw2aGhh3X",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085433",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443541",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.sci.news/?p=112980",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "WP-MKTW-0005379063",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/kcpd-says-fatalities-petty-crime-down-near-35th-prospect-after-task-force-work/",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337571",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://thehill.com/?p=6255241",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.inc.com/moses-jeanfrancois/states-keep-suing-kalshi-sports-betting-california-wants-shut-down/91446029",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443557",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.inc.com/nick-hobson/4200-lego-octopuses-went-overboard-in-1997-psychology-explains-why-people-still-hunt-for-them-today/91444573",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "10acce69-6d30-4b61-bc87-b8c14400a903",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1552930",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://source.washu.edu/?p=735366",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322448",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049126",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://thehill.com/?p=6255278",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/usda-hhs-draft-first-ever-definition-of-ultra-processed-foods",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/natural-disasters/powerful-storm-kills-at-least-2-across-southern-california-and-tijuana-leaving-flooding-and-mudslides",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.inc.com/soren-kaplan/warren-buffetts-advice-to-leaders-lose-money-fine-lose-this-and-youre-in-trouble/91445644",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443364",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138047",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552729",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92715",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/congress/new-stock-trading-restrictions-congress-president-show-signs-life-rcna612248",
+   "firstQueuedAtMs": 1796248800000,
+   "playedAtMs": 1796248800000
+  },
+  {
+   "key": "q997916-2-story-141vh6l",
+   "firstQueuedAtMs": 1796248816000,
+   "playedAtMs": 1796248816000
+  },
+  {
+   "key": "q997916-3-story-ffha8c",
+   "firstQueuedAtMs": 1796248844000,
+   "playedAtMs": 1796248844000
+  },
+  {
+   "key": "q997916-4-story-1bkatje",
+   "firstQueuedAtMs": 1796248945000,
+   "playedAtMs": 1796248945000
+  },
+  {
+   "key": "q997916-5-story-kf9a0x",
+   "firstQueuedAtMs": 1796248953000,
+   "playedAtMs": 1796248953000
+  },
+  {
+   "key": "q997916-6-story-stlazm",
+   "firstQueuedAtMs": 1796248972000,
+   "playedAtMs": 1796248972000
+  },
+  {
+   "key": "q997916-7-story-l249fs",
+   "firstQueuedAtMs": 1796249008000,
+   "playedAtMs": 1796249008000
+  },
+  {
+   "key": "q997916-8-story-r7opr5",
+   "firstQueuedAtMs": 1796249024000,
+   "playedAtMs": 1796249024000
+  },
+  {
+   "key": "q997916-9-story-1qggwzm",
+   "firstQueuedAtMs": 1796249076000,
+   "playedAtMs": 1796249076000
+  },
+  {
+   "key": "q997916-10-story-1cnr7l9",
+   "firstQueuedAtMs": 1796249141000,
+   "playedAtMs": 1796249141000
+  },
+  {
+   "key": "q997916-11-story-2i7yrw",
+   "firstQueuedAtMs": 1796249156000,
+   "playedAtMs": 1796249156000
+  },
+  {
+   "key": "q997916-12-story-1xij1zk",
+   "firstQueuedAtMs": 1796249198000,
+   "playedAtMs": 1796249198000
+  },
+  {
+   "key": "q997916-13-story-1oxpus1",
+   "firstQueuedAtMs": 1796249210000,
+   "playedAtMs": 1796249210000
+  },
+  {
+   "key": "q997916-14-story-8cktcy",
+   "firstQueuedAtMs": 1796249231000,
+   "playedAtMs": 1796249231000
+  },
+  {
+   "key": "q997916-15-story-11be6px",
+   "firstQueuedAtMs": 1796249257000,
+   "playedAtMs": 1796249257000
+  },
+  {
+   "key": "q997916-16-story-1hreic6",
+   "firstQueuedAtMs": 1796249368000,
+   "playedAtMs": 1796249368000
+  },
+  {
+   "key": "q997916-17-story-1t20vkj",
+   "firstQueuedAtMs": 1796249402000,
+   "playedAtMs": 1796249402000
+  },
+  {
+   "key": "q997916-18-story-1c10cmy",
+   "firstQueuedAtMs": 1796249420000,
+   "playedAtMs": 1796249420000
+  },
+  {
+   "key": "q997916-19-story-1omhlbs",
+   "firstQueuedAtMs": 1796249521000,
+   "playedAtMs": 1796249521000
+  },
+  {
+   "key": "q997916-20-story-js8lth",
+   "firstQueuedAtMs": 1796249639000,
+   "playedAtMs": 1796249639000
+  },
+  {
+   "key": "q997916-21-story-1lhoc99",
+   "firstQueuedAtMs": 1796249739000,
+   "playedAtMs": 1796249739000
+  },
+  {
+   "key": "q997916-22-story-2e9z6h",
+   "firstQueuedAtMs": 1796249760000,
+   "playedAtMs": 1796249760000
+  },
+  {
+   "key": "q997916-23-story-t6y6re",
+   "firstQueuedAtMs": 1796249855000,
+   "playedAtMs": 1796249855000
+  },
+  {
+   "key": "q997916-25-story-1fiof94",
+   "firstQueuedAtMs": 1796249958000,
+   "playedAtMs": 1796249958000
+  },
+  {
+   "key": "q997916-26-story-hrqfor",
+   "firstQueuedAtMs": 1796249993000,
+   "playedAtMs": 1796249993000
+  },
+  {
+   "key": "q997916-27-story-18zxe76",
+   "firstQueuedAtMs": 1796250042000,
+   "playedAtMs": 1796250042000
+  },
+  {
+   "key": "q997916-28-story-11nknec",
+   "firstQueuedAtMs": 1796250077000,
+   "playedAtMs": 1796250077000
+  },
+  {
+   "key": "q997916-29-story-245ehx",
+   "firstQueuedAtMs": 1796250104000,
+   "playedAtMs": 1796250104000
+  },
+  {
+   "key": "q997916-30-story-62x709",
+   "firstQueuedAtMs": 1796250117000,
+   "playedAtMs": 1796250117000
+  },
+  {
+   "key": "q997916-31-story-16bgcs7",
+   "firstQueuedAtMs": 1796250142000,
+   "playedAtMs": 1796250142000
+  },
+  {
+   "key": "q997916-32-story-19suxwk",
+   "firstQueuedAtMs": 1796250164000,
+   "playedAtMs": 1796250164000
+  },
+  {
+   "key": "q997916-33-story-11vy9jc",
+   "firstQueuedAtMs": 1796250281000,
+   "playedAtMs": 1796250281000
+  },
+  {
+   "key": "q997916-34-story-i8l67s",
+   "firstQueuedAtMs": 1796250298000,
+   "playedAtMs": 1796250298000
+  },
+  {
+   "key": "q997916-35-story-18clfve",
+   "firstQueuedAtMs": 1796250314000,
+   "playedAtMs": 1796250314000
+  },
+  {
+   "key": "q997916-36-story-1e2b9e7",
+   "firstQueuedAtMs": 1796250327000,
+   "playedAtMs": 1796250327000
+  },
+  {
+   "key": "q997916-37-story-vpiqu5",
+   "firstQueuedAtMs": 1796250346000,
+   "playedAtMs": 1796250346000
+  },
+  {
+   "key": "q997916-38-story-1t1u7la",
+   "firstQueuedAtMs": 1796250373000,
+   "playedAtMs": 1796250373000
+  },
+  {
+   "key": "q997916-39-story-1d1jrsv",
+   "firstQueuedAtMs": 1796250388000,
+   "playedAtMs": 1796250388000
+  },
+  {
+   "key": "q997916-40-story-10gfdkc",
+   "firstQueuedAtMs": 1796250400000,
+   "playedAtMs": 1796250400000
+  },
+  {
+   "key": "q997916-41-story-gknk1y",
+   "firstQueuedAtMs": 1796250499000,
+   "playedAtMs": 1796250499000
+  },
+  {
+   "key": "q997916-42-story-1ar0r10",
+   "firstQueuedAtMs": 1796250517000,
+   "playedAtMs": 1796250517000
   }
  ]
 }
