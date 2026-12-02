@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T14:07:44.145Z",
- "lastSyncBucket": 997899,
- "lastSyncCarryInSeconds": 87.20000000000186,
+ "updatedAt": "2026-12-02T15:07:56.112Z",
+ "lastSyncBucket": 997901,
+ "lastSyncCarryInSeconds": 39.600000000001955,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -112644,6 +112644,511 @@
    "key": "q997899-39-story-7zliri",
    "firstQueuedAtMs": 1796219822000,
    "playedAtMs": 1796219822000
+  },
+  {
+   "key": "https://www.kctechcouncil.com/?p=2854",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.kjrh.com/health/medicine/study-links-glp-1-drugs-to-lower-risk-of-breast-cancer-recurrence",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-02/warning-letters-to-democrats-thrust-texas-prosecutor-into-spotlight",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-12-02/new-federal-opportunity-zones-offer-incentives-for-local-development",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "71047d93-30f8-4072-8830-5050c5bf5476",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236211",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.ksmu.org/show/weekday-morning-newscast/2026-12-02/weekday-morning-newscast-wednesday-december-2",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.stlmag.com/uncategorized/stlcoffeefest-st-louis-coffee-festival-february-2025-city-foundry/",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/shots-fired-call-near-maple-park-middle-school-prompts-brief-hold-police-clear-scene",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=959486",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048500",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.inc.com/alison-green/our-employees-think-theyre-underpaid-but-theyre-not/91414452",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/farming-business-management/boozman-rallies-congress-to-finish-farm-bill",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845256",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.earth.com/science/when-couples-open-up-their-faces-may-reveal-how-they-connect/",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://vincue.com/?p=29175",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/mu-launches-training-program-help-providers-recognize-alpha-gal-syndrome/",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://lobste.rs/s/crviw5",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125179",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p21#a261202p21",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2333117/which-natural-feature-should-new-car-be-named-after-reader-question/",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "TPEZZ8KK3NYA00",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84147",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://thehill.com/?p=6251885",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "TheNextWeb=3f8d1e6cfe3e743d76937ba725db0c5b",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125177",
+   "firstQueuedAtMs": 1796220000000,
+   "playedAtMs": 1796220000000
+  },
+  {
+   "key": "q997900-2-story-17jjx5d",
+   "firstQueuedAtMs": 1796220016000,
+   "playedAtMs": 1796220016000
+  },
+  {
+   "key": "q997900-3-story-c8lxwj",
+   "firstQueuedAtMs": 1796220036000,
+   "playedAtMs": 1796220036000
+  },
+  {
+   "key": "q997900-4-story-1t3phsi",
+   "firstQueuedAtMs": 1796220050000,
+   "playedAtMs": 1796220050000
+  },
+  {
+   "key": "q997900-5-story-1s55l5",
+   "firstQueuedAtMs": 1796220065000,
+   "playedAtMs": 1796220065000
+  },
+  {
+   "key": "q997900-6-story-wewnep",
+   "firstQueuedAtMs": 1796220088000,
+   "playedAtMs": 1796220088000
+  },
+  {
+   "key": "q997900-7-story-83f9up",
+   "firstQueuedAtMs": 1796220112000,
+   "playedAtMs": 1796220112000
+  },
+  {
+   "key": "q997900-8-story-1924580",
+   "firstQueuedAtMs": 1796220126000,
+   "playedAtMs": 1796220126000
+  },
+  {
+   "key": "q997900-9-story-1w07478",
+   "firstQueuedAtMs": 1796220146000,
+   "playedAtMs": 1796220146000
+  },
+  {
+   "key": "q997900-10-story-2cm0",
+   "firstQueuedAtMs": 1796220160000,
+   "playedAtMs": 1796220160000
+  },
+  {
+   "key": "q997900-11-story-1a62jzw",
+   "firstQueuedAtMs": 1796220180000,
+   "playedAtMs": 1796220180000
+  },
+  {
+   "key": "q997900-12-story-1ptx8aw",
+   "firstQueuedAtMs": 1796220197000,
+   "playedAtMs": 1796220197000
+  },
+  {
+   "key": "q997900-13-story-b1bhog",
+   "firstQueuedAtMs": 1796220295000,
+   "playedAtMs": 1796220295000
+  },
+  {
+   "key": "q997900-14-story-1eah8yi",
+   "firstQueuedAtMs": 1796220311000,
+   "playedAtMs": 1796220311000
+  },
+  {
+   "key": "q997900-15-story-fqxff2",
+   "firstQueuedAtMs": 1796220335000,
+   "playedAtMs": 1796220335000
+  },
+  {
+   "key": "q997900-16-story-1oq1z0z",
+   "firstQueuedAtMs": 1796220367000,
+   "playedAtMs": 1796220367000
+  },
+  {
+   "key": "q997900-17-story-652xlz",
+   "firstQueuedAtMs": 1796220465000,
+   "playedAtMs": 1796220465000
+  },
+  {
+   "key": "q997900-18-story-bstq7s",
+   "firstQueuedAtMs": 1796220484000,
+   "playedAtMs": 1796220484000
+  },
+  {
+   "key": "q997900-19-story-9eotjw",
+   "firstQueuedAtMs": 1796220495000,
+   "playedAtMs": 1796220495000
+  },
+  {
+   "key": "q997900-20-story-lxalqw",
+   "firstQueuedAtMs": 1796220505000,
+   "playedAtMs": 1796220505000
+  },
+  {
+   "key": "q997900-21-story-1a42ja7",
+   "firstQueuedAtMs": 1796220610000,
+   "playedAtMs": 1796220610000
+  },
+  {
+   "key": "q997900-22-story-1thg9w3",
+   "firstQueuedAtMs": 1796220733000,
+   "playedAtMs": 1796220733000
+  },
+  {
+   "key": "q997900-23-story-iqrbf6",
+   "firstQueuedAtMs": 1796220758000,
+   "playedAtMs": 1796220758000
+  },
+  {
+   "key": "q997900-24-story-11t5cla",
+   "firstQueuedAtMs": 1796220774000,
+   "playedAtMs": 1796220774000
+  },
+  {
+   "key": "q997900-25-story-1xiu3x5",
+   "firstQueuedAtMs": 1796220794000,
+   "playedAtMs": 1796220794000
+  },
+  {
+   "key": "q997900-26-story-7zliri",
+   "firstQueuedAtMs": 1796220900000,
+   "playedAtMs": 1796220900000
+  },
+  {
+   "key": "q997900-27-story-1bjucj0",
+   "firstQueuedAtMs": 1796221000000,
+   "playedAtMs": 1796221000000
+  },
+  {
+   "key": "q997900-28-story-17qry4c",
+   "firstQueuedAtMs": 1796221105000,
+   "playedAtMs": 1796221105000
+  },
+  {
+   "key": "q997900-29-story-130gn7v",
+   "firstQueuedAtMs": 1796221117000,
+   "playedAtMs": 1796221117000
+  },
+  {
+   "key": "q997900-31-story-1kgmjhf",
+   "firstQueuedAtMs": 1796221231000,
+   "playedAtMs": 1796221231000
+  },
+  {
+   "key": "q997900-32-story-1u8dguf",
+   "firstQueuedAtMs": 1796221246000,
+   "playedAtMs": 1796221246000
+  },
+  {
+   "key": "q997900-33-story-13dn40d",
+   "firstQueuedAtMs": 1796221309000,
+   "playedAtMs": 1796221309000
+  },
+  {
+   "key": "q997900-34-story-l52wqs",
+   "firstQueuedAtMs": 1796221326000,
+   "playedAtMs": 1796221326000
+  },
+  {
+   "key": "q997900-35-story-1s5njx8",
+   "firstQueuedAtMs": 1796221359000,
+   "playedAtMs": 1796221359000
+  },
+  {
+   "key": "q997900-36-story-1rd3uju",
+   "firstQueuedAtMs": 1796221482000,
+   "playedAtMs": 1796221482000
+  },
+  {
+   "key": "q997900-37-story-12cxxf1",
+   "firstQueuedAtMs": 1796221496000,
+   "playedAtMs": 1796221496000
+  },
+  {
+   "key": "q997900-38-story-1y72j3w",
+   "firstQueuedAtMs": 1796221530000,
+   "playedAtMs": 1796221530000
+  },
+  {
+   "key": "q997900-39-story-e74zo3",
+   "firstQueuedAtMs": 1796221544000,
+   "playedAtMs": 1796221544000
+  },
+  {
+   "key": "q997900-40-story-1bcughk",
+   "firstQueuedAtMs": 1796221617000,
+   "playedAtMs": 1796221617000
+  },
+  {
+   "key": "q997900-41-story-128bvpl",
+   "firstQueuedAtMs": 1796221633000,
+   "playedAtMs": 1796221633000
+  },
+  {
+   "key": "q997900-42-story-5q9y6g",
+   "firstQueuedAtMs": 1796221649000,
+   "playedAtMs": 1796221649000
+  },
+  {
+   "key": "q997900-43-story-hpiaq0",
+   "firstQueuedAtMs": 1796221668000,
+   "playedAtMs": 1796221668000
+  },
+  {
+   "key": "q997900-44-story-15ocub2",
+   "firstQueuedAtMs": 1796221682000,
+   "playedAtMs": 1796221682000
+  },
+  {
+   "key": "q997900-45-story-18dvoiw",
+   "firstQueuedAtMs": 1796221703000,
+   "playedAtMs": 1796221703000
+  },
+  {
+   "key": "https://thehill.com/?p=6252153",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "000001a2-33c5-db59-a3a6-3bf7cbde0001",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "dxJqk2jNHCuqz8dDWhmp3",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "4eb0c6cd-49c9-40c4-a6df-8f6bffb48a2f",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218054",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "bc1bcfc2-b397-4da5-9313-052a763367a4",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.route-fifty.com/artificial-intelligence/2026/12/beyond-data-centers-where-should-states-compete-ai/417507/",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://electrek.co/?p=497990",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/news/ford-recalls-over-704000-vehicles-due-to-possible-carbon-monoxide-leak/",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085202",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.quantamagazine.org/?p=169720",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "TheNextWeb=207ee01e1ef28c9c46f633bf452628d9",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236266",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805882",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085050",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/babies-gut-bacteria-may-hold-early-clues-to-language-development/",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "b3959a90-951b-459a-9f11-3b270d95e870",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108637",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "018036a8-4968-42d8-b893-c6d595a3f258",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.truckingdive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/875992/",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.stlpr.org/health-science-environment/2026-12-02/illinois-extend-grace-period-medicaid-work-requirements-missouri-undecided",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "6b058afaf6b1904baf96d90b",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "TheNextWeb=82e26eb9ab128391f7f1808ebba3cf79",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "R8MuCatwxVURSeYXvBb5pH",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "45950e3c-5dde-4f6a-8a5a-135af15e1191",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43548",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085169",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337555",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "6b0f0147de149a0001441cac",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/02/2026/saudi-arabia-holds-rare-convening-to-auction-carbon",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/church-receives-backlash-over-upsetting-flyers-handed-out-christmas-parade/",
+   "firstQueuedAtMs": 1796221800000,
+   "playedAtMs": 1796221800000
   }
  ]
 }
