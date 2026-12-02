@@ -75,8 +75,34 @@ function toPayload(built, forBucket) {
     servicePadSeconds: built.servicePadSeconds,
     timeline: built.timeline,
     mix: built.mix,
+    mixShortfalls: built.mixShortfalls,
+    mixBackfill: built.mixBackfill,
     segments: built.segments,
   };
+}
+
+// Every build reports its achieved mix (Dec 2, 2026): per band the
+// achieved airtime against target, any shortfall with its missing
+// seconds named, and any backfill seconds an over-target band aired
+// while another band was short. Nothing about the mix is silent.
+function printMix(label, payload) {
+  console.log(`mix (${label}):`);
+  for (const [band, m] of Object.entries(payload.mix || {})) {
+    console.log(
+      `  ${band}: ${m.airtimePct}% of target ${m.targetPct}% | ${m.stories} stories | pool ${m.poolCandidates}` +
+        (m.shortfall
+          ? ` | SHORTFALL ${m.shortfallSeconds}s (${m.shortfallPctPoints} pts under target)`
+          : '') +
+        (m.backfillSeconds ? ` | backfill +${m.backfillSeconds}s` : '')
+    );
+  }
+  if (payload.mixShortfalls && payload.mixShortfalls.length) {
+    console.log(
+      `  shortfalls: ${payload.mixShortfalls
+        .map((s) => `${s.band} short ${s.shortfallSeconds}s`)
+        .join(', ')}`
+    );
+  }
 }
 
 const now = Date.now();
@@ -90,6 +116,7 @@ console.log(
     `queueSeconds=${payload.queueSeconds} neverAired=${payload.neverAiredStories} ` +
     `poolNeverAired=${payload.poolNeverAired} servicePadSeconds=${payload.servicePadSeconds}`
 );
+printMix('current bucket', payload);
 
 // NEXT BUCKET PREBUILD (Nov 28, 2026, stage two): at a bucket
 // rollover, every server instance used to live-build its own queue
@@ -110,6 +137,7 @@ try {
       `queueSeconds=${nextPayload.queueSeconds} neverAired=${nextPayload.neverAiredStories} ` +
       `poolNeverAired=${nextPayload.poolNeverAired} servicePadSeconds=${nextPayload.servicePadSeconds}`
   );
+  printMix('next bucket', nextPayload);
 } catch (err) {
   console.log(`playlist-next build failed (current bucket unaffected): ${err && err.message ? err.message : err}`);
 }
