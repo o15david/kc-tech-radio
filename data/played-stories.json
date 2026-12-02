@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T02:20:47.802Z",
- "lastSyncBucket": 997875,
- "lastSyncCarryInSeconds": 2.400000000000773,
+ "updatedAt": "2026-12-02T02:35:28.811Z",
+ "lastSyncBucket": 997876,
+ "lastSyncCarryInSeconds": 5.6000000000008185,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -104614,6 +104614,371 @@
    "key": "q997875-53-story-1xdhsud",
    "firstQueuedAtMs": 1796176728000,
    "playedAtMs": 1796176728000
+  },
+  {
+   "key": "ae0c4548-24ed-492d-8a71-1d6be616f734",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460748",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/01/nvidia-china-commerce-secretary-howard-lutnick-testify",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "108562072",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p59#a261201p59",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "74582481",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4440094",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "74582495",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://lobste.rs/s/lxrinx",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "TPE87ZT96OSP00",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085062",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "TPC0J7KJH6V500",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "74582497",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313893",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/is-there-santa-claus-8-year-olds-letter-that-got-famous-answer/",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://fortune.com/?p=4654625&showAdminBar=true",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "e5d3466f-acfc-4808-a133-23c3b4495e43",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413605",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313855",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://themaneater.com/?p=138217",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/2026-election/ohio-county-ballots-state-house-seat-david-fournier-edward-schimmel-rcna612274",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://fortune.com/?p=4654532&showAdminBar=true",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/miami-county/osawatomie-residents-continue-to-speak-out-against-hyperscale-data-center-as-proposal-moves-forward",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313830",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "0c12ccda-997c-4ccd-ac4f-4c39e13b6ee0",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313838",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.govexec.com/technology/2026/12/nih-turns-stars-help-fighting-kidney-disease/417495/",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "1469562",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "TPDXU3KIP3IZ00",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/major-kansas-city-highway-closures-to-overlap-as-roy-blunt-luminary-park-construction-begins",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "TPDJTQT9NJLZ00",
+   "firstQueuedAtMs": 1796176800000,
+   "playedAtMs": 1796176800000
+  },
+  {
+   "key": "q997876-2-story-or7nju",
+   "firstQueuedAtMs": 1796176812000,
+   "playedAtMs": 1796176812000
+  },
+  {
+   "key": "q997876-3-story-oic6eh",
+   "firstQueuedAtMs": 1796176838000,
+   "playedAtMs": 1796176838000
+  },
+  {
+   "key": "q997876-4-story-1qi94mk",
+   "firstQueuedAtMs": 1796176857000,
+   "playedAtMs": 1796176857000
+  },
+  {
+   "key": "q997876-5-story-1fbr21c",
+   "firstQueuedAtMs": 1796176969000,
+   "playedAtMs": 1796176969000
+  },
+  {
+   "key": "q997876-6-story-yklhhu",
+   "firstQueuedAtMs": 1796176995000,
+   "playedAtMs": 1796176995000
+  },
+  {
+   "key": "q997876-7-story-cejxky",
+   "firstQueuedAtMs": 1796177110000,
+   "playedAtMs": 1796177110000
+  },
+  {
+   "key": "q997876-8-story-9zic5l",
+   "firstQueuedAtMs": 1796177215000,
+   "playedAtMs": 1796177215000
+  },
+  {
+   "key": "q997876-9-story-12ae8fw",
+   "firstQueuedAtMs": 1796177230000,
+   "playedAtMs": 1796177230000
+  },
+  {
+   "key": "q997876-10-story-1yqz4qk",
+   "firstQueuedAtMs": 1796177338000,
+   "playedAtMs": 1796177338000
+  },
+  {
+   "key": "q997876-11-story-x7xz33",
+   "firstQueuedAtMs": 1796177353000,
+   "playedAtMs": 1796177353000
+  },
+  {
+   "key": "q997876-12-story-4kum19",
+   "firstQueuedAtMs": 1796177384000,
+   "playedAtMs": 1796177384000
+  },
+  {
+   "key": "q997876-13-story-glkww",
+   "firstQueuedAtMs": 1796177403000,
+   "playedAtMs": 1796177403000
+  },
+  {
+   "key": "q997876-14-story-19akw61",
+   "firstQueuedAtMs": 1796177418000,
+   "playedAtMs": 1796177418000
+  },
+  {
+   "key": "q997876-15-story-4rpn1j",
+   "firstQueuedAtMs": 1796177424000,
+   "playedAtMs": 1796177424000
+  },
+  {
+   "key": "q997876-16-story-3odg8k",
+   "firstQueuedAtMs": 1796177433000,
+   "playedAtMs": 1796177433000
+  },
+  {
+   "key": "q997876-17-story-1mn5vbg",
+   "firstQueuedAtMs": 1796177438000,
+   "playedAtMs": 1796177438000
+  },
+  {
+   "key": "q997876-18-story-1dw8nnz",
+   "firstQueuedAtMs": 1796177443000,
+   "playedAtMs": 1796177443000
+  },
+  {
+   "key": "q997876-19-story-1b5zo8n",
+   "firstQueuedAtMs": 1796177448000,
+   "playedAtMs": 1796177448000
+  },
+  {
+   "key": "q997876-20-story-tx2c9d",
+   "firstQueuedAtMs": 1796177460000,
+   "playedAtMs": 1796177460000
+  },
+  {
+   "key": "q997876-21-story-1xdhsud",
+   "firstQueuedAtMs": 1796177468000,
+   "playedAtMs": 1796177468000
+  },
+  {
+   "key": "q997876-22-story-1oe1out",
+   "firstQueuedAtMs": 1796177569000,
+   "playedAtMs": 1796177569000
+  },
+  {
+   "key": "q997876-23-story-vh17nn",
+   "firstQueuedAtMs": 1796177677000,
+   "playedAtMs": 1796177677000
+  },
+  {
+   "key": "q997876-24-story-1fd5r2c",
+   "firstQueuedAtMs": 1796177706000,
+   "playedAtMs": 1796177706000
+  },
+  {
+   "key": "q997876-25-story-1ccwgn6",
+   "firstQueuedAtMs": 1796177716000,
+   "playedAtMs": 1796177716000
+  },
+  {
+   "key": "q997876-26-story-1fgpb05",
+   "firstQueuedAtMs": 1796177831000,
+   "playedAtMs": 1796177831000
+  },
+  {
+   "key": "q997876-27-story-1nmmm0v",
+   "firstQueuedAtMs": 1796177878000,
+   "playedAtMs": 1796177878000
+  },
+  {
+   "key": "q997876-28-story-1pafovq",
+   "firstQueuedAtMs": 1796177900000,
+   "playedAtMs": 1796177900000
+  },
+  {
+   "key": "q997876-29-story-c1vscy",
+   "firstQueuedAtMs": 1796177933000,
+   "playedAtMs": 1796177933000
+  },
+  {
+   "key": "q997876-31-story-qveik5",
+   "firstQueuedAtMs": 1796177966000,
+   "playedAtMs": 1796177966000
+  },
+  {
+   "key": "q997876-32-story-6kdf9",
+   "firstQueuedAtMs": 1796177979000,
+   "playedAtMs": 1796177979000
+  },
+  {
+   "key": "q997876-33-story-1fdqbli",
+   "firstQueuedAtMs": 1796178025000,
+   "playedAtMs": 1796178025000
+  },
+  {
+   "key": "q997876-34-story-6eo0ny",
+   "firstQueuedAtMs": 1796178153000,
+   "playedAtMs": 1796178153000
+  },
+  {
+   "key": "q997876-35-story-124zlji",
+   "firstQueuedAtMs": 1796178269000,
+   "playedAtMs": 1796178269000
+  },
+  {
+   "key": "q997876-36-story-yy8myg",
+   "firstQueuedAtMs": 1796178283000,
+   "playedAtMs": 1796178283000
+  },
+  {
+   "key": "q997876-37-story-7r8522",
+   "firstQueuedAtMs": 1796178302000,
+   "playedAtMs": 1796178302000
+  },
+  {
+   "key": "q997876-38-story-cwwegj",
+   "firstQueuedAtMs": 1796178312000,
+   "playedAtMs": 1796178312000
+  },
+  {
+   "key": "q997876-39-story-1w8fr4b",
+   "firstQueuedAtMs": 1796178330000,
+   "playedAtMs": 1796178330000
+  },
+  {
+   "key": "q997876-40-story-1ab2mal",
+   "firstQueuedAtMs": 1796178350000,
+   "playedAtMs": 1796178350000
+  },
+  {
+   "key": "q997876-41-story-1xlqkgt",
+   "firstQueuedAtMs": 1796178368000,
+   "playedAtMs": 1796178368000
+  },
+  {
+   "key": "q997876-42-story-1avyk93",
+   "firstQueuedAtMs": 1796178387000,
+   "playedAtMs": 1796178387000
+  },
+  {
+   "key": "q997876-43-story-1nspj9s",
+   "firstQueuedAtMs": 1796178500000,
+   "playedAtMs": 1796178500000
+  },
+  {
+   "key": "q997876-44-story-1ofm41r",
+   "firstQueuedAtMs": 1796178520000,
+   "playedAtMs": 1796178520000
   }
  ]
 }
