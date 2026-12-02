@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T06:26:28.419Z",
- "lastSyncBucket": 997883,
- "lastSyncCarryInSeconds": 19.000000000001137,
+ "updatedAt": "2026-12-02T07:01:52.171Z",
+ "lastSyncBucket": 997885,
+ "lastSyncCarryInSeconds": 96.40000000000123,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -107614,6 +107614,421 @@
    "key": "q997883-41-story-l4eshk",
    "firstQueuedAtMs": 1796191173000,
    "playedAtMs": 1796191173000
+  },
+  {
+   "key": "65fb1520-b32d-4899-aa0e-e353e173dd4a",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218098/nfl-power-rankings-week-12-roundup-chiefs-bills-is-top-5-matchup",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/national-weather-service-temporarily-shut-down-springfield-weather-radar/",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302922",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/opinion/bukele-haiti-gangs-el-salvador.html",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84128",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/kauffman-stadium-best-moments",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/best-royals-players-by-uniform-number",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/10-biggest-trades-in-royals-history-c300876938",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133557",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/10-players-you-forgot-were-royals-c303542710",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/royals-retired-numbers-c299529354",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "32f64c06-979a-41fb-a172-446a8d5a02fe",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://lobste.rs/s/rqzjdt",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p3#a261202p3",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431758",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133565",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p2#a261202p2",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "108561635",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313909",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34652",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "now_brk_lockout_official_261201",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715358341",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715364254",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715358221",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/springfield-sewer-smoke-testing-planned-parts-west-side/",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715351398",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715358162",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715351212",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715350442",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715357621",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://thehill.com/?p=6253087",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715367522",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715351681",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715350261",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715349782",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715351621",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715364164",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "news715351441",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "TPDOSJT96OSP00",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313752",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197454",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/nyregion/brooklyn-subway-attack-charges.html",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "108561493",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164857",
+   "firstQueuedAtMs": 1796191200000,
+   "playedAtMs": 1796191200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194074",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215740",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/climate/hot-november-days-2-degrees-celsius.html",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://grist.org/?p=761642",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "650aa5fc-7db8-4697-a095-939a8581f4fe",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.darkreading.com/cyberattacks-data-breaches/api-security-weaknesses-massive-welfare-fraud-south-africa",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://electrek.co/?p=497855",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://bigthink.com/starts-with-a-bang/cosmic-map-lead-aliens-to-us/",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252964",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/arts/television/jimmy-kimmel-trump-gift-rug.html",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.stlpr.org/government-politics-issues/2026-12-01/st-louis-mayor-cites-higher-purpose-in-bill-directing-recreational-pot-taxes-to-code-blue",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84131",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "108562102",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650655/more-than-5-billion-in-free-money-for-american-kids-remains-unclaimed-heres-how-to-get-it",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "f_mo_la_devices_huang_presser_261201",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "TheNextWeb=4146bedcd0b3066ac4d48d907ee5d46c",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "TheNextWeb=6cc5b47d8ba45e00f9fc62d31995d88d",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.engadget.com/2332661/decembers-android-drop-brings-tap-to-share-and-asl-transcription-to-more-devices/",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102210",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://9to5google.com/?p=741503",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/political-risk-is-part-and-parcel-of-the-ai-buildout-teplukhin-says",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/01/youtube-recap-2026/",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.engadget.com/2329588/why-gen-z-is-willing-to-pay-good-money-for-an-old-iphone-5c/",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650637/employers-are-hiring-again-but-getting-stingier-about-raises",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.thefp.com/p/polyamory-west-hollywood-love-sex",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322178",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.inc.com/rachel-suleymanov/zigpoll-founder-jason-zigelbaum-cut-ad-spend-88-percent-revenue-growth/91444726",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.defenseone.com/threats/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417494/",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084944",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://9to5toys.com/2026/12/01/todays-highlight-google-play-deals-55/",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "TheNextWeb=144458f214e3bc725b085591e27496f2",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "TheNextWeb=241b3e4f09570806c9c4f6f262d2585c",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=topic&p=1530163",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/growth-in-private-markets-draws-greater-scrutiny-from-sdny",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.inc.com/bruce-crumley/sick-days-arent-the-biggest-drain-on-productivity-a-new-study-reveals-what-is/91444446",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125125",
+   "firstQueuedAtMs": 1796193000000,
+   "playedAtMs": 1796193000000
   }
  ]
 }
