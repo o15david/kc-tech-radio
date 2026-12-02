@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T03:20:48.038Z",
- "lastSyncBucket": 997877,
- "lastSyncCarryInSeconds": 91.80000000000086,
+ "updatedAt": "2026-12-02T03:36:04.841Z",
+ "lastSyncBucket": 997878,
+ "lastSyncCarryInSeconds": 35.00000000000091,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -105494,6 +105494,361 @@
    "key": "q997877-59-story-6xvrs2",
    "firstQueuedAtMs": 1796180303000,
    "playedAtMs": 1796180303000
+  },
+  {
+   "key": "https://www.wcpo.com/news/local-news/in-your-community/butler-county/hamilton-schools-made-nearly-10-million-in-cuts-the-superintendent-says-the-district-has-about-2-years-of-runway",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/businesses-talk-potential-impacts-i-670-closure/",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/lawmakers-fault-nvidia-ceos-evasions-in-marathon-testimony",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339605",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253256",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://thehill.com/?p=6253053",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339592",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/foster-scores-23-no-25-pittsburgh-beats-missouri/",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://lobste.rs/s/ilslmt",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "TPEBGTKK3NY800",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431534",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "df205a31-a9fc-4560-8b07-82dc096f5ad9",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "74582933",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.inc.com/bill-murphy-jr/warren-buffett-has-died-at-96-one-of-his-greatest-lessons-was-how-he-handled-big-mistakes/91445247",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/01/top-ten-most-expensive-homes-listed-in-overland-park-in-the-past-month-302981/",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://github.com/Vinay-Umrethe/heretic",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://one.sightlinemg.com/c4isrnet/news/2026/12/01/new-nato-arctic-force-launches-inaugural-drills-with-finnish-troops/",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797528",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "11c89707-efbf-453c-b853-ec4c69316689",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650725/amazon-music-delivered-2026-how-to-see-your-most-streamed-artists-songs-albums",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.lrb.co.uk/blog/2026/december/unnatural-maths",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.engadget.com/2329592/unexpected-devices-run-off-10000-mah-power-bank/",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://nautil.us/?p=1287257",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.ciodive.com/news/allianz-builds-ai-workspace-aws-quick/876067/",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "abbb602b-f74a-4b06-b681-9c78464996bb",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048395",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://news.mit.edu/2026/pamela-evans-appointed-air-force-scientific-advisory-board-chair-1201",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43792",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/01/top-10-most-expensive-listings-in-olathe-november-2026-302979/",
+   "firstQueuedAtMs": 1796180400000,
+   "playedAtMs": 1796180400000
+  },
+  {
+   "key": "q997878-2-story-60thgf",
+   "firstQueuedAtMs": 1796180414000,
+   "playedAtMs": 1796180414000
+  },
+  {
+   "key": "q997878-3-story-1cu8p3s",
+   "firstQueuedAtMs": 1796180438000,
+   "playedAtMs": 1796180438000
+  },
+  {
+   "key": "q997878-4-story-w9td43",
+   "firstQueuedAtMs": 1796180560000,
+   "playedAtMs": 1796180560000
+  },
+  {
+   "key": "q997878-5-story-1js5mfk",
+   "firstQueuedAtMs": 1796180657000,
+   "playedAtMs": 1796180657000
+  },
+  {
+   "key": "q997878-6-story-1mgimzq",
+   "firstQueuedAtMs": 1796180672000,
+   "playedAtMs": 1796180672000
+  },
+  {
+   "key": "q997878-7-story-1ut70yo",
+   "firstQueuedAtMs": 1796180779000,
+   "playedAtMs": 1796180779000
+  },
+  {
+   "key": "q997878-8-story-k107ct",
+   "firstQueuedAtMs": 1796180784000,
+   "playedAtMs": 1796180784000
+  },
+  {
+   "key": "q997878-9-story-12ae8fw",
+   "firstQueuedAtMs": 1796180804000,
+   "playedAtMs": 1796180804000
+  },
+  {
+   "key": "q997878-10-story-o1y5b9",
+   "firstQueuedAtMs": 1796180912000,
+   "playedAtMs": 1796180912000
+  },
+  {
+   "key": "q997878-11-story-1w8fr4b",
+   "firstQueuedAtMs": 1796180928000,
+   "playedAtMs": 1796180928000
+  },
+  {
+   "key": "q997878-12-story-gyzquk",
+   "firstQueuedAtMs": 1796180948000,
+   "playedAtMs": 1796180948000
+  },
+  {
+   "key": "q997878-13-story-1clarrb",
+   "firstQueuedAtMs": 1796180953000,
+   "playedAtMs": 1796180953000
+  },
+  {
+   "key": "q997878-14-story-16zee0m",
+   "firstQueuedAtMs": 1796180970000,
+   "playedAtMs": 1796180970000
+  },
+  {
+   "key": "q997878-15-story-ya4e1l",
+   "firstQueuedAtMs": 1796180985000,
+   "playedAtMs": 1796180985000
+  },
+  {
+   "key": "q997878-16-story-ha88mw",
+   "firstQueuedAtMs": 1796181032000,
+   "playedAtMs": 1796181032000
+  },
+  {
+   "key": "q997878-17-story-glkww",
+   "firstQueuedAtMs": 1796181134000,
+   "playedAtMs": 1796181134000
+  },
+  {
+   "key": "q997878-18-story-xdsrip",
+   "firstQueuedAtMs": 1796181149000,
+   "playedAtMs": 1796181149000
+  },
+  {
+   "key": "q997878-19-story-7wzbdh",
+   "firstQueuedAtMs": 1796181272000,
+   "playedAtMs": 1796181272000
+  },
+  {
+   "key": "q997878-20-story-1fd5r2c",
+   "firstQueuedAtMs": 1796181372000,
+   "playedAtMs": 1796181372000
+  },
+  {
+   "key": "q997878-21-story-5tg22x",
+   "firstQueuedAtMs": 1796181382000,
+   "playedAtMs": 1796181382000
+  },
+  {
+   "key": "q997878-22-story-ajaqww",
+   "firstQueuedAtMs": 1796181399000,
+   "playedAtMs": 1796181399000
+  },
+  {
+   "key": "q997878-23-story-14os07h",
+   "firstQueuedAtMs": 1796181416000,
+   "playedAtMs": 1796181416000
+  },
+  {
+   "key": "q997878-24-story-jr8i2e",
+   "firstQueuedAtMs": 1796181423000,
+   "playedAtMs": 1796181423000
+  },
+  {
+   "key": "q997878-25-story-1s4qco5",
+   "firstQueuedAtMs": 1796181446000,
+   "playedAtMs": 1796181446000
+  },
+  {
+   "key": "q997878-26-story-16tpw71",
+   "firstQueuedAtMs": 1796181476000,
+   "playedAtMs": 1796181476000
+  },
+  {
+   "key": "q997878-28-story-umz92r",
+   "firstQueuedAtMs": 1796181607000,
+   "playedAtMs": 1796181607000
+  },
+  {
+   "key": "q997878-29-story-1s25x4m",
+   "firstQueuedAtMs": 1796181649000,
+   "playedAtMs": 1796181649000
+  },
+  {
+   "key": "q997878-30-story-1t04pds",
+   "firstQueuedAtMs": 1796181660000,
+   "playedAtMs": 1796181660000
+  },
+  {
+   "key": "q997878-31-story-xoy17f",
+   "firstQueuedAtMs": 1796181675000,
+   "playedAtMs": 1796181675000
+  },
+  {
+   "key": "q997878-32-story-1oaoxcf",
+   "firstQueuedAtMs": 1796181721000,
+   "playedAtMs": 1796181721000
+  },
+  {
+   "key": "q997878-33-story-y8dvsl",
+   "firstQueuedAtMs": 1796181821000,
+   "playedAtMs": 1796181821000
+  },
+  {
+   "key": "q997878-34-story-1nmmm0v",
+   "firstQueuedAtMs": 1796181876000,
+   "playedAtMs": 1796181876000
+  },
+  {
+   "key": "q997878-35-story-1f25fcn",
+   "firstQueuedAtMs": 1796181898000,
+   "playedAtMs": 1796181898000
+  },
+  {
+   "key": "q997878-36-story-1rnw9lg",
+   "firstQueuedAtMs": 1796181927000,
+   "playedAtMs": 1796181927000
+  },
+  {
+   "key": "q997878-37-story-8ykada",
+   "firstQueuedAtMs": 1796181932000,
+   "playedAtMs": 1796181932000
+  },
+  {
+   "key": "q997878-38-story-1yyi24r",
+   "firstQueuedAtMs": 1796181938000,
+   "playedAtMs": 1796181938000
+  },
+  {
+   "key": "q997878-39-story-myacqg",
+   "firstQueuedAtMs": 1796181956000,
+   "playedAtMs": 1796181956000
+  },
+  {
+   "key": "q997878-40-story-pyemfn",
+   "firstQueuedAtMs": 1796181973000,
+   "playedAtMs": 1796181973000
+  },
+  {
+   "key": "q997878-41-story-fmamh2",
+   "firstQueuedAtMs": 1796181990000,
+   "playedAtMs": 1796181990000
+  },
+  {
+   "key": "q997878-42-story-7zyx0x",
+   "firstQueuedAtMs": 1796182098000,
+   "playedAtMs": 1796182098000
   }
  ]
 }
