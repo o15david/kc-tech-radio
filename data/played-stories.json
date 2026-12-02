@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T00:21:51.196Z",
- "lastSyncBucket": 997871,
- "lastSyncCarryInSeconds": 6.600000000000591,
+ "updatedAt": "2026-12-02T00:36:57.409Z",
+ "lastSyncBucket": 997872,
+ "lastSyncCarryInSeconds": 2.8000000000006366,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -103084,6 +103084,361 @@
    "key": "q997871-42-story-qveik5",
    "firstQueuedAtMs": 1796169558000,
    "playedAtMs": 1796169558000
+  },
+  {
+   "key": "https://www.kosu.org/news/2026-12-01/house-sends-sweeping-permitting-bill-thats-split-environmentalists-to-trumps-desk",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "http://fortune.com/?p=1581878",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197501",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/your-side-how-spot-job-scam-sent-by-text/",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://nautil.us/?p=1287265",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.highereddive.com/news/lsu-president-threatens-legal-action-if-sec-expels-the-university/876082/",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387101",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283709",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/authorities-identify-mother-2-killed-by-propeller-running-plane-taxiway/",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137961",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://9to5google.com/?p=741631",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=nasa-blog&p=1530318",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/mlb-lockout-begins-december-2-2026",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://grist.org/?p=761647",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.mlb.com/royals/news/commissioner-letter-to-fans-december-2026",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/jackson-county/missouri-marks-1-year-of-legal-sports-betting-with-tax-revenue-far-exceeding-projections",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.inc.com/ash-kumra/warren-buffett-death-berkshire-hathaway-ceo-business-advice-holiday-message/91445244",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.sci.news/?p=112963",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797495",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/jeffries-schumer-house-senate-democrat-leadership",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085056",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102306",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://lobste.rs/s/yzuy1h",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "urn:latent-space:post:post_c1027357-56fc-4820-93a7-9446c52eafdc",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215567",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "74581832",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://lobste.rs/s/7fwlip",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431510",
+   "firstQueuedAtMs": 1796169600000,
+   "playedAtMs": 1796169600000
+  },
+  {
+   "key": "q997872-2-story-cpugwi",
+   "firstQueuedAtMs": 1796169614000,
+   "playedAtMs": 1796169614000
+  },
+  {
+   "key": "q997872-3-story-1ba9v5i",
+   "firstQueuedAtMs": 1796169724000,
+   "playedAtMs": 1796169724000
+  },
+  {
+   "key": "q997872-4-story-1o3d4u6",
+   "firstQueuedAtMs": 1796169841000,
+   "playedAtMs": 1796169841000
+  },
+  {
+   "key": "q997872-5-story-1feajga",
+   "firstQueuedAtMs": 1796169854000,
+   "playedAtMs": 1796169854000
+  },
+  {
+   "key": "q997872-6-story-yn1boh",
+   "firstQueuedAtMs": 1796169892000,
+   "playedAtMs": 1796169892000
+  },
+  {
+   "key": "q997872-7-story-1ja9ecp",
+   "firstQueuedAtMs": 1796169905000,
+   "playedAtMs": 1796169905000
+  },
+  {
+   "key": "q997872-8-story-1pf7xz3",
+   "firstQueuedAtMs": 1796169928000,
+   "playedAtMs": 1796169928000
+  },
+  {
+   "key": "q997872-9-story-xi5eb3",
+   "firstQueuedAtMs": 1796169946000,
+   "playedAtMs": 1796169946000
+  },
+  {
+   "key": "q997872-10-story-8ch63u",
+   "firstQueuedAtMs": 1796169952000,
+   "playedAtMs": 1796169952000
+  },
+  {
+   "key": "q997872-11-story-1g30m3f",
+   "firstQueuedAtMs": 1796170058000,
+   "playedAtMs": 1796170058000
+  },
+  {
+   "key": "q997872-12-story-18yxjdw",
+   "firstQueuedAtMs": 1796170078000,
+   "playedAtMs": 1796170078000
+  },
+  {
+   "key": "q997872-13-story-5ck7mo",
+   "firstQueuedAtMs": 1796170087000,
+   "playedAtMs": 1796170087000
+  },
+  {
+   "key": "q997872-14-story-1bnvntp",
+   "firstQueuedAtMs": 1796170122000,
+   "playedAtMs": 1796170122000
+  },
+  {
+   "key": "q997872-15-story-wa85lo",
+   "firstQueuedAtMs": 1796170137000,
+   "playedAtMs": 1796170137000
+  },
+  {
+   "key": "q997872-16-story-txxnpo",
+   "firstQueuedAtMs": 1796170242000,
+   "playedAtMs": 1796170242000
+  },
+  {
+   "key": "q997872-17-story-1et6gyz",
+   "firstQueuedAtMs": 1796170344000,
+   "playedAtMs": 1796170344000
+  },
+  {
+   "key": "q997872-18-story-1yxmhvy",
+   "firstQueuedAtMs": 1796170369000,
+   "playedAtMs": 1796170369000
+  },
+  {
+   "key": "q997872-19-story-1gh8j1p",
+   "firstQueuedAtMs": 1796170374000,
+   "playedAtMs": 1796170374000
+  },
+  {
+   "key": "q997872-20-story-cqc8wq",
+   "firstQueuedAtMs": 1796170393000,
+   "playedAtMs": 1796170393000
+  },
+  {
+   "key": "q997872-21-story-wrj6g7",
+   "firstQueuedAtMs": 1796170409000,
+   "playedAtMs": 1796170409000
+  },
+  {
+   "key": "q997872-22-story-1o2sr6e",
+   "firstQueuedAtMs": 1796170414000,
+   "playedAtMs": 1796170414000
+  },
+  {
+   "key": "q997872-23-story-azng59",
+   "firstQueuedAtMs": 1796170430000,
+   "playedAtMs": 1796170430000
+  },
+  {
+   "key": "q997872-24-story-uh6mwg",
+   "firstQueuedAtMs": 1796170540000,
+   "playedAtMs": 1796170540000
+  },
+  {
+   "key": "q997872-25-story-1hh6cp9",
+   "firstQueuedAtMs": 1796170612000,
+   "playedAtMs": 1796170612000
+  },
+  {
+   "key": "q997872-26-story-89loy1",
+   "firstQueuedAtMs": 1796170633000,
+   "playedAtMs": 1796170633000
+  },
+  {
+   "key": "q997872-27-story-14mfrsk",
+   "firstQueuedAtMs": 1796170681000,
+   "playedAtMs": 1796170681000
+  },
+  {
+   "key": "q997872-28-story-12zsr02",
+   "firstQueuedAtMs": 1796170694000,
+   "playedAtMs": 1796170694000
+  },
+  {
+   "key": "q997872-29-story-1u0r4y5",
+   "firstQueuedAtMs": 1796170709000,
+   "playedAtMs": 1796170709000
+  },
+  {
+   "key": "q997872-30-story-18u7eas",
+   "firstQueuedAtMs": 1796170714000,
+   "playedAtMs": 1796170714000
+  },
+  {
+   "key": "q997872-31-story-7zlwtk",
+   "firstQueuedAtMs": 1796170742000,
+   "playedAtMs": 1796170742000
+  },
+  {
+   "key": "q997872-33-story-9zic5l",
+   "firstQueuedAtMs": 1796170773000,
+   "playedAtMs": 1796170773000
+  },
+  {
+   "key": "q997872-34-story-12ae8fw",
+   "firstQueuedAtMs": 1796170788000,
+   "playedAtMs": 1796170788000
+  },
+  {
+   "key": "q997872-35-story-oz3m8d",
+   "firstQueuedAtMs": 1796170896000,
+   "playedAtMs": 1796170896000
+  },
+  {
+   "key": "q997872-36-story-1yqz4qk",
+   "firstQueuedAtMs": 1796170926000,
+   "playedAtMs": 1796170926000
+  },
+  {
+   "key": "q997872-37-story-x7xz33",
+   "firstQueuedAtMs": 1796170941000,
+   "playedAtMs": 1796170941000
+  },
+  {
+   "key": "q997872-38-story-1klzgws",
+   "firstQueuedAtMs": 1796170972000,
+   "playedAtMs": 1796170972000
+  },
+  {
+   "key": "q997872-39-story-4kum19",
+   "firstQueuedAtMs": 1796171082000,
+   "playedAtMs": 1796171082000
+  },
+  {
+   "key": "q997872-40-story-v71uyw",
+   "firstQueuedAtMs": 1796171101000,
+   "playedAtMs": 1796171101000
+  },
+  {
+   "key": "q997872-41-story-1dw8nnz",
+   "firstQueuedAtMs": 1796171219000,
+   "playedAtMs": 1796171219000
+  },
+  {
+   "key": "q997872-42-story-1b5zo8n",
+   "firstQueuedAtMs": 1796171224000,
+   "playedAtMs": 1796171224000
+  },
+  {
+   "key": "q997872-43-story-tx2c9d",
+   "firstQueuedAtMs": 1796171236000,
+   "playedAtMs": 1796171236000
+  },
+  {
+   "key": "q997872-44-story-1xdhsud",
+   "firstQueuedAtMs": 1796171244000,
+   "playedAtMs": 1796171244000
+  },
+  {
+   "key": "q997872-45-story-3v95t7",
+   "firstQueuedAtMs": 1796171345000,
+   "playedAtMs": 1796171345000
   }
  ]
 }
