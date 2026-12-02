@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T04:50:25.789Z",
- "lastSyncBucket": 997880,
- "lastSyncCarryInSeconds": 27.400000000001,
+ "updatedAt": "2026-12-02T05:05:47.436Z",
+ "lastSyncBucket": 997881,
+ "lastSyncCarryInSeconds": 101.60000000000105,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -106594,6 +106594,286 @@
    "key": "q997880-33-story-6uz8mr",
    "firstQueuedAtMs": 1796185758000,
    "playedAtMs": 1796185758000
+  },
+  {
+   "key": "74582899",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "f076e12b-180c-4380-885d-b3d59d207c77",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/jackson-county/the-epa-hosted-open-house-for-olathe-residents-living-near-contaminated-site",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "94a91fa5-72a6-4510-94d7-6d4078a37a02",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "3d6709bd-fd8e-43d3-acee-1e5601bd0f5b",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231485",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337567",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p64#a261201p64",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=82912",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216072",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "02ba9dea-da8c-4363-9ea9-805c39fbc4f1",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://9to5google.com/?p=741539",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283691",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "74583559",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/catch-a-crook-battlefield-police-looking-thief-truck-after-equipment-stolen-business/",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/chiefs-ljarius-sneeds-foundation-brings-real-life-experience-kansas-city-teens/",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048206",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194070",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.engadget.com/2332720/metas-ai-glasses-will-soon-integrate-directly-with-some-mercedes-benz-vehicles/",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88450",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "c21bf663-d47e-4582-952e-9f68ca20f315",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650851/congress-democrats-leadership-schumer-van-hollen-news-updates",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129130",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322318",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/beloved-actor-michael-caine-dead-93-reports-say/",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797494",
+   "firstQueuedAtMs": 1796185800000,
+   "playedAtMs": 1796185800000
+  },
+  {
+   "key": "q997881-2-story-1ld36je",
+   "firstQueuedAtMs": 1796185812000,
+   "playedAtMs": 1796185812000
+  },
+  {
+   "key": "q997881-3-story-6xvrs2",
+   "firstQueuedAtMs": 1796185928000,
+   "playedAtMs": 1796185928000
+  },
+  {
+   "key": "q997881-4-story-1towgql",
+   "firstQueuedAtMs": 1796186020000,
+   "playedAtMs": 1796186020000
+  },
+  {
+   "key": "q997881-5-story-1w67xa",
+   "firstQueuedAtMs": 1796186039000,
+   "playedAtMs": 1796186039000
+  },
+  {
+   "key": "q997881-6-story-laef0g",
+   "firstQueuedAtMs": 1796186063000,
+   "playedAtMs": 1796186063000
+  },
+  {
+   "key": "q997881-7-story-15ucuej",
+   "firstQueuedAtMs": 1796186078000,
+   "playedAtMs": 1796186078000
+  },
+  {
+   "key": "q997881-8-story-11vcerl",
+   "firstQueuedAtMs": 1796186095000,
+   "playedAtMs": 1796186095000
+  },
+  {
+   "key": "q997881-9-story-1ov4vyc",
+   "firstQueuedAtMs": 1796186209000,
+   "playedAtMs": 1796186209000
+  },
+  {
+   "key": "q997881-10-story-7s55hm",
+   "firstQueuedAtMs": 1796186225000,
+   "playedAtMs": 1796186225000
+  },
+  {
+   "key": "q997881-11-story-1cv11hp",
+   "firstQueuedAtMs": 1796186351000,
+   "playedAtMs": 1796186351000
+  },
+  {
+   "key": "q997881-12-story-3v4slm",
+   "firstQueuedAtMs": 1796186461000,
+   "playedAtMs": 1796186461000
+  },
+  {
+   "key": "q997881-13-story-6uz8mr",
+   "firstQueuedAtMs": 1796186489000,
+   "playedAtMs": 1796186489000
+  },
+  {
+   "key": "q997881-14-story-3yykz4",
+   "firstQueuedAtMs": 1796186500000,
+   "playedAtMs": 1796186500000
+  },
+  {
+   "key": "q997881-15-story-1dhhyv2",
+   "firstQueuedAtMs": 1796186509000,
+   "playedAtMs": 1796186509000
+  },
+  {
+   "key": "q997881-16-story-u3hhyv",
+   "firstQueuedAtMs": 1796186624000,
+   "playedAtMs": 1796186624000
+  },
+  {
+   "key": "q997881-17-story-g894yz",
+   "firstQueuedAtMs": 1796186746000,
+   "playedAtMs": 1796186746000
+  },
+  {
+   "key": "q997881-18-story-196h817",
+   "firstQueuedAtMs": 1796186860000,
+   "playedAtMs": 1796186860000
+  },
+  {
+   "key": "q997881-19-story-c8ajg3",
+   "firstQueuedAtMs": 1796186875000,
+   "playedAtMs": 1796186875000
+  },
+  {
+   "key": "q997881-21-story-19oqsqj",
+   "firstQueuedAtMs": 1796186999000,
+   "playedAtMs": 1796186999000
+  },
+  {
+   "key": "q997881-22-story-1tt8pab",
+   "firstQueuedAtMs": 1796187085000,
+   "playedAtMs": 1796187085000
+  },
+  {
+   "key": "q997881-23-story-czu2lh",
+   "firstQueuedAtMs": 1796187097000,
+   "playedAtMs": 1796187097000
+  },
+  {
+   "key": "q997881-24-story-f02ezx",
+   "firstQueuedAtMs": 1796187216000,
+   "playedAtMs": 1796187216000
+  },
+  {
+   "key": "q997881-25-story-1s25x4m",
+   "firstQueuedAtMs": 1796187281000,
+   "playedAtMs": 1796187281000
+  },
+  {
+   "key": "q997881-26-story-12au5or",
+   "firstQueuedAtMs": 1796187292000,
+   "playedAtMs": 1796187292000
+  },
+  {
+   "key": "q997881-27-story-10btdpb",
+   "firstQueuedAtMs": 1796187381000,
+   "playedAtMs": 1796187381000
+  },
+  {
+   "key": "q997881-28-story-fb0qgh",
+   "firstQueuedAtMs": 1796187504000,
+   "playedAtMs": 1796187504000
+  },
+  {
+   "key": "q997881-29-story-1hm9lcf",
+   "firstQueuedAtMs": 1796187529000,
+   "playedAtMs": 1796187529000
+  },
+  {
+   "key": "q997881-30-story-lmelpf",
+   "firstQueuedAtMs": 1796187543000,
+   "playedAtMs": 1796187543000
+  },
+  {
+   "key": "q997881-31-story-c2rdsj",
+   "firstQueuedAtMs": 1796187561000,
+   "playedAtMs": 1796187561000
   }
  ]
 }
