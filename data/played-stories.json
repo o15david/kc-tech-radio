@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T10:43:40.143Z",
- "lastSyncBucket": 997892,
- "lastSyncCarryInSeconds": 1.8000000000015461,
+ "updatedAt": "2026-12-02T11:06:02.475Z",
+ "lastSyncBucket": 997893,
+ "lastSyncCarryInSeconds": 53.00000000000159,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -110439,6 +110439,361 @@
    "key": "q997892-38-story-1a42ja7",
    "firstQueuedAtMs": 1796207309000,
    "playedAtMs": 1796207309000
+  },
+  {
+   "key": "74585877",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.stlpr.org/arts/2026-12-02/after-hamilton-leslie-odom-jr-spreads-christmas-cheer",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "poZvuFRJ4XHCcfKSvwBzrf",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/xctest-swift-testing-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/insilicos-ceo-created-a-non-opioid-painkiller-with-ai-and-tested-it-on-himself",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.infoq.com/presentations/ai-coding-agents-repo-rules/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "iw5APfA37LGv4cGHXkVLDj",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://stratechery.com/?p=21489",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "NW9iZ47sZtX3jYoeXdAUzk",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413636",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76044",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "000001a2-3518-d844-afe7-3578d5740000",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.chinatalk.media/p/the-indonesians-paid-1-to-open-claude",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "108562245",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "eFdDFSMMAf2i7peq8iYSXi",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.stlpr.org/education/2026-12-02/political-campaign-aims-to-boost-missouri-public-schools",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p7#a261202p7",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4254681/android-ai-intrusion.html",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.engadget.com/2333270/jensen-huang-admits-nvidia-ai-chips-were-shipped-to-china/",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://fortune.com/?p=4654654&showAdminBar=true",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76043",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://sifted.eu/articles/most-in-demand-startups-2026/",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "news715411235",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://lobste.rs/s/0errbn",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339615",
+   "firstQueuedAtMs": 1796207400000,
+   "playedAtMs": 1796207400000
+  },
+  {
+   "key": "q997893-2-story-1x6hc8s",
+   "firstQueuedAtMs": 1796207415000,
+   "playedAtMs": 1796207415000
+  },
+  {
+   "key": "q997893-3-story-1y72j3w",
+   "firstQueuedAtMs": 1796207526000,
+   "playedAtMs": 1796207526000
+  },
+  {
+   "key": "q997893-4-story-3lzvz0",
+   "firstQueuedAtMs": 1796207540000,
+   "playedAtMs": 1796207540000
+  },
+  {
+   "key": "q997893-5-story-1bcughk",
+   "firstQueuedAtMs": 1796207575000,
+   "playedAtMs": 1796207575000
+  },
+  {
+   "key": "q997893-6-story-1629ty2",
+   "firstQueuedAtMs": 1796207591000,
+   "playedAtMs": 1796207591000
+  },
+  {
+   "key": "q997893-7-story-t10eue",
+   "firstQueuedAtMs": 1796207614000,
+   "playedAtMs": 1796207614000
+  },
+  {
+   "key": "q997893-8-story-auakky",
+   "firstQueuedAtMs": 1796207705000,
+   "playedAtMs": 1796207705000
+  },
+  {
+   "key": "q997893-9-story-1v5geni",
+   "firstQueuedAtMs": 1796207817000,
+   "playedAtMs": 1796207817000
+  },
+  {
+   "key": "q997893-10-story-1p8c24w",
+   "firstQueuedAtMs": 1796207844000,
+   "playedAtMs": 1796207844000
+  },
+  {
+   "key": "q997893-11-story-1wrh1ka",
+   "firstQueuedAtMs": 1796207942000,
+   "playedAtMs": 1796207942000
+  },
+  {
+   "key": "q997893-12-story-q4edsv",
+   "firstQueuedAtMs": 1796208038000,
+   "playedAtMs": 1796208038000
+  },
+  {
+   "key": "q997893-13-story-himxiw",
+   "firstQueuedAtMs": 1796208053000,
+   "playedAtMs": 1796208053000
+  },
+  {
+   "key": "q997893-14-story-144tdc4",
+   "firstQueuedAtMs": 1796208169000,
+   "playedAtMs": 1796208169000
+  },
+  {
+   "key": "q997893-15-story-13gybjq",
+   "firstQueuedAtMs": 1796208175000,
+   "playedAtMs": 1796208175000
+  },
+  {
+   "key": "q997893-16-story-1ddxtje",
+   "firstQueuedAtMs": 1796208184000,
+   "playedAtMs": 1796208184000
+  },
+  {
+   "key": "q997893-17-story-10ry4my",
+   "firstQueuedAtMs": 1796208280000,
+   "playedAtMs": 1796208280000
+  },
+  {
+   "key": "q997893-18-story-1jidj82",
+   "firstQueuedAtMs": 1796208288000,
+   "playedAtMs": 1796208288000
+  },
+  {
+   "key": "q997893-19-story-1ctvgnh",
+   "firstQueuedAtMs": 1796208357000,
+   "playedAtMs": 1796208357000
+  },
+  {
+   "key": "q997893-20-story-1lyjfob",
+   "firstQueuedAtMs": 1796208457000,
+   "playedAtMs": 1796208457000
+  },
+  {
+   "key": "q997893-21-story-1bfuaon",
+   "firstQueuedAtMs": 1796208496000,
+   "playedAtMs": 1796208496000
+  },
+  {
+   "key": "q997893-23-story-1qismn7",
+   "firstQueuedAtMs": 1796208608000,
+   "playedAtMs": 1796208608000
+  },
+  {
+   "key": "q997893-24-story-18xupxx",
+   "firstQueuedAtMs": 1796208637000,
+   "playedAtMs": 1796208637000
+  },
+  {
+   "key": "q997893-25-story-1c9zeri",
+   "firstQueuedAtMs": 1796208681000,
+   "playedAtMs": 1796208681000
+  },
+  {
+   "key": "q997893-26-story-9poqev",
+   "firstQueuedAtMs": 1796208724000,
+   "playedAtMs": 1796208724000
+  },
+  {
+   "key": "q997893-27-story-knzj2",
+   "firstQueuedAtMs": 1796208846000,
+   "playedAtMs": 1796208846000
+  },
+  {
+   "key": "q997893-28-story-18uceea",
+   "firstQueuedAtMs": 1796208858000,
+   "playedAtMs": 1796208858000
+  },
+  {
+   "key": "q997893-29-story-86l4kk",
+   "firstQueuedAtMs": 1796208865000,
+   "playedAtMs": 1796208865000
+  },
+  {
+   "key": "q997893-30-story-1tvpbd7",
+   "firstQueuedAtMs": 1796208893000,
+   "playedAtMs": 1796208893000
+  },
+  {
+   "key": "q997893-31-story-117rn8k",
+   "firstQueuedAtMs": 1796208898000,
+   "playedAtMs": 1796208898000
+  },
+  {
+   "key": "q997893-32-story-1r211du",
+   "firstQueuedAtMs": 1796208918000,
+   "playedAtMs": 1796208918000
+  },
+  {
+   "key": "q997893-33-story-1c6dfxc",
+   "firstQueuedAtMs": 1796208934000,
+   "playedAtMs": 1796208934000
+  },
+  {
+   "key": "q997893-34-story-1iktl8o",
+   "firstQueuedAtMs": 1796208961000,
+   "playedAtMs": 1796208961000
+  },
+  {
+   "key": "q997893-35-story-xly60n",
+   "firstQueuedAtMs": 1796208990000,
+   "playedAtMs": 1796208990000
+  },
+  {
+   "key": "q997893-36-story-1nmccyi",
+   "firstQueuedAtMs": 1796209023000,
+   "playedAtMs": 1796209023000
+  },
+  {
+   "key": "q997893-37-story-gq3zph",
+   "firstQueuedAtMs": 1796209052000,
+   "playedAtMs": 1796209052000
+  },
+  {
+   "key": "q997893-38-story-19zmc16",
+   "firstQueuedAtMs": 1796209076000,
+   "playedAtMs": 1796209076000
+  },
+  {
+   "key": "q997893-39-story-1uw3wwz",
+   "firstQueuedAtMs": 1796209099000,
+   "playedAtMs": 1796209099000
+  },
+  {
+   "key": "q997893-40-story-1u0r4y5",
+   "firstQueuedAtMs": 1796209104000,
+   "playedAtMs": 1796209104000
+  },
+  {
+   "key": "q997893-41-story-1uxra3t",
+   "firstQueuedAtMs": 1796209109000,
+   "playedAtMs": 1796209109000
+  },
+  {
+   "key": "q997893-42-story-pnsqrh",
+   "firstQueuedAtMs": 1796209114000,
+   "playedAtMs": 1796209114000
+  },
+  {
+   "key": "q997893-43-story-kcugby",
+   "firstQueuedAtMs": 1796209124000,
+   "playedAtMs": 1796209124000
+  },
+  {
+   "key": "q997893-44-story-1vto3td",
+   "firstQueuedAtMs": 1796209138000,
+   "playedAtMs": 1796209138000
+  },
+  {
+   "key": "q997893-45-story-1ap7uqe",
+   "firstQueuedAtMs": 1796209157000,
+   "playedAtMs": 1796209157000
+  },
+  {
+   "key": "q997893-46-story-1kv1zxu",
+   "firstQueuedAtMs": 1796209186000,
+   "playedAtMs": 1796209186000
   }
  ]
 }
