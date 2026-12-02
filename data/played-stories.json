@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T15:46:08.775Z",
- "lastSyncBucket": 997902,
- "lastSyncCarryInSeconds": 9.800000000002001,
+ "updatedAt": "2026-12-02T16:45:50.262Z",
+ "lastSyncBucket": 997904,
+ "lastSyncCarryInSeconds": 30.200000000002092,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -113584,6 +113584,456 @@
    "key": "q997902-43-story-1c2m608",
    "firstQueuedAtMs": 1796225350000,
    "playedAtMs": 1796225350000
+  },
+  {
+   "key": "https://www.inc.com/victoria-salves/warren-buffett-called-60-million-dollar-deal-heavenly/91445496",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651570/8-of-warren-buffetts-greatest-pieces-of-advice",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "74580990",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.kshb.com/life/money/judge-orders-kalshi-to-block-sports-bets-from-users-under-21-in-new-york",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/water-main-break-closes-intersection-of-5th-and-wyandotte-in-downtown-kansas-city",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/foo-fighters-coming-to-kauffman-stadium-in-may",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302954",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://vincue.com/?p=29148",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "db29ae87-bdc6-4e1c-b25b-5227a2b14df2",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "ae33a18c-8381-4c0d-819d-6bf8ae1a492b",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322337",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://vincue.com/?p=29120",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://vincue.com/?p=28960",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3193981",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "WP-MKTW-0005377516",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "yjTYur2xNGF4gjrAzdKHX",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231503",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5312132",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://thehill.com/?p=6251489",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/whats-going-around-coxhealth-toy-drive-brings-comfort-young-patients/",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.inc.com/netta-jenkins/warren-buffetts-kids-didnt-inherit-his-trust-they-earned-it/91445554",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://vincue.com/?p=28974",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2590728-auto-draft/",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.nextgov.com/artificial-intelligence/2026/12/nato-cyberdefense-spending-rises-tenfold-ai-threats-grow-official-says/417510/",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/02/2026/trump-administration-turns-usaids-website-into-a-trove-of-files-against-the-agency",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "https://www.earth.com/environment/the-color-of-a-streetlight-can-change-how-wildlife-experiences-the-night/",
+   "firstQueuedAtMs": 1796225400000,
+   "playedAtMs": 1796225400000
+  },
+  {
+   "key": "q997903-2-story-13v0kwe",
+   "firstQueuedAtMs": 1796225411000,
+   "playedAtMs": 1796225411000
+  },
+  {
+   "key": "q997903-3-story-1m4kl4k",
+   "firstQueuedAtMs": 1796225500000,
+   "playedAtMs": 1796225500000
+  },
+  {
+   "key": "q997903-4-story-1qismn7",
+   "firstQueuedAtMs": 1796225515000,
+   "playedAtMs": 1796225515000
+  },
+  {
+   "key": "q997903-5-story-1l22act",
+   "firstQueuedAtMs": 1796225544000,
+   "playedAtMs": 1796225544000
+  },
+  {
+   "key": "q997903-6-story-1ljn3mi",
+   "firstQueuedAtMs": 1796225568000,
+   "playedAtMs": 1796225568000
+  },
+  {
+   "key": "q997903-7-story-rvkrs4",
+   "firstQueuedAtMs": 1796225682000,
+   "playedAtMs": 1796225682000
+  },
+  {
+   "key": "q997903-8-story-knzj2",
+   "firstQueuedAtMs": 1796225791000,
+   "playedAtMs": 1796225791000
+  },
+  {
+   "key": "q997903-9-story-r1lyp7",
+   "firstQueuedAtMs": 1796225803000,
+   "playedAtMs": 1796225803000
+  },
+  {
+   "key": "q997903-10-story-1b8qd8z",
+   "firstQueuedAtMs": 1796225917000,
+   "playedAtMs": 1796225917000
+  },
+  {
+   "key": "q997903-11-story-1xd5vp7",
+   "firstQueuedAtMs": 1796225936000,
+   "playedAtMs": 1796225936000
+  },
+  {
+   "key": "q997903-12-story-476fy8",
+   "firstQueuedAtMs": 1796225949000,
+   "playedAtMs": 1796225949000
+  },
+  {
+   "key": "q997903-13-story-o9ms9i",
+   "firstQueuedAtMs": 1796225978000,
+   "playedAtMs": 1796225978000
+  },
+  {
+   "key": "q997903-14-story-1kfooum",
+   "firstQueuedAtMs": 1796226089000,
+   "playedAtMs": 1796226089000
+  },
+  {
+   "key": "q997903-15-story-59mqld",
+   "firstQueuedAtMs": 1796226183000,
+   "playedAtMs": 1796226183000
+  },
+  {
+   "key": "q997903-16-story-npnkvk",
+   "firstQueuedAtMs": 1796226199000,
+   "playedAtMs": 1796226199000
+  },
+  {
+   "key": "q997903-17-story-1ryhin7",
+   "firstQueuedAtMs": 1796226312000,
+   "playedAtMs": 1796226312000
+  },
+  {
+   "key": "q997903-18-story-ga82g9",
+   "firstQueuedAtMs": 1796226331000,
+   "playedAtMs": 1796226331000
+  },
+  {
+   "key": "q997903-19-story-pnksqd",
+   "firstQueuedAtMs": 1796226443000,
+   "playedAtMs": 1796226443000
+  },
+  {
+   "key": "q997903-20-story-1jvphgo",
+   "firstQueuedAtMs": 1796226523000,
+   "playedAtMs": 1796226523000
+  },
+  {
+   "key": "q997903-22-story-lzntxu",
+   "firstQueuedAtMs": 1796226644000,
+   "playedAtMs": 1796226644000
+  },
+  {
+   "key": "q997903-23-story-oy6vt4",
+   "firstQueuedAtMs": 1796226672000,
+   "playedAtMs": 1796226672000
+  },
+  {
+   "key": "q997903-24-story-1xr7cdq",
+   "firstQueuedAtMs": 1796226695000,
+   "playedAtMs": 1796226695000
+  },
+  {
+   "key": "q997903-25-story-p3llcf",
+   "firstQueuedAtMs": 1796226707000,
+   "playedAtMs": 1796226707000
+  },
+  {
+   "key": "q997903-26-story-1azjx",
+   "firstQueuedAtMs": 1796226817000,
+   "playedAtMs": 1796226817000
+  },
+  {
+   "key": "q997903-27-story-7nloav",
+   "firstQueuedAtMs": 1796226830000,
+   "playedAtMs": 1796226830000
+  },
+  {
+   "key": "q997903-28-story-1uy7g53",
+   "firstQueuedAtMs": 1796226946000,
+   "playedAtMs": 1796226946000
+  },
+  {
+   "key": "q997903-29-story-1u3lj7o",
+   "firstQueuedAtMs": 1796226961000,
+   "playedAtMs": 1796226961000
+  },
+  {
+   "key": "q997903-30-story-19nuosq",
+   "firstQueuedAtMs": 1796226984000,
+   "playedAtMs": 1796226984000
+  },
+  {
+   "key": "q997903-31-story-1o771qs",
+   "firstQueuedAtMs": 1796227111000,
+   "playedAtMs": 1796227111000
+  },
+  {
+   "key": "https://startlandnews.com/?p=723150",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/sponsored-place-monster-tree-service-shares-how-maintain-your-trees-this-winter/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253944",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/your-side-scam-school-holiday-spending-101/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86713",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.inc.com/masters-of-scale/walmart-ceo-john-furner-has-a-blunt-message-for-leaders-frustrated-by-employee-pushback/91445144",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "qvhxqGmD9TdbrJBgEfxTpP",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137981",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085328",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/new-covid-19-variant-is-driving-up-cases-heres-what-know/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.lightreading.com/ai-machine-learning/t-mobile-connects-talking-robots-in-latest-ai-ran-test-with-nokia-and-nvidia",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316174",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "108562528",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.inc.com/tobi-opeyemi-amure/warren-buffett-lesson-founders-berkshire-hathaway-insurance-business/91445470",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86706",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "TPFCQFRKV2TT00",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6753083",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/kansas-city-invited-second-parade-4-year-old-tucker-langford/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "TheNextWeb=e62c6d191c8fd0edd0606846bf13d215",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://lobste.rs/s/azufox",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "news715423022",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "news715428891",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2333576/high-diesel-prices-big-truck-sales-down/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/some-of-africas-largest-coastal-cities-are-sinking-faster-than-sea-level-forecasts-predicted/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p26#a261202p26",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://9to5google.com/?p=741795",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "xqUaG7WrQ6YWbaVMaS5dNR",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "74588781",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://vincue.com/?p=28970",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://thehill.com/?p=6250569",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/news/2026/12/02/veterans-call-for-protecting-public-lands-amid-data-center-push/",
+   "firstQueuedAtMs": 1796227200000,
+   "playedAtMs": 1796227200000
   }
  ]
 }
