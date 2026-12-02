@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T04:21:02.028Z",
- "lastSyncBucket": 997879,
- "lastSyncCarryInSeconds": 34.200000000000955,
+ "updatedAt": "2026-12-02T04:35:33.470Z",
+ "lastSyncBucket": 997880,
+ "lastSyncCarryInSeconds": 27.400000000001,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -106269,6 +106269,331 @@
    "key": "q997879-45-story-1nmmm0v",
    "firstQueuedAtMs": 1796183948000,
    "playedAtMs": 1796183948000
+  },
+  {
+   "key": "https://startlandnews.com/?p=723121",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460991",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/boone-county-ark-appoints-new-assessor-after-former-assessors-resignation/",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://abcnews.com/US/new-york-man-charged-threatening-kill-fbi-agents/story?id=138579513",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2331780/cars-youre-glad-are-dead-reader-answers/",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "108562095",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108683",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "a2462094-f745-4458-9475-ecf3e0f18779",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552635&preview=true&preview_id=552635",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "7a423608-7498-4e2d-a3a2-82995ae9500f",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://spacenews.com/?p=631651",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://compunity.ai/",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.microcontroland.org/en/projet.html",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102212",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.inc.com/hauwa-otori/nvidia-reinstated-jensen-huang-6-days-after-ruling-it-out-the-clue-was-1-word/91444180",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "e2c1a419-d2ee-47db-87af-0fb4350d2e45",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108675",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1084995",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650824/is-the-era-of-forever-layoffs-finally-ending",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1552899",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/297357",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164056",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "455df182-5192-404c-8ceb-68a8eb64f7d3",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.kshb.com/entertainment/the-arts/the-10-most-iconic-roles-of-actor-michael-caine",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "2d01aea8-e84f-4445-a3a6-037394e08c7a",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554183",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://source.washu.edu/?p=736318",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "01096327-eb8f-4291-bd8c-344098b510e0",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/white-case-chair-says-big-law-faces-real-structural-challenges",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253461",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "TheNextWeb=2a403218a10e171eeb901b67535fe098",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "https://www.earth.com/animals/earths-fastest-animal-could-see-its-habitat-grow-up-to-74-in-some-countries-due-to-climate-change/",
+   "firstQueuedAtMs": 1796184000000,
+   "playedAtMs": 1796184000000
+  },
+  {
+   "key": "q997880-2-story-1up3ijj",
+   "firstQueuedAtMs": 1796184016000,
+   "playedAtMs": 1796184016000
+  },
+  {
+   "key": "q997880-3-story-11c9qvg",
+   "firstQueuedAtMs": 1796184043000,
+   "playedAtMs": 1796184043000
+  },
+  {
+   "key": "q997880-4-story-psf5s1",
+   "firstQueuedAtMs": 1796184057000,
+   "playedAtMs": 1796184057000
+  },
+  {
+   "key": "q997880-5-story-1tt8pab",
+   "firstQueuedAtMs": 1796184070000,
+   "playedAtMs": 1796184070000
+  },
+  {
+   "key": "q997880-6-story-1rthwtv",
+   "firstQueuedAtMs": 1796184082000,
+   "playedAtMs": 1796184082000
+  },
+  {
+   "key": "q997880-7-story-1dvleeg",
+   "firstQueuedAtMs": 1796184096000,
+   "playedAtMs": 1796184096000
+  },
+  {
+   "key": "q997880-8-story-1o45vq5",
+   "firstQueuedAtMs": 1796184203000,
+   "playedAtMs": 1796184203000
+  },
+  {
+   "key": "q997880-9-story-laef0g",
+   "firstQueuedAtMs": 1796184289000,
+   "playedAtMs": 1796184289000
+  },
+  {
+   "key": "q997880-10-story-94ksoq",
+   "firstQueuedAtMs": 1796184304000,
+   "playedAtMs": 1796184304000
+  },
+  {
+   "key": "q997880-11-story-1s25x4m",
+   "firstQueuedAtMs": 1796184332000,
+   "playedAtMs": 1796184332000
+  },
+  {
+   "key": "q997880-12-story-1ov4vyc",
+   "firstQueuedAtMs": 1796184343000,
+   "playedAtMs": 1796184343000
+  },
+  {
+   "key": "q997880-13-story-1hxf64k",
+   "firstQueuedAtMs": 1796184359000,
+   "playedAtMs": 1796184359000
+  },
+  {
+   "key": "q997880-14-story-3v4slm",
+   "firstQueuedAtMs": 1796184469000,
+   "playedAtMs": 1796184469000
+  },
+  {
+   "key": "q997880-15-story-fb0qgh",
+   "firstQueuedAtMs": 1796184497000,
+   "playedAtMs": 1796184497000
+  },
+  {
+   "key": "q997880-16-story-kf2skf",
+   "firstQueuedAtMs": 1796184522000,
+   "playedAtMs": 1796184522000
+  },
+  {
+   "key": "q997880-17-story-k5i94o",
+   "firstQueuedAtMs": 1796184557000,
+   "playedAtMs": 1796184557000
+  },
+  {
+   "key": "q997880-18-story-iijzdo",
+   "firstQueuedAtMs": 1796184577000,
+   "playedAtMs": 1796184577000
+  },
+  {
+   "key": "q997880-19-story-19uc6yt",
+   "firstQueuedAtMs": 1796184672000,
+   "playedAtMs": 1796184672000
+  },
+  {
+   "key": "q997880-20-story-u3hhyv",
+   "firstQueuedAtMs": 1796184793000,
+   "playedAtMs": 1796184793000
+  },
+  {
+   "key": "q997880-21-story-1juw0s1",
+   "firstQueuedAtMs": 1796184915000,
+   "playedAtMs": 1796184915000
+  },
+  {
+   "key": "q997880-22-story-13lso0o",
+   "firstQueuedAtMs": 1796184992000,
+   "playedAtMs": 1796184992000
+  },
+  {
+   "key": "q997880-23-story-44wpco",
+   "firstQueuedAtMs": 1796185092000,
+   "playedAtMs": 1796185092000
+  },
+  {
+   "key": "q997880-24-story-ro80dp",
+   "firstQueuedAtMs": 1796185111000,
+   "playedAtMs": 1796185111000
+  },
+  {
+   "key": "q997880-26-story-1d24i8v",
+   "firstQueuedAtMs": 1796185239000,
+   "playedAtMs": 1796185239000
+  },
+  {
+   "key": "q997880-27-story-143is74",
+   "firstQueuedAtMs": 1796185268000,
+   "playedAtMs": 1796185268000
+  },
+  {
+   "key": "q997880-28-story-15ucuej",
+   "firstQueuedAtMs": 1796185387000,
+   "playedAtMs": 1796185387000
+  },
+  {
+   "key": "q997880-29-story-11vcerl",
+   "firstQueuedAtMs": 1796185404000,
+   "playedAtMs": 1796185404000
+  },
+  {
+   "key": "q997880-30-story-1nmmm0v",
+   "firstQueuedAtMs": 1796185518000,
+   "playedAtMs": 1796185518000
+  },
+  {
+   "key": "q997880-31-story-7s55hm",
+   "firstQueuedAtMs": 1796185540000,
+   "playedAtMs": 1796185540000
+  },
+  {
+   "key": "q997880-32-story-6xvrs2",
+   "firstQueuedAtMs": 1796185666000,
+   "playedAtMs": 1796185666000
+  },
+  {
+   "key": "q997880-33-story-6uz8mr",
+   "firstQueuedAtMs": 1796185758000,
+   "playedAtMs": 1796185758000
   }
  ]
 }
