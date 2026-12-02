@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-01T23:50:31.549Z",
- "lastSyncBucket": 997870,
- "lastSyncCarryInSeconds": 30.400000000000546,
+ "updatedAt": "2026-12-02T00:05:50.794Z",
+ "lastSyncBucket": 997871,
+ "lastSyncCarryInSeconds": 6.600000000000591,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -102719,6 +102719,371 @@
    "key": "q997870-42-story-v71uyw",
    "firstQueuedAtMs": 1796167711000,
    "playedAtMs": 1796167711000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/supreme-court-hears-arguments-case-centered-forfeited-plane/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215738",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/01/2026/not-totally-cooked-white-case-chair-says-big-law-faces-real-structural-challenges",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "85af40e7-5790-4b1a-9f52-50ee18ee62cf",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3235608",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "d3decd89-9506-43d5-9a73-94aa1bfc3916",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/body-missing-teenager-recovered-lake-norfork-baxter-county-sheriff-says/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.twz.com/?p=6612155",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "74581669",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/us/airport-name-changes-john-wayne-california.html",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.nextgov.com/cybersecurity/2026/12/artex-and-other-ai-hacking-tools-are-giving-government-defenders-less-time-react/417500/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460799",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.earth.com/environment/rising-seas-could-erase-some-of-natures-most-valuable-services/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/great-plains-spca-donations-be-matched-up-250000-giving-tuesday/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/hoover-dam-workers-buried-in-concrete-myth-bureau-of-reclamation-96-deaths/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://thehill.com/?p=6250068",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/news/coachella-music-festival-suing-walmart-over-alleged-copyright-infringement/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p56#a261201p56",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339570",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/01/missouri-bill-pre-filing-opens-with-grocery-tax-elimination-agenda/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/01/police-suspected-human-remains-found-vehicle-storage-unit-after-road-rage-arrest/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://lobste.rs/s/1gxnep",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3186475",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://lobste.rs/s/gvpcsn",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=116890",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.highereddive.com/news/kentucky-democrat-seeks-repeal-of-anti-dei-law-and-protection-for-race-base/876085/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.truckingdive.com/spons/podcast-the-long-haul/831206/",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4439851",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "TPE4ALKGIFPP00",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "69837733-7ab5-459d-9d75-76a99d2934a0",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=341054",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "TPE44DKGZAIV00",
+   "firstQueuedAtMs": 1796167800000,
+   "playedAtMs": 1796167800000
+  },
+  {
+   "key": "q997871-2-story-cwzqkg",
+   "firstQueuedAtMs": 1796167816000,
+   "playedAtMs": 1796167816000
+  },
+  {
+   "key": "q997871-3-story-1gbx4op",
+   "firstQueuedAtMs": 1796167850000,
+   "playedAtMs": 1796167850000
+  },
+  {
+   "key": "q997871-4-story-1c6zirx",
+   "firstQueuedAtMs": 1796167866000,
+   "playedAtMs": 1796167866000
+  },
+  {
+   "key": "q997871-5-story-a9704p",
+   "firstQueuedAtMs": 1796167969000,
+   "playedAtMs": 1796167969000
+  },
+  {
+   "key": "q997871-6-story-1s8d0ew",
+   "firstQueuedAtMs": 1796167992000,
+   "playedAtMs": 1796167992000
+  },
+  {
+   "key": "q997871-7-story-1klzgws",
+   "firstQueuedAtMs": 1796168024000,
+   "playedAtMs": 1796168024000
+  },
+  {
+   "key": "q997871-8-story-1yxmhvy",
+   "firstQueuedAtMs": 1796168134000,
+   "playedAtMs": 1796168134000
+  },
+  {
+   "key": "q997871-9-story-1gh8j1p",
+   "firstQueuedAtMs": 1796168139000,
+   "playedAtMs": 1796168139000
+  },
+  {
+   "key": "q997871-10-story-cqc8wq",
+   "firstQueuedAtMs": 1796168158000,
+   "playedAtMs": 1796168158000
+  },
+  {
+   "key": "q997871-11-story-uh6mwg",
+   "firstQueuedAtMs": 1796168174000,
+   "playedAtMs": 1796168174000
+  },
+  {
+   "key": "q997871-12-story-89loy1",
+   "firstQueuedAtMs": 1796168246000,
+   "playedAtMs": 1796168246000
+  },
+  {
+   "key": "q997871-13-story-14mfrsk",
+   "firstQueuedAtMs": 1796168294000,
+   "playedAtMs": 1796168294000
+  },
+  {
+   "key": "q997871-14-story-12zsr02",
+   "firstQueuedAtMs": 1796168307000,
+   "playedAtMs": 1796168307000
+  },
+  {
+   "key": "q997871-15-story-1u0r4y5",
+   "firstQueuedAtMs": 1796168322000,
+   "playedAtMs": 1796168322000
+  },
+  {
+   "key": "q997871-16-story-18u7eas",
+   "firstQueuedAtMs": 1796168327000,
+   "playedAtMs": 1796168327000
+  },
+  {
+   "key": "q997871-17-story-1fvk1j6",
+   "firstQueuedAtMs": 1796168355000,
+   "playedAtMs": 1796168355000
+  },
+  {
+   "key": "q997871-18-story-7zlwtk",
+   "firstQueuedAtMs": 1796168373000,
+   "playedAtMs": 1796168373000
+  },
+  {
+   "key": "q997871-19-story-92rjqx",
+   "firstQueuedAtMs": 1796168392000,
+   "playedAtMs": 1796168392000
+  },
+  {
+   "key": "q997871-20-story-1hpgfzd",
+   "firstQueuedAtMs": 1796168514000,
+   "playedAtMs": 1796168514000
+  },
+  {
+   "key": "q997871-21-story-9zic5l",
+   "firstQueuedAtMs": 1796168629000,
+   "playedAtMs": 1796168629000
+  },
+  {
+   "key": "q997871-22-story-12ae8fw",
+   "firstQueuedAtMs": 1796168644000,
+   "playedAtMs": 1796168644000
+  },
+  {
+   "key": "q997871-23-story-1b4sav9",
+   "firstQueuedAtMs": 1796168752000,
+   "playedAtMs": 1796168752000
+  },
+  {
+   "key": "q997871-24-story-1yqz4qk",
+   "firstQueuedAtMs": 1796168780000,
+   "playedAtMs": 1796168780000
+  },
+  {
+   "key": "q997871-25-story-x7xz33",
+   "firstQueuedAtMs": 1796168795000,
+   "playedAtMs": 1796168795000
+  },
+  {
+   "key": "q997871-26-story-4kum19",
+   "firstQueuedAtMs": 1796168826000,
+   "playedAtMs": 1796168826000
+  },
+  {
+   "key": "q997871-27-story-v71uyw",
+   "firstQueuedAtMs": 1796168845000,
+   "playedAtMs": 1796168845000
+  },
+  {
+   "key": "q997871-29-story-1g30m3f",
+   "firstQueuedAtMs": 1796168977000,
+   "playedAtMs": 1796168977000
+  },
+  {
+   "key": "q997871-30-story-1dw8nnz",
+   "firstQueuedAtMs": 1796168997000,
+   "playedAtMs": 1796168997000
+  },
+  {
+   "key": "q997871-31-story-1b5zo8n",
+   "firstQueuedAtMs": 1796169002000,
+   "playedAtMs": 1796169002000
+  },
+  {
+   "key": "q997871-32-story-tx2c9d",
+   "firstQueuedAtMs": 1796169014000,
+   "playedAtMs": 1796169014000
+  },
+  {
+   "key": "q997871-33-story-1xdhsud",
+   "firstQueuedAtMs": 1796169022000,
+   "playedAtMs": 1796169022000
+  },
+  {
+   "key": "q997871-34-story-1w730mn",
+   "firstQueuedAtMs": 1796169123000,
+   "playedAtMs": 1796169123000
+  },
+  {
+   "key": "q997871-35-story-vh17nn",
+   "firstQueuedAtMs": 1796169235000,
+   "playedAtMs": 1796169235000
+  },
+  {
+   "key": "q997871-36-story-c6i1kg",
+   "firstQueuedAtMs": 1796169264000,
+   "playedAtMs": 1796169264000
+  },
+  {
+   "key": "q997871-37-story-1ccwgn6",
+   "firstQueuedAtMs": 1796169285000,
+   "playedAtMs": 1796169285000
+  },
+  {
+   "key": "q997871-38-story-3v95t7",
+   "firstQueuedAtMs": 1796169400000,
+   "playedAtMs": 1796169400000
+  },
+  {
+   "key": "q997871-39-story-1fgpb05",
+   "firstQueuedAtMs": 1796169460000,
+   "playedAtMs": 1796169460000
+  },
+  {
+   "key": "q997871-40-story-1pafovq",
+   "firstQueuedAtMs": 1796169507000,
+   "playedAtMs": 1796169507000
+  },
+  {
+   "key": "q997871-41-story-c1vscy",
+   "firstQueuedAtMs": 1796169540000,
+   "playedAtMs": 1796169540000
+  },
+  {
+   "key": "q997871-42-story-qveik5",
+   "firstQueuedAtMs": 1796169558000,
+   "playedAtMs": 1796169558000
   }
  ]
 }
