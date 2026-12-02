@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T08:52:38.986Z",
- "lastSyncBucket": 997888,
- "lastSyncCarryInSeconds": 34.000000000001364,
+ "updatedAt": "2026-12-02T09:26:27.368Z",
+ "lastSyncBucket": 997889,
+ "lastSyncCarryInSeconds": 9.20000000000141,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -109164,6 +109164,376 @@
    "key": "q997888-44-story-bzx6xx",
    "firstQueuedAtMs": 1796200114000,
    "playedAtMs": 1796200114000
+  },
+  {
+   "key": "https://www.kcur.org/podcast/kansas-city-today/2026-12-02/a-kansas-city-monorail-could-bankrupt-other-transit",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3235554",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215605",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252970",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215448",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215632",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197312",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3235301",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.engadget.com/2332979/lego-is-finally-letting-people-buy-extra-smart-bricks-for-30-each/",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182363",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.infoq.com/articles/mobile-ai-cost-latency-budgets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252845",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.inc.com/jessica-stillman/gen-z-is-longing-for-an-era-they-never-lived-through-and-psychologists-say-its-actually-a-smart-move/91443507",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797548",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252745",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413615",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179625//",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4255304/the-command-line-diehards-were-right-all-along.html",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.nbcnews.com/world/italy/netflix-joke-size-michelangelo-david-italy-fine-rcna612319",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "d48c1490-44aa-47e0-b78a-facd893d2105",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.stlmag.com/where-to-celebrate-hanukkah-in-st-louis/",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4255140/plant-a-bug-before-you-trust-an-ai-code-reviewer.html",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://abcnews.com/US/wireStory/supreme-court-weighs-assault-weapons-bans-major-amendment-138590367",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4249103/eight-great-programming-books-that-are-still-must-reads.html",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://scienceblog.com/?p=606185",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413409",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/israeli-opposition-leader-says-bloc-ready-to-form-new-government",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/google/google-upgrades-android-security-and-scam-protection-features/",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p5#a261202p5",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "TPERE8T96OSG00",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805608",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339691",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://deepmind.google/models/gemma/cellgemma/",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76001",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84134",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215524",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604",
+   "firstQueuedAtMs": 1796200200000,
+   "playedAtMs": 1796200200000
+  },
+  {
+   "key": "q997889-2-story-evj4xv",
+   "firstQueuedAtMs": 1796200216000,
+   "playedAtMs": 1796200216000
+  },
+  {
+   "key": "q997889-3-story-zro0yy",
+   "firstQueuedAtMs": 1796200285000,
+   "playedAtMs": 1796200285000
+  },
+  {
+   "key": "q997889-4-story-1fl1x4q",
+   "firstQueuedAtMs": 1796200300000,
+   "playedAtMs": 1796200300000
+  },
+  {
+   "key": "q997889-5-story-1owhlns",
+   "firstQueuedAtMs": 1796200315000,
+   "playedAtMs": 1796200315000
+  },
+  {
+   "key": "q997889-6-story-tzyynl",
+   "firstQueuedAtMs": 1796200404000,
+   "playedAtMs": 1796200404000
+  },
+  {
+   "key": "q997889-7-story-nz3j0t",
+   "firstQueuedAtMs": 1796200412000,
+   "playedAtMs": 1796200412000
+  },
+  {
+   "key": "q997889-8-story-bjbc4l",
+   "firstQueuedAtMs": 1796200428000,
+   "playedAtMs": 1796200428000
+  },
+  {
+   "key": "q997889-9-story-15qceon",
+   "firstQueuedAtMs": 1796200443000,
+   "playedAtMs": 1796200443000
+  },
+  {
+   "key": "q997889-10-story-1mtrqk5",
+   "firstQueuedAtMs": 1796200461000,
+   "playedAtMs": 1796200461000
+  },
+  {
+   "key": "q997889-11-story-yvnbj5",
+   "firstQueuedAtMs": 1796200466000,
+   "playedAtMs": 1796200466000
+  },
+  {
+   "key": "q997889-12-story-1nsj6vw",
+   "firstQueuedAtMs": 1796200482000,
+   "playedAtMs": 1796200482000
+  },
+  {
+   "key": "q997889-13-story-6l5bc",
+   "firstQueuedAtMs": 1796200588000,
+   "playedAtMs": 1796200588000
+  },
+  {
+   "key": "q997889-14-story-o426wl",
+   "firstQueuedAtMs": 1796200601000,
+   "playedAtMs": 1796200601000
+  },
+  {
+   "key": "q997889-15-story-15n142u",
+   "firstQueuedAtMs": 1796200633000,
+   "playedAtMs": 1796200633000
+  },
+  {
+   "key": "q997889-16-story-slxsor",
+   "firstQueuedAtMs": 1796200651000,
+   "playedAtMs": 1796200651000
+  },
+  {
+   "key": "q997889-17-story-1ocie9u",
+   "firstQueuedAtMs": 1796200679000,
+   "playedAtMs": 1796200679000
+  },
+  {
+   "key": "q997889-18-story-1afuok3",
+   "firstQueuedAtMs": 1796200779000,
+   "playedAtMs": 1796200779000
+  },
+  {
+   "key": "q997889-19-story-t10eue",
+   "firstQueuedAtMs": 1796200803000,
+   "playedAtMs": 1796200803000
+  },
+  {
+   "key": "q997889-20-story-1pepo2z",
+   "firstQueuedAtMs": 1796200894000,
+   "playedAtMs": 1796200894000
+  },
+  {
+   "key": "q997889-21-story-1v5geni",
+   "firstQueuedAtMs": 1796200910000,
+   "playedAtMs": 1796200910000
+  },
+  {
+   "key": "q997889-22-story-1p8c24w",
+   "firstQueuedAtMs": 1796200937000,
+   "playedAtMs": 1796200937000
+  },
+  {
+   "key": "q997889-23-story-nkcc2",
+   "firstQueuedAtMs": 1796201035000,
+   "playedAtMs": 1796201035000
+  },
+  {
+   "key": "q997889-24-story-tnad6s",
+   "firstQueuedAtMs": 1796201054000,
+   "playedAtMs": 1796201054000
+  },
+  {
+   "key": "q997889-25-story-1wrh1ka",
+   "firstQueuedAtMs": 1796201066000,
+   "playedAtMs": 1796201066000
+  },
+  {
+   "key": "q997889-26-story-1c9c90y",
+   "firstQueuedAtMs": 1796201162000,
+   "playedAtMs": 1796201162000
+  },
+  {
+   "key": "q997889-27-story-q4edsv",
+   "firstQueuedAtMs": 1796201177000,
+   "playedAtMs": 1796201177000
+  },
+  {
+   "key": "q997889-28-story-1ddxtje",
+   "firstQueuedAtMs": 1796201192000,
+   "playedAtMs": 1796201192000
+  },
+  {
+   "key": "q997889-29-story-15sb0c3",
+   "firstQueuedAtMs": 1796201288000,
+   "playedAtMs": 1796201288000
+  },
+  {
+   "key": "q997889-30-story-h56t7i",
+   "firstQueuedAtMs": 1796201305000,
+   "playedAtMs": 1796201305000
+  },
+  {
+   "key": "q997889-31-story-1jidj82",
+   "firstQueuedAtMs": 1796201337000,
+   "playedAtMs": 1796201337000
+  },
+  {
+   "key": "q997889-33-story-19u6y8l",
+   "firstQueuedAtMs": 1796201418000,
+   "playedAtMs": 1796201418000
+  },
+  {
+   "key": "q997889-34-story-1ctvgnh",
+   "firstQueuedAtMs": 1796201529000,
+   "playedAtMs": 1796201529000
+  },
+  {
+   "key": "q997889-35-story-1bfuaon",
+   "firstQueuedAtMs": 1796201629000,
+   "playedAtMs": 1796201629000
+  },
+  {
+   "key": "q997889-36-story-18xupxx",
+   "firstQueuedAtMs": 1796201729000,
+   "playedAtMs": 1796201729000
+  },
+  {
+   "key": "q997889-37-story-1c9zeri",
+   "firstQueuedAtMs": 1796201773000,
+   "playedAtMs": 1796201773000
+  },
+  {
+   "key": "q997889-38-story-1b4sav9",
+   "firstQueuedAtMs": 1796201816000,
+   "playedAtMs": 1796201816000
+  },
+  {
+   "key": "q997889-39-story-9poqev",
+   "firstQueuedAtMs": 1796201844000,
+   "playedAtMs": 1796201844000
   }
  ]
 }
