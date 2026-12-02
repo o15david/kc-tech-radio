@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T22:51:03.262Z",
- "lastSyncBucket": 997916,
- "lastSyncCarryInSeconds": 5.6000000000026375,
+ "updatedAt": "2026-12-02T23:06:03.885Z",
+ "lastSyncBucket": 997917,
+ "lastSyncCarryInSeconds": 87.80000000000268,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -117069,6 +117069,411 @@
    "key": "q997916-42-story-1ar0r10",
    "firstQueuedAtMs": 1796250517000,
    "playedAtMs": 1796250517000
+  },
+  {
+   "key": "https://kcstudio.org/?p=125379",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/flock-lay-off-hundreds-workers/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/how-thick-does-lake-ice-need-to-be-to-hold-you-minnesota-has-a-number-and-it-doubles-for-white-ice/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "ed0b8669-6bcf-4f7f-99bd-23e0e25a9801",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1555219",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "3f371db4-d42f-48a7-b456-835cf9fcfdf1",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.highereddive.com/news/shrinking-of-education-department-research-arm-puts-mission-at-risk-gao-sa/876228/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.highereddive.com/news/mansfield-closure-opposed-by-employee-and-student-assembly/876222/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085441",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/fort-hood-shooter-nidal-hasans-execution-can-proceed-judges-rule-as-government-wins-appeal",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://thehill.com/?p=6255293",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.highereddive.com/news/sp-keeps-negative-outlook-for-nonprofit-colleges-in-2027/876219/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.earth.com/plants/male-kelp-can-produce-clones-when-mates-are-scarce/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254475",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.inc.com/nuala-walsh/grand-theft-auto-vi-3-billion-launch-marketing-masterclass/91445664",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236800",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p40#a261202p40",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194564",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "108561884",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.earth.com/science/college-science-students-learn-to-answer-disagreements-with-statistics-and-scientists-say-that-approach-does-not-work/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216873",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.govexec.com/management/2026/12/shrinking-diplomatic-workforce-career-expertise-sidelined-political-leadership/417524/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://lobste.rs/s/ysy1dp",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://electrek.co/?p=498198",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/court-clears-way-nidal-hasans-execution-thursday/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://lobste.rs/s/7d5wao",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.therobotreport.com/?p=590398",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254416",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "3dbe3725-3169-4568-baf3-930eb0b13878",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "108562552",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "TPFW1UKGZAJO00",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "74593216",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216842",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138056",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=170198",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/02/apple-pulls-fake-meta-ads-manager-apps-but-ignores-the-larger-pattern?utm_source=rss",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/uber-motional-launch-fully-driverless-robotaxi-service-in-las-vegas",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/baxter-county-sheriff-shares-how-missing-teen-was-recovered-norfork-lake/",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650078/xiaomi-18-pro-ma-ai-cellphones",
+   "firstQueuedAtMs": 1796250600000,
+   "playedAtMs": 1796250600000
+  },
+  {
+   "key": "q997917-2-story-y9ecod",
+   "firstQueuedAtMs": 1796250612000,
+   "playedAtMs": 1796250612000
+  },
+  {
+   "key": "q997917-3-story-g3eofb",
+   "firstQueuedAtMs": 1796250628000,
+   "playedAtMs": 1796250628000
+  },
+  {
+   "key": "q997917-4-story-pwbzwx",
+   "firstQueuedAtMs": 1796250736000,
+   "playedAtMs": 1796250736000
+  },
+  {
+   "key": "q997917-5-story-1pnp1aa",
+   "firstQueuedAtMs": 1796250753000,
+   "playedAtMs": 1796250753000
+  },
+  {
+   "key": "q997917-6-story-17ej2lo",
+   "firstQueuedAtMs": 1796250772000,
+   "playedAtMs": 1796250772000
+  },
+  {
+   "key": "q997917-7-story-vyouz2",
+   "firstQueuedAtMs": 1796250787000,
+   "playedAtMs": 1796250787000
+  },
+  {
+   "key": "q997917-8-story-btg2ze",
+   "firstQueuedAtMs": 1796250801000,
+   "playedAtMs": 1796250801000
+  },
+  {
+   "key": "q997917-9-story-2e9z6h",
+   "firstQueuedAtMs": 1796250861000,
+   "playedAtMs": 1796250861000
+  },
+  {
+   "key": "q997917-10-story-4659d8",
+   "firstQueuedAtMs": 1796250956000,
+   "playedAtMs": 1796250956000
+  },
+  {
+   "key": "q997917-11-story-t6y6re",
+   "firstQueuedAtMs": 1796250974000,
+   "playedAtMs": 1796250974000
+  },
+  {
+   "key": "q997917-12-story-1bkatje",
+   "firstQueuedAtMs": 1796251065000,
+   "playedAtMs": 1796251065000
+  },
+  {
+   "key": "q997917-13-story-1l8wjnm",
+   "firstQueuedAtMs": 1796251073000,
+   "playedAtMs": 1796251073000
+  },
+  {
+   "key": "q997917-14-story-1yndvus",
+   "firstQueuedAtMs": 1796251092000,
+   "playedAtMs": 1796251092000
+  },
+  {
+   "key": "q997917-15-story-1fiof94",
+   "firstQueuedAtMs": 1796251210000,
+   "playedAtMs": 1796251210000
+  },
+  {
+   "key": "q997917-16-story-18zxe76",
+   "firstQueuedAtMs": 1796251245000,
+   "playedAtMs": 1796251245000
+  },
+  {
+   "key": "q997917-17-story-1omhlbs",
+   "firstQueuedAtMs": 1796251280000,
+   "playedAtMs": 1796251280000
+  },
+  {
+   "key": "q997917-18-story-245ehx",
+   "firstQueuedAtMs": 1796251398000,
+   "playedAtMs": 1796251398000
+  },
+  {
+   "key": "q997917-19-story-62x709",
+   "firstQueuedAtMs": 1796251411000,
+   "playedAtMs": 1796251411000
+  },
+  {
+   "key": "q997917-20-story-16bgcs7",
+   "firstQueuedAtMs": 1796251436000,
+   "playedAtMs": 1796251436000
+  },
+  {
+   "key": "q997917-21-story-19suxwk",
+   "firstQueuedAtMs": 1796251458000,
+   "playedAtMs": 1796251458000
+  },
+  {
+   "key": "q997917-22-story-kf9a0x",
+   "firstQueuedAtMs": 1796251575000,
+   "playedAtMs": 1796251575000
+  },
+  {
+   "key": "q997917-23-story-18clfve",
+   "firstQueuedAtMs": 1796251594000,
+   "playedAtMs": 1796251594000
+  },
+  {
+   "key": "q997917-24-story-1e2b9e7",
+   "firstQueuedAtMs": 1796251607000,
+   "playedAtMs": 1796251607000
+  },
+  {
+   "key": "q997917-25-story-1t1u7la",
+   "firstQueuedAtMs": 1796251626000,
+   "playedAtMs": 1796251626000
+  },
+  {
+   "key": "q997917-26-story-10gfdkc",
+   "firstQueuedAtMs": 1796251641000,
+   "playedAtMs": 1796251641000
+  },
+  {
+   "key": "q997917-27-story-j3ow6y",
+   "firstQueuedAtMs": 1796251740000,
+   "playedAtMs": 1796251740000
+  },
+  {
+   "key": "q997917-29-story-1oxpus1",
+   "firstQueuedAtMs": 1796251863000,
+   "playedAtMs": 1796251863000
+  },
+  {
+   "key": "q997917-30-story-hrqfor",
+   "firstQueuedAtMs": 1796251884000,
+   "playedAtMs": 1796251884000
+  },
+  {
+   "key": "q997917-31-story-ggk7cs",
+   "firstQueuedAtMs": 1796251933000,
+   "playedAtMs": 1796251933000
+  },
+  {
+   "key": "q997917-32-story-1k0ky3z",
+   "firstQueuedAtMs": 1796251949000,
+   "playedAtMs": 1796251949000
+  },
+  {
+   "key": "q997917-33-story-1mggk",
+   "firstQueuedAtMs": 1796251966000,
+   "playedAtMs": 1796251966000
+  },
+  {
+   "key": "q997917-34-story-11vy9jc",
+   "firstQueuedAtMs": 1796252081000,
+   "playedAtMs": 1796252081000
+  },
+  {
+   "key": "q997917-35-story-cjet7e",
+   "firstQueuedAtMs": 1796252098000,
+   "playedAtMs": 1796252098000
+  },
+  {
+   "key": "q997917-36-story-1lhoc99",
+   "firstQueuedAtMs": 1796252134000,
+   "playedAtMs": 1796252134000
+  },
+  {
+   "key": "q997917-37-story-i8l67s",
+   "firstQueuedAtMs": 1796252155000,
+   "playedAtMs": 1796252155000
+  },
+  {
+   "key": "q997917-38-story-1tr5nxs",
+   "firstQueuedAtMs": 1796252171000,
+   "playedAtMs": 1796252171000
+  },
+  {
+   "key": "q997917-39-story-hjbehi",
+   "firstQueuedAtMs": 1796252186000,
+   "playedAtMs": 1796252186000
+  },
+  {
+   "key": "q997917-40-story-1d1jrsv",
+   "firstQueuedAtMs": 1796252284000,
+   "playedAtMs": 1796252284000
+  },
+  {
+   "key": "q997917-41-story-x5k8nb",
+   "firstQueuedAtMs": 1796252296000,
+   "playedAtMs": 1796252296000
+  },
+  {
+   "key": "q997917-42-story-1ar0r10",
+   "firstQueuedAtMs": 1796252311000,
+   "playedAtMs": 1796252311000
+  },
+  {
+   "key": "q997917-43-story-1q1t1xv",
+   "firstQueuedAtMs": 1796252383000,
+   "playedAtMs": 1796252383000
   }
  ]
 }
