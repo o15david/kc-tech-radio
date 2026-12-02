@@ -71,7 +71,8 @@ try {
     for (const [band, m] of Object.entries(p.mix)) {
       lines.push(
         `  ${band}: ${m.airtimePct}% (target ${m.targetPct}%), ${m.stories} stories` +
-          `${m.shortfall ? '  SHORTFALL' : ''}`
+          `${m.shortfall ? `  SHORTFALL ${m.shortfallSeconds || 0}s (${m.shortfallPctPoints || 0} pts)` : ''}` +
+          `${m.backfillSeconds ? `  backfill +${m.backfillSeconds}s` : ''}`
       );
     }
   }
