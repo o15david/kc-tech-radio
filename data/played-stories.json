@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T09:26:27.368Z",
- "lastSyncBucket": 997889,
- "lastSyncCarryInSeconds": 9.20000000000141,
+ "updatedAt": "2026-12-02T09:38:37.135Z",
+ "lastSyncBucket": 997890,
+ "lastSyncCarryInSeconds": 58.400000000001455,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -109534,6 +109534,191 @@
    "key": "q997889-39-story-9poqev",
    "firstQueuedAtMs": 1796201844000,
    "playedAtMs": 1796201844000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33898",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554177",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554097",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1552994",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554387",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://earthsky.org/?p=149426",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.nbcnews.com/world/india/india-passes-bill-expand-parliament-reserve-third-seats-women-rcna612321",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.inc.com/dustyn-green/on-running-is-going-back-to-college-and-its-new-lab-partnership-could-change-how-your-shoes-are-made/91444863",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "TheNextWeb=db05699c017ae0d3465e78b7767bceaf",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://insideevs.com/news/817471/2027-volvo-ex90-ditches-single-motor/",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "108562206",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102104",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339621",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://reason.com/?p=8413487",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337590",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252776",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76000",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/palestinian-americans-in-west-bank-describe-violence-and-threats-from-israeli-settlers",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252619",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://lobste.rs/s/m91a8e",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4427173",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4438510",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129335",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://earthsky.org/?p=60738",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "TheNextWeb=92e70fb07b54aa85a60bb8e387224812",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431532",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215466",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://themissouritimes.com/?p=86697",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://physicsworld.com/?p=131884",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4437155",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "news715363321",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://thehill.com/?p=6252637",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649315/leaders-employee-motivation-humiliation-jensen-huang-debacle",
+   "firstQueuedAtMs": 1796202000000,
+   "playedAtMs": 1796202000000
   }
  ]
 }
