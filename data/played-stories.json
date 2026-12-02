@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T10:20:49.124Z",
- "lastSyncBucket": 997891,
- "lastSyncCarryInSeconds": 5.600000000001501,
+ "updatedAt": "2026-12-02T10:43:40.143Z",
+ "lastSyncBucket": 997892,
+ "lastSyncCarryInSeconds": 1.8000000000015461,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -110099,6 +110099,346 @@
    "key": "q997891-48-story-iax12n",
    "firstQueuedAtMs": 1796205533000,
    "playedAtMs": 1796205533000
+  },
+  {
+   "key": "74585438",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197151",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/snap-recipients-sue-usda-over-ban-soda-candy-energy-drinks/",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3214669",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "C84A2tHPnhi6L33dGSLF7c",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64282",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "hjS9twzp2isg2RcqufuW99",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "000001a2-3639-d32f-a7fb-f7f90a0e0000",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.kcur.org/news/2026-12-02/flock-cameras-kansas-city-metro-police-departments",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "cVsZVYXg6excE6qkZkpu7B",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://abcnews.com/Politics/families-children-killed-gun-massacres-implore-supreme-court/story?id=138330899",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.kcur.org/news/2026-12-02/kansas-city-crime-marlborough-neighborhood-violence-intervention",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "news715411143",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76041",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/congress-forces-reckoning-environmentalism",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337609",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "TheNextWeb=76ac477765fb82d300423ef36f999554",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "WP-MKTW-0005376272",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313691",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76004",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "WP-MKTW-0005376767",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3252545",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://earthsky.org/?p=489349",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://abcnews.com/Politics/transportation-secretary-duffy-testify-ground-stop-50b-funding/story?id=138536973",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.krcu.org/news/2026-12-01/financial-aid-requirements-create-barriers-to-college-completion",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "news715345081",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.technologyreview.com/?p=1150376",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649059/reshma-saujani-wont-rest-until-moms-have-paid-leave-and-affordable-childcare",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/buffett-value-investor-stocks",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231490",
+   "firstQueuedAtMs": 1796205600000,
+   "playedAtMs": 1796205600000
+  },
+  {
+   "key": "q997892-2-story-kopos1",
+   "firstQueuedAtMs": 1796205614000,
+   "playedAtMs": 1796205614000
+  },
+  {
+   "key": "q997892-3-story-1gd4b0h",
+   "firstQueuedAtMs": 1796205704000,
+   "playedAtMs": 1796205704000
+  },
+  {
+   "key": "q997892-4-story-1jzmkfy",
+   "firstQueuedAtMs": 1796205729000,
+   "playedAtMs": 1796205729000
+  },
+  {
+   "key": "q997892-5-story-144tdc4",
+   "firstQueuedAtMs": 1796205754000,
+   "playedAtMs": 1796205754000
+  },
+  {
+   "key": "q997892-6-story-13gybjq",
+   "firstQueuedAtMs": 1796205760000,
+   "playedAtMs": 1796205760000
+  },
+  {
+   "key": "q997892-7-story-1rxxavc",
+   "firstQueuedAtMs": 1796205769000,
+   "playedAtMs": 1796205769000
+  },
+  {
+   "key": "q997892-8-story-14qfngu",
+   "firstQueuedAtMs": 1796205877000,
+   "playedAtMs": 1796205877000
+  },
+  {
+   "key": "q997892-9-story-dxohh2",
+   "firstQueuedAtMs": 1796205890000,
+   "playedAtMs": 1796205890000
+  },
+  {
+   "key": "q997892-10-story-1vkso5l",
+   "firstQueuedAtMs": 1796205905000,
+   "playedAtMs": 1796205905000
+  },
+  {
+   "key": "q997892-11-story-nn9mf9",
+   "firstQueuedAtMs": 1796206026000,
+   "playedAtMs": 1796206026000
+  },
+  {
+   "key": "q997892-12-story-10ry4my",
+   "firstQueuedAtMs": 1796206132000,
+   "playedAtMs": 1796206132000
+  },
+  {
+   "key": "q997892-13-story-xo3chs",
+   "firstQueuedAtMs": 1796206140000,
+   "playedAtMs": 1796206140000
+  },
+  {
+   "key": "q997892-14-story-7uh5j2",
+   "firstQueuedAtMs": 1796206162000,
+   "playedAtMs": 1796206162000
+  },
+  {
+   "key": "q997892-15-story-1lyjfob",
+   "firstQueuedAtMs": 1796206191000,
+   "playedAtMs": 1796206191000
+  },
+  {
+   "key": "q997892-16-story-rd6rwf",
+   "firstQueuedAtMs": 1796206230000,
+   "playedAtMs": 1796206230000
+  },
+  {
+   "key": "q997892-17-story-1x6hc8s",
+   "firstQueuedAtMs": 1796206344000,
+   "playedAtMs": 1796206344000
+  },
+  {
+   "key": "q997892-18-story-1o5qadi",
+   "firstQueuedAtMs": 1796206455000,
+   "playedAtMs": 1796206455000
+  },
+  {
+   "key": "q997892-19-story-1w0dzd3",
+   "firstQueuedAtMs": 1796206475000,
+   "playedAtMs": 1796206475000
+  },
+  {
+   "key": "q997892-20-story-evj4xv",
+   "firstQueuedAtMs": 1796206498000,
+   "playedAtMs": 1796206498000
+  },
+  {
+   "key": "q997892-21-story-1owhlns",
+   "firstQueuedAtMs": 1796206567000,
+   "playedAtMs": 1796206567000
+  },
+  {
+   "key": "q997892-22-story-bjbc4l",
+   "firstQueuedAtMs": 1796206656000,
+   "playedAtMs": 1796206656000
+  },
+  {
+   "key": "q997892-23-story-7p05yv",
+   "firstQueuedAtMs": 1796206671000,
+   "playedAtMs": 1796206671000
+  },
+  {
+   "key": "q997892-24-story-15qceon",
+   "firstQueuedAtMs": 1796206696000,
+   "playedAtMs": 1796206696000
+  },
+  {
+   "key": "q997892-25-story-yvnbj5",
+   "firstQueuedAtMs": 1796206714000,
+   "playedAtMs": 1796206714000
+  },
+  {
+   "key": "q997892-26-story-1nsj6vw",
+   "firstQueuedAtMs": 1796206730000,
+   "playedAtMs": 1796206730000
+  },
+  {
+   "key": "q997892-28-story-xly60n",
+   "firstQueuedAtMs": 1796206848000,
+   "playedAtMs": 1796206848000
+  },
+  {
+   "key": "q997892-29-story-10vygdd",
+   "firstQueuedAtMs": 1796206881000,
+   "playedAtMs": 1796206881000
+  },
+  {
+   "key": "q997892-30-story-15n142u",
+   "firstQueuedAtMs": 1796206895000,
+   "playedAtMs": 1796206895000
+  },
+  {
+   "key": "q997892-31-story-1ocie9u",
+   "firstQueuedAtMs": 1796206913000,
+   "playedAtMs": 1796206913000
+  },
+  {
+   "key": "q997892-32-story-1vkem84",
+   "firstQueuedAtMs": 1796207013000,
+   "playedAtMs": 1796207013000
+  },
+  {
+   "key": "q997892-33-story-1afuok3",
+   "firstQueuedAtMs": 1796207046000,
+   "playedAtMs": 1796207046000
+  },
+  {
+   "key": "q997892-34-story-1629ty2",
+   "firstQueuedAtMs": 1796207070000,
+   "playedAtMs": 1796207070000
+  },
+  {
+   "key": "q997892-35-story-t10eue",
+   "firstQueuedAtMs": 1796207093000,
+   "playedAtMs": 1796207093000
+  },
+  {
+   "key": "q997892-36-story-1v5geni",
+   "firstQueuedAtMs": 1796207184000,
+   "playedAtMs": 1796207184000
+  },
+  {
+   "key": "q997892-37-story-1p8c24w",
+   "firstQueuedAtMs": 1796207211000,
+   "playedAtMs": 1796207211000
+  },
+  {
+   "key": "q997892-38-story-1a42ja7",
+   "firstQueuedAtMs": 1796207309000,
+   "playedAtMs": 1796207309000
   }
  ]
 }
