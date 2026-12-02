@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T21:59:50.550Z",
- "lastSyncBucket": 997914,
- "lastSyncCarryInSeconds": 5.200000000002547,
+ "updatedAt": "2026-12-02T22:13:20.428Z",
+ "lastSyncBucket": 997915,
+ "lastSyncCarryInSeconds": 44.40000000000259,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -116549,6 +116549,171 @@
    "key": "q997914-46-story-j790nc",
    "firstQueuedAtMs": 1796246976000,
    "playedAtMs": 1796246976000
+  },
+  {
+   "key": "https://www.wosu.org/2026-12-02/discovery-of-thousands-of-ballots-in-lucas-county-sparks-calls-for-investigation-change-on-board",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/jimmy-gomez-resignation-delay-staff-democrat",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "6b0f2d93f045143d2f15d25b",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://nautil.us/?p=1287290",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231581",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://arstechnica.com/culture/2026/12/our-24-favorite-michael-caine-performances/",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100397",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254393",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322382",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283756",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://thehill.com/?p=6255154",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.earth.com/earth-science/stephen-bishop-mammoth-cave-enslaved-guide-1838-bottomless-pit-map/",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/raytown-pauses-honor-fallen-cpl-joshua-kerr-one-week-after-his-death/",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.feedstuffs.com/policy/administration-releases-draft-definition-of-ultra-processed-foods",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p39#a261202p39",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.inc.com/dustyn-green/home-depot-co-founder-arthur-blank-has-a-rule-for-choosing-leaders-experience-isnt-enough/91445815",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "WP-MKTW-0005377973",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085428",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.earth.com/animals/spikes-in-a-duck-billed-dinosaurs-jaw-supported-its-growing-snout/",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://reason.com/?post_type=video&p=8413755",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "WP-MKTW-0005378847",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "6b0f30863aa57ae7d8e8e34f",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337698",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194492",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194537",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "WP-MKTW-0005377778",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/school-bus-driver-cited-after-crash-captured-doorbell-camera/",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "108562717",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/cotton-trump-economics-credit-card-rates",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=435876",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
+  },
+  {
+   "key": "https://www.nasa.gov/history/history-publications-and-resources/oral-histories/odsi-oral-histories/",
+   "firstQueuedAtMs": 1796247000000,
+   "playedAtMs": 1796247000000
   }
  ]
 }
