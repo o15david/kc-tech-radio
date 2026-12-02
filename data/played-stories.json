@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T12:53:33.517Z",
- "lastSyncBucket": 997896,
- "lastSyncCarryInSeconds": 8.600000000001728,
+ "updatedAt": "2026-12-02T13:35:44.918Z",
+ "lastSyncBucket": 997898,
+ "lastSyncCarryInSeconds": 103.00000000000182,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -111839,6 +111839,476 @@
    "key": "q997896-46-story-1ke4yxu",
    "firstQueuedAtMs": 1796214464000,
    "playedAtMs": 1796214464000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322289",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "f2924f96-bd16-43c7-aa5d-5592c42ef107",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/springfield-firefighters-respond-2-fires-within-minutes-each-other/",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108703",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/first-alert-weather-breezy-warmer-wednesday/",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "74586810",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/platte-county/small-businesses-in-the-northland-work-to-keep-holiday-costs-down-for-shoppers",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194090",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194268",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194113",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048520",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.engadget.com/2333246/spotify-wrapped-2026-will-reveal-an-audio-twin-that-shares-your-musical-tastes/",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650037/stop-asking-customers-to-save-the-world",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650051/the-case-for-femtech-rivals-working-together",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.kshb.com/life/money/could-credit-card-interest-rates-change-soon-what-holiday-shoppers-should-know",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650060/the-next-generation-build-audiences-before-companies",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650063/4-workforce-questions-ceos-and-chros-should-ask-in-2027",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650068/why-the-farm-is-the-most-honest-test-for-autonomous-vehicles",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460583",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "4c3ebc14-6875-4f75-bc73-2687804890cb",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650075/can-ai-reward-employers-and-employees-at-the-same-time",
+   "firstQueuedAtMs": 1796214600000,
+   "playedAtMs": 1796214600000
+  },
+  {
+   "key": "q997897-2-story-1ibqsu3",
+   "firstQueuedAtMs": 1796214612000,
+   "playedAtMs": 1796214612000
+  },
+  {
+   "key": "q997897-3-story-1mx6mgy",
+   "firstQueuedAtMs": 1796214624000,
+   "playedAtMs": 1796214624000
+  },
+  {
+   "key": "q997897-4-story-4yme8t",
+   "firstQueuedAtMs": 1796214731000,
+   "playedAtMs": 1796214731000
+  },
+  {
+   "key": "q997897-5-story-12knd6g",
+   "firstQueuedAtMs": 1796214747000,
+   "playedAtMs": 1796214747000
+  },
+  {
+   "key": "q997897-6-story-1vj4oqt",
+   "firstQueuedAtMs": 1796214767000,
+   "playedAtMs": 1796214767000
+  },
+  {
+   "key": "q997897-7-story-1714g46",
+   "firstQueuedAtMs": 1796214848000,
+   "playedAtMs": 1796214848000
+  },
+  {
+   "key": "q997897-8-story-1rgd6ph",
+   "firstQueuedAtMs": 1796214879000,
+   "playedAtMs": 1796214879000
+  },
+  {
+   "key": "q997897-9-story-io4oe1",
+   "firstQueuedAtMs": 1796214890000,
+   "playedAtMs": 1796214890000
+  },
+  {
+   "key": "q997897-10-story-1qjp4e0",
+   "firstQueuedAtMs": 1796214913000,
+   "playedAtMs": 1796214913000
+  },
+  {
+   "key": "q997897-11-story-1pw56ca",
+   "firstQueuedAtMs": 1796215013000,
+   "playedAtMs": 1796215013000
+  },
+  {
+   "key": "q997897-12-story-1rh9ky6",
+   "firstQueuedAtMs": 1796215024000,
+   "playedAtMs": 1796215024000
+  },
+  {
+   "key": "q997897-13-story-g6wz9o",
+   "firstQueuedAtMs": 1796215139000,
+   "playedAtMs": 1796215139000
+  },
+  {
+   "key": "q997897-14-story-18qjsj2",
+   "firstQueuedAtMs": 1796215154000,
+   "playedAtMs": 1796215154000
+  },
+  {
+   "key": "q997897-15-story-1g3v7t3",
+   "firstQueuedAtMs": 1796215160000,
+   "playedAtMs": 1796215160000
+  },
+  {
+   "key": "q997897-16-story-12kqlvr",
+   "firstQueuedAtMs": 1796215165000,
+   "playedAtMs": 1796215165000
+  },
+  {
+   "key": "q997897-17-story-ocgc1w",
+   "firstQueuedAtMs": 1796215277000,
+   "playedAtMs": 1796215277000
+  },
+  {
+   "key": "q997897-18-story-1l7w8pw",
+   "firstQueuedAtMs": 1796215285000,
+   "playedAtMs": 1796215285000
+  },
+  {
+   "key": "q997897-19-story-13hx3gh",
+   "firstQueuedAtMs": 1796215305000,
+   "playedAtMs": 1796215305000
+  },
+  {
+   "key": "q997897-20-story-ql23sk",
+   "firstQueuedAtMs": 1796215333000,
+   "playedAtMs": 1796215333000
+  },
+  {
+   "key": "q997897-21-story-soc2c1",
+   "firstQueuedAtMs": 1796215458000,
+   "playedAtMs": 1796215458000
+  },
+  {
+   "key": "q997897-22-story-bnhlpz",
+   "firstQueuedAtMs": 1796215484000,
+   "playedAtMs": 1796215484000
+  },
+  {
+   "key": "q997897-23-story-c8lxwj",
+   "firstQueuedAtMs": 1796215549000,
+   "playedAtMs": 1796215549000
+  },
+  {
+   "key": "q997897-24-story-18ml1kd",
+   "firstQueuedAtMs": 1796215563000,
+   "playedAtMs": 1796215563000
+  },
+  {
+   "key": "q997897-25-story-1qcdd66",
+   "firstQueuedAtMs": 1796215579000,
+   "playedAtMs": 1796215579000
+  },
+  {
+   "key": "q997897-26-story-1w07478",
+   "firstQueuedAtMs": 1796215611000,
+   "playedAtMs": 1796215611000
+  },
+  {
+   "key": "q997897-27-story-8a33k4",
+   "firstQueuedAtMs": 1796215625000,
+   "playedAtMs": 1796215625000
+  },
+  {
+   "key": "q997897-28-story-652xlz",
+   "firstQueuedAtMs": 1796215737000,
+   "playedAtMs": 1796215737000
+  },
+  {
+   "key": "q997897-30-story-1r7bs0c",
+   "firstQueuedAtMs": 1796215772000,
+   "playedAtMs": 1796215772000
+  },
+  {
+   "key": "q997897-31-story-1vjeyc",
+   "firstQueuedAtMs": 1796215885000,
+   "playedAtMs": 1796215885000
+  },
+  {
+   "key": "q997897-32-story-1a42ja7",
+   "firstQueuedAtMs": 1796215897000,
+   "playedAtMs": 1796215897000
+  },
+  {
+   "key": "q997897-33-story-18cbrmt",
+   "firstQueuedAtMs": 1796216020000,
+   "playedAtMs": 1796216020000
+  },
+  {
+   "key": "q997897-34-story-d8ozx7",
+   "firstQueuedAtMs": 1796216129000,
+   "playedAtMs": 1796216129000
+  },
+  {
+   "key": "q997897-35-story-1avgl5g",
+   "firstQueuedAtMs": 1796216144000,
+   "playedAtMs": 1796216144000
+  },
+  {
+   "key": "q997897-36-story-znndpd",
+   "firstQueuedAtMs": 1796216244000,
+   "playedAtMs": 1796216244000
+  },
+  {
+   "key": "q997897-37-story-r8gaao",
+   "firstQueuedAtMs": 1796216276000,
+   "playedAtMs": 1796216276000
+  },
+  {
+   "key": "q997897-38-story-r1rrn3",
+   "firstQueuedAtMs": 1796216290000,
+   "playedAtMs": 1796216290000
+  },
+  {
+   "key": "q997897-39-story-v6v77e",
+   "firstQueuedAtMs": 1796216313000,
+   "playedAtMs": 1796216313000
+  },
+  {
+   "key": "q997897-40-story-7cuhco",
+   "firstQueuedAtMs": 1796216330000,
+   "playedAtMs": 1796216330000
+  },
+  {
+   "key": "q997897-41-story-8jhknh",
+   "firstQueuedAtMs": 1796216355000,
+   "playedAtMs": 1796216355000
+  },
+  {
+   "key": "74585494",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218160/week-ap-nfl-power-rankings",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216285",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=116883",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552629&preview=true&preview_id=552629",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33903",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387223",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://insideevs.com/news/817517/uk-survey-gas-vs-ev/",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "WP-MKTW-0005376532",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://lobste.rs/s/qn9kvg",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p16#a261202p16",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/livestock-management/kaysen-to-lead-animal-agriculture-alliance-board",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/02/homeviews-split-audio-architecture-also-uses-an-accelerometer?utm_source=rss",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "74587437",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "108562327",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "news715413859",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "TPF6C0KGZAJ600",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.kshb.com/politics/congress/lawmakers-accuse-nvidia-ceo-of-willful-blindness-to-national-security-risks",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "e4fab714-53d0-4df1-8016-7699e37270d7",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84139",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101804744",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "WP-MKTW-0005377344",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76055",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "d30d0ab0-1bac-468b-91cf-df29f5a8a372",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://payloadspace.com/?p=33900",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/need-passport-fast-kansas-city-first-open-federal-passport-agency-expansion/",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "24c3a365-0cfb-4f0c-8fa4-851d74dbfc9a",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://payloadspace.com/?p=33896",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33917",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=380804",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.inc.com/phil-rosen/jensen-huang-questions-nvidia-deal-cerebras-stock-rally/91444879",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/02/iphone-20-pro-redesign-less-radical-than-expected/",
+   "firstQueuedAtMs": 1796216400000,
+   "playedAtMs": 1796216400000
   }
  ]
 }
