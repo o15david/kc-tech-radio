@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T00:50:28.037Z",
- "lastSyncBucket": 997872,
- "lastSyncCarryInSeconds": 2.8000000000006366,
+ "updatedAt": "2026-12-02T01:06:04.611Z",
+ "lastSyncBucket": 997873,
+ "lastSyncCarryInSeconds": 60.00000000000068,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -103439,6 +103439,371 @@
    "key": "q997872-45-story-3v95t7",
    "firstQueuedAtMs": 1796171345000,
    "playedAtMs": 1796171345000
+  },
+  {
+   "key": "https://fortune.com/?p=4654497&showAdminBar=true",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129398",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "d6f5d030-301c-47b7-906f-3cf616cecaf5",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "74581207",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "74581369",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3197602",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.wcpo.com/health/medicine/study-links-glp-1-drugs-to-lower-risk-of-breast-cancer-recurrence",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "74581399",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://urbanmilwaukee.com/?p=1245082",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "74579792",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/young-girl-calls-911-help-because-her-family-was-running-out-food-heres-how-police-responded/",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "74581639",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "db9d058a-d8a9-40e1-8fb1-644c9df3fc4e",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.twz.com/?p=6612131",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "74581320",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4460660",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "108561976",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p58#a261201p58",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302934",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "11b6d0a8-9bd5-4e8b-8ec1-2895de5f91ff",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4439963",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://fortune.com/?p=4654578&showAdminBar=true",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "TPE767R24U8Q00",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron/",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://fortune.com/?p=4654496&showAdminBar=true",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302933",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "52d70438-48ba-4cd7-ac01-bd2d57829a71",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://fortune.com/?p=4654559&showAdminBar=true",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/authorities-identify-mother-2-killed-by-propeller-running-plane-taxiway/",
+   "firstQueuedAtMs": 1796171400000,
+   "playedAtMs": 1796171400000
+  },
+  {
+   "key": "q997873-2-story-7dkrhn",
+   "firstQueuedAtMs": 1796171416000,
+   "playedAtMs": 1796171416000
+  },
+  {
+   "key": "q997873-3-story-1hpgfzd",
+   "firstQueuedAtMs": 1796171449000,
+   "playedAtMs": 1796171449000
+  },
+  {
+   "key": "q997873-4-story-1onos1o",
+   "firstQueuedAtMs": 1796171564000,
+   "playedAtMs": 1796171564000
+  },
+  {
+   "key": "q997873-5-story-s29cvj",
+   "firstQueuedAtMs": 1796171582000,
+   "playedAtMs": 1796171582000
+  },
+  {
+   "key": "q997873-6-story-vcdxed",
+   "firstQueuedAtMs": 1796171602000,
+   "playedAtMs": 1796171602000
+  },
+  {
+   "key": "q997873-7-story-1vr2y7u",
+   "firstQueuedAtMs": 1796171616000,
+   "playedAtMs": 1796171616000
+  },
+  {
+   "key": "q997873-8-story-hsryhx",
+   "firstQueuedAtMs": 1796171687000,
+   "playedAtMs": 1796171687000
+  },
+  {
+   "key": "q997873-9-story-1jmuyzx",
+   "firstQueuedAtMs": 1796171810000,
+   "playedAtMs": 1796171810000
+  },
+  {
+   "key": "q997873-10-story-10hv3rr",
+   "firstQueuedAtMs": 1796171829000,
+   "playedAtMs": 1796171829000
+  },
+  {
+   "key": "q997873-11-story-a2ugvr",
+   "firstQueuedAtMs": 1796171847000,
+   "playedAtMs": 1796171847000
+  },
+  {
+   "key": "q997873-12-story-1xdptxr",
+   "firstQueuedAtMs": 1796171865000,
+   "playedAtMs": 1796171865000
+  },
+  {
+   "key": "q997873-13-story-1ioji04",
+   "firstQueuedAtMs": 1796171988000,
+   "playedAtMs": 1796171988000
+  },
+  {
+   "key": "q997873-14-story-pfx6rr",
+   "firstQueuedAtMs": 1796172000000,
+   "playedAtMs": 1796172000000
+  },
+  {
+   "key": "q997873-15-story-1p8gzdx",
+   "firstQueuedAtMs": 1796172118000,
+   "playedAtMs": 1796172118000
+  },
+  {
+   "key": "q997873-16-story-emk24m",
+   "firstQueuedAtMs": 1796172136000,
+   "playedAtMs": 1796172136000
+  },
+  {
+   "key": "q997873-17-story-5ck7mo",
+   "firstQueuedAtMs": 1796172150000,
+   "playedAtMs": 1796172150000
+  },
+  {
+   "key": "q997873-18-story-1vm9us1",
+   "firstQueuedAtMs": 1796172185000,
+   "playedAtMs": 1796172185000
+  },
+  {
+   "key": "q997873-19-story-wa85lo",
+   "firstQueuedAtMs": 1796172203000,
+   "playedAtMs": 1796172203000
+  },
+  {
+   "key": "q997873-20-story-1w730mn",
+   "firstQueuedAtMs": 1796172308000,
+   "playedAtMs": 1796172308000
+  },
+  {
+   "key": "q997873-21-story-1yxmhvy",
+   "firstQueuedAtMs": 1796172420000,
+   "playedAtMs": 1796172420000
+  },
+  {
+   "key": "q997873-22-story-1gh8j1p",
+   "firstQueuedAtMs": 1796172425000,
+   "playedAtMs": 1796172425000
+  },
+  {
+   "key": "q997873-23-story-mute7j",
+   "firstQueuedAtMs": 1796172444000,
+   "playedAtMs": 1796172444000
+  },
+  {
+   "key": "q997873-24-story-cqc8wq",
+   "firstQueuedAtMs": 1796172461000,
+   "playedAtMs": 1796172461000
+  },
+  {
+   "key": "q997873-25-story-1o2sr6e",
+   "firstQueuedAtMs": 1796172477000,
+   "playedAtMs": 1796172477000
+  },
+  {
+   "key": "q997873-26-story-k107ct",
+   "firstQueuedAtMs": 1796172493000,
+   "playedAtMs": 1796172493000
+  },
+  {
+   "key": "q997873-27-story-14mfrsk",
+   "firstQueuedAtMs": 1796172513000,
+   "playedAtMs": 1796172513000
+  },
+  {
+   "key": "q997873-28-story-12zsr02",
+   "firstQueuedAtMs": 1796172526000,
+   "playedAtMs": 1796172526000
+  },
+  {
+   "key": "q997873-29-story-1u0r4y5",
+   "firstQueuedAtMs": 1796172541000,
+   "playedAtMs": 1796172541000
+  },
+  {
+   "key": "q997873-30-story-7zlwtk",
+   "firstQueuedAtMs": 1796172546000,
+   "playedAtMs": 1796172546000
+  },
+  {
+   "key": "q997873-32-story-92rjqx",
+   "firstQueuedAtMs": 1796172577000,
+   "playedAtMs": 1796172577000
+  },
+  {
+   "key": "q997873-33-story-ddu8k0",
+   "firstQueuedAtMs": 1796172699000,
+   "playedAtMs": 1796172699000
+  },
+  {
+   "key": "q997873-34-story-9zic5l",
+   "firstQueuedAtMs": 1796172719000,
+   "playedAtMs": 1796172719000
+  },
+  {
+   "key": "q997873-35-story-12ae8fw",
+   "firstQueuedAtMs": 1796172734000,
+   "playedAtMs": 1796172734000
+  },
+  {
+   "key": "q997873-36-story-15e5bka",
+   "firstQueuedAtMs": 1796172842000,
+   "playedAtMs": 1796172842000
+  },
+  {
+   "key": "q997873-37-story-1yqz4qk",
+   "firstQueuedAtMs": 1796172854000,
+   "playedAtMs": 1796172854000
+  },
+  {
+   "key": "q997873-38-story-v71uyw",
+   "firstQueuedAtMs": 1796172869000,
+   "playedAtMs": 1796172869000
+  },
+  {
+   "key": "q997873-39-story-1ra5w7d",
+   "firstQueuedAtMs": 1796172987000,
+   "playedAtMs": 1796172987000
+  },
+  {
+   "key": "q997873-40-story-e8o1rv",
+   "firstQueuedAtMs": 1796173067000,
+   "playedAtMs": 1796173067000
+  },
+  {
+   "key": "q997873-41-story-1dw8nnz",
+   "firstQueuedAtMs": 1796173087000,
+   "playedAtMs": 1796173087000
+  },
+  {
+   "key": "q997873-42-story-1b5zo8n",
+   "firstQueuedAtMs": 1796173092000,
+   "playedAtMs": 1796173092000
+  },
+  {
+   "key": "q997873-43-story-tx2c9d",
+   "firstQueuedAtMs": 1796173104000,
+   "playedAtMs": 1796173104000
+  },
+  {
+   "key": "q997873-44-story-vh17nn",
+   "firstQueuedAtMs": 1796173112000,
+   "playedAtMs": 1796173112000
+  },
+  {
+   "key": "q997873-45-story-1ccwgn6",
+   "firstQueuedAtMs": 1796173141000,
+   "playedAtMs": 1796173141000
   }
  ]
 }
