@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T23:20:47.013Z",
- "lastSyncBucket": 997917,
- "lastSyncCarryInSeconds": 87.80000000000268,
+ "updatedAt": "2026-12-02T23:36:05.022Z",
+ "lastSyncBucket": 997918,
+ "lastSyncCarryInSeconds": 2.0000000000027285,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -117474,6 +117474,351 @@
    "key": "q997917-43-story-1q1t1xv",
    "firstQueuedAtMs": 1796252383000,
    "playedAtMs": 1796252383000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/how-mlbs-lockout-could-impact-kauffman-stadium-workers/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "2adfff9c-64c5-4775-8da5-0eb0445845b7",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049178",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085447",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138053",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/adults-whose-blood-sugar-climbed-over-30-years-scored-lower-on-midlife-memory-and-thinking-tests/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://9to5google.com/?p=741899",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.inc.com/kamya-marwah/mcdonalds-home-alone-nostalgia-macaulay-culkin-holiday-buyer-trend/91445483",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43796",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "e1e53cbf-68a4-4bab-9642-522a4d3eda33",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049165",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4461848",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/02/carrot-weather-almanac/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/phantom-opera-opens-wednesday-music-hall-kansas-city/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/science/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "5013129e-5930-44bf-9f89-8fba01f2ede3",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/why-a-kind-word-from-a-stranger-can-mean-more-than-youd-expect/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "74593608",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/interactive-ford-recalls-700k-escape-bronco-sport-over-carbon-monoxide-risk",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133644",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-02/texas-agency-recommends-jail-release-for-pregnant-inmates-charged-with-misdemeanors",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.feedstuffs.com/poultry/speria-and-apelie-explore-intelligent-automation-in-poultry-farms",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337704",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/missouri-lawmaker-pre-files-bill-make-mailing-abortion-pills-felony/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.inc.com/liyana-illyas/warren-buffett-bill-gates-rob-lowe-mcdonalds-gold-cards-1-worked-worldwide/91445611",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "a5b401e3-44ce-4af5-83a0-b409f34da71a",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "108562788",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "108562605",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/mlb-lockout-will-not-affect-planned-2027-season-springbirds/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1076072",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125226",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://www.inc.com/lucia-auerbach/powerful-people-paid-tribute-warren-buffett-few-focused-on-his-fortune/91445544",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "https://therightsmonster.org/",
+   "firstQueuedAtMs": 1796252400000,
+   "playedAtMs": 1796252400000
+  },
+  {
+   "key": "q997918-2-story-12ud31l",
+   "firstQueuedAtMs": 1796252411000,
+   "playedAtMs": 1796252411000
+  },
+  {
+   "key": "q997918-3-story-1mebirh",
+   "firstQueuedAtMs": 1796252456000,
+   "playedAtMs": 1796252456000
+  },
+  {
+   "key": "q997918-4-story-z4qmbm",
+   "firstQueuedAtMs": 1796252472000,
+   "playedAtMs": 1796252472000
+  },
+  {
+   "key": "q997918-5-story-r6it1d",
+   "firstQueuedAtMs": 1796252498000,
+   "playedAtMs": 1796252498000
+  },
+  {
+   "key": "q997918-6-story-1ozqbbr",
+   "firstQueuedAtMs": 1796252506000,
+   "playedAtMs": 1796252506000
+  },
+  {
+   "key": "q997918-7-story-1czqwxl",
+   "firstQueuedAtMs": 1796252579000,
+   "playedAtMs": 1796252579000
+  },
+  {
+   "key": "q997918-8-story-whgodc",
+   "firstQueuedAtMs": 1796252687000,
+   "playedAtMs": 1796252687000
+  },
+  {
+   "key": "q997918-9-story-1rj5xzx",
+   "firstQueuedAtMs": 1796252705000,
+   "playedAtMs": 1796252705000
+  },
+  {
+   "key": "q997918-10-story-1qhy7ml",
+   "firstQueuedAtMs": 1796252733000,
+   "playedAtMs": 1796252733000
+  },
+  {
+   "key": "q997918-11-story-1pslfmq",
+   "firstQueuedAtMs": 1796252842000,
+   "playedAtMs": 1796252842000
+  },
+  {
+   "key": "q997918-12-story-tpdgsc",
+   "firstQueuedAtMs": 1796252859000,
+   "playedAtMs": 1796252859000
+  },
+  {
+   "key": "q997918-13-story-vfj556",
+   "firstQueuedAtMs": 1796252881000,
+   "playedAtMs": 1796252881000
+  },
+  {
+   "key": "q997918-14-story-1q8ubwn",
+   "firstQueuedAtMs": 1796252901000,
+   "playedAtMs": 1796252901000
+  },
+  {
+   "key": "q997918-15-story-1kiyk5z",
+   "firstQueuedAtMs": 1796253028000,
+   "playedAtMs": 1796253028000
+  },
+  {
+   "key": "q997918-16-story-1e286yg",
+   "firstQueuedAtMs": 1796253056000,
+   "playedAtMs": 1796253056000
+  },
+  {
+   "key": "q997918-17-story-1omhlbs",
+   "firstQueuedAtMs": 1796253150000,
+   "playedAtMs": 1796253150000
+  },
+  {
+   "key": "q997918-18-story-3jqjq8",
+   "firstQueuedAtMs": 1796253268000,
+   "playedAtMs": 1796253268000
+  },
+  {
+   "key": "q997918-19-story-2e9z6h",
+   "firstQueuedAtMs": 1796253357000,
+   "playedAtMs": 1796253357000
+  },
+  {
+   "key": "q997918-20-story-t6y6re",
+   "firstQueuedAtMs": 1796253452000,
+   "playedAtMs": 1796253452000
+  },
+  {
+   "key": "q997918-22-story-7m6dgp",
+   "firstQueuedAtMs": 1796253560000,
+   "playedAtMs": 1796253560000
+  },
+  {
+   "key": "q997918-23-story-1fiof94",
+   "firstQueuedAtMs": 1796253583000,
+   "playedAtMs": 1796253583000
+  },
+  {
+   "key": "q997918-24-story-18zxe76",
+   "firstQueuedAtMs": 1796253618000,
+   "playedAtMs": 1796253618000
+  },
+  {
+   "key": "q997918-25-story-43mlm7",
+   "firstQueuedAtMs": 1796253653000,
+   "playedAtMs": 1796253653000
+  },
+  {
+   "key": "q997918-26-story-hrqfor",
+   "firstQueuedAtMs": 1796253746000,
+   "playedAtMs": 1796253746000
+  },
+  {
+   "key": "q997918-27-story-245ehx",
+   "firstQueuedAtMs": 1796253799000,
+   "playedAtMs": 1796253799000
+  },
+  {
+   "key": "q997918-28-story-62x709",
+   "firstQueuedAtMs": 1796253812000,
+   "playedAtMs": 1796253812000
+  },
+  {
+   "key": "q997918-29-story-16bgcs7",
+   "firstQueuedAtMs": 1796253837000,
+   "playedAtMs": 1796253837000
+  },
+  {
+   "key": "q997918-30-story-19suxwk",
+   "firstQueuedAtMs": 1796253861000,
+   "playedAtMs": 1796253861000
+  },
+  {
+   "key": "q997918-31-story-8q7xqk",
+   "firstQueuedAtMs": 1796253978000,
+   "playedAtMs": 1796253978000
+  },
+  {
+   "key": "q997918-32-story-11vy9jc",
+   "firstQueuedAtMs": 1796254004000,
+   "playedAtMs": 1796254004000
+  },
+  {
+   "key": "q997918-33-story-1e4l4hi",
+   "firstQueuedAtMs": 1796254021000,
+   "playedAtMs": 1796254021000
+  },
+  {
+   "key": "q997918-34-story-i8l67s",
+   "firstQueuedAtMs": 1796254036000,
+   "playedAtMs": 1796254036000
+  },
+  {
+   "key": "q997918-35-story-1e2b9e7",
+   "firstQueuedAtMs": 1796254052000,
+   "playedAtMs": 1796254052000
+  },
+  {
+   "key": "q997918-36-story-10gfdkc",
+   "firstQueuedAtMs": 1796254071000,
+   "playedAtMs": 1796254071000
   }
  ]
 }
