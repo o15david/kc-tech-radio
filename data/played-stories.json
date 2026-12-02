@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T02:50:37.977Z",
- "lastSyncBucket": 997876,
- "lastSyncCarryInSeconds": 5.6000000000008185,
+ "updatedAt": "2026-12-02T03:05:59.538Z",
+ "lastSyncBucket": 997877,
+ "lastSyncCarryInSeconds": 91.80000000000086,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -104979,6 +104979,521 @@
    "key": "q997876-44-story-1ofm41r",
    "firstQueuedAtMs": 1796178520000,
    "playedAtMs": 1796178520000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339586",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/robert-simmons-wins-gassville-ark-city-council-runoff-with-42-votes/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "6553ea0c-2739-4162-83ad-59232f9d32ea",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p61#a261201p61",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p60#a261201p60",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.sci.news/?p=112968",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "tag:theconversation.com,2011:article/297119",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VXkGxY3qdgmKW4VxF2Q4xc456W7xsyK95Y1Yf8N8fXWzY2-ZW0W69sMD-6lZ3lzW6-yVYN2JrQy3VFPtMt7F2wCkW5SLnk66tj4lgW2vp2HN98838wW3Pbmqn7J7y02W86BlY46xXHNTW8dc0TH5PQzxwW86j33G1rzY_wW2rdpdN3g_KS7N2Bv2yxx5JBNW2Y9z5t6f6KDDW2-0CmV8TTyd1W1g3f7F4yTQ7cW2fS1sx8KN91gW1Zjd1B2NRv_yW7zCFyb56Mgg9W33X1zr1j662xW6-RLgm6rb6gNVSRK5L2htv05N7_l1zhvthp1f1-ZlSl04",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VXkGxY3qdgmKW4VxF2Q4xc456W7xsyK95Y1Yf8N8fXWzY2-ZW0W69sMD-6lZ3ncW4Qv3818f9jM9W8wxVQS5XJcsyW5_DsVn3ykjvpW1JntpV2S5lnbW5hdqSv1pNZlrW30VMzv3BF-jBW2wsctT3jb5ThW11B6Ld2lvRKzW5l7llD3ZtrftVmDVDL8jGnq9W3gTC696ZyQ8BW5cQ-Ld5SSzBZW29fmhk6pGCLnW1B6QCJ5HL01qV3kFSC59ZswZW40svQX1xStWYW6jYVw746LMdFW22nbCW8BkmtWN3WQv5vGnHp_W6rjpCT4TVTdycWXtq04",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VXkGxY3qdgmKW4VxF2Q4xc456W7xsyK95Y1Yf8N8fXWzY2-ZW0W69sMD-6lZ3kRW5fxTtt8V6f1qW7kXsYT7hCLfzW1mpnTB1tZdFLW26MFtW4qNLzgW97nqyQ1QqCXcW5Zd3Px7JBdyqN24HsVDTyNLyW96QmpQ3yfsm4N6p4HxCRWpJqW2LKJWd658DvwN76bQFMzG9JlW1n-g_m7KBk9XW2T3z6M2SNvJdW4nqwb68PYjLsW1XQl5h4C5QH8W8wNg6v2SY1WGW30PtXD8h2472W3rkpXj12xK-RW5mRhmj7M2hzrW54-Y2r2Z-QHHf966V1z04",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VXkGxY3qdgmKW4VxF2Q4xc456W7xsyK95Y1Yf8N8fXWCq4ZwpbW95jVnq6lZ3mMW3k2lqQ3JtCG2W6YRTSN4CQRsNW6SQ6Rz3fZy0nW5D-kTM2LHgjCW2rgCD078dThJW8bHG_f3zjCnVW2rTPWN7-mm5VV87nM2201QymW4G781D6wGzNFW70JNPN6mrG69W6tZWf65lTkQ2W6032QR33W5HbW5nWfWF2DCKyzW7wFp6Y3Ks_fCW95DG1f3mF9lNW8SjmQF7qwyFfVtghdm83dsHjVp4Lkw362l70W710Zy37xnF9FW2SQ-5L1m4h_lW4DF3yD97wrswW5qCPM_32qctHVvXC9z1ryJHYW6p3-v94-NBcWN7Qz4VPJG0DxW6cn4S03TrpJpN3SNkjmD6_JFW8wxDhL6-PKzsW3RGB066z8qyXW4Ph0fv6n9087W2ZvrN02J3fJ1W1CGFnZ25ysBzW5jgnBr2cnJrxW84LST-3rgGfWW7TGxLd1hGgbZW7CsJGG20nmTPW8Cy6Sn6nF7FyW8wMplx5hntNNW88G0rN4_bH9PW48bNFz4GM9vQV27VlQ5D2MbWW7XYbYG3NMNwYW8CTfWX3S4pG5W9f9Z2t2VqLWpW1QWd8d1JlhjHW8MRzdK7gN-xqf3WHGfq04",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.defenseone.com/defense-systems/2026/12/ukraine-starlink-allies-workaround/417490/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253382",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.sltrib.com/annual-report-2026/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91792",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3235949",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43518",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3215930",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552426&preview=true&preview_id=552426",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "d9f12fd7-61e4-4a1d-aaa2-4d53cc09c7e0",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129397",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.techmeme.com/261201/p47#a261201p47",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048360",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3235913",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/9th-circuit-revives-union-pacific-workers-eye-test-disability-claim/876021/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.hrdive.com/news/former-trader-joes-worker-alleges-sexual-orientation-bias/876018/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.inc.com/stephanie-davis/abdul-el-sayed-game-theory-dolphin-strategy-startup-founders/91444930",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "6b0dc65eb9d7cee426be13cf",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "TPDOIDKGZAIV00",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "b55926d8-0df9-4802-a226-d4b9d96807ea",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137435",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313789",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166036",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.thefp.com/p/frannie-block-ai-advice",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339551",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.nextgov.com/emerging-tech/2026/12/nvidia-expands-genesis-mission-work-accelerate-fusion-research/417488/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/man-accused-killing-4-wifes-family-members-granted-bond-court-records-say/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/01/opinion/trump-witkoff-kushner-russia-putin-ukraine.html",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431535",
+   "firstQueuedAtMs": 1796178600000,
+   "playedAtMs": 1796178600000
+  },
+  {
+   "key": "q997877-2-story-1mvo2vw",
+   "firstQueuedAtMs": 1796178617000,
+   "playedAtMs": 1796178617000
+  },
+  {
+   "key": "q997877-3-story-13u02o3",
+   "firstQueuedAtMs": 1796178649000,
+   "playedAtMs": 1796178649000
+  },
+  {
+   "key": "q997877-4-story-1kccf5s",
+   "firstQueuedAtMs": 1796178663000,
+   "playedAtMs": 1796178663000
+  },
+  {
+   "key": "q997877-5-story-114cqvg",
+   "firstQueuedAtMs": 1796178689000,
+   "playedAtMs": 1796178689000
+  },
+  {
+   "key": "q997877-6-story-ftvkcv",
+   "firstQueuedAtMs": 1796178703000,
+   "playedAtMs": 1796178703000
+  },
+  {
+   "key": "q997877-7-story-ug56u1",
+   "firstQueuedAtMs": 1796178731000,
+   "playedAtMs": 1796178731000
+  },
+  {
+   "key": "q997877-8-story-8qc6ju",
+   "firstQueuedAtMs": 1796178740000,
+   "playedAtMs": 1796178740000
+  },
+  {
+   "key": "q997877-9-story-12ae8fw",
+   "firstQueuedAtMs": 1796178745000,
+   "playedAtMs": 1796178745000
+  },
+  {
+   "key": "q997877-10-story-6eo0ny",
+   "firstQueuedAtMs": 1796178853000,
+   "playedAtMs": 1796178853000
+  },
+  {
+   "key": "q997877-11-story-1joabig",
+   "firstQueuedAtMs": 1796178969000,
+   "playedAtMs": 1796178969000
+  },
+  {
+   "key": "q997877-12-story-glkww",
+   "firstQueuedAtMs": 1796178983000,
+   "playedAtMs": 1796178983000
+  },
+  {
+   "key": "q997877-13-story-19akw61",
+   "firstQueuedAtMs": 1796178998000,
+   "playedAtMs": 1796178998000
+  },
+  {
+   "key": "q997877-14-story-4rpn1j",
+   "firstQueuedAtMs": 1796179004000,
+   "playedAtMs": 1796179004000
+  },
+  {
+   "key": "q997877-15-story-3odg8k",
+   "firstQueuedAtMs": 1796179013000,
+   "playedAtMs": 1796179013000
+  },
+  {
+   "key": "q997877-16-story-1mn5vbg",
+   "firstQueuedAtMs": 1796179018000,
+   "playedAtMs": 1796179018000
+  },
+  {
+   "key": "q997877-17-story-1dw8nnz",
+   "firstQueuedAtMs": 1796179023000,
+   "playedAtMs": 1796179023000
+  },
+  {
+   "key": "q997877-18-story-1b5zo8n",
+   "firstQueuedAtMs": 1796179028000,
+   "playedAtMs": 1796179028000
+  },
+  {
+   "key": "q997877-19-story-tx2c9d",
+   "firstQueuedAtMs": 1796179040000,
+   "playedAtMs": 1796179040000
+  },
+  {
+   "key": "q997877-20-story-1xdhsud",
+   "firstQueuedAtMs": 1796179048000,
+   "playedAtMs": 1796179048000
+  },
+  {
+   "key": "q997877-21-story-1jb5hdn",
+   "firstQueuedAtMs": 1796179149000,
+   "playedAtMs": 1796179149000
+  },
+  {
+   "key": "q997877-22-story-vh17nn",
+   "firstQueuedAtMs": 1796179165000,
+   "playedAtMs": 1796179165000
+  },
+  {
+   "key": "q997877-23-story-1vv01f5",
+   "firstQueuedAtMs": 1796179194000,
+   "playedAtMs": 1796179194000
+  },
+  {
+   "key": "q997877-24-story-1fgpb05",
+   "firstQueuedAtMs": 1796179209000,
+   "playedAtMs": 1796179209000
+  },
+  {
+   "key": "q997877-25-story-1fd5r2c",
+   "firstQueuedAtMs": 1796179256000,
+   "playedAtMs": 1796179256000
+  },
+  {
+   "key": "q997877-26-story-1pafovq",
+   "firstQueuedAtMs": 1796179266000,
+   "playedAtMs": 1796179266000
+  },
+  {
+   "key": "q997877-27-story-c1vscy",
+   "firstQueuedAtMs": 1796179299000,
+   "playedAtMs": 1796179299000
+  },
+  {
+   "key": "q997877-28-story-l4eshk",
+   "firstQueuedAtMs": 1796179317000,
+   "playedAtMs": 1796179317000
+  },
+  {
+   "key": "q997877-29-story-qveik5",
+   "firstQueuedAtMs": 1796179337000,
+   "playedAtMs": 1796179337000
+  },
+  {
+   "key": "q997877-30-story-rsbrgu",
+   "firstQueuedAtMs": 1796179350000,
+   "playedAtMs": 1796179350000
+  },
+  {
+   "key": "q997877-31-story-6kdf9",
+   "firstQueuedAtMs": 1796179400000,
+   "playedAtMs": 1796179400000
+  },
+  {
+   "key": "q997877-32-story-1nmmm0v",
+   "firstQueuedAtMs": 1796179446000,
+   "playedAtMs": 1796179446000
+  },
+  {
+   "key": "q997877-33-story-124zlji",
+   "firstQueuedAtMs": 1796179468000,
+   "playedAtMs": 1796179468000
+  },
+  {
+   "key": "q997877-34-story-yy8myg",
+   "firstQueuedAtMs": 1796179482000,
+   "playedAtMs": 1796179482000
+  },
+  {
+   "key": "q997877-35-story-7r8522",
+   "firstQueuedAtMs": 1796179501000,
+   "playedAtMs": 1796179501000
+  },
+  {
+   "key": "q997877-36-story-cwwegj",
+   "firstQueuedAtMs": 1796179511000,
+   "playedAtMs": 1796179511000
+  },
+  {
+   "key": "q997877-37-story-1o3d4u6",
+   "firstQueuedAtMs": 1796179529000,
+   "playedAtMs": 1796179529000
+  },
+  {
+   "key": "q997877-38-story-1w8fr4b",
+   "firstQueuedAtMs": 1796179542000,
+   "playedAtMs": 1796179542000
+  },
+  {
+   "key": "q997877-39-story-1xlqkgt",
+   "firstQueuedAtMs": 1796179562000,
+   "playedAtMs": 1796179562000
+  },
+  {
+   "key": "q997877-40-story-1avyk93",
+   "firstQueuedAtMs": 1796179581000,
+   "playedAtMs": 1796179581000
+  },
+  {
+   "key": "q997877-41-story-ro80dp",
+   "firstQueuedAtMs": 1796179694000,
+   "playedAtMs": 1796179694000
+  },
+  {
+   "key": "q997877-43-story-yn1boh",
+   "firstQueuedAtMs": 1796179822000,
+   "playedAtMs": 1796179822000
+  },
+  {
+   "key": "q997877-44-story-jwu6uo",
+   "firstQueuedAtMs": 1796179835000,
+   "playedAtMs": 1796179835000
+  },
+  {
+   "key": "q997877-45-story-1ofm41r",
+   "firstQueuedAtMs": 1796179846000,
+   "playedAtMs": 1796179846000
+  },
+  {
+   "key": "q997877-46-story-1nspj9s",
+   "firstQueuedAtMs": 1796179940000,
+   "playedAtMs": 1796179940000
+  },
+  {
+   "key": "q997877-47-story-1g30m3f",
+   "firstQueuedAtMs": 1796179960000,
+   "playedAtMs": 1796179960000
+  },
+  {
+   "key": "q997877-48-story-1n8hgkh",
+   "firstQueuedAtMs": 1796179980000,
+   "playedAtMs": 1796179980000
+  },
+  {
+   "key": "q997877-49-story-qmds9m",
+   "firstQueuedAtMs": 1796179994000,
+   "playedAtMs": 1796179994000
+  },
+  {
+   "key": "q997877-50-story-13itl5r",
+   "firstQueuedAtMs": 1796180070000,
+   "playedAtMs": 1796180070000
+  },
+  {
+   "key": "q997877-51-story-1bnvntp",
+   "firstQueuedAtMs": 1796180075000,
+   "playedAtMs": 1796180075000
+  },
+  {
+   "key": "q997877-52-story-gyzquk",
+   "firstQueuedAtMs": 1796180090000,
+   "playedAtMs": 1796180090000
+  },
+  {
+   "key": "q997877-53-story-1clarrb",
+   "firstQueuedAtMs": 1796180095000,
+   "playedAtMs": 1796180095000
+  },
+  {
+   "key": "q997877-54-story-16zee0m",
+   "firstQueuedAtMs": 1796180112000,
+   "playedAtMs": 1796180112000
+  },
+  {
+   "key": "q997877-55-story-1bmaf9d",
+   "firstQueuedAtMs": 1796180127000,
+   "playedAtMs": 1796180127000
+  },
+  {
+   "key": "q997877-56-story-1qvooci",
+   "firstQueuedAtMs": 1796180140000,
+   "playedAtMs": 1796180140000
+  },
+  {
+   "key": "q997877-57-story-ya4e1l",
+   "firstQueuedAtMs": 1796180154000,
+   "playedAtMs": 1796180154000
+  },
+  {
+   "key": "q997877-58-story-txxnpo",
+   "firstQueuedAtMs": 1796180201000,
+   "playedAtMs": 1796180201000
+  },
+  {
+   "key": "q997877-59-story-6xvrs2",
+   "firstQueuedAtMs": 1796180303000,
+   "playedAtMs": 1796180303000
   }
  ]
 }
