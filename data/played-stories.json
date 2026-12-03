@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T09:43:54.169Z",
- "lastSyncBucket": 997938,
- "lastSyncCarryInSeconds": 95.00000000000364,
+ "updatedAt": "2026-12-03T10:02:15.716Z",
+ "lastSyncBucket": 997939,
+ "lastSyncCarryInSeconds": 30.200000000003683,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -123869,6 +123869,326 @@
    "key": "https://semiengineering.com/?p=24284941",
    "firstQueuedAtMs": 1796288400000,
    "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.kosu.org/arts-culture/2026-12-03/atlanta-erects-statue-of-cyrus-the-great-the-founder-of-the-persian-empire",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/fort-hood-gunman-asks-supreme-court-to-delay-his-execution-that-army-says-will-happen-saturday",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64244",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/democrats-inch-closer-to-committee-term-limits",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=116925",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75954",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/lutnick-to-testify-publicly-on-ai-chips-after-republican-backlash",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601618-auto-draft/",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2598126-auto-draft/",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://kffhealthnews.org/?p=2313608",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/huangs-future-hinges-on-public-testimony",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.lightreading.com/smartphones-devices/carriers-moved-their-bad-q3-numbers-out-of-the-spotlight",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337674",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76096",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://thehill.com/?p=6255467",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.kcur.org/podcast/kansas-city-today/2026-12-03/neighbors-help-prevent-crime-in-a-south-kansas-city-neighborhood",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://payitgov.com/?p=15164",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://grist.org/?p=761655",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://electrek.co/?p=498260",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://sifted.eu/articles/blueprint-for-growth-a-cfos-lessons-on-scaling-brnd/",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337801",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/immigration/democrats-seek-details-deaths-immigration-detention-trump-rcna612445",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p10#a261203p10",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340266",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.missourinet.com/?p=178095",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "WP-MKTW-0005379994",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://physicsworld.com/?p=131912",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://reason.com/?p=8413614",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1555127",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://payitgov.com/?p=15187",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1554456",
+   "firstQueuedAtMs": 1796290200000,
+   "playedAtMs": 1796290200000
+  },
+  {
+   "key": "q997939-2-story-11f0c65",
+   "firstQueuedAtMs": 1796290214000,
+   "playedAtMs": 1796290214000
+  },
+  {
+   "key": "q997939-3-story-1b5gpys",
+   "firstQueuedAtMs": 1796290226000,
+   "playedAtMs": 1796290226000
+  },
+  {
+   "key": "q997939-4-story-yugu7",
+   "firstQueuedAtMs": 1796290339000,
+   "playedAtMs": 1796290339000
+  },
+  {
+   "key": "q997939-5-story-3lp6ee",
+   "firstQueuedAtMs": 1796290367000,
+   "playedAtMs": 1796290367000
+  },
+  {
+   "key": "q997939-6-story-1aauhu6",
+   "firstQueuedAtMs": 1796290376000,
+   "playedAtMs": 1796290376000
+  },
+  {
+   "key": "q997939-7-story-uf0t60",
+   "firstQueuedAtMs": 1796290418000,
+   "playedAtMs": 1796290418000
+  },
+  {
+   "key": "q997939-8-story-m81v7h",
+   "firstQueuedAtMs": 1796290485000,
+   "playedAtMs": 1796290485000
+  },
+  {
+   "key": "q997939-9-story-1noqtws",
+   "firstQueuedAtMs": 1796290511000,
+   "playedAtMs": 1796290511000
+  },
+  {
+   "key": "q997939-10-story-1aaciqj",
+   "firstQueuedAtMs": 1796290550000,
+   "playedAtMs": 1796290550000
+  },
+  {
+   "key": "q997939-11-story-ev9g9",
+   "firstQueuedAtMs": 1796290618000,
+   "playedAtMs": 1796290618000
+  },
+  {
+   "key": "q997939-12-story-ek5loa",
+   "firstQueuedAtMs": 1796290645000,
+   "playedAtMs": 1796290645000
+  },
+  {
+   "key": "q997939-13-story-1af77ky",
+   "firstQueuedAtMs": 1796290718000,
+   "playedAtMs": 1796290718000
+  },
+  {
+   "key": "q997939-14-story-1cydyb9",
+   "firstQueuedAtMs": 1796290765000,
+   "playedAtMs": 1796290765000
+  },
+  {
+   "key": "q997939-15-story-hdc02e",
+   "firstQueuedAtMs": 1796290787000,
+   "playedAtMs": 1796290787000
+  },
+  {
+   "key": "q997939-16-story-y1c05j",
+   "firstQueuedAtMs": 1796290893000,
+   "playedAtMs": 1796290893000
+  },
+  {
+   "key": "q997939-17-story-1v7keq4",
+   "firstQueuedAtMs": 1796290915000,
+   "playedAtMs": 1796290915000
+  },
+  {
+   "key": "q997939-18-story-1fzjuhw",
+   "firstQueuedAtMs": 1796290945000,
+   "playedAtMs": 1796290945000
+  },
+  {
+   "key": "q997939-19-story-99ohp2",
+   "firstQueuedAtMs": 1796291058000,
+   "playedAtMs": 1796291058000
+  },
+  {
+   "key": "q997939-20-story-1leyw0c",
+   "firstQueuedAtMs": 1796291082000,
+   "playedAtMs": 1796291082000
+  },
+  {
+   "key": "q997939-21-story-st6mwb",
+   "firstQueuedAtMs": 1796291106000,
+   "playedAtMs": 1796291106000
+  },
+  {
+   "key": "q997939-22-story-1drobrp",
+   "firstQueuedAtMs": 1796291119000,
+   "playedAtMs": 1796291119000
+  },
+  {
+   "key": "q997939-23-story-hvculk",
+   "firstQueuedAtMs": 1796291210000,
+   "playedAtMs": 1796291210000
+  },
+  {
+   "key": "q997939-24-story-17mwkxc",
+   "firstQueuedAtMs": 1796291319000,
+   "playedAtMs": 1796291319000
+  },
+  {
+   "key": "q997939-25-story-1vxo15s",
+   "firstQueuedAtMs": 1796291330000,
+   "playedAtMs": 1796291330000
+  },
+  {
+   "key": "q997939-27-story-111xpkz",
+   "firstQueuedAtMs": 1796291366000,
+   "playedAtMs": 1796291366000
+  },
+  {
+   "key": "q997939-28-story-xip4qe",
+   "firstQueuedAtMs": 1796291475000,
+   "playedAtMs": 1796291475000
+  },
+  {
+   "key": "q997939-29-story-1cdiphb",
+   "firstQueuedAtMs": 1796291576000,
+   "playedAtMs": 1796291576000
+  },
+  {
+   "key": "q997939-30-story-1ua9uv1",
+   "firstQueuedAtMs": 1796291670000,
+   "playedAtMs": 1796291670000
+  },
+  {
+   "key": "q997939-31-story-iw9sds",
+   "firstQueuedAtMs": 1796291686000,
+   "playedAtMs": 1796291686000
+  },
+  {
+   "key": "q997939-32-story-1yg28oc",
+   "firstQueuedAtMs": 1796291714000,
+   "playedAtMs": 1796291714000
+  },
+  {
+   "key": "q997939-33-story-1h32er9",
+   "firstQueuedAtMs": 1796291824000,
+   "playedAtMs": 1796291824000
+  },
+  {
+   "key": "q997939-34-story-lw2z83",
+   "firstQueuedAtMs": 1796291844000,
+   "playedAtMs": 1796291844000
   }
  ]
 }
