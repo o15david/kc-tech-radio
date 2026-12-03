@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T17:25:37.349Z",
- "lastSyncBucket": 997953,
- "lastSyncCarryInSeconds": 45.00000000000432,
+ "updatedAt": "2026-12-03T18:42:50.575Z",
+ "lastSyncBucket": 997956,
+ "lastSyncCarryInSeconds": 7.6000000000044565,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -128744,6 +128744,956 @@
    "key": "https://www.kshb.com/news/local-news/piper-high-school-staffer-facing-federal-cocaine-weapons-charges",
    "firstQueuedAtMs": 1796315400000,
    "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.ksnt.com/news/national/were-having-a-midlife-crisis-cinnabon-brings-back-1-25-classic-rolls/",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255146",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/sponsored-place-let-foundation-recovery-systems-help-your-home-stay-warm-this-winter/",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255249",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255155",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "9d529f10-2022-41a0-a62f-f160691c6d9f",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/sponsored-place-wendys-coffee-break/",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961318",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254708",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33931",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689651",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/immigration/trumps-ice-hiring-surge-came-with-cuts-to-officer-training-watchdog-finds",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049415",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://thehill.com/?p=6256877",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552452&preview=true&preview_id=552452",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/economy/u-s-unemployment-claims-tumble-to-181000-lowest-since-1969-as-layoffs-remain-scarce",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "74602136",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4445766",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://9to5google.com/?p=741982",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.defensenews.com/news/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4462617",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/fires-at-2-texas-mosques-prompt-investigation-and-20-000-reward",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.sci.news/?p=112997",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194872",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217401",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p47#a261203p47",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://thehill.com/?p=6257202",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://9to5google.com/?p=742043",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.earth.com/animals/porcupine-quills-myth-cannot-shoot-30000-quills-tail/",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.ksnt.com/news/national/november-layoffs-highest-in-years-report/",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "TheNextWeb=93f8a74aedac961406fd80a1e1c911cd",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://lobste.rs/s/mwhrta",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "news715516021",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "news715517601",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=318130",
+   "firstQueuedAtMs": 1796317200000,
+   "playedAtMs": 1796317200000
+  },
+  {
+   "key": "q997955-2-story-f1vzpu",
+   "firstQueuedAtMs": 1796317214000,
+   "playedAtMs": 1796317214000
+  },
+  {
+   "key": "q997955-3-story-pliczw",
+   "firstQueuedAtMs": 1796317278000,
+   "playedAtMs": 1796317278000
+  },
+  {
+   "key": "q997955-4-story-86c8of",
+   "firstQueuedAtMs": 1796317289000,
+   "playedAtMs": 1796317289000
+  },
+  {
+   "key": "q997955-5-story-aj7apc",
+   "firstQueuedAtMs": 1796317311000,
+   "playedAtMs": 1796317311000
+  },
+  {
+   "key": "q997955-6-story-1netcl3",
+   "firstQueuedAtMs": 1796317334000,
+   "playedAtMs": 1796317334000
+  },
+  {
+   "key": "q997955-7-story-j2tm01",
+   "firstQueuedAtMs": 1796317352000,
+   "playedAtMs": 1796317352000
+  },
+  {
+   "key": "q997955-8-story-1orq9y",
+   "firstQueuedAtMs": 1796317380000,
+   "playedAtMs": 1796317380000
+  },
+  {
+   "key": "q997955-9-story-dpmo38",
+   "firstQueuedAtMs": 1796317487000,
+   "playedAtMs": 1796317487000
+  },
+  {
+   "key": "q997955-10-story-ylst8t",
+   "firstQueuedAtMs": 1796317600000,
+   "playedAtMs": 1796317600000
+  },
+  {
+   "key": "q997955-11-story-1o51fkb",
+   "firstQueuedAtMs": 1796317612000,
+   "playedAtMs": 1796317612000
+  },
+  {
+   "key": "q997955-12-story-1drl6ce",
+   "firstQueuedAtMs": 1796317639000,
+   "playedAtMs": 1796317639000
+  },
+  {
+   "key": "q997955-13-story-1jsa60g",
+   "firstQueuedAtMs": 1796317750000,
+   "playedAtMs": 1796317750000
+  },
+  {
+   "key": "q997955-14-story-x86ddv",
+   "firstQueuedAtMs": 1796317773000,
+   "playedAtMs": 1796317773000
+  },
+  {
+   "key": "q997955-15-story-12hegqe",
+   "firstQueuedAtMs": 1796317800000,
+   "playedAtMs": 1796317800000
+  },
+  {
+   "key": "q997955-16-story-ztxf1z",
+   "firstQueuedAtMs": 1796317824000,
+   "playedAtMs": 1796317824000
+  },
+  {
+   "key": "q997955-17-story-1jyzloz",
+   "firstQueuedAtMs": 1796317846000,
+   "playedAtMs": 1796317846000
+  },
+  {
+   "key": "q997955-18-story-56vtd5",
+   "firstQueuedAtMs": 1796317864000,
+   "playedAtMs": 1796317864000
+  },
+  {
+   "key": "q997955-19-story-12k6qpm",
+   "firstQueuedAtMs": 1796317969000,
+   "playedAtMs": 1796317969000
+  },
+  {
+   "key": "q997955-20-story-14gg08e",
+   "firstQueuedAtMs": 1796318020000,
+   "playedAtMs": 1796318020000
+  },
+  {
+   "key": "q997955-21-story-tz0gb8",
+   "firstQueuedAtMs": 1796318038000,
+   "playedAtMs": 1796318038000
+  },
+  {
+   "key": "q997955-22-story-u87h6a",
+   "firstQueuedAtMs": 1796318055000,
+   "playedAtMs": 1796318055000
+  },
+  {
+   "key": "q997955-23-story-wmhiay",
+   "firstQueuedAtMs": 1796318072000,
+   "playedAtMs": 1796318072000
+  },
+  {
+   "key": "q997955-24-story-1gv2qxv",
+   "firstQueuedAtMs": 1796318185000,
+   "playedAtMs": 1796318185000
+  },
+  {
+   "key": "q997955-25-story-pjz6gk",
+   "firstQueuedAtMs": 1796318212000,
+   "playedAtMs": 1796318212000
+  },
+  {
+   "key": "q997955-26-story-1ma4yd",
+   "firstQueuedAtMs": 1796318229000,
+   "playedAtMs": 1796318229000
+  },
+  {
+   "key": "q997955-27-story-5l88db",
+   "firstQueuedAtMs": 1796318248000,
+   "playedAtMs": 1796318248000
+  },
+  {
+   "key": "q997955-28-story-xq74bk",
+   "firstQueuedAtMs": 1796318259000,
+   "playedAtMs": 1796318259000
+  },
+  {
+   "key": "q997955-29-story-1skq55d",
+   "firstQueuedAtMs": 1796318279000,
+   "playedAtMs": 1796318279000
+  },
+  {
+   "key": "q997955-30-story-bzusoo",
+   "firstQueuedAtMs": 1796318296000,
+   "playedAtMs": 1796318296000
+  },
+  {
+   "key": "q997955-32-story-1dntkid",
+   "firstQueuedAtMs": 1796318430000,
+   "playedAtMs": 1796318430000
+  },
+  {
+   "key": "q997955-33-story-1yyw6la",
+   "firstQueuedAtMs": 1796318458000,
+   "playedAtMs": 1796318458000
+  },
+  {
+   "key": "q997955-34-story-1wpjbd3",
+   "firstQueuedAtMs": 1796318490000,
+   "playedAtMs": 1796318490000
+  },
+  {
+   "key": "q997955-35-story-11qje2",
+   "firstQueuedAtMs": 1796318509000,
+   "playedAtMs": 1796318509000
+  },
+  {
+   "key": "q997955-36-story-v62f05",
+   "firstQueuedAtMs": 1796318611000,
+   "playedAtMs": 1796318611000
+  },
+  {
+   "key": "q997955-37-story-a52wou",
+   "firstQueuedAtMs": 1796318735000,
+   "playedAtMs": 1796318735000
+  },
+  {
+   "key": "q997955-38-story-1jempyl",
+   "firstQueuedAtMs": 1796318754000,
+   "playedAtMs": 1796318754000
+  },
+  {
+   "key": "q997955-39-story-1gb6qen",
+   "firstQueuedAtMs": 1796318780000,
+   "playedAtMs": 1796318780000
+  },
+  {
+   "key": "q997955-40-story-715tk7",
+   "firstQueuedAtMs": 1796318822000,
+   "playedAtMs": 1796318822000
+  },
+  {
+   "key": "q997955-41-story-1dx9cc5",
+   "firstQueuedAtMs": 1796318839000,
+   "playedAtMs": 1796318839000
+  },
+  {
+   "key": "q997955-42-story-dbigqp",
+   "firstQueuedAtMs": 1796318852000,
+   "playedAtMs": 1796318852000
+  },
+  {
+   "key": "https://michiganadvance.com/?post_type=republished&p=116442",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194753",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049659",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.nasa.gov/?p=1069822",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.inc.com/moses-jeanfrancois/coachella-suing-walmart-28-listings-claims-retailers-warned-years-ago/91446403",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://lobste.rs/s/bjeq2x",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "108563531",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138131",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "WP-MKTW-0005381226",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "108563554",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://abcnews.com/video/138628477/",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://fortune.com/?p=4656423",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "TheNextWeb=f3af33f4ef250f99111a153374e881b4",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100440",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "6b109d9165130600e97f295c",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "RcnZSdZNrydDAQ96SBiwcH",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049633",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "news715516077",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "TbCAmPxS7zsoCcbm5KjodS",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "news715516321",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.inc.com/kit-eaton/this-hot-new-apple-gadget-is-backordered-and-delayed-its-not-the-iphone-duo/91446575",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.superlogical.com/rex",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194874",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387335",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "WP-MKTW-0005379664",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://openeurollm.eu/blog/prelude-announcement",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://lobste.rs/s/mtfwut",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049640",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://lobste.rs/s/q0vhdo",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387121",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.inc.com/victoria-salves/warren-buffett-1-teenage-side-hustle-taught-key-lesson-emotional-intelligence/91445641",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125267",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.lightreading.com/cable-technology/spectrum-comcast-make-push-to-consolidate-and-cull-industry-orgs-and-events",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "TPH9J7KK3NYC00",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125264",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049267",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.inc.com/kamya-marwah/spotify-wrapped-2026-copycat-recaps-shared-identity/91446282",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125261",
+   "firstQueuedAtMs": 1796319000000,
+   "playedAtMs": 1796319000000
+  },
+  {
+   "key": "q997955-2-story-1h3p4ng",
+   "firstQueuedAtMs": 1796319014000,
+   "playedAtMs": 1796319014000
+  },
+  {
+   "key": "q997955-3-story-nt1btb",
+   "firstQueuedAtMs": 1796319133000,
+   "playedAtMs": 1796319133000
+  },
+  {
+   "key": "q997955-4-story-1qk4gr5",
+   "firstQueuedAtMs": 1796319246000,
+   "playedAtMs": 1796319246000
+  },
+  {
+   "key": "q997955-5-story-1kblwxu",
+   "firstQueuedAtMs": 1796319272000,
+   "playedAtMs": 1796319272000
+  },
+  {
+   "key": "q997955-6-story-ek17jh",
+   "firstQueuedAtMs": 1796319295000,
+   "playedAtMs": 1796319295000
+  },
+  {
+   "key": "q997955-7-story-1etpz3o",
+   "firstQueuedAtMs": 1796319333000,
+   "playedAtMs": 1796319333000
+  },
+  {
+   "key": "q997955-8-story-1ro5d2v",
+   "firstQueuedAtMs": 1796319365000,
+   "playedAtMs": 1796319365000
+  },
+  {
+   "key": "q997955-9-story-iq9iyj",
+   "firstQueuedAtMs": 1796319381000,
+   "playedAtMs": 1796319381000
+  },
+  {
+   "key": "q997955-10-story-1tr8mo3",
+   "firstQueuedAtMs": 1796319476000,
+   "playedAtMs": 1796319476000
+  },
+  {
+   "key": "q997955-11-story-vi6880",
+   "firstQueuedAtMs": 1796319594000,
+   "playedAtMs": 1796319594000
+  },
+  {
+   "key": "q997955-12-story-qddge6",
+   "firstQueuedAtMs": 1796319614000,
+   "playedAtMs": 1796319614000
+  },
+  {
+   "key": "q997955-13-story-t2y546",
+   "firstQueuedAtMs": 1796319647000,
+   "playedAtMs": 1796319647000
+  },
+  {
+   "key": "q997955-14-story-126fuby",
+   "firstQueuedAtMs": 1796319762000,
+   "playedAtMs": 1796319762000
+  },
+  {
+   "key": "q997955-15-story-1pzi8cg",
+   "firstQueuedAtMs": 1796319774000,
+   "playedAtMs": 1796319774000
+  },
+  {
+   "key": "q997955-16-story-f76y5m",
+   "firstQueuedAtMs": 1796319868000,
+   "playedAtMs": 1796319868000
+  },
+  {
+   "key": "q997955-17-story-mwbuqf",
+   "firstQueuedAtMs": 1796319928000,
+   "playedAtMs": 1796319928000
+  },
+  {
+   "key": "q997955-18-story-1ceoram",
+   "firstQueuedAtMs": 1796319946000,
+   "playedAtMs": 1796319946000
+  },
+  {
+   "key": "q997955-19-story-8cqoyf",
+   "firstQueuedAtMs": 1796320059000,
+   "playedAtMs": 1796320059000
+  },
+  {
+   "key": "q997955-20-story-11qjd9d",
+   "firstQueuedAtMs": 1796320081000,
+   "playedAtMs": 1796320081000
+  },
+  {
+   "key": "q997955-21-story-1cl98bu",
+   "firstQueuedAtMs": 1796320117000,
+   "playedAtMs": 1796320117000
+  },
+  {
+   "key": "q997955-22-story-yk6f28",
+   "firstQueuedAtMs": 1796320136000,
+   "playedAtMs": 1796320136000
+  },
+  {
+   "key": "q997955-24-story-61paja",
+   "firstQueuedAtMs": 1796320169000,
+   "playedAtMs": 1796320169000
+  },
+  {
+   "key": "q997955-25-story-8aa60l",
+   "firstQueuedAtMs": 1796320190000,
+   "playedAtMs": 1796320190000
+  },
+  {
+   "key": "q997955-26-story-1jltokd",
+   "firstQueuedAtMs": 1796320325000,
+   "playedAtMs": 1796320325000
+  },
+  {
+   "key": "q997955-27-story-1t189a2",
+   "firstQueuedAtMs": 1796320444000,
+   "playedAtMs": 1796320444000
+  },
+  {
+   "key": "q997955-28-story-1c4p5ln",
+   "firstQueuedAtMs": 1796320472000,
+   "playedAtMs": 1796320472000
+  },
+  {
+   "key": "q997955-29-story-tpgdok",
+   "firstQueuedAtMs": 1796320515000,
+   "playedAtMs": 1796320515000
+  },
+  {
+   "key": "q997955-30-story-mh6fwi",
+   "firstQueuedAtMs": 1796320547000,
+   "playedAtMs": 1796320547000
+  },
+  {
+   "key": "q997955-31-story-f017i5",
+   "firstQueuedAtMs": 1796320588000,
+   "playedAtMs": 1796320588000
+  },
+  {
+   "key": "q997955-32-story-podbxa",
+   "firstQueuedAtMs": 1796320709000,
+   "playedAtMs": 1796320709000
+  },
+  {
+   "key": "https://www.inc.com/pam-didner/warren-buffett-self-discipline-playbook-long-term-growth/91446547",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715518421",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715518837",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20222",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/us/cybersecurity-encryption-ai-nsa.html",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://thehill.com/?p=6255895",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "TheNextWeb=5ead44dd77772280f4aecf723e729a5a",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715524567",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715517942",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://fortune.com/?p=4656516&showAdminBar=true",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://thehill.com/?p=6257476",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "108563410",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "WP-MKTW-0005380958",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "TPHE0CKGIFPE00",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715516125",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.superlogical.com/updates/rex-available-to-everyone",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "TPGCNLR24U8400",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715516942",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715515961",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "TPH8UUT96OSJ00",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "nkZ5M2fvsenzc3baWfnLNG",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.inc.com/danielle-forte/viral-uber-ai-song-creepy-side-personalization-customer-trust/91445553",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://fortune.com/?p=4656401&showAdminBar=true",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://thehill.com/?p=6257490",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049530",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.healthcaredive.com/news/period-pregnancy-tracker-flo-health-pushes-into-telehealth-with-elektra-ac/876295/",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "TPH9K3KGZAJV00",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "d2b9e258-4fed-4d73-a186-2750bd183466",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194880",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "news715514954",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "WP-MKTW-0005380848",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/lidl-us-holiday-markets-grocery/876245/",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://github.com/pihedy/laravel-cobol",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33944",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125255",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125253",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://thehill.com/?p=6257472",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "74603089",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387320",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "TheNextWeb=2358c1836ec641ec48e9b3eb242dcc37",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303163",
+   "firstQueuedAtMs": 1796320800000,
+   "playedAtMs": 1796320800000
   }
  ]
 }
