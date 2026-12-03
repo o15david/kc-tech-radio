@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T03:02:35.021Z",
- "lastSyncBucket": 997925,
- "lastSyncCarryInSeconds": 2.400000000003047,
+ "updatedAt": "2026-12-03T03:39:43.745Z",
+ "lastSyncBucket": 997926,
+ "lastSyncCarryInSeconds": 17.600000000003092,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -119724,6 +119724,161 @@
    "key": "https://www.eetimes.com/?p=101805933",
    "firstQueuedAtMs": 1796265000000,
    "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387296",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "74595364",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://thehill.com/?p=6255787",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/02/shawnees-10-most-expensive-new-listings-in-november-303081/",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TPEALET96OSH00",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TPG8XCKGIFPL00",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p49#a261202p49",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254747",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432016",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/springfield-family-escapes-tuesday-house-fire/",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387294",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TPG5VHKK3NYB00",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TPG639T96OSH00",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TPG7CCT3BZLT00",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "urn:latent-space:post:pod_ep_01a239ac-d265-7dba-9dc4-f3661d10ee19",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/02/these-were-the-ten-most-expensive-homes-listed-last-month-in-lenexa-303079/",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TPE6UUT96OSH00",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314144",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314119",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TPFM6MKK3NY800",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "TOQO6VKJH6W000",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314080",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "f_mo_la_meeks_job_261202",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/02/mission-hills-four-bedroom-house-listed-on-overbrook-rd-for-2-1-million-303077/",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "1475957",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://insideevs.com/news/817563/honda-india-alpha-launch-ev/",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=435869",
+   "firstQueuedAtMs": 1796266800000,
+   "playedAtMs": 1796266800000
   }
  ]
 }
