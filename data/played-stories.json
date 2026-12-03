@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T12:13:22.529Z",
- "lastSyncBucket": 997943,
- "lastSyncCarryInSeconds": 63.000000000003865,
+ "updatedAt": "2026-12-03T13:24:32.579Z",
+ "lastSyncBucket": 997945,
+ "lastSyncCarryInSeconds": 85.40000000000396,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -125504,6 +125504,606 @@
    "key": "q997943-36-story-1a8dlmc",
    "firstQueuedAtMs": 1796299113000,
    "playedAtMs": 1796299113000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254892",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34668",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/platte-county/platte-county-homestead-tax-credit-faces-new-legal-hurdle-as-collector-asks-judge-to-pause-implementation",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "6b1047c7f3c44e4001a8ae2c",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://fortune.com/?p=4643868",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://thehill.com/?p=6254828",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://fortune.com/?p=4655620",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://thehill.com/?p=6256007",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.missourinet.com/?p=178087",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "2vBoMfMrq9fhXPtLL9HmpX",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/congress/lawmakers-raise-new-concerns-ahead-of-nvidia-ceo-jensen-huangs-senate-testimony",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314197",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33925",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://github.com/hyscaler/HyScribe",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "WP-MKTW-0005378882",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340300",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://blog.cloudflare.com/project-quantum-leap/",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "TPGV7PKK3NY900",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "TPGYFQRKV2TO00",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/business/cybersecurity-encryption-ai-nsa.html",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "74599137",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p22#a261203p22",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.earth.com/animals/human-activity-caused-half-of-manta-ray-injuries-in-areas-without-ocean-protection/",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "74599123",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/first-warn-thursday-showers-additional-rain-impacts-this-weekend/",
+   "firstQueuedAtMs": 1796299200000,
+   "playedAtMs": 1796299200000
+  },
+  {
+   "key": "q997944-2-story-1pdbqin",
+   "firstQueuedAtMs": 1796299214000,
+   "playedAtMs": 1796299214000
+  },
+  {
+   "key": "q997944-3-story-1vlnzxm",
+   "firstQueuedAtMs": 1796299223000,
+   "playedAtMs": 1796299223000
+  },
+  {
+   "key": "q997944-4-story-1iwtq4",
+   "firstQueuedAtMs": 1796299349000,
+   "playedAtMs": 1796299349000
+  },
+  {
+   "key": "q997944-5-story-drwwep",
+   "firstQueuedAtMs": 1796299374000,
+   "playedAtMs": 1796299374000
+  },
+  {
+   "key": "q997944-6-story-sss6fm",
+   "firstQueuedAtMs": 1796299387000,
+   "playedAtMs": 1796299387000
+  },
+  {
+   "key": "q997944-7-story-1qmljau",
+   "firstQueuedAtMs": 1796299399000,
+   "playedAtMs": 1796299399000
+  },
+  {
+   "key": "q997944-8-story-tbogds",
+   "firstQueuedAtMs": 1796299414000,
+   "playedAtMs": 1796299414000
+  },
+  {
+   "key": "q997944-9-story-1mjjvk8",
+   "firstQueuedAtMs": 1796299428000,
+   "playedAtMs": 1796299428000
+  },
+  {
+   "key": "q997944-10-story-g98et2",
+   "firstQueuedAtMs": 1796299446000,
+   "playedAtMs": 1796299446000
+  },
+  {
+   "key": "q997944-11-story-1w9236j",
+   "firstQueuedAtMs": 1796299472000,
+   "playedAtMs": 1796299472000
+  },
+  {
+   "key": "q997944-12-story-1tgxev4",
+   "firstQueuedAtMs": 1796299483000,
+   "playedAtMs": 1796299483000
+  },
+  {
+   "key": "q997944-13-story-l75k6b",
+   "firstQueuedAtMs": 1796299529000,
+   "playedAtMs": 1796299529000
+  },
+  {
+   "key": "q997944-14-story-10uxm7a",
+   "firstQueuedAtMs": 1796299542000,
+   "playedAtMs": 1796299542000
+  },
+  {
+   "key": "q997944-15-story-6rclg4",
+   "firstQueuedAtMs": 1796299651000,
+   "playedAtMs": 1796299651000
+  },
+  {
+   "key": "q997944-16-story-1fh5ub2",
+   "firstQueuedAtMs": 1796299670000,
+   "playedAtMs": 1796299670000
+  },
+  {
+   "key": "q997944-17-story-1q4j6z",
+   "firstQueuedAtMs": 1796299682000,
+   "playedAtMs": 1796299682000
+  },
+  {
+   "key": "q997944-18-story-1fwbh54",
+   "firstQueuedAtMs": 1796299794000,
+   "playedAtMs": 1796299794000
+  },
+  {
+   "key": "q997944-19-story-jxenaq",
+   "firstQueuedAtMs": 1796299813000,
+   "playedAtMs": 1796299813000
+  },
+  {
+   "key": "q997944-20-story-z9fm1j",
+   "firstQueuedAtMs": 1796299920000,
+   "playedAtMs": 1796299920000
+  },
+  {
+   "key": "q997944-21-story-vfni6l",
+   "firstQueuedAtMs": 1796299944000,
+   "playedAtMs": 1796299944000
+  },
+  {
+   "key": "q997944-22-story-10coyg8",
+   "firstQueuedAtMs": 1796300049000,
+   "playedAtMs": 1796300049000
+  },
+  {
+   "key": "q997944-23-story-1qw0cmn",
+   "firstQueuedAtMs": 1796300077000,
+   "playedAtMs": 1796300077000
+  },
+  {
+   "key": "q997944-24-story-e64xu5",
+   "firstQueuedAtMs": 1796300105000,
+   "playedAtMs": 1796300105000
+  },
+  {
+   "key": "q997944-25-story-zrszup",
+   "firstQueuedAtMs": 1796300124000,
+   "playedAtMs": 1796300124000
+  },
+  {
+   "key": "q997944-26-story-1amr1nm",
+   "firstQueuedAtMs": 1796300139000,
+   "playedAtMs": 1796300139000
+  },
+  {
+   "key": "q997944-27-story-1nmk9bn",
+   "firstQueuedAtMs": 1796300158000,
+   "playedAtMs": 1796300158000
+  },
+  {
+   "key": "q997944-28-story-60cle1",
+   "firstQueuedAtMs": 1796300262000,
+   "playedAtMs": 1796300262000
+  },
+  {
+   "key": "q997944-29-story-zolxe5",
+   "firstQueuedAtMs": 1796300277000,
+   "playedAtMs": 1796300277000
+  },
+  {
+   "key": "q997944-30-story-q30lru",
+   "firstQueuedAtMs": 1796300292000,
+   "playedAtMs": 1796300292000
+  },
+  {
+   "key": "q997944-31-story-1x7wbrm",
+   "firstQueuedAtMs": 1796300318000,
+   "playedAtMs": 1796300318000
+  },
+  {
+   "key": "q997944-32-story-1ai8207",
+   "firstQueuedAtMs": 1796300336000,
+   "playedAtMs": 1796300336000
+  },
+  {
+   "key": "q997944-34-story-10qm795",
+   "firstQueuedAtMs": 1796300461000,
+   "playedAtMs": 1796300461000
+  },
+  {
+   "key": "q997944-35-story-7j0ikd",
+   "firstQueuedAtMs": 1796300573000,
+   "playedAtMs": 1796300573000
+  },
+  {
+   "key": "q997944-36-story-ivr4jc",
+   "firstQueuedAtMs": 1796300585000,
+   "playedAtMs": 1796300585000
+  },
+  {
+   "key": "q997944-37-story-wigbn3",
+   "firstQueuedAtMs": 1796300611000,
+   "playedAtMs": 1796300611000
+  },
+  {
+   "key": "q997944-38-story-k0ofkj",
+   "firstQueuedAtMs": 1796300626000,
+   "playedAtMs": 1796300626000
+  },
+  {
+   "key": "q997944-39-story-nb5zmq",
+   "firstQueuedAtMs": 1796300645000,
+   "playedAtMs": 1796300645000
+  },
+  {
+   "key": "q997944-40-story-bjw0es",
+   "firstQueuedAtMs": 1796300667000,
+   "playedAtMs": 1796300667000
+  },
+  {
+   "key": "q997944-41-story-oun5ah",
+   "firstQueuedAtMs": 1796300785000,
+   "playedAtMs": 1796300785000
+  },
+  {
+   "key": "q997944-42-story-1ik7aa0",
+   "firstQueuedAtMs": 1796300796000,
+   "playedAtMs": 1796300796000
+  },
+  {
+   "key": "q997944-43-story-1a8dlmc",
+   "firstQueuedAtMs": 1796300815000,
+   "playedAtMs": 1796300815000
+  },
+  {
+   "key": "q997944-44-story-13rn4vp",
+   "firstQueuedAtMs": 1796300921000,
+   "playedAtMs": 1796300921000
+  },
+  {
+   "key": "https://thehill.com/?p=6252317",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://kansascitymag.com/?p=92165",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194590",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://thehill.com/?p=6255456",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "M7ctSfn3s9PMwMo2wtmdmF",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231414",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://showme.missouri.edu/?p=87738",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/rachel-suleymanov/paul-newmans-daughter-says-newmans-own-lost-founders-touch/91446137",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/shannon-lundgren/matchmaking-taught-me-how-to-read-people-in-one-meeting/91446051",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/christopher-sanders/prune-and-tune-growth-after-the-transformation/91446038",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/taney-county-sheriff-seeks-help-finding-missing-branson-man/",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/noelle-mcinerney/remote-teams-dont-see-you-they-see-fragments/91446033",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/angel-reyes/your-best-insurance-buy-covers-other-peoples-mistakes/91446023",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://kansascitymag.com/?p=92197",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/chris-younger/defining-what-you-want-from-a-business-sale/91446014",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/bayireddi-mahe/to-win-at-ai-in-2027-rebuild-how-work-gets-done/91446004",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/jennifer-acree/why-comms-belongs-in-the-c-suite-before-crisis-hits/91444523",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/emma-cox/sustainability-was-never-a-cost-center/91444518",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/don-gregori/good-software-is-made-like-good-whiskey-in-small-batches/91444507",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/lindsey-witmer-collins/how-you-know-its-time-to-quit-building-your-business/91444504",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/jessica-hawthorne/5-leadership-strategies-to-unlock-growth-in-the-age-of-ai/91444500",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/tricia-meyer/the-advice-i-needed-when-starting-my-business-20-years-ago/91444497",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/adam-witty/the-difference-between-self-promotion-and-a-strong-personal-brand/91444492",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/michael-podolsky/holiday-shopping-trends-reveal-the-new-rules-of-credibility/91444489",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/laura-meyer/women-founders-need-to-stop-just-gathering-and-start-hunting/91444486",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/emily-reynolds/what-a-hotel-opening-can-teach-any-business-about-launching/91444481",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/andrew-kryder/stop-chasing-trends-build-your-brand-on-trust/91444474",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/tal-clark/the-human-side-of-the-holiday-economy/91444470",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/lindsay-donnelly/8-simple-tips-for-better-organic-social-media-performance/91444467",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/han-jin/bots-vs-agents-why-you-should-care/91444464",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/02/2026/vivek-ramaswamy-anti-woke-campaign-marks-end-of-wall-street-era",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/rumaiza-ali/get-paid-for-your-thinking/91444461",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.inc.com/carly-long/nicole-ari-parker-gymwrap-founder-lessons/91443774",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102364",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "A2hKmsEvuhZXneUcXDWHiJ",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "108563046",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340423",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/why-saudi-arabias-economy-is-holding-up-better-than-many-think",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.missourinet.com/?p=178089",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108777",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p26#a261203p26",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337837",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/03/apple-google-microsoft-anthropic-all-urge-adoption-of-post-quantum-encryption?utm_source=rss",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254863",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "1f3a68ef-51bc-4b0b-b994-fd6a1ccca1b0",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p25#a261203p25",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165050",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "473b5691-1037-4502-88c7-be34d96361c3",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76103",
+   "firstQueuedAtMs": 1796301000000,
+   "playedAtMs": 1796301000000
   }
  ]
 }
