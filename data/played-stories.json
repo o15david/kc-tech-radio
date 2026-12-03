@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T14:20:57.732Z",
- "lastSyncBucket": 997947,
- "lastSyncCarryInSeconds": 7.800000000004047,
+ "updatedAt": "2026-12-03T14:51:56.192Z",
+ "lastSyncBucket": 997948,
+ "lastSyncCarryInSeconds": 64.00000000000409,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -126924,6 +126924,311 @@
    "key": "q997947-45-story-1x0ul0o",
    "firstQueuedAtMs": 1796306343000,
    "playedAtMs": 1796306343000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64331",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/lees-summit-driver-injured-after-car-strikes-display-gazebos-overturns/",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/heavy-smoke-flames-seen-2-story-kansas-city-building/",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "74600015",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/two-adults-juvenile-charged-overland-park-shooting-that-led-prairie-village-crash/",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.kctechcouncil.com/?p=2725",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33937",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "2xYv83CgJS5dGscQy3bLVW",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "76bfd84e-863f-43e9-acf0-9c6a0fa58d75",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4256332/aws-to-rein-in-ai-costs-dont-seek-the-cutting-edge.html",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p32#a261203p32",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "1fe11f39-5711-4243-8546-c04da0c7d00d",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2334388/your-most-frustrating-fender-bender-story-reader-question/",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "108563003",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43593",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.kctechcouncil.com/?p=2635",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194755",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p31#a261203p31",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "news715511242",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/what-makes-someone-reach-for-a-cigarette-instead-of-a-vape/",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/03/m6-macbook-pro-cyber-week/",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43586",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/educational-event-springfield-teaches-you-about-system-you-dont-think-about-unless-something-goes-terribly-wrong/",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "https://www.kctechcouncil.com/?p=2630",
+   "firstQueuedAtMs": 1796306400000,
+   "playedAtMs": 1796306400000
+  },
+  {
+   "key": "q997948-2-story-1oztzox",
+   "firstQueuedAtMs": 1796306412000,
+   "playedAtMs": 1796306412000
+  },
+  {
+   "key": "q997948-3-story-10qm795",
+   "firstQueuedAtMs": 1796306516000,
+   "playedAtMs": 1796306516000
+  },
+  {
+   "key": "q997948-4-story-bjw0es",
+   "firstQueuedAtMs": 1796306628000,
+   "playedAtMs": 1796306628000
+  },
+  {
+   "key": "q997948-5-story-1jp1mu9",
+   "firstQueuedAtMs": 1796306746000,
+   "playedAtMs": 1796306746000
+  },
+  {
+   "key": "q997948-6-story-10fz8by",
+   "firstQueuedAtMs": 1796306766000,
+   "playedAtMs": 1796306766000
+  },
+  {
+   "key": "q997948-7-story-e64xu5",
+   "firstQueuedAtMs": 1796306798000,
+   "playedAtMs": 1796306798000
+  },
+  {
+   "key": "q997948-8-story-1q4mzkc",
+   "firstQueuedAtMs": 1796306816000,
+   "playedAtMs": 1796306816000
+  },
+  {
+   "key": "q997948-9-story-4phv3v",
+   "firstQueuedAtMs": 1796306927000,
+   "playedAtMs": 1796306927000
+  },
+  {
+   "key": "q997948-10-story-1ewkltn",
+   "firstQueuedAtMs": 1796306938000,
+   "playedAtMs": 1796306938000
+  },
+  {
+   "key": "q997948-11-story-os1zae",
+   "firstQueuedAtMs": 1796307050000,
+   "playedAtMs": 1796307050000
+  },
+  {
+   "key": "q997948-12-story-n2wxkm",
+   "firstQueuedAtMs": 1796307163000,
+   "playedAtMs": 1796307163000
+  },
+  {
+   "key": "q997948-13-story-8k6cqf",
+   "firstQueuedAtMs": 1796307203000,
+   "playedAtMs": 1796307203000
+  },
+  {
+   "key": "q997948-14-story-1g0nyy4",
+   "firstQueuedAtMs": 1796307222000,
+   "playedAtMs": 1796307222000
+  },
+  {
+   "key": "q997948-15-story-16vt71",
+   "firstQueuedAtMs": 1796307234000,
+   "playedAtMs": 1796307234000
+  },
+  {
+   "key": "q997948-16-story-dh3x37",
+   "firstQueuedAtMs": 1796307260000,
+   "playedAtMs": 1796307260000
+  },
+  {
+   "key": "q997948-17-story-npf93t",
+   "firstQueuedAtMs": 1796307282000,
+   "playedAtMs": 1796307282000
+  },
+  {
+   "key": "q997948-18-story-norjni",
+   "firstQueuedAtMs": 1796307315000,
+   "playedAtMs": 1796307315000
+  },
+  {
+   "key": "q997948-19-story-36qkhp",
+   "firstQueuedAtMs": 1796307325000,
+   "playedAtMs": 1796307325000
+  },
+  {
+   "key": "q997948-20-story-126g4n5",
+   "firstQueuedAtMs": 1796307438000,
+   "playedAtMs": 1796307438000
+  },
+  {
+   "key": "q997948-21-story-6700h3",
+   "firstQueuedAtMs": 1796307460000,
+   "playedAtMs": 1796307460000
+  },
+  {
+   "key": "q997948-23-story-1x0ul0o",
+   "firstQueuedAtMs": 1796307589000,
+   "playedAtMs": 1796307589000
+  },
+  {
+   "key": "q997948-24-story-1ux6f69",
+   "firstQueuedAtMs": 1796307692000,
+   "playedAtMs": 1796307692000
+  },
+  {
+   "key": "q997948-25-story-bjxf82",
+   "firstQueuedAtMs": 1796307703000,
+   "playedAtMs": 1796307703000
+  },
+  {
+   "key": "q997948-26-story-1hot8as",
+   "firstQueuedAtMs": 1796307740000,
+   "playedAtMs": 1796307740000
+  },
+  {
+   "key": "q997948-27-story-n1qvxn",
+   "firstQueuedAtMs": 1796307848000,
+   "playedAtMs": 1796307848000
+  },
+  {
+   "key": "q997948-28-story-1lubbgn",
+   "firstQueuedAtMs": 1796307860000,
+   "playedAtMs": 1796307860000
+  },
+  {
+   "key": "q997948-29-story-11y613b",
+   "firstQueuedAtMs": 1796307883000,
+   "playedAtMs": 1796307883000
+  },
+  {
+   "key": "q997948-30-story-1nxamf5",
+   "firstQueuedAtMs": 1796307897000,
+   "playedAtMs": 1796307897000
+  },
+  {
+   "key": "q997948-31-story-2stkif",
+   "firstQueuedAtMs": 1796308004000,
+   "playedAtMs": 1796308004000
+  },
+  {
+   "key": "q997948-32-story-19nppg8",
+   "firstQueuedAtMs": 1796308024000,
+   "playedAtMs": 1796308024000
+  },
+  {
+   "key": "q997948-33-story-qn9pn5",
+   "firstQueuedAtMs": 1796308042000,
+   "playedAtMs": 1796308042000
+  },
+  {
+   "key": "q997948-34-story-1xc29uq",
+   "firstQueuedAtMs": 1796308058000,
+   "playedAtMs": 1796308058000
+  },
+  {
+   "key": "q997948-35-story-1yeslhj",
+   "firstQueuedAtMs": 1796308161000,
+   "playedAtMs": 1796308161000
   }
  ]
 }
