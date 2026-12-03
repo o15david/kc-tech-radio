@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T05:50:49.074Z",
- "lastSyncBucket": 997930,
- "lastSyncCarryInSeconds": 100.40000000000327,
+ "updatedAt": "2026-12-03T06:05:47.406Z",
+ "lastSyncBucket": 997931,
+ "lastSyncCarryInSeconds": 90.60000000000332,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -121299,6 +121299,351 @@
    "key": "q997930-38-story-bf7ufp",
    "firstQueuedAtMs": 1796275613000,
    "playedAtMs": 1796275613000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76065",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/nolan-wells-family-congress-members-seek-federal-probe/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/athlete-week-dominick-boyce-thayer-football/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://lobste.rs/s/cwphtq",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133630",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "108563119",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133633",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://science.nasa.gov/earth/earth-observatory/americas-first-homestead-claim/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/north-kansas-city-renews-bikeshare-kc-contract-ridership-grows/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601975-auto-draft/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "0a6d12e8-49ff-4e46-b19a-7e9e38dd9821",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://github.com/dellarb/registreasy",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "news715443928",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "news715448942",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "d36ac2b6-7cda-469f-be2b-37d695d5e033",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "news715427414",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/kc-current-inspires-next-generation-soccer-stars-with-trip-elementary-school/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "news715445281",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "7c904e63-aaef-435c-9a3b-3e64ca2d2115",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2602149-auto-draft/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.earth.com/science/chemists-may-have-made-ultrathin-materials-decades-before-scientists-recognized-them/",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3198838",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/us-emergency-oil-stockpile-plunges-to-lows-not-seen-since-1982",
+   "firstQueuedAtMs": 1796275800000,
+   "playedAtMs": 1796275800000
+  },
+  {
+   "key": "q997931-2-story-1v30nst",
+   "firstQueuedAtMs": 1796275814000,
+   "playedAtMs": 1796275814000
+  },
+  {
+   "key": "q997931-3-story-1nrgf81",
+   "firstQueuedAtMs": 1796275929000,
+   "playedAtMs": 1796275929000
+  },
+  {
+   "key": "q997931-4-story-i0k76l",
+   "firstQueuedAtMs": 1796276044000,
+   "playedAtMs": 1796276044000
+  },
+  {
+   "key": "q997931-5-story-1g9ib4q",
+   "firstQueuedAtMs": 1796276059000,
+   "playedAtMs": 1796276059000
+  },
+  {
+   "key": "q997931-6-story-2avrd3",
+   "firstQueuedAtMs": 1796276074000,
+   "playedAtMs": 1796276074000
+  },
+  {
+   "key": "q997931-7-story-1280fki",
+   "firstQueuedAtMs": 1796276102000,
+   "playedAtMs": 1796276102000
+  },
+  {
+   "key": "q997931-8-story-18m16jt",
+   "firstQueuedAtMs": 1796276109000,
+   "playedAtMs": 1796276109000
+  },
+  {
+   "key": "q997931-9-story-bf7ufp",
+   "firstQueuedAtMs": 1796276124000,
+   "playedAtMs": 1796276124000
+  },
+  {
+   "key": "q997931-10-story-1m20t97",
+   "firstQueuedAtMs": 1796276237000,
+   "playedAtMs": 1796276237000
+  },
+  {
+   "key": "q997931-11-story-1oxxpsa",
+   "firstQueuedAtMs": 1796276253000,
+   "playedAtMs": 1796276253000
+  },
+  {
+   "key": "q997931-12-story-1u8q0cx",
+   "firstQueuedAtMs": 1796276268000,
+   "playedAtMs": 1796276268000
+  },
+  {
+   "key": "q997931-13-story-bxbppv",
+   "firstQueuedAtMs": 1796276296000,
+   "playedAtMs": 1796276296000
+  },
+  {
+   "key": "q997931-14-story-imwzzj",
+   "firstQueuedAtMs": 1796276403000,
+   "playedAtMs": 1796276403000
+  },
+  {
+   "key": "q997931-15-story-3tfq5a",
+   "firstQueuedAtMs": 1796276441000,
+   "playedAtMs": 1796276441000
+  },
+  {
+   "key": "q997931-16-story-1esw00m",
+   "firstQueuedAtMs": 1796276519000,
+   "playedAtMs": 1796276519000
+  },
+  {
+   "key": "q997931-17-story-17rksef",
+   "firstQueuedAtMs": 1796276543000,
+   "playedAtMs": 1796276543000
+  },
+  {
+   "key": "q997931-18-story-1cb4c4e",
+   "firstQueuedAtMs": 1796276554000,
+   "playedAtMs": 1796276554000
+  },
+  {
+   "key": "q997931-19-story-1uipm1w",
+   "firstQueuedAtMs": 1796276653000,
+   "playedAtMs": 1796276653000
+  },
+  {
+   "key": "q997931-20-story-1etuuj7",
+   "firstQueuedAtMs": 1796276672000,
+   "playedAtMs": 1796276672000
+  },
+  {
+   "key": "q997931-21-story-13y8fl5",
+   "firstQueuedAtMs": 1796276685000,
+   "playedAtMs": 1796276685000
+  },
+  {
+   "key": "q997931-22-story-l9fvlq",
+   "firstQueuedAtMs": 1796276701000,
+   "playedAtMs": 1796276701000
+  },
+  {
+   "key": "q997931-23-story-1fklw6q",
+   "firstQueuedAtMs": 1796276717000,
+   "playedAtMs": 1796276717000
+  },
+  {
+   "key": "q997931-24-story-kdwlru",
+   "firstQueuedAtMs": 1796276731000,
+   "playedAtMs": 1796276731000
+  },
+  {
+   "key": "q997931-25-story-1vu2irv",
+   "firstQueuedAtMs": 1796276754000,
+   "playedAtMs": 1796276754000
+  },
+  {
+   "key": "q997931-26-story-1te2k2w",
+   "firstQueuedAtMs": 1796276771000,
+   "playedAtMs": 1796276771000
+  },
+  {
+   "key": "q997931-27-story-as3w8s",
+   "firstQueuedAtMs": 1796276782000,
+   "playedAtMs": 1796276782000
+  },
+  {
+   "key": "q997931-28-story-y43hpr",
+   "firstQueuedAtMs": 1796276882000,
+   "playedAtMs": 1796276882000
+  },
+  {
+   "key": "q997931-30-story-ysoxrk",
+   "firstQueuedAtMs": 1796276975000,
+   "playedAtMs": 1796276975000
+  },
+  {
+   "key": "q997931-31-story-1o6cyhu",
+   "firstQueuedAtMs": 1796277069000,
+   "playedAtMs": 1796277069000
+  },
+  {
+   "key": "q997931-32-story-ylqtlz",
+   "firstQueuedAtMs": 1796277097000,
+   "playedAtMs": 1796277097000
+  },
+  {
+   "key": "q997931-33-story-1du20r5",
+   "firstQueuedAtMs": 1796277115000,
+   "playedAtMs": 1796277115000
+  },
+  {
+   "key": "q997931-34-story-yg0dti",
+   "firstQueuedAtMs": 1796277131000,
+   "playedAtMs": 1796277131000
+  },
+  {
+   "key": "q997931-35-story-wuh4mj",
+   "firstQueuedAtMs": 1796277147000,
+   "playedAtMs": 1796277147000
+  },
+  {
+   "key": "q997931-36-story-1ctp822",
+   "firstQueuedAtMs": 1796277260000,
+   "playedAtMs": 1796277260000
+  },
+  {
+   "key": "q997931-37-story-zz3j5l",
+   "firstQueuedAtMs": 1796277276000,
+   "playedAtMs": 1796277276000
+  },
+  {
+   "key": "q997931-38-story-1l5n4q2",
+   "firstQueuedAtMs": 1796277387000,
+   "playedAtMs": 1796277387000
+  },
+  {
+   "key": "q997931-39-story-hrpmpp",
+   "firstQueuedAtMs": 1796277400000,
+   "playedAtMs": 1796277400000
+  },
+  {
+   "key": "q997931-40-story-1t9t8ao",
+   "firstQueuedAtMs": 1796277428000,
+   "playedAtMs": 1796277428000
   }
  ]
 }
