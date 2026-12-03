@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T01:26:04.326Z",
- "lastSyncBucket": 997921,
- "lastSyncCarryInSeconds": 14.600000000002865,
+ "updatedAt": "2026-12-03T01:42:50.889Z",
+ "lastSyncBucket": 997922,
+ "lastSyncCarryInSeconds": 57.80000000000291,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -118699,6 +118699,156 @@
    "key": "74593487",
    "firstQueuedAtMs": 1796257800000,
    "playedAtMs": 1796257800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/marshfield-mo-woman-killed-two-car-crash-north-city/",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.inc.com/jason-aten/apple-is-trying-to-solve-the-problem-every-other-ai-company-helped-create/91446323",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "108563049",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.sci.news/?p=112983",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "news715443169",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387235",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443956",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "news715449913",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "news715443844",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2602080-auto-draft/",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "c82cc163-f7e6-420f-abfa-8b35c129a5d9",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "news715451521",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845309",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3198725",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91803",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/springfield-grocery-store-closure-raises-food-access-concerns/",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p38#a261202p38",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314087",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "TPDY5RKK3NYD00",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://fortune.com/?p=4655595&showAdminBar=true",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805955",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/driver-killed-head-on-crash-northeast-cookingham-drive/",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102381",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339815",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "74594776",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=321604",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/supreme-court-hears-case-semiautomatic-rifle-bans/",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://www.thefp.com/p/matt-taibbi-usaid-files-global-censorship",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339954",
+   "firstQueuedAtMs": 1796259600000,
+   "playedAtMs": 1796259600000
   }
  ]
 }
