@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T13:52:40.319Z",
- "lastSyncBucket": 997946,
- "lastSyncCarryInSeconds": 13.600000000004002,
+ "updatedAt": "2026-12-03T14:20:57.732Z",
+ "lastSyncBucket": 997947,
+ "lastSyncCarryInSeconds": 7.800000000004047,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -126524,6 +126524,406 @@
    "key": "q997946-53-story-vfni6l",
    "firstQueuedAtMs": 1796304489000,
    "playedAtMs": 1796304489000
+  },
+  {
+   "key": "https://www.kark.com/?p=3226850",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.ksmu.org/show/weekday-morning-newscast/2026-12-03/weekday-morning-newscast-thursday-december-3",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/lynch-family-companies-donates-nearly-11-000-pounds-of-meat",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64327",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4462300",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "74600207",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/kansas-city-film-office-estimates-285-million-regional-impact-productions/",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://thehill.com/?p=6255036",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.kshb.com/business/company-news/the-childrens-place-closing-all-stores-as-gift-card-deadline-approaches",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.nbcnews.com/weather/storms/california-storms-el-nino-winter-weather-forecast-rcna612402",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3237264",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255012",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "74599651",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas-city-fire-department-investigates-commercial-building-fire-on-lydia-avenue",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "ba5c8325-0c46-4d24-9b93-c4462823795c",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "aff61ad5-b597-40e5-9577-cc83a8e5d9a2",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "74597583",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "74599351",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.missourinet.com/?p=178091",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303085",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/trump-administration/trump-state-department-departures-democrats-congress-investigations-rcna612586",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217169",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.stlpr.org/health-science-environment/2026-12-03/bacterial-contamination-low-chlorine-found-cahokia-heights-tap-water-second-time",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/ice-detains-missouri-state-university-football-player/",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "23d2cf71-d22e-44ce-aca8-956b211b9d6e",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.technologyreview.com/?p=1148873",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.technologyreview.com/?p=1148908",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194414",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "379c3adb-12f5-4b11-89a1-4808a068b88f",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048833",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://payitgov.com/?p=14946",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049225",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "6b1000eda70b2b214a5159c2",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "6b10919b9e50e04af7c4c374",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "6b0ef749cdfd893c38badbbb",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://thehill.com/?p=6256143",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "https://www.engadget.com/2334218/snap-specs-review/",
+   "firstQueuedAtMs": 1796304600000,
+   "playedAtMs": 1796304600000
+  },
+  {
+   "key": "q997947-2-story-13b8rnx",
+   "firstQueuedAtMs": 1796304611000,
+   "playedAtMs": 1796304611000
+  },
+  {
+   "key": "q997947-3-story-vfni6l",
+   "firstQueuedAtMs": 1796304648000,
+   "playedAtMs": 1796304648000
+  },
+  {
+   "key": "q997947-4-story-wwedfs",
+   "firstQueuedAtMs": 1796304753000,
+   "playedAtMs": 1796304753000
+  },
+  {
+   "key": "q997947-5-story-z9fm1j",
+   "firstQueuedAtMs": 1796304785000,
+   "playedAtMs": 1796304785000
+  },
+  {
+   "key": "q997947-6-story-p67b6x",
+   "firstQueuedAtMs": 1796304809000,
+   "playedAtMs": 1796304809000
+  },
+  {
+   "key": "q997947-7-story-f73vju",
+   "firstQueuedAtMs": 1796304834000,
+   "playedAtMs": 1796304834000
+  },
+  {
+   "key": "q997947-8-story-r3lvd6",
+   "firstQueuedAtMs": 1796304839000,
+   "playedAtMs": 1796304839000
+  },
+  {
+   "key": "q997947-9-story-y9kera",
+   "firstQueuedAtMs": 1796304869000,
+   "playedAtMs": 1796304869000
+  },
+  {
+   "key": "q997947-10-story-xld07y",
+   "firstQueuedAtMs": 1796304893000,
+   "playedAtMs": 1796304893000
+  },
+  {
+   "key": "q997947-11-story-aolny5",
+   "firstQueuedAtMs": 1796304922000,
+   "playedAtMs": 1796304922000
+  },
+  {
+   "key": "q997947-12-story-ywu3cj",
+   "firstQueuedAtMs": 1796304995000,
+   "playedAtMs": 1796304995000
+  },
+  {
+   "key": "q997947-13-story-13na1ft",
+   "firstQueuedAtMs": 1796305107000,
+   "playedAtMs": 1796305107000
+  },
+  {
+   "key": "q997947-14-story-aqk9qe",
+   "firstQueuedAtMs": 1796305122000,
+   "playedAtMs": 1796305122000
+  },
+  {
+   "key": "q997947-15-story-1fjl83i",
+   "firstQueuedAtMs": 1796305149000,
+   "playedAtMs": 1796305149000
+  },
+  {
+   "key": "q997947-16-story-1eytshq",
+   "firstQueuedAtMs": 1796305164000,
+   "playedAtMs": 1796305164000
+  },
+  {
+   "key": "q997947-17-story-132uoa8",
+   "firstQueuedAtMs": 1796305202000,
+   "playedAtMs": 1796305202000
+  },
+  {
+   "key": "q997947-18-story-1lza92d",
+   "firstQueuedAtMs": 1796305209000,
+   "playedAtMs": 1796305209000
+  },
+  {
+   "key": "q997947-19-story-10qm795",
+   "firstQueuedAtMs": 1796305307000,
+   "playedAtMs": 1796305307000
+  },
+  {
+   "key": "q997947-20-story-60cle1",
+   "firstQueuedAtMs": 1796305419000,
+   "playedAtMs": 1796305419000
+  },
+  {
+   "key": "q997947-21-story-1mu758",
+   "firstQueuedAtMs": 1796305434000,
+   "playedAtMs": 1796305434000
+  },
+  {
+   "key": "q997947-22-story-1y1u0fd",
+   "firstQueuedAtMs": 1796305457000,
+   "playedAtMs": 1796305457000
+  },
+  {
+   "key": "q997947-23-story-11bqyi0",
+   "firstQueuedAtMs": 1796305577000,
+   "playedAtMs": 1796305577000
+  },
+  {
+   "key": "q997947-24-story-7j0ikd",
+   "firstQueuedAtMs": 1796305612000,
+   "playedAtMs": 1796305612000
+  },
+  {
+   "key": "q997947-25-story-a04lfm",
+   "firstQueuedAtMs": 1796305624000,
+   "playedAtMs": 1796305624000
+  },
+  {
+   "key": "q997947-26-story-1w33w4r",
+   "firstQueuedAtMs": 1796305638000,
+   "playedAtMs": 1796305638000
+  },
+  {
+   "key": "q997947-27-story-1pdbqin",
+   "firstQueuedAtMs": 1796305708000,
+   "playedAtMs": 1796305708000
+  },
+  {
+   "key": "q997947-28-story-a86kh4",
+   "firstQueuedAtMs": 1796305717000,
+   "playedAtMs": 1796305717000
+  },
+  {
+   "key": "q997947-30-story-13rn4vp",
+   "firstQueuedAtMs": 1796305763000,
+   "playedAtMs": 1796305763000
+  },
+  {
+   "key": "q997947-31-story-sss6fm",
+   "firstQueuedAtMs": 1796305790000,
+   "playedAtMs": 1796305790000
+  },
+  {
+   "key": "q997947-32-story-os1zae",
+   "firstQueuedAtMs": 1796305802000,
+   "playedAtMs": 1796305802000
+  },
+  {
+   "key": "q997947-33-story-1qmljau",
+   "firstQueuedAtMs": 1796305915000,
+   "playedAtMs": 1796305915000
+  },
+  {
+   "key": "q997947-34-story-tbogds",
+   "firstQueuedAtMs": 1796305930000,
+   "playedAtMs": 1796305930000
+  },
+  {
+   "key": "q997947-35-story-17z8taf",
+   "firstQueuedAtMs": 1796305944000,
+   "playedAtMs": 1796305944000
+  },
+  {
+   "key": "q997947-36-story-1mjjvk8",
+   "firstQueuedAtMs": 1796306063000,
+   "playedAtMs": 1796306063000
+  },
+  {
+   "key": "q997947-37-story-g98et2",
+   "firstQueuedAtMs": 1796306081000,
+   "playedAtMs": 1796306081000
+  },
+  {
+   "key": "q997947-38-story-1w9236j",
+   "firstQueuedAtMs": 1796306107000,
+   "playedAtMs": 1796306107000
+  },
+  {
+   "key": "q997947-39-story-1tgxev4",
+   "firstQueuedAtMs": 1796306118000,
+   "playedAtMs": 1796306118000
+  },
+  {
+   "key": "q997947-40-story-36ufvy",
+   "firstQueuedAtMs": 1796306164000,
+   "playedAtMs": 1796306164000
+  },
+  {
+   "key": "q997947-41-story-l75k6b",
+   "firstQueuedAtMs": 1796306188000,
+   "playedAtMs": 1796306188000
+  },
+  {
+   "key": "q997947-42-story-6rclg4",
+   "firstQueuedAtMs": 1796306201000,
+   "playedAtMs": 1796306201000
+  },
+  {
+   "key": "q997947-43-story-1q4j6z",
+   "firstQueuedAtMs": 1796306220000,
+   "playedAtMs": 1796306220000
+  },
+  {
+   "key": "q997947-44-story-1rqu26h",
+   "firstQueuedAtMs": 1796306332000,
+   "playedAtMs": 1796306332000
+  },
+  {
+   "key": "q997947-45-story-1x0ul0o",
+   "firstQueuedAtMs": 1796306343000,
+   "playedAtMs": 1796306343000
   }
  ]
 }
