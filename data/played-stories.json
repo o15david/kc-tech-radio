@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T10:53:39.258Z",
- "lastSyncBucket": 997940,
- "lastSyncCarryInSeconds": 43.40000000000373,
+ "updatedAt": "2026-12-03T11:05:53.419Z",
+ "lastSyncBucket": 997941,
+ "lastSyncCarryInSeconds": 9.600000000003774,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -124584,6 +124584,281 @@
    "key": "q997940-38-story-xip4qe",
    "firstQueuedAtMs": 1796293709000,
    "playedAtMs": 1796293709000
+  },
+  {
+   "key": "74598235",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.stlpr.org/government-politics-issues/2026-12-03/mayor-says-shes-found-a-way-for-voters-to-return-the-st-louis-police-to-local-control",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "74598029",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://payitgov.com/?p=15097",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194513",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "6994fce99d85208c5f768223",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "jmAp7S3GDVaDE6WXqWaKEe",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231756",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "000001a2-3a00-d844-afe7-3a6077830000",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://stratechery.com/?p=21505",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/03/nfl-thanksgiving-day-viewership-record",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4253301/mac-security-agentic-ai-and-why-governance-has-to-come-first.html",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://payitgov.com/?p=15022",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p12#a261203p12",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.stlpr.org/show/st-louis-on-the-air/2026-12-03/i-am-st-louis-book-history-andrew-wanko",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.earth.com/climate/new-england-gets-about-as-much-summer-rain-as-it-used-to-but-the-storms-have-changed/",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/rnc-warns-exodus-of-male-voters-poses-significant-challenge-for-republicans",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "TheNextWeb=780882b4e3a4c6f9ab235e09b37255d0",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "https://www.kctechcouncil.com/?p=2846",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "FbrD3Yz7zND4xbNPGFS95Q",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "108563142",
+   "firstQueuedAtMs": 1796293800000,
+   "playedAtMs": 1796293800000
+  },
+  {
+   "key": "q997941-2-story-1k8l4x7",
+   "firstQueuedAtMs": 1796293817000,
+   "playedAtMs": 1796293817000
+  },
+  {
+   "key": "q997941-3-story-8vmudh",
+   "firstQueuedAtMs": 1796293822000,
+   "playedAtMs": 1796293822000
+  },
+  {
+   "key": "q997941-4-story-x7nxqt",
+   "firstQueuedAtMs": 1796293842000,
+   "playedAtMs": 1796293842000
+  },
+  {
+   "key": "q997941-5-story-1fuqx1k",
+   "firstQueuedAtMs": 1796293861000,
+   "playedAtMs": 1796293861000
+  },
+  {
+   "key": "q997941-6-story-1nj5ten",
+   "firstQueuedAtMs": 1796293896000,
+   "playedAtMs": 1796293896000
+  },
+  {
+   "key": "q997941-7-story-1xsl1pu",
+   "firstQueuedAtMs": 1796293907000,
+   "playedAtMs": 1796293907000
+  },
+  {
+   "key": "q997941-8-story-hye3la",
+   "firstQueuedAtMs": 1796293920000,
+   "playedAtMs": 1796293920000
+  },
+  {
+   "key": "q997941-9-story-bzvkmd",
+   "firstQueuedAtMs": 1796293937000,
+   "playedAtMs": 1796293937000
+  },
+  {
+   "key": "q997941-10-story-646ym4",
+   "firstQueuedAtMs": 1796294040000,
+   "playedAtMs": 1796294040000
+  },
+  {
+   "key": "q997941-11-story-2gg9ah",
+   "firstQueuedAtMs": 1796294161000,
+   "playedAtMs": 1796294161000
+  },
+  {
+   "key": "q997941-12-story-1df2oza",
+   "firstQueuedAtMs": 1796294261000,
+   "playedAtMs": 1796294261000
+  },
+  {
+   "key": "q997941-13-story-1povhyq",
+   "firstQueuedAtMs": 1796294372000,
+   "playedAtMs": 1796294372000
+  },
+  {
+   "key": "q997941-14-story-e2isew",
+   "firstQueuedAtMs": 1796294436000,
+   "playedAtMs": 1796294436000
+  },
+  {
+   "key": "q997941-15-story-dlkg8y",
+   "firstQueuedAtMs": 1796294461000,
+   "playedAtMs": 1796294461000
+  },
+  {
+   "key": "q997941-16-story-1x4koae",
+   "firstQueuedAtMs": 1796294566000,
+   "playedAtMs": 1796294566000
+  },
+  {
+   "key": "q997941-17-story-1h4ou4m",
+   "firstQueuedAtMs": 1796294681000,
+   "playedAtMs": 1796294681000
+  },
+  {
+   "key": "q997941-18-story-ripzg2",
+   "firstQueuedAtMs": 1796294696000,
+   "playedAtMs": 1796294696000
+  },
+  {
+   "key": "q997941-19-story-1gniog9",
+   "firstQueuedAtMs": 1796294717000,
+   "playedAtMs": 1796294717000
+  },
+  {
+   "key": "q997941-20-story-8uafi9",
+   "firstQueuedAtMs": 1796294731000,
+   "playedAtMs": 1796294731000
+  },
+  {
+   "key": "q997941-21-story-1urcrlg",
+   "firstQueuedAtMs": 1796294840000,
+   "playedAtMs": 1796294840000
+  },
+  {
+   "key": "q997941-22-story-1btpjtg",
+   "firstQueuedAtMs": 1796294865000,
+   "playedAtMs": 1796294865000
+  },
+  {
+   "key": "q997941-24-story-1dj1fss",
+   "firstQueuedAtMs": 1796294986000,
+   "playedAtMs": 1796294986000
+  },
+  {
+   "key": "q997941-25-story-ek5loa",
+   "firstQueuedAtMs": 1796294998000,
+   "playedAtMs": 1796294998000
+  },
+  {
+   "key": "q997941-26-story-1bdturh",
+   "firstQueuedAtMs": 1796295071000,
+   "playedAtMs": 1796295071000
+  },
+  {
+   "key": "q997941-27-story-1io8d5",
+   "firstQueuedAtMs": 1796295183000,
+   "playedAtMs": 1796295183000
+  },
+  {
+   "key": "q997941-28-story-1af77ky",
+   "firstQueuedAtMs": 1796295199000,
+   "playedAtMs": 1796295199000
+  },
+  {
+   "key": "q997941-29-story-hdc02e",
+   "firstQueuedAtMs": 1796295246000,
+   "playedAtMs": 1796295246000
+  },
+  {
+   "key": "q997941-30-story-d6nrmk",
+   "firstQueuedAtMs": 1796295352000,
+   "playedAtMs": 1796295352000
+  },
+  {
+   "key": "q997941-31-story-1w1fyjt",
+   "firstQueuedAtMs": 1796295460000,
+   "playedAtMs": 1796295460000
+  },
+  {
+   "key": "q997941-32-story-99ohp2",
+   "firstQueuedAtMs": 1796295489000,
+   "playedAtMs": 1796295489000
+  },
+  {
+   "key": "q997941-33-story-st6mwb",
+   "firstQueuedAtMs": 1796295513000,
+   "playedAtMs": 1796295513000
+  },
+  {
+   "key": "q997941-34-story-1drobrp",
+   "firstQueuedAtMs": 1796295526000,
+   "playedAtMs": 1796295526000
   }
  ]
 }
