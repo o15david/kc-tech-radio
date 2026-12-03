@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T08:35:56.110Z",
- "lastSyncBucket": 997936,
- "lastSyncCarryInSeconds": 0.600000000003547,
+ "updatedAt": "2026-12-03T09:31:03.510Z",
+ "lastSyncBucket": 997938,
+ "lastSyncCarryInSeconds": 95.00000000000364,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -123409,6 +123409,466 @@
    "key": "q997936-33-story-1578kfq",
    "firstQueuedAtMs": 1796286383000,
    "playedAtMs": 1796286383000
+  },
+  {
+   "key": "https://ohiocapitaljournal.com/?p=43406",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/man-accused-killing-dismembering-woman-whose-remains-were-dumped-alley/",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "e365a381-8853-4864-9562-99c43da50606",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254202",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322201",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://vincue.com/?p=28973",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231368",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5312621",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/us/omaha-warren-buffett.html",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121604",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76088",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://vincue.com/?p=29062",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179634//",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/arts/television/josh-johnson-jensen-huang-foreign-affairs.html",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.astronomy.com/?post_type=potd&p=179809",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4255819/the-missing-sre-control-plane-how-to-govern-ai-agent-actions-in-production.html",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322369",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4255441/non-deterministic-ai-demands-a-new-model-for-production-operations.html",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/us/politics/nidal-hasan-execution-death-sentence.html",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://www.lightreading.com/sustainability/greenwatch-telcos-plan-for-more-extreme-weather-as-climate-action-stalls",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "https://scienceblog.com/?p=606191",
+   "firstQueuedAtMs": 1796286600000,
+   "playedAtMs": 1796286600000
+  },
+  {
+   "key": "q997937-2-story-1czrzqm",
+   "firstQueuedAtMs": 1796286616000,
+   "playedAtMs": 1796286616000
+  },
+  {
+   "key": "q997937-3-story-ej6uye",
+   "firstQueuedAtMs": 1796286732000,
+   "playedAtMs": 1796286732000
+  },
+  {
+   "key": "q997937-4-story-18nuwv8",
+   "firstQueuedAtMs": 1796286823000,
+   "playedAtMs": 1796286823000
+  },
+  {
+   "key": "q997937-5-story-1vwayni",
+   "firstQueuedAtMs": 1796286842000,
+   "playedAtMs": 1796286842000
+  },
+  {
+   "key": "q997937-6-story-1ddaf9s",
+   "firstQueuedAtMs": 1796286854000,
+   "playedAtMs": 1796286854000
+  },
+  {
+   "key": "q997937-7-story-1bp7ap8",
+   "firstQueuedAtMs": 1796286864000,
+   "playedAtMs": 1796286864000
+  },
+  {
+   "key": "q997937-8-story-s5muwa",
+   "firstQueuedAtMs": 1796286880000,
+   "playedAtMs": 1796286880000
+  },
+  {
+   "key": "q997937-9-story-13h1jap",
+   "firstQueuedAtMs": 1796286893000,
+   "playedAtMs": 1796286893000
+  },
+  {
+   "key": "q997937-10-story-12i90lx",
+   "firstQueuedAtMs": 1796286907000,
+   "playedAtMs": 1796286907000
+  },
+  {
+   "key": "q997937-11-story-15hlsx4",
+   "firstQueuedAtMs": 1796286922000,
+   "playedAtMs": 1796286922000
+  },
+  {
+   "key": "q997937-12-story-1p4mzcz",
+   "firstQueuedAtMs": 1796286936000,
+   "playedAtMs": 1796286936000
+  },
+  {
+   "key": "q997937-13-story-1gu6xoe",
+   "firstQueuedAtMs": 1796287048000,
+   "playedAtMs": 1796287048000
+  },
+  {
+   "key": "q997937-14-story-nhud88",
+   "firstQueuedAtMs": 1796287148000,
+   "playedAtMs": 1796287148000
+  },
+  {
+   "key": "q997937-15-story-az5qf",
+   "firstQueuedAtMs": 1796287163000,
+   "playedAtMs": 1796287163000
+  },
+  {
+   "key": "q997937-16-story-cy4g9j",
+   "firstQueuedAtMs": 1796287174000,
+   "playedAtMs": 1796287174000
+  },
+  {
+   "key": "q997937-17-story-14tjgfz",
+   "firstQueuedAtMs": 1796287277000,
+   "playedAtMs": 1796287277000
+  },
+  {
+   "key": "q997937-18-story-ggk3o1",
+   "firstQueuedAtMs": 1796287282000,
+   "playedAtMs": 1796287282000
+  },
+  {
+   "key": "q997937-19-story-b5ybvz",
+   "firstQueuedAtMs": 1796287287000,
+   "playedAtMs": 1796287287000
+  },
+  {
+   "key": "q997937-20-story-1d7ftvf",
+   "firstQueuedAtMs": 1796287397000,
+   "playedAtMs": 1796287397000
+  },
+  {
+   "key": "q997937-21-story-1hrqe1t",
+   "firstQueuedAtMs": 1796287410000,
+   "playedAtMs": 1796287410000
+  },
+  {
+   "key": "q997937-22-story-1bdturh",
+   "firstQueuedAtMs": 1796287514000,
+   "playedAtMs": 1796287514000
+  },
+  {
+   "key": "q997937-23-story-4mzw4x",
+   "firstQueuedAtMs": 1796287626000,
+   "playedAtMs": 1796287626000
+  },
+  {
+   "key": "q997937-24-story-1vy5ghe",
+   "firstQueuedAtMs": 1796287642000,
+   "playedAtMs": 1796287642000
+  },
+  {
+   "key": "q997937-25-story-l8aitb",
+   "firstQueuedAtMs": 1796287657000,
+   "playedAtMs": 1796287657000
+  },
+  {
+   "key": "q997937-26-story-1chh92f",
+   "firstQueuedAtMs": 1796287672000,
+   "playedAtMs": 1796287672000
+  },
+  {
+   "key": "q997937-27-story-d3yp8r",
+   "firstQueuedAtMs": 1796287687000,
+   "playedAtMs": 1796287687000
+  },
+  {
+   "key": "q997937-29-story-u45c9t",
+   "firstQueuedAtMs": 1796287804000,
+   "playedAtMs": 1796287804000
+  },
+  {
+   "key": "q997937-30-story-a4w8fi",
+   "firstQueuedAtMs": 1796287900000,
+   "playedAtMs": 1796287900000
+  },
+  {
+   "key": "q997937-31-story-1ajd2kx",
+   "firstQueuedAtMs": 1796288013000,
+   "playedAtMs": 1796288013000
+  },
+  {
+   "key": "q997937-32-story-vi6i8n",
+   "firstQueuedAtMs": 1796288119000,
+   "playedAtMs": 1796288119000
+  },
+  {
+   "key": "q997937-33-story-1rv3p3o",
+   "firstQueuedAtMs": 1796288232000,
+   "playedAtMs": 1796288232000
+  },
+  {
+   "key": "q997937-34-story-uu5j22",
+   "firstQueuedAtMs": 1796288344000,
+   "playedAtMs": 1796288344000
+  },
+  {
+   "key": "https://www.theregister.com/a/5313707",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://vincue.com/?p=28958",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64307",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/us/politics/takeaways-supreme-court-ar-15-gun-control.html",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "TPGQAHKIJH8Z00",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p9#a261203p9",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "TheNextWeb=cc8a57d05fc41cde4581a4e648485105",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443184",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/opinion/nvidia-spy-scandal-china.html",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4442874",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101806064",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4442072",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431892",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.kctechcouncil.com/?p=3092",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443539",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4441121",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p8#a261203p8",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84162",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/style/warren-buffett-astrid-menks-susie-buffett-marriage.html",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76090",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://payitgov.com/?p=15194",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129437",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p7#a261203p7",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88483",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/us/politics/democrats-shutdown-fight-iran-war.html",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "0a1c9202-a175-4b8b-b10b-67088f8f6c19",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "TPGLO7RKV2UT00",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://ai-killchain.airwars.org",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3253954",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24285008",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284941",
+   "firstQueuedAtMs": 1796288400000,
+   "playedAtMs": 1796288400000
   }
  ]
 }
