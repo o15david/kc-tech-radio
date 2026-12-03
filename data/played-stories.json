@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T07:52:13.854Z",
- "lastSyncBucket": 997934,
- "lastSyncCarryInSeconds": 20.200000000003456,
+ "updatedAt": "2026-12-03T08:06:02.217Z",
+ "lastSyncBucket": 997935,
+ "lastSyncCarryInSeconds": 111.4000000000035,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -122734,6 +122734,391 @@
    "key": "q997934-44-story-s137ri",
    "firstQueuedAtMs": 1796282999000,
    "playedAtMs": 1796282999000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303011",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254348",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413608",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133663",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129522",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76077",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133647",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/rep-chip-roy-pushes-for-stock-trading-ban-across-all-3-branches",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "1f964269-bb33-4a40-b823-952c95a18196",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://science.nasa.gov/?p=1529711",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236643",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "TPFED5T96OSQ00",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://fortune.com/?p=4655979&showAdminBar=true",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302973",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254432",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/flex-steps-into-travel-with-selfbook-deal/876184/",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236756",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316195",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.sci.news/?p=112975",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108558",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552717&preview=true&preview_id=552717",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.stlpr.org/health-science-environment/2026-12-02/missouri-regulators-to-question-ameren-on-thanksgiving-electric-outages-as-ceo-apologizes",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://9to5google.com/?p=741842",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/02/homeview-2722-arrives-as-the-smart-home-devices-second-update?utm_source=rss",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689638",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.twz.com/?p=6612393",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.govexec.com/technology/2026/12/ground-stop-shows-need-transit-tech-investment-experts-say/417527/",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.inc.com/inc-video/the-lean-startup-author-eric-ries-thinks-wall-street-is-undermining-great-companies/91445735",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://www.inc.com/bruce-crumley/gen-z-is-flocking-back-to-the-office-it-isnt-because-their-bosses-told-them-to/91445432",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://source.washu.edu/?p=736423",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://kansascitymag.com/?p=92237",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22844734",
+   "firstQueuedAtMs": 1796283000000,
+   "playedAtMs": 1796283000000
+  },
+  {
+   "key": "q997935-2-story-1ctp822",
+   "firstQueuedAtMs": 1796283012000,
+   "playedAtMs": 1796283012000
+  },
+  {
+   "key": "q997935-3-story-v81m7h",
+   "firstQueuedAtMs": 1796283028000,
+   "playedAtMs": 1796283028000
+  },
+  {
+   "key": "q997935-4-story-1pslfmq",
+   "firstQueuedAtMs": 1796283154000,
+   "playedAtMs": 1796283154000
+  },
+  {
+   "key": "q997935-5-story-1if7j64",
+   "firstQueuedAtMs": 1796283171000,
+   "playedAtMs": 1796283171000
+  },
+  {
+   "key": "q997935-6-story-1l5n4q2",
+   "firstQueuedAtMs": 1796283192000,
+   "playedAtMs": 1796283192000
+  },
+  {
+   "key": "q997935-7-story-hrpmpp",
+   "firstQueuedAtMs": 1796283205000,
+   "playedAtMs": 1796283205000
+  },
+  {
+   "key": "q997935-8-story-1t9t8ao",
+   "firstQueuedAtMs": 1796283233000,
+   "playedAtMs": 1796283233000
+  },
+  {
+   "key": "q997935-9-story-vfj556",
+   "firstQueuedAtMs": 1796283338000,
+   "playedAtMs": 1796283338000
+  },
+  {
+   "key": "q997935-10-story-1gjvl4m",
+   "firstQueuedAtMs": 1796283358000,
+   "playedAtMs": 1796283358000
+  },
+  {
+   "key": "q997935-11-story-1leucu9",
+   "firstQueuedAtMs": 1796283374000,
+   "playedAtMs": 1796283374000
+  },
+  {
+   "key": "q997935-12-story-dzi5pg",
+   "firstQueuedAtMs": 1796283404000,
+   "playedAtMs": 1796283404000
+  },
+  {
+   "key": "q997935-13-story-4659d8",
+   "firstQueuedAtMs": 1796283525000,
+   "playedAtMs": 1796283525000
+  },
+  {
+   "key": "q997935-14-story-qcjzyg",
+   "firstQueuedAtMs": 1796283543000,
+   "playedAtMs": 1796283543000
+  },
+  {
+   "key": "q997935-15-story-csimyz",
+   "firstQueuedAtMs": 1796283548000,
+   "playedAtMs": 1796283548000
+  },
+  {
+   "key": "q997935-16-story-xrngts",
+   "firstQueuedAtMs": 1796283583000,
+   "playedAtMs": 1796283583000
+  },
+  {
+   "key": "q997935-17-story-1bkatje",
+   "firstQueuedAtMs": 1796283609000,
+   "playedAtMs": 1796283609000
+  },
+  {
+   "key": "q997935-18-story-1q7s4ky",
+   "firstQueuedAtMs": 1796283617000,
+   "playedAtMs": 1796283617000
+  },
+  {
+   "key": "q997935-19-story-1cnr7l9",
+   "firstQueuedAtMs": 1796283728000,
+   "playedAtMs": 1796283728000
+  },
+  {
+   "key": "q997935-20-story-a68xwn",
+   "firstQueuedAtMs": 1796283743000,
+   "playedAtMs": 1796283743000
+  },
+  {
+   "key": "q997935-21-story-1h4rodx",
+   "firstQueuedAtMs": 1796283774000,
+   "playedAtMs": 1796283774000
+  },
+  {
+   "key": "q997935-22-story-vpiqu5",
+   "firstQueuedAtMs": 1796283791000,
+   "playedAtMs": 1796283791000
+  },
+  {
+   "key": "q997935-23-story-wu9uj7",
+   "firstQueuedAtMs": 1796283818000,
+   "playedAtMs": 1796283818000
+  },
+  {
+   "key": "q997935-24-story-3fsl3s",
+   "firstQueuedAtMs": 1796283923000,
+   "playedAtMs": 1796283923000
+  },
+  {
+   "key": "q997935-25-story-qyyk1o",
+   "firstQueuedAtMs": 1796284044000,
+   "playedAtMs": 1796284044000
+  },
+  {
+   "key": "q997935-27-story-bhna8n",
+   "firstQueuedAtMs": 1796284169000,
+   "playedAtMs": 1796284169000
+  },
+  {
+   "key": "q997935-28-story-14tj25g",
+   "firstQueuedAtMs": 1796284188000,
+   "playedAtMs": 1796284188000
+  },
+  {
+   "key": "q997935-29-story-1mwgh4t",
+   "firstQueuedAtMs": 1796284202000,
+   "playedAtMs": 1796284202000
+  },
+  {
+   "key": "q997935-30-story-10o302i",
+   "firstQueuedAtMs": 1796284207000,
+   "playedAtMs": 1796284207000
+  },
+  {
+   "key": "q997935-31-story-loauki",
+   "firstQueuedAtMs": 1796284222000,
+   "playedAtMs": 1796284222000
+  },
+  {
+   "key": "q997935-32-story-1bjvybc",
+   "firstQueuedAtMs": 1796284280000,
+   "playedAtMs": 1796284280000
+  },
+  {
+   "key": "q997935-33-story-1wbbjn1",
+   "firstQueuedAtMs": 1796284296000,
+   "playedAtMs": 1796284296000
+  },
+  {
+   "key": "q997935-34-story-1p9ueog",
+   "firstQueuedAtMs": 1796284305000,
+   "playedAtMs": 1796284305000
+  },
+  {
+   "key": "q997935-35-story-1km77a4",
+   "firstQueuedAtMs": 1796284320000,
+   "playedAtMs": 1796284320000
+  },
+  {
+   "key": "q997935-36-story-gllc5o",
+   "firstQueuedAtMs": 1796284342000,
+   "playedAtMs": 1796284342000
+  },
+  {
+   "key": "q997935-37-story-5apird",
+   "firstQueuedAtMs": 1796284357000,
+   "playedAtMs": 1796284357000
+  },
+  {
+   "key": "q997935-38-story-moatxe",
+   "firstQueuedAtMs": 1796284376000,
+   "playedAtMs": 1796284376000
+  },
+  {
+   "key": "q997935-39-story-efefyk",
+   "firstQueuedAtMs": 1796284391000,
+   "playedAtMs": 1796284391000
+  },
+  {
+   "key": "q997935-40-story-hi5gwz",
+   "firstQueuedAtMs": 1796284478000,
+   "playedAtMs": 1796284478000
+  },
+  {
+   "key": "q997935-41-story-1f7w7jw",
+   "firstQueuedAtMs": 1796284506000,
+   "playedAtMs": 1796284506000
+  },
+  {
+   "key": "q997935-42-story-sr2gap",
+   "firstQueuedAtMs": 1796284613000,
+   "playedAtMs": 1796284613000
+  },
+  {
+   "key": "q997935-43-story-8epve2",
+   "firstQueuedAtMs": 1796284628000,
+   "playedAtMs": 1796284628000
+  },
+  {
+   "key": "q997935-44-story-7fo4xt",
+   "firstQueuedAtMs": 1796284639000,
+   "playedAtMs": 1796284639000
+  },
+  {
+   "key": "q997935-45-story-vcfgkx",
+   "firstQueuedAtMs": 1796284746000,
+   "playedAtMs": 1796284746000
+  },
+  {
+   "key": "q997935-46-story-s137ri",
+   "firstQueuedAtMs": 1796284759000,
+   "playedAtMs": 1796284759000
+  },
+  {
+   "key": "q997935-47-story-38ulni",
+   "firstQueuedAtMs": 1796284773000,
+   "playedAtMs": 1796284773000
   }
  ]
 }
