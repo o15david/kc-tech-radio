@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T16:05:36.029Z",
- "lastSyncBucket": 997951,
- "lastSyncCarryInSeconds": 101.60000000000423,
+ "updatedAt": "2026-12-03T17:25:37.349Z",
+ "lastSyncBucket": 997953,
+ "lastSyncCarryInSeconds": 45.00000000000432,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -128269,6 +128269,481 @@
    "key": "q997951-32-story-w8hqyq",
    "firstQueuedAtMs": 1796313523000,
    "playedAtMs": 1796313523000
+  },
+  {
+   "key": "https://www.wosu.org/2026-12-03/amazon-founder-jeff-bezos-gives-5-million-to-community-shelter-board-is-agencys-largest-ever-gift",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/first-text-message-was-sent-34-years-ago-today-heres-what-it-said/",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255090",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303121",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254823",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-03/energy-permitting-overhaul-headed-to-trump-means-faster-reviews-and-limits-on-lawsuits-in-texas",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255218",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.stlpr.org/government-politics-issues/2026-12-03/data-center-inaction-illinois-power-act-negotiations-continue-after-veto-session",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303117",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314115",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303113",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125245",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "108563563",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.inc.com/lucia-auerbach/award-winning-brewery-new-partnership-2-months-later-filed-for-bankruptcy/91444654",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194863",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1555306",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049434",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.inc.com/michael-tasner/oxford-word-of-the-year-slopaganda-ai-marketing-brand-trust/91446397",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085687",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.krcu.org/news/2026-12-03/amerens-upcoming-solar-facilities-and-battery-storage-systems-in-missouri",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.feedstuffs.com/policy/new-lawsuit-aims-to-end-usda-snap-waivers",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.inc.com/bruce-crumley/gta-vi-didnt-empty-the-office-but-video-games-are-changing-how-gen-z-sees-work/91446369",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.smartcitiesdive.com/news/bureau-transportation-statistics-bike-share-data/875920/",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p41#a261203p41",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/sponsored-place-him-mens-lifestyle-store-has-everything-you-need/",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303104",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "news715515901",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "news715515121",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "https://www.earth.com/science/australias-gibson-desert-stands-out-from-space-in-shades-of-rust/",
+   "firstQueuedAtMs": 1796313600000,
+   "playedAtMs": 1796313600000
+  },
+  {
+   "key": "q997952-2-story-j2tm01",
+   "firstQueuedAtMs": 1796313617000,
+   "playedAtMs": 1796313617000
+  },
+  {
+   "key": "q997952-3-story-wmhiay",
+   "firstQueuedAtMs": 1796313645000,
+   "playedAtMs": 1796313645000
+  },
+  {
+   "key": "q997952-4-story-1ro5d2v",
+   "firstQueuedAtMs": 1796313758000,
+   "playedAtMs": 1796313758000
+  },
+  {
+   "key": "q997952-5-story-wihcnp",
+   "firstQueuedAtMs": 1796313774000,
+   "playedAtMs": 1796313774000
+  },
+  {
+   "key": "q997952-6-story-dpmo38",
+   "firstQueuedAtMs": 1796313786000,
+   "playedAtMs": 1796313786000
+  },
+  {
+   "key": "q997952-7-story-1tr8mo3",
+   "firstQueuedAtMs": 1796313899000,
+   "playedAtMs": 1796313899000
+  },
+  {
+   "key": "q997952-8-story-1o51fkb",
+   "firstQueuedAtMs": 1796314017000,
+   "playedAtMs": 1796314017000
+  },
+  {
+   "key": "q997952-9-story-1sge1rq",
+   "firstQueuedAtMs": 1796314044000,
+   "playedAtMs": 1796314044000
+  },
+  {
+   "key": "q997952-10-story-1jsa60g",
+   "firstQueuedAtMs": 1796314070000,
+   "playedAtMs": 1796314070000
+  },
+  {
+   "key": "q997952-11-story-x86ddv",
+   "firstQueuedAtMs": 1796314093000,
+   "playedAtMs": 1796314093000
+  },
+  {
+   "key": "q997952-12-story-12hegqe",
+   "firstQueuedAtMs": 1796314120000,
+   "playedAtMs": 1796314120000
+  },
+  {
+   "key": "q997952-13-story-1jyzloz",
+   "firstQueuedAtMs": 1796314144000,
+   "playedAtMs": 1796314144000
+  },
+  {
+   "key": "q997952-14-story-56vtd5",
+   "firstQueuedAtMs": 1796314162000,
+   "playedAtMs": 1796314162000
+  },
+  {
+   "key": "q997952-15-story-12k6qpm",
+   "firstQueuedAtMs": 1796314267000,
+   "playedAtMs": 1796314267000
+  },
+  {
+   "key": "q997952-16-story-v62f05",
+   "firstQueuedAtMs": 1796314318000,
+   "playedAtMs": 1796314318000
+  },
+  {
+   "key": "q997952-17-story-tz0gb8",
+   "firstQueuedAtMs": 1796314442000,
+   "playedAtMs": 1796314442000
+  },
+  {
+   "key": "q997952-18-story-u87h6a",
+   "firstQueuedAtMs": 1796314459000,
+   "playedAtMs": 1796314459000
+  },
+  {
+   "key": "q997952-19-story-1gv2qxv",
+   "firstQueuedAtMs": 1796314476000,
+   "playedAtMs": 1796314476000
+  },
+  {
+   "key": "q997952-20-story-sctm92",
+   "firstQueuedAtMs": 1796314503000,
+   "playedAtMs": 1796314503000
+  },
+  {
+   "key": "q997952-21-story-pjz6gk",
+   "firstQueuedAtMs": 1796314511000,
+   "playedAtMs": 1796314511000
+  },
+  {
+   "key": "q997952-22-story-1ma4yd",
+   "firstQueuedAtMs": 1796314528000,
+   "playedAtMs": 1796314528000
+  },
+  {
+   "key": "q997952-23-story-xq74bk",
+   "firstQueuedAtMs": 1796314547000,
+   "playedAtMs": 1796314547000
+  },
+  {
+   "key": "q997952-24-story-1skq55d",
+   "firstQueuedAtMs": 1796314567000,
+   "playedAtMs": 1796314567000
+  },
+  {
+   "key": "q997952-25-story-bzusoo",
+   "firstQueuedAtMs": 1796314584000,
+   "playedAtMs": 1796314584000
+  },
+  {
+   "key": "q997952-26-story-1igas7a",
+   "firstQueuedAtMs": 1796314703000,
+   "playedAtMs": 1796314703000
+  },
+  {
+   "key": "q997952-27-story-1yyw6la",
+   "firstQueuedAtMs": 1796314720000,
+   "playedAtMs": 1796314720000
+  },
+  {
+   "key": "q997952-28-story-1wpjbd3",
+   "firstQueuedAtMs": 1796314752000,
+   "playedAtMs": 1796314752000
+  },
+  {
+   "key": "q997952-30-story-11qje2",
+   "firstQueuedAtMs": 1796314786000,
+   "playedAtMs": 1796314786000
+  },
+  {
+   "key": "q997952-31-story-1pok40u",
+   "firstQueuedAtMs": 1796314888000,
+   "playedAtMs": 1796314888000
+  },
+  {
+   "key": "q997952-32-story-1fyfl9w",
+   "firstQueuedAtMs": 1796314903000,
+   "playedAtMs": 1796314903000
+  },
+  {
+   "key": "q997952-33-story-1jempyl",
+   "firstQueuedAtMs": 1796314982000,
+   "playedAtMs": 1796314982000
+  },
+  {
+   "key": "q997952-34-story-1gb6qen",
+   "firstQueuedAtMs": 1796315008000,
+   "playedAtMs": 1796315008000
+  },
+  {
+   "key": "q997952-35-story-1uidtso",
+   "firstQueuedAtMs": 1796315050000,
+   "playedAtMs": 1796315050000
+  },
+  {
+   "key": "q997952-36-story-1p4nltl",
+   "firstQueuedAtMs": 1796315069000,
+   "playedAtMs": 1796315069000
+  },
+  {
+   "key": "q997952-37-story-1dx9cc5",
+   "firstQueuedAtMs": 1796315097000,
+   "playedAtMs": 1796315097000
+  },
+  {
+   "key": "q997952-38-story-dbigqp",
+   "firstQueuedAtMs": 1796315110000,
+   "playedAtMs": 1796315110000
+  },
+  {
+   "key": "q997952-39-story-ymn5hr",
+   "firstQueuedAtMs": 1796315226000,
+   "playedAtMs": 1796315226000
+  },
+  {
+   "key": "q997952-40-story-1u0ywao",
+   "firstQueuedAtMs": 1796315240000,
+   "playedAtMs": 1796315240000
+  },
+  {
+   "key": "q997952-41-story-1xkjpu4",
+   "firstQueuedAtMs": 1796315268000,
+   "playedAtMs": 1796315268000
+  },
+  {
+   "key": "74601742",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166002",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/silver-advisory-missing-st-charles-mans-vehicle-reported-near-marshfield-mo/",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.nasa.gov/?p=1069768",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "AxuspcPYsYT7auHsn6wvUc",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "0643c251-b500-4995-8313-c47b8cb7c24d",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://nautil.us/?p=1287295",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22844683",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://themaneater.com/?p=138248",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.route-fifty.com/infrastructure/2026/12/new-york-lawmakers-say-states-data-center-moratorium-doesnt-go-far-enough/417537/",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/kroger-earnings-third-quarter-2026-grocery-supermarkets/876291/",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "TheNextWeb=6ab08dc077e86baa9a62d05ec66a9026",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.twz.com/?p=6612863",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "TPH8NQKK3NY800",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125259",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "WP-MKTW-0005378024",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4445384",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.inc.com/brian-contreras/kkrs-co-ceos-are-700-million-paydays-bonus-shares-pe-private-equity/91446411",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "Kuy6FyLefxW7tqxHAJfogH",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.hrdive.com/news/caregiving-is-affecting-half-your-workforce-what-employers-need-to-know/876112/",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125257",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://thehill.com/?p=6255146",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "74481183",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p43#a261203p43",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "news715515711",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/piper-high-school-staffer-facing-federal-cocaine-weapons-charges",
+   "firstQueuedAtMs": 1796315400000,
+   "playedAtMs": 1796315400000
   }
  ]
 }
