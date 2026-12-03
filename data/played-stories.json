@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T19:59:41.846Z",
- "lastSyncBucket": 997958,
- "lastSyncCarryInSeconds": 5.0000000000045475,
+ "updatedAt": "2026-12-03T20:06:55.045Z",
+ "lastSyncBucket": 997959,
+ "lastSyncCarryInSeconds": 68.2000000000046,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -130189,6 +130189,441 @@
    "key": "https://www.nextgov.com/policy/2026/12/wyden-eyes-repeal-medicaid-work-requirements/417542/",
    "firstQueuedAtMs": 1796324400000,
    "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://thehill.com/?p=6257684",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.stlpr.org/education/2026-12-03/founding-partner-of-amazon-donates-11-million-to-fund-college-scholarships-for-st-louis-students",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "pTnDzZ9z3AKVvTyEikUV6S",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "b511b033-933b-47e7-89c7-ab07c68007b4",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://nautil.us/?p=1287309",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231831",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.inc.com/daniela-pierre-bravo/emma-grede-says-ai-makes-workplace-mentorship-more-important-than-ever/91446514",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.inc.com/sophie-meharenna/character-or-persona-the-leadership-lesson-behind-elizabeth-holmes-reinvention/91445324",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194410",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/yellowstone-october-2026-visits-up-10-percent-north-northeast-road-open/",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://reason.com/?p=8413738",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/visit-downtown-lees-summit-holiday-market/",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "74603512",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "WP-MKTW-0005380867",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340719",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.kshb.com/world/head-of-nobel-peace-prize-committee-wont-get-second-term-in-rare-move",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "474e9c9c-267b-41c1-854b-bed4565f247c",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "409eb36e-79e6-4438-bdf7-88de640c1120",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "TheNextWeb=fb36b871bf21bb67d195078906587068",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=341115",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217532",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43615",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://abcnews.com/video/138593911/",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4446227",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=341127",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "629d998e-e3e7-4e1a-8de9-d27e4e786501",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "74603720",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "3b2b8bc2-12ad-44e8-8f45-cb0cb5ee2726",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4462813",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "3a5b5898-c77d-4a4a-a008-63d68aba6178",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p57#a261203p57",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "74603658",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4446477",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://electrek.co/?p=498400",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "74603314",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/03/school-choice-gao-report-fraud-oversight",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.lightreading.com/satellite/amazon-leo-snares-120-launch-contract-with-jeff-bezos-blue-origin",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "108563923",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/taste-ozarks-simple-pumpkin-pancakes/",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "WP-MKTW-0005380371",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/man-sentenced-65-years-overland-park-rape-kidnapping/",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "6b11c490e09d6f000146e30c",
+   "firstQueuedAtMs": 1796326200000,
+   "playedAtMs": 1796326200000
+  },
+  {
+   "key": "q997959-2-story-17o1i60",
+   "firstQueuedAtMs": 1796326212000,
+   "playedAtMs": 1796326212000
+  },
+  {
+   "key": "q997959-3-story-1gho0k0",
+   "firstQueuedAtMs": 1796326245000,
+   "playedAtMs": 1796326245000
+  },
+  {
+   "key": "q997959-4-story-1idrci4",
+   "firstQueuedAtMs": 1796326265000,
+   "playedAtMs": 1796326265000
+  },
+  {
+   "key": "q997959-5-story-11n6x3k",
+   "firstQueuedAtMs": 1796326293000,
+   "playedAtMs": 1796326293000
+  },
+  {
+   "key": "q997959-6-story-1i03kki",
+   "firstQueuedAtMs": 1796326311000,
+   "playedAtMs": 1796326311000
+  },
+  {
+   "key": "q997959-7-story-ol5mxk",
+   "firstQueuedAtMs": 1796326347000,
+   "playedAtMs": 1796326347000
+  },
+  {
+   "key": "q997959-8-story-1nqz75p",
+   "firstQueuedAtMs": 1796326366000,
+   "playedAtMs": 1796326366000
+  },
+  {
+   "key": "q997959-9-story-1i3rcep",
+   "firstQueuedAtMs": 1796326385000,
+   "playedAtMs": 1796326385000
+  },
+  {
+   "key": "q997959-10-story-1cxj1ro",
+   "firstQueuedAtMs": 1796326408000,
+   "playedAtMs": 1796326408000
+  },
+  {
+   "key": "q997959-11-story-1bjkkgr",
+   "firstQueuedAtMs": 1796326424000,
+   "playedAtMs": 1796326424000
+  },
+  {
+   "key": "q997959-12-story-a52wou",
+   "firstQueuedAtMs": 1796326440000,
+   "playedAtMs": 1796326440000
+  },
+  {
+   "key": "q997959-13-story-mpef21",
+   "firstQueuedAtMs": 1796326459000,
+   "playedAtMs": 1796326459000
+  },
+  {
+   "key": "q997959-14-story-888swf",
+   "firstQueuedAtMs": 1796326532000,
+   "playedAtMs": 1796326532000
+  },
+  {
+   "key": "q997959-15-story-1lnzuvu",
+   "firstQueuedAtMs": 1796326633000,
+   "playedAtMs": 1796326633000
+  },
+  {
+   "key": "q997959-16-story-ru17m8",
+   "firstQueuedAtMs": 1796326650000,
+   "playedAtMs": 1796326650000
+  },
+  {
+   "key": "q997959-17-story-qemunl",
+   "firstQueuedAtMs": 1796326708000,
+   "playedAtMs": 1796326708000
+  },
+  {
+   "key": "q997959-18-story-6ygqt3",
+   "firstQueuedAtMs": 1796326721000,
+   "playedAtMs": 1796326721000
+  },
+  {
+   "key": "q997959-19-story-1mlp5el",
+   "firstQueuedAtMs": 1796326740000,
+   "playedAtMs": 1796326740000
+  },
+  {
+   "key": "q997959-20-story-16oencq",
+   "firstQueuedAtMs": 1796326840000,
+   "playedAtMs": 1796326840000
+  },
+  {
+   "key": "q997959-21-story-1mvqxcq",
+   "firstQueuedAtMs": 1796326864000,
+   "playedAtMs": 1796326864000
+  },
+  {
+   "key": "q997959-22-story-45kx2r",
+   "firstQueuedAtMs": 1796326879000,
+   "playedAtMs": 1796326879000
+  },
+  {
+   "key": "q997959-23-story-1b2hdzb",
+   "firstQueuedAtMs": 1796326885000,
+   "playedAtMs": 1796326885000
+  },
+  {
+   "key": "q997959-24-story-1t5sqgb",
+   "firstQueuedAtMs": 1796326904000,
+   "playedAtMs": 1796326904000
+  },
+  {
+   "key": "q997959-25-story-1tjrzwa",
+   "firstQueuedAtMs": 1796327026000,
+   "playedAtMs": 1796327026000
+  },
+  {
+   "key": "q997959-26-story-155fzkb",
+   "firstQueuedAtMs": 1796327039000,
+   "playedAtMs": 1796327039000
+  },
+  {
+   "key": "q997959-27-story-1txsvnb",
+   "firstQueuedAtMs": 1796327141000,
+   "playedAtMs": 1796327141000
+  },
+  {
+   "key": "q997959-28-story-1p0jir2",
+   "firstQueuedAtMs": 1796327256000,
+   "playedAtMs": 1796327256000
+  },
+  {
+   "key": "q997959-29-story-6f5jj",
+   "firstQueuedAtMs": 1796327288000,
+   "playedAtMs": 1796327288000
+  },
+  {
+   "key": "q997959-30-story-sxk27y",
+   "firstQueuedAtMs": 1796327300000,
+   "playedAtMs": 1796327300000
+  },
+  {
+   "key": "q997959-32-story-1lpqzu9",
+   "firstQueuedAtMs": 1796327416000,
+   "playedAtMs": 1796327416000
+  },
+  {
+   "key": "q997959-33-story-1jvsqzy",
+   "firstQueuedAtMs": 1796327491000,
+   "playedAtMs": 1796327491000
+  },
+  {
+   "key": "q997959-34-story-dwvtk6",
+   "firstQueuedAtMs": 1796327510000,
+   "playedAtMs": 1796327510000
+  },
+  {
+   "key": "q997959-35-story-1a4y9wb",
+   "firstQueuedAtMs": 1796327633000,
+   "playedAtMs": 1796327633000
+  },
+  {
+   "key": "q997959-36-story-2mxuko",
+   "firstQueuedAtMs": 1796327646000,
+   "playedAtMs": 1796327646000
+  },
+  {
+   "key": "q997959-37-story-eo9f47",
+   "firstQueuedAtMs": 1796327658000,
+   "playedAtMs": 1796327658000
+  },
+  {
+   "key": "q997959-38-story-1t0q6xv",
+   "firstQueuedAtMs": 1796327676000,
+   "playedAtMs": 1796327676000
+  },
+  {
+   "key": "q997959-39-story-1rzqalf",
+   "firstQueuedAtMs": 1796327775000,
+   "playedAtMs": 1796327775000
+  },
+  {
+   "key": "q997959-40-story-ihoven",
+   "firstQueuedAtMs": 1796327888000,
+   "playedAtMs": 1796327888000
+  },
+  {
+   "key": "q997959-41-story-akqqvd",
+   "firstQueuedAtMs": 1796327901000,
+   "playedAtMs": 1796327901000
+  },
+  {
+   "key": "q997959-42-story-104vc0e",
+   "firstQueuedAtMs": 1796327920000,
+   "playedAtMs": 1796327920000
+  },
+  {
+   "key": "q997959-43-story-1pfdpz3",
+   "firstQueuedAtMs": 1796327934000,
+   "playedAtMs": 1796327934000
+  },
+  {
+   "key": "q997959-44-story-12952ja",
+   "firstQueuedAtMs": 1796327949000,
+   "playedAtMs": 1796327949000
+  },
+  {
+   "key": "q997959-45-story-jvtlia",
+   "firstQueuedAtMs": 1796327963000,
+   "playedAtMs": 1796327963000
+  },
+  {
+   "key": "q997959-46-story-rskl8w",
+   "firstQueuedAtMs": 1796327978000,
+   "playedAtMs": 1796327978000
   }
  ]
 }
