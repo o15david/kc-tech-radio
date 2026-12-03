@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T11:47:09.086Z",
- "lastSyncBucket": 997942,
- "lastSyncCarryInSeconds": 69.80000000000382,
+ "updatedAt": "2026-12-03T12:01:17.707Z",
+ "lastSyncBucket": 997943,
+ "lastSyncCarryInSeconds": 63.000000000003865,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -125144,6 +125144,366 @@
    "key": "q997942-35-story-1df2oza",
    "firstQueuedAtMs": 1796297299000,
    "playedAtMs": 1796297299000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303059",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://thebeaconnews.org/?p=36703",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254904",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "5d0485a9-cdd4-47ad-93d9-36257258b084",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "55d74a95-0054-44fd-8eda-c13157511e4e",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://yaleclimateconnections.org/?p=145156",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.kosu.org/2026-12-03/scotusblogs-amy-howe-discusses-supreme-court-case-on-ar-15-style-weapons-ban",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://electrek.co/?p=498214",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.ciodive.com/news/transamerica-scales-ai-central-platform/876183/",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://9to5google.com/?p=741877",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322441",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "1d0456b5-4085-4760-9795-6e18a0162413",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p18#a261203p18",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1555282",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340486",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "74598926",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133676",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "74598771",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4444605",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p17#a261203p17",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://payitgov.com/?p=15009",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "108563012",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337622",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314203",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/us-tech-giants-government-warn-of-rising-security-risks",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.infoworld.com/article/4256257/django-urges-immediate-upgrades-after-discovery-of-high-severity-rce-flaw-2.html",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/uae-exits-sudan-peace-group-as-scrutiny-of-un-candidate-persists",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p16#a261203p16",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4444568",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "108563070",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p15#a261203p15",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "news715427200",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.kctechcouncil.com/?p=2778",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/europes-gas-stockpiles-dwindle-while-energy-prices-climb",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101806079",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "https://www.stlpr.org/race-identity-and-faith/2026-12-03/nabj-st-louis-50-years-advocacy-programming-black-media-professionals",
+   "firstQueuedAtMs": 1796297400000,
+   "playedAtMs": 1796297400000
+  },
+  {
+   "key": "q997943-2-story-1nmk9bn",
+   "firstQueuedAtMs": 1796297415000,
+   "playedAtMs": 1796297415000
+  },
+  {
+   "key": "q997943-3-story-18l9jq6",
+   "firstQueuedAtMs": 1796297519000,
+   "playedAtMs": 1796297519000
+  },
+  {
+   "key": "q997943-4-story-7rgsqi",
+   "firstQueuedAtMs": 1796297639000,
+   "playedAtMs": 1796297639000
+  },
+  {
+   "key": "q997943-5-story-s4fhzr",
+   "firstQueuedAtMs": 1796297739000,
+   "playedAtMs": 1796297739000
+  },
+  {
+   "key": "q997943-6-story-zolxe5",
+   "firstQueuedAtMs": 1796297752000,
+   "playedAtMs": 1796297752000
+  },
+  {
+   "key": "q997943-7-story-1kv9qxr",
+   "firstQueuedAtMs": 1796297767000,
+   "playedAtMs": 1796297767000
+  },
+  {
+   "key": "q997943-8-story-1t3vt66",
+   "firstQueuedAtMs": 1796297785000,
+   "playedAtMs": 1796297785000
+  },
+  {
+   "key": "q997943-9-story-q30lru",
+   "firstQueuedAtMs": 1796297791000,
+   "playedAtMs": 1796297791000
+  },
+  {
+   "key": "q997943-10-story-60cle1",
+   "firstQueuedAtMs": 1796297817000,
+   "playedAtMs": 1796297817000
+  },
+  {
+   "key": "q997943-11-story-1x7wbrm",
+   "firstQueuedAtMs": 1796297832000,
+   "playedAtMs": 1796297832000
+  },
+  {
+   "key": "q997943-12-story-1ai8207",
+   "firstQueuedAtMs": 1796297850000,
+   "playedAtMs": 1796297850000
+  },
+  {
+   "key": "q997943-13-story-ivr4jc",
+   "firstQueuedAtMs": 1796297964000,
+   "playedAtMs": 1796297964000
+  },
+  {
+   "key": "q997943-14-story-1yxrq4b",
+   "firstQueuedAtMs": 1796297990000,
+   "playedAtMs": 1796297990000
+  },
+  {
+   "key": "q997943-15-story-7j0ikd",
+   "firstQueuedAtMs": 1796298095000,
+   "playedAtMs": 1796298095000
+  },
+  {
+   "key": "q997943-16-story-1o05ja8",
+   "firstQueuedAtMs": 1796298107000,
+   "playedAtMs": 1796298107000
+  },
+  {
+   "key": "q997943-17-story-19tak65",
+   "firstQueuedAtMs": 1796298208000,
+   "playedAtMs": 1796298208000
+  },
+  {
+   "key": "q997943-18-story-13rn4vp",
+   "firstQueuedAtMs": 1796298328000,
+   "playedAtMs": 1796298328000
+  },
+  {
+   "key": "q997943-19-story-zlihps",
+   "firstQueuedAtMs": 1796298355000,
+   "playedAtMs": 1796298355000
+  },
+  {
+   "key": "q997943-20-story-wigbn3",
+   "firstQueuedAtMs": 1796298368000,
+   "playedAtMs": 1796298368000
+  },
+  {
+   "key": "q997943-21-story-fp9wvc",
+   "firstQueuedAtMs": 1796298383000,
+   "playedAtMs": 1796298383000
+  },
+  {
+   "key": "q997943-22-story-x7nxqt",
+   "firstQueuedAtMs": 1796298500000,
+   "playedAtMs": 1796298500000
+  },
+  {
+   "key": "q997943-23-story-k0ofkj",
+   "firstQueuedAtMs": 1796298519000,
+   "playedAtMs": 1796298519000
+  },
+  {
+   "key": "q997943-24-story-lipcgs",
+   "firstQueuedAtMs": 1796298538000,
+   "playedAtMs": 1796298538000
+  },
+  {
+   "key": "q997943-26-story-1d443un",
+   "firstQueuedAtMs": 1796298566000,
+   "playedAtMs": 1796298566000
+  },
+  {
+   "key": "q997943-27-story-10qm795",
+   "firstQueuedAtMs": 1796298682000,
+   "playedAtMs": 1796298682000
+  },
+  {
+   "key": "q997943-28-story-2gg9ah",
+   "firstQueuedAtMs": 1796298794000,
+   "playedAtMs": 1796298794000
+  },
+  {
+   "key": "q997943-29-story-1rqu26h",
+   "firstQueuedAtMs": 1796298894000,
+   "playedAtMs": 1796298894000
+  },
+  {
+   "key": "q997943-30-story-1btdpsi",
+   "firstQueuedAtMs": 1796298905000,
+   "playedAtMs": 1796298905000
+  },
+  {
+   "key": "q997943-31-story-bllw0v",
+   "firstQueuedAtMs": 1796299023000,
+   "playedAtMs": 1796299023000
+  },
+  {
+   "key": "q997943-32-story-nb5zmq",
+   "firstQueuedAtMs": 1796299048000,
+   "playedAtMs": 1796299048000
+  },
+  {
+   "key": "q997943-33-story-oun5ah",
+   "firstQueuedAtMs": 1796299070000,
+   "playedAtMs": 1796299070000
+  },
+  {
+   "key": "q997943-34-story-1ik7aa0",
+   "firstQueuedAtMs": 1796299081000,
+   "playedAtMs": 1796299081000
+  },
+  {
+   "key": "q997943-35-story-1ph08ni",
+   "firstQueuedAtMs": 1796299100000,
+   "playedAtMs": 1796299100000
+  },
+  {
+   "key": "q997943-36-story-1a8dlmc",
+   "firstQueuedAtMs": 1796299113000,
+   "playedAtMs": 1796299113000
   }
  ]
 }
