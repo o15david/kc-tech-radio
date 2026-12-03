@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T18:42:50.575Z",
- "lastSyncBucket": 997956,
- "lastSyncCarryInSeconds": 7.6000000000044565,
+ "updatedAt": "2026-12-03T19:46:32.196Z",
+ "lastSyncBucket": 997958,
+ "lastSyncCarryInSeconds": 5.0000000000045475,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -129694,6 +129694,501 @@
    "key": "https://johnsoncountypost.com/?p=303163",
    "firstQueuedAtMs": 1796320800000,
    "playedAtMs": 1796320800000
+  },
+  {
+   "key": "https://fortune.com/?p=4655726&showAdminBar=true",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://kfor.com/?p=3576165",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.kosu.org/arts-culture/2026-12-03/researchers-study-whether-after-death-communications-exist",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.kosu.org/science/2026-12-03/how-seabirds-are-helping-researchers-uncover-the-dangers-of-fishing-vessels",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/dashcam-shows-deputys-close-call-put-phone-down/",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218277",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650819/ai-police-reports-time-errors-research",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "n8hs5NWDiswPbYxZ44kp58",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182451",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316242",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "EyedjocKo46ZWZKAVbAkwe",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303174",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://nautil.us/?p=1287303",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/kus-leroy-harris-wins-big-12-defensive-player-year/",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231623",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "6b11b5627033e500014c6b70",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://electrek.co/?p=498404",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303170",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.inc.com/andrea-wojnicki/oprah-spent-25-years-asking-questions-leaders-should-pay-attention/91445360",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2601615-auto-draft/",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.twz.com/?p=6612864",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.kshb.com/politics/congress/you-sold-out-your-country-read-blistering-exchanges-from-nvidia-ceos-hearing",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://fortune.com/?p=4656550&showAdminBar=true",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322543",
+   "firstQueuedAtMs": 1796322600000,
+   "playedAtMs": 1796322600000
+  },
+  {
+   "key": "q997957-2-story-sbxhrs",
+   "firstQueuedAtMs": 1796322614000,
+   "playedAtMs": 1796322614000
+  },
+  {
+   "key": "q997957-3-story-ha0mjq",
+   "firstQueuedAtMs": 1796322631000,
+   "playedAtMs": 1796322631000
+  },
+  {
+   "key": "q997957-4-story-ygfaq0",
+   "firstQueuedAtMs": 1796322697000,
+   "playedAtMs": 1796322697000
+  },
+  {
+   "key": "q997957-5-story-xmfrfl",
+   "firstQueuedAtMs": 1796322716000,
+   "playedAtMs": 1796322716000
+  },
+  {
+   "key": "q997957-6-story-1jsqwxn",
+   "firstQueuedAtMs": 1796322726000,
+   "playedAtMs": 1796322726000
+  },
+  {
+   "key": "q997957-7-story-1gkind4",
+   "firstQueuedAtMs": 1796322737000,
+   "playedAtMs": 1796322737000
+  },
+  {
+   "key": "q997957-8-story-16ruhvv",
+   "firstQueuedAtMs": 1796322769000,
+   "playedAtMs": 1796322769000
+  },
+  {
+   "key": "q997957-9-story-102246u",
+   "firstQueuedAtMs": 1796322813000,
+   "playedAtMs": 1796322813000
+  },
+  {
+   "key": "q997957-10-story-1e7hvd",
+   "firstQueuedAtMs": 1796322824000,
+   "playedAtMs": 1796322824000
+  },
+  {
+   "key": "q997957-11-story-1rlrmji",
+   "firstQueuedAtMs": 1796322848000,
+   "playedAtMs": 1796322848000
+  },
+  {
+   "key": "q997957-12-story-6f5jj",
+   "firstQueuedAtMs": 1796322863000,
+   "playedAtMs": 1796322863000
+  },
+  {
+   "key": "q997957-13-story-1laci8q",
+   "firstQueuedAtMs": 1796322875000,
+   "playedAtMs": 1796322875000
+  },
+  {
+   "key": "q997957-14-story-1yctdr1",
+   "firstQueuedAtMs": 1796322889000,
+   "playedAtMs": 1796322889000
+  },
+  {
+   "key": "q997957-15-story-45kx2r",
+   "firstQueuedAtMs": 1796323015000,
+   "playedAtMs": 1796323015000
+  },
+  {
+   "key": "q997957-16-story-4ugl5y",
+   "firstQueuedAtMs": 1796323021000,
+   "playedAtMs": 1796323021000
+  },
+  {
+   "key": "q997957-17-story-1fvom9f",
+   "firstQueuedAtMs": 1796323097000,
+   "playedAtMs": 1796323097000
+  },
+  {
+   "key": "q997957-18-story-1gb2ce2",
+   "firstQueuedAtMs": 1796323125000,
+   "playedAtMs": 1796323125000
+  },
+  {
+   "key": "q997957-19-story-1el6hpy",
+   "firstQueuedAtMs": 1796323228000,
+   "playedAtMs": 1796323228000
+  },
+  {
+   "key": "q997957-20-story-1sh1dg1",
+   "firstQueuedAtMs": 1796323324000,
+   "playedAtMs": 1796323324000
+  },
+  {
+   "key": "q997957-21-story-1elg3ha",
+   "firstQueuedAtMs": 1796323339000,
+   "playedAtMs": 1796323339000
+  },
+  {
+   "key": "q997957-22-story-1kcln3y",
+   "firstQueuedAtMs": 1796323430000,
+   "playedAtMs": 1796323430000
+  },
+  {
+   "key": "q997957-23-story-1u3waf7",
+   "firstQueuedAtMs": 1796323469000,
+   "playedAtMs": 1796323469000
+  },
+  {
+   "key": "q997957-24-story-7wc841",
+   "firstQueuedAtMs": 1796323503000,
+   "playedAtMs": 1796323503000
+  },
+  {
+   "key": "q997957-25-story-1qw7pi6",
+   "firstQueuedAtMs": 1796323568000,
+   "playedAtMs": 1796323568000
+  },
+  {
+   "key": "q997957-26-story-ru426d",
+   "firstQueuedAtMs": 1796323602000,
+   "playedAtMs": 1796323602000
+  },
+  {
+   "key": "q997957-27-story-1vki6k9",
+   "firstQueuedAtMs": 1796323612000,
+   "playedAtMs": 1796323612000
+  },
+  {
+   "key": "q997957-28-story-4430gz",
+   "firstQueuedAtMs": 1796323642000,
+   "playedAtMs": 1796323642000
+  },
+  {
+   "key": "q997957-29-story-18ox68n",
+   "firstQueuedAtMs": 1796323664000,
+   "playedAtMs": 1796323664000
+  },
+  {
+   "key": "q997957-30-story-u9upml",
+   "firstQueuedAtMs": 1796323686000,
+   "playedAtMs": 1796323686000
+  },
+  {
+   "key": "q997957-31-story-1l7yy4k",
+   "firstQueuedAtMs": 1796323705000,
+   "playedAtMs": 1796323705000
+  },
+  {
+   "key": "q997957-32-story-n1kpve",
+   "firstQueuedAtMs": 1796323719000,
+   "playedAtMs": 1796323719000
+  },
+  {
+   "key": "q997957-33-story-q3u606",
+   "firstQueuedAtMs": 1796323745000,
+   "playedAtMs": 1796323745000
+  },
+  {
+   "key": "q997957-35-story-1jvsqzy",
+   "firstQueuedAtMs": 1796323878000,
+   "playedAtMs": 1796323878000
+  },
+  {
+   "key": "q997957-36-story-vsxa5w",
+   "firstQueuedAtMs": 1796323897000,
+   "playedAtMs": 1796323897000
+  },
+  {
+   "key": "q997957-37-story-yw7qar",
+   "firstQueuedAtMs": 1796324016000,
+   "playedAtMs": 1796324016000
+  },
+  {
+   "key": "q997957-38-story-1fd78c5",
+   "firstQueuedAtMs": 1796324029000,
+   "playedAtMs": 1796324029000
+  },
+  {
+   "key": "q997957-39-story-w0sxu",
+   "firstQueuedAtMs": 1796324044000,
+   "playedAtMs": 1796324044000
+  },
+  {
+   "key": "q997957-40-story-yk6f28",
+   "firstQueuedAtMs": 1796324063000,
+   "playedAtMs": 1796324063000
+  },
+  {
+   "key": "q997957-41-story-69ylnq",
+   "firstQueuedAtMs": 1796324079000,
+   "playedAtMs": 1796324079000
+  },
+  {
+   "key": "q997957-42-story-1gs7z47",
+   "firstQueuedAtMs": 1796324097000,
+   "playedAtMs": 1796324097000
+  },
+  {
+   "key": "q997957-43-story-q2g37j",
+   "firstQueuedAtMs": 1796324118000,
+   "playedAtMs": 1796324118000
+  },
+  {
+   "key": "q997957-44-story-exhvte",
+   "firstQueuedAtMs": 1796324232000,
+   "playedAtMs": 1796324232000
+  },
+  {
+   "key": "q997957-45-story-15k0dk5",
+   "firstQueuedAtMs": 1796324245000,
+   "playedAtMs": 1796324245000
+  },
+  {
+   "key": "q997957-46-story-x8e2sp",
+   "firstQueuedAtMs": 1796324274000,
+   "playedAtMs": 1796324274000
+  },
+  {
+   "key": "q997957-47-story-wni0ep",
+   "firstQueuedAtMs": 1796324387000,
+   "playedAtMs": 1796324387000
+  },
+  {
+   "key": "https://www.inc.com/michael-tasner/twitch-ceo-dan-clancy-stepping-down-rented-audience-consistency/91446504",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "108563363",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://fortune.com/?p=4656546&showAdminBar=true",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://science.nasa.gov/?p=1531634",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "74603372",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.feedstuffs.com/dairy/cowmanager-adds-calving-alerts-to-enhance-transition-cow-monitoring",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138128",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797803",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "74603545",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/mls-announces-new-competition-format-heres-how-it-affects-sporting-kc/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.twz.com/?p=6612909",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20246",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125269",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://thehill.com/?p=6257689",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "TheNextWeb=cad1e610fba3f8e4d7f61c10c0bb6fba",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "TPF84LKIP3ID00",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/zion-angels-landing-winter-permit-december-1-day-before-lottery/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.kcur.org/news/2026-12-03/federal-jury-convicts-2-men-linked-to-disgraced-former-kckcpd-detective-roger-golubski",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "fe5b6212-5c02-4d00-aee4-9472ccdadf10",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/doctor-loses-license-after-accusations-he-took-inappropriate-photos-patients-under-anesthesia/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102537",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "TPH740KK3NYD00",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43610",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413992",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p55#a261203p55",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
+  },
+  {
+   "key": "https://www.nextgov.com/policy/2026/12/wyden-eyes-repeal-medicaid-work-requirements/417542/",
+   "firstQueuedAtMs": 1796324400000,
+   "playedAtMs": 1796324400000
   }
  ]
 }
