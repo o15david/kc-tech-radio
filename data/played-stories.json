@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T21:50:57.390Z",
- "lastSyncBucket": 997962,
- "lastSyncCarryInSeconds": 60.80000000000473,
+ "updatedAt": "2026-12-03T22:05:58.208Z",
+ "lastSyncBucket": 997963,
+ "lastSyncCarryInSeconds": 12.000000000004775,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -131774,6 +131774,396 @@
    "key": "q997962-42-story-1u3nxa0",
    "firstQueuedAtMs": 1796333235000,
    "playedAtMs": 1796333235000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/lsu-remain-sec-after-reaching-agreement-with-conference-leaders/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.ksn.com/news/national-world/ap-army-prepares-for-firing-squad-execution-of-nidal-hasan-as-he-makes-a-final-supreme-court-appeal/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "108563829",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://electrek.co/?p=498536",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195084",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689662",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283815",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314426",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/ozarks-unsolved-disappearance-angie-hammond/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://thehill.com/?p=6258182",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "74605072",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4446903",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "74605031",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138166",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/former-elementary-school-principal-accused-stuffing-paper-towels-kids-mouths-returns-court/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://electrek.co/?p=498493",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://payloadspace.com/?p=33927",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://reason.com/?p=8414070",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-03/the-medicare-open-enrollment-period-is-almost-over-heres-what-texas-seniors-need-to-know",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195081",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.inc.com/victoria-salves/ishowspeed-launched-first-shoe-brand-took-4-years-40-prototypes/91446661",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/03/apples-lawsuit-against-leaker-jon-prosser-could-extend-into-2028-without-trial?utm_source=rss",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/onion-takes-sponsorship-college-footballs-holiday-bowl-rcna612688",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "c4382d7f-a996-4769-bb9b-29ae397bd777",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "news715526161",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "74604818",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "108561770",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "news715536994",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/springfields-victim-center-seeks-participants-hearts-hope-campaign/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "74604860",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://statescoop.com/?p=78604",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "74604872",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/nvidia-furor-set-to-consume-the-democratic-congress",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "https://www.kshb.com/entertainment/tv/meet-the-kennedys-netflix-reveals-first-look-at-upcoming-family-drama",
+   "firstQueuedAtMs": 1796333400000,
+   "playedAtMs": 1796333400000
+  },
+  {
+   "key": "q997963-2-story-1i5aby8",
+   "firstQueuedAtMs": 1796333416000,
+   "playedAtMs": 1796333416000
+  },
+  {
+   "key": "q997963-3-story-wfwe61",
+   "firstQueuedAtMs": 1796333432000,
+   "playedAtMs": 1796333432000
+  },
+  {
+   "key": "q997963-4-story-1c1bpj0",
+   "firstQueuedAtMs": 1796333543000,
+   "playedAtMs": 1796333543000
+  },
+  {
+   "key": "q997963-5-story-j13hvp",
+   "firstQueuedAtMs": 1796333609000,
+   "playedAtMs": 1796333609000
+  },
+  {
+   "key": "q997963-6-story-1o0znh2",
+   "firstQueuedAtMs": 1796333624000,
+   "playedAtMs": 1796333624000
+  },
+  {
+   "key": "q997963-7-story-111qrh4",
+   "firstQueuedAtMs": 1796333639000,
+   "playedAtMs": 1796333639000
+  },
+  {
+   "key": "q997963-8-story-1dibyil",
+   "firstQueuedAtMs": 1796333725000,
+   "playedAtMs": 1796333725000
+  },
+  {
+   "key": "q997963-9-story-2qpe4h",
+   "firstQueuedAtMs": 1796333772000,
+   "playedAtMs": 1796333772000
+  },
+  {
+   "key": "q997963-10-story-14y7b2l",
+   "firstQueuedAtMs": 1796333870000,
+   "playedAtMs": 1796333870000
+  },
+  {
+   "key": "q997963-11-story-1c4kizv",
+   "firstQueuedAtMs": 1796333887000,
+   "playedAtMs": 1796333887000
+  },
+  {
+   "key": "q997963-12-story-1nitqk6",
+   "firstQueuedAtMs": 1796333902000,
+   "playedAtMs": 1796333902000
+  },
+  {
+   "key": "q997963-13-story-q0iuyw",
+   "firstQueuedAtMs": 1796333926000,
+   "playedAtMs": 1796333926000
+  },
+  {
+   "key": "q997963-14-story-a3q30l",
+   "firstQueuedAtMs": 1796333961000,
+   "playedAtMs": 1796333961000
+  },
+  {
+   "key": "q997963-15-story-10en3bl",
+   "firstQueuedAtMs": 1796334008000,
+   "playedAtMs": 1796334008000
+  },
+  {
+   "key": "q997963-16-story-avw3wi",
+   "firstQueuedAtMs": 1796334077000,
+   "playedAtMs": 1796334077000
+  },
+  {
+   "key": "q997963-17-story-ga9okd",
+   "firstQueuedAtMs": 1796334105000,
+   "playedAtMs": 1796334105000
+  },
+  {
+   "key": "q997963-18-story-1v0q2vh",
+   "firstQueuedAtMs": 1796334114000,
+   "playedAtMs": 1796334114000
+  },
+  {
+   "key": "q997963-19-story-1xwarq5",
+   "firstQueuedAtMs": 1796334147000,
+   "playedAtMs": 1796334147000
+  },
+  {
+   "key": "q997963-20-story-bssr4u",
+   "firstQueuedAtMs": 1796334160000,
+   "playedAtMs": 1796334160000
+  },
+  {
+   "key": "q997963-21-story-131zjcy",
+   "firstQueuedAtMs": 1796334191000,
+   "playedAtMs": 1796334191000
+  },
+  {
+   "key": "q997963-22-story-1p5n0k7",
+   "firstQueuedAtMs": 1796334283000,
+   "playedAtMs": 1796334283000
+  },
+  {
+   "key": "q997963-23-story-1icea5q",
+   "firstQueuedAtMs": 1796334358000,
+   "playedAtMs": 1796334358000
+  },
+  {
+   "key": "q997963-24-story-y0hbzd",
+   "firstQueuedAtMs": 1796334385000,
+   "playedAtMs": 1796334385000
+  },
+  {
+   "key": "q997963-25-story-102t495",
+   "firstQueuedAtMs": 1796334477000,
+   "playedAtMs": 1796334477000
+  },
+  {
+   "key": "q997963-27-story-1n8zz4f",
+   "firstQueuedAtMs": 1796334591000,
+   "playedAtMs": 1796334591000
+  },
+  {
+   "key": "q997963-28-story-1b0es0o",
+   "firstQueuedAtMs": 1796334610000,
+   "playedAtMs": 1796334610000
+  },
+  {
+   "key": "q997963-29-story-1efxp69",
+   "firstQueuedAtMs": 1796334641000,
+   "playedAtMs": 1796334641000
+  },
+  {
+   "key": "q997963-30-story-1qxw99g",
+   "firstQueuedAtMs": 1796334659000,
+   "playedAtMs": 1796334659000
+  },
+  {
+   "key": "q997963-31-story-1t8weiy",
+   "firstQueuedAtMs": 1796334672000,
+   "playedAtMs": 1796334672000
+  },
+  {
+   "key": "q997963-32-story-z0yvdu",
+   "firstQueuedAtMs": 1796334691000,
+   "playedAtMs": 1796334691000
+  },
+  {
+   "key": "q997963-33-story-1884ggj",
+   "firstQueuedAtMs": 1796334705000,
+   "playedAtMs": 1796334705000
+  },
+  {
+   "key": "q997963-34-story-2qaied",
+   "firstQueuedAtMs": 1796334724000,
+   "playedAtMs": 1796334724000
+  },
+  {
+   "key": "q997963-35-story-1uc1ofd",
+   "firstQueuedAtMs": 1796334742000,
+   "playedAtMs": 1796334742000
+  },
+  {
+   "key": "q997963-36-story-1hddyfz",
+   "firstQueuedAtMs": 1796334759000,
+   "playedAtMs": 1796334759000
+  },
+  {
+   "key": "q997963-37-story-13z42of",
+   "firstQueuedAtMs": 1796334870000,
+   "playedAtMs": 1796334870000
+  },
+  {
+   "key": "q997963-38-story-k9tiko",
+   "firstQueuedAtMs": 1796334953000,
+   "playedAtMs": 1796334953000
+  },
+  {
+   "key": "q997963-39-story-1vachlb",
+   "firstQueuedAtMs": 1796334977000,
+   "playedAtMs": 1796334977000
+  },
+  {
+   "key": "q997963-40-story-z02qvk",
+   "firstQueuedAtMs": 1796335071000,
+   "playedAtMs": 1796335071000
+  },
+  {
+   "key": "q997963-41-story-l344w3",
+   "firstQueuedAtMs": 1796335082000,
+   "playedAtMs": 1796335082000
+  },
+  {
+   "key": "q997963-42-story-ry4eby",
+   "firstQueuedAtMs": 1796335087000,
+   "playedAtMs": 1796335087000
   }
  ]
 }
