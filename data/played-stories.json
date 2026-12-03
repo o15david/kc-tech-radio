@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-02T23:51:21.602Z",
- "lastSyncBucket": 997918,
- "lastSyncCarryInSeconds": 2.0000000000027285,
+ "updatedAt": "2026-12-03T00:06:51.572Z",
+ "lastSyncBucket": 997919,
+ "lastSyncCarryInSeconds": 23.200000000002774,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -117819,6 +117819,311 @@
    "key": "q997918-36-story-10gfdkc",
    "firstQueuedAtMs": 1796254071000,
    "playedAtMs": 1796254071000
+  },
+  {
+   "key": "https://www.kshb.com/sports/college-sports/5-umsl-womens-soccer-players-return-home-to-kansas-city-chasing-national-title",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "690a67cd-8655-461d-b0a4-4b2c9285571e",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://thehill.com/?p=6255549",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://iowacapitaldispatch.com/?p=61586",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254580",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "6b105703871d67668bb3ed21",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3198686",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/02/save-1200-on-apples-16-inch-macbook-pro-m5-max-with-128gb-ram?utm_source=rss",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340200",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254558",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138065",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/wyandotte-county/wednesday-marks-2-years-since-roger-golubski-killed-himself-before-facing-a-jury-no-update-on-review-of-his-cases",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://statescoop.com/?p=78583",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/southern-california-assess-damage-from-powerful-storm-and-floods",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/what-justices-signaled-as-supreme-court-hears-case-on-ar-15-bans",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "news715446001",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34665",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "news715440386",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p42#a261202p42",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://insideevs.com/news/817571/mercedes-benz-meta-glasses-partnership/",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340036",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=337741",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337579",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443796",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552397&preview=true&preview_id=552397",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/news-wrap-congress-approves-bill-to-force-release-of-more-epstein-records",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "33a3ccce-71cf-4dbe-8d4c-08654c90e971",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/02/16-injured-including-inmates-tennessee-jail-kitchen-explosion/",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340194",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/second-person-charged-deadly-gainesville-mo-hit-and-run/",
+   "firstQueuedAtMs": 1796254200000,
+   "playedAtMs": 1796254200000
+  },
+  {
+   "key": "q997919-2-story-83uv4v",
+   "firstQueuedAtMs": 1796254216000,
+   "playedAtMs": 1796254216000
+  },
+  {
+   "key": "q997919-3-story-1czqwxl",
+   "firstQueuedAtMs": 1796254231000,
+   "playedAtMs": 1796254231000
+  },
+  {
+   "key": "q997919-4-story-e40nud",
+   "firstQueuedAtMs": 1796254339000,
+   "playedAtMs": 1796254339000
+  },
+  {
+   "key": "q997919-5-story-1axcd0m",
+   "firstQueuedAtMs": 1796254451000,
+   "playedAtMs": 1796254451000
+  },
+  {
+   "key": "q997919-6-story-79n4d3",
+   "firstQueuedAtMs": 1796254467000,
+   "playedAtMs": 1796254467000
+  },
+  {
+   "key": "q997919-7-story-gk01uj",
+   "firstQueuedAtMs": 1796254568000,
+   "playedAtMs": 1796254568000
+  },
+  {
+   "key": "q997919-8-story-400c4v",
+   "firstQueuedAtMs": 1796254590000,
+   "playedAtMs": 1796254590000
+  },
+  {
+   "key": "q997919-9-story-172066o",
+   "firstQueuedAtMs": 1796254623000,
+   "playedAtMs": 1796254623000
+  },
+  {
+   "key": "q997919-10-story-hi5gwz",
+   "firstQueuedAtMs": 1796254736000,
+   "playedAtMs": 1796254736000
+  },
+  {
+   "key": "q997919-11-story-109lxns",
+   "firstQueuedAtMs": 1796254764000,
+   "playedAtMs": 1796254764000
+  },
+  {
+   "key": "q997919-12-story-1omhlbs",
+   "firstQueuedAtMs": 1796254864000,
+   "playedAtMs": 1796254864000
+  },
+  {
+   "key": "q997919-13-story-1llgnng",
+   "firstQueuedAtMs": 1796254982000,
+   "playedAtMs": 1796254982000
+  },
+  {
+   "key": "q997919-14-story-p1xwhz",
+   "firstQueuedAtMs": 1796255002000,
+   "playedAtMs": 1796255002000
+  },
+  {
+   "key": "q997919-15-story-1ck9fay",
+   "firstQueuedAtMs": 1796255090000,
+   "playedAtMs": 1796255090000
+  },
+  {
+   "key": "q997919-16-story-nnzw14",
+   "firstQueuedAtMs": 1796255123000,
+   "playedAtMs": 1796255123000
+  },
+  {
+   "key": "q997919-17-story-m81v7h",
+   "firstQueuedAtMs": 1796255232000,
+   "playedAtMs": 1796255232000
+  },
+  {
+   "key": "q997919-18-story-3jqjq8",
+   "firstQueuedAtMs": 1796255258000,
+   "playedAtMs": 1796255258000
+  },
+  {
+   "key": "q997919-20-story-2e9z6h",
+   "firstQueuedAtMs": 1796255358000,
+   "playedAtMs": 1796255358000
+  },
+  {
+   "key": "q997919-21-story-1fklw6q",
+   "firstQueuedAtMs": 1796255453000,
+   "playedAtMs": 1796255453000
+  },
+  {
+   "key": "q997919-22-story-hrqfor",
+   "firstQueuedAtMs": 1796255467000,
+   "playedAtMs": 1796255467000
+  },
+  {
+   "key": "q997919-23-story-1tuany6",
+   "firstQueuedAtMs": 1796255520000,
+   "playedAtMs": 1796255520000
+  },
+  {
+   "key": "q997919-24-story-t6y6re",
+   "firstQueuedAtMs": 1796255634000,
+   "playedAtMs": 1796255634000
+  },
+  {
+   "key": "q997919-25-story-iw9sds",
+   "firstQueuedAtMs": 1796255725000,
+   "playedAtMs": 1796255725000
+  },
+  {
+   "key": "q997919-26-story-1fiof94",
+   "firstQueuedAtMs": 1796255753000,
+   "playedAtMs": 1796255753000
+  },
+  {
+   "key": "q997919-27-story-11vy9jc",
+   "firstQueuedAtMs": 1796255788000,
+   "playedAtMs": 1796255788000
+  },
+  {
+   "key": "q997919-28-story-18zxe76",
+   "firstQueuedAtMs": 1796255805000,
+   "playedAtMs": 1796255805000
+  },
+  {
+   "key": "q997919-29-story-43mlm7",
+   "firstQueuedAtMs": 1796255840000,
+   "playedAtMs": 1796255840000
+  },
+  {
+   "key": "q997919-30-story-1d1jrsv",
+   "firstQueuedAtMs": 1796255933000,
+   "playedAtMs": 1796255933000
+  },
+  {
+   "key": "q997919-31-story-1ar0r10",
+   "firstQueuedAtMs": 1796255945000,
+   "playedAtMs": 1796255945000
   }
  ]
 }
