@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T06:52:49.481Z",
- "lastSyncBucket": 997932,
- "lastSyncCarryInSeconds": 9.800000000003365,
+ "updatedAt": "2026-12-03T07:05:27.340Z",
+ "lastSyncBucket": 997933,
+ "lastSyncCarryInSeconds": 3.410605131648481e-12,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -121999,6 +121999,341 @@
    "key": "q997932-42-story-1ar0r10",
    "firstQueuedAtMs": 1796279307000,
    "playedAtMs": 1796279307000
+  },
+  {
+   "key": "https://www.kjrh.com/life/food-and-drink/want-your-kids-to-eat-healthier-at-school-start-at-home-study-suggests",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/sen-josh-hawley-says-hes-considering-a-2028-presidential-run-after-midterm-results",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216906",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://themaneater.com/?p=138233",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.kcur.org/news/2026-12-02/kansas-city-interstate-670-closed-traffic-roy-blunt-luminary-park",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76069",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/03/nx-s1-6063350/cuba-sunken-cargo-ship",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "cdda808b-aff6-4950-86eb-4f4b70c06d03",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2602084-auto-draft/",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218192/kingdom-keys-3-keys-to-a-chiefs-victory-over-the-bills-in-week-12",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p5#a261203p5",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://bigthink.com/starts-with-a-bang/why-8-types-gluon/",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84159",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "32f7dfc6-96b4-487e-b629-65e92663c70c",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p4#a261203p4",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://www.kshb.com/politics/immigration/federal-agent-accused-of-picking-up-evidence-at-border-patrol-shooting-scene",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337749",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "TPGI8RR24U8I00",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "TPGI7XRKV2TX00",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "TPG2M6RKV2WD00",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "urn:latent-space:post:post_3f6c7668-1aca-4b50-8a16-799264f3565c",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://themaneater.com/?p=138230",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "681239065a838ce371cf4250",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "https://joost.blog/share-of-new/",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "63e474c9-3c08-41e0-a426-e0db61be5f71",
+   "firstQueuedAtMs": 1796279400000,
+   "playedAtMs": 1796279400000
+  },
+  {
+   "key": "q997933-2-story-11wqna5",
+   "firstQueuedAtMs": 1796279412000,
+   "playedAtMs": 1796279412000
+  },
+  {
+   "key": "q997933-3-story-1ar0r10",
+   "firstQueuedAtMs": 1796279428000,
+   "playedAtMs": 1796279428000
+  },
+  {
+   "key": "q997933-4-story-1692hm",
+   "firstQueuedAtMs": 1796279500000,
+   "playedAtMs": 1796279500000
+  },
+  {
+   "key": "q997933-5-story-igwj2r",
+   "firstQueuedAtMs": 1796279527000,
+   "playedAtMs": 1796279527000
+  },
+  {
+   "key": "q997933-6-story-19aj392",
+   "firstQueuedAtMs": 1796279550000,
+   "playedAtMs": 1796279550000
+  },
+  {
+   "key": "q997933-7-story-l9fvlq",
+   "firstQueuedAtMs": 1796279561000,
+   "playedAtMs": 1796279561000
+  },
+  {
+   "key": "q997933-8-story-kdwlru",
+   "firstQueuedAtMs": 1796279577000,
+   "playedAtMs": 1796279577000
+  },
+  {
+   "key": "q997933-9-story-1vu2irv",
+   "firstQueuedAtMs": 1796279600000,
+   "playedAtMs": 1796279600000
+  },
+  {
+   "key": "q997933-10-story-1te2k2w",
+   "firstQueuedAtMs": 1796279617000,
+   "playedAtMs": 1796279617000
+  },
+  {
+   "key": "q997933-11-story-as3w8s",
+   "firstQueuedAtMs": 1796279628000,
+   "playedAtMs": 1796279628000
+  },
+  {
+   "key": "q997933-12-story-1tuany6",
+   "firstQueuedAtMs": 1796279728000,
+   "playedAtMs": 1796279728000
+  },
+  {
+   "key": "q997933-13-story-ylqtlz",
+   "firstQueuedAtMs": 1796279842000,
+   "playedAtMs": 1796279842000
+  },
+  {
+   "key": "q997933-14-story-1du20r5",
+   "firstQueuedAtMs": 1796279860000,
+   "playedAtMs": 1796279860000
+  },
+  {
+   "key": "q997933-15-story-yg0dti",
+   "firstQueuedAtMs": 1796279876000,
+   "playedAtMs": 1796279876000
+  },
+  {
+   "key": "q997933-16-story-11xct89",
+   "firstQueuedAtMs": 1796279892000,
+   "playedAtMs": 1796279892000
+  },
+  {
+   "key": "q997933-17-story-1ctp822",
+   "firstQueuedAtMs": 1796279918000,
+   "playedAtMs": 1796279918000
+  },
+  {
+   "key": "q997933-18-story-1l5n4q2",
+   "firstQueuedAtMs": 1796279934000,
+   "playedAtMs": 1796279934000
+  },
+  {
+   "key": "q997933-19-story-hrpmpp",
+   "firstQueuedAtMs": 1796279947000,
+   "playedAtMs": 1796279947000
+  },
+  {
+   "key": "q997933-20-story-avbzhb",
+   "firstQueuedAtMs": 1796279975000,
+   "playedAtMs": 1796279975000
+  },
+  {
+   "key": "q997933-21-story-1t9t8ao",
+   "firstQueuedAtMs": 1796279988000,
+   "playedAtMs": 1796279988000
+  },
+  {
+   "key": "q997933-22-story-1mgcmac",
+   "firstQueuedAtMs": 1796280093000,
+   "playedAtMs": 1796280093000
+  },
+  {
+   "key": "q997933-23-story-lki4nk",
+   "firstQueuedAtMs": 1796280115000,
+   "playedAtMs": 1796280115000
+  },
+  {
+   "key": "q997933-24-story-1gjvl4m",
+   "firstQueuedAtMs": 1796280224000,
+   "playedAtMs": 1796280224000
+  },
+  {
+   "key": "q997933-25-story-1leucu9",
+   "firstQueuedAtMs": 1796280240000,
+   "playedAtMs": 1796280240000
+  },
+  {
+   "key": "q997933-26-story-1y1d08c",
+   "firstQueuedAtMs": 1796280270000,
+   "playedAtMs": 1796280270000
+  },
+  {
+   "key": "q997933-27-story-dzi5pg",
+   "firstQueuedAtMs": 1796280289000,
+   "playedAtMs": 1796280289000
+  },
+  {
+   "key": "q997933-28-story-xrngts",
+   "firstQueuedAtMs": 1796280410000,
+   "playedAtMs": 1796280410000
+  },
+  {
+   "key": "q997933-29-story-1q7s4ky",
+   "firstQueuedAtMs": 1796280436000,
+   "playedAtMs": 1796280436000
+  },
+  {
+   "key": "q997933-30-story-12ofluj",
+   "firstQueuedAtMs": 1796280547000,
+   "playedAtMs": 1796280547000
+  },
+  {
+   "key": "q997933-32-story-1h4rodx",
+   "firstQueuedAtMs": 1796280586000,
+   "playedAtMs": 1796280586000
+  },
+  {
+   "key": "q997933-33-story-wu9uj7",
+   "firstQueuedAtMs": 1796280603000,
+   "playedAtMs": 1796280603000
+  },
+  {
+   "key": "q997933-34-story-pr71m5",
+   "firstQueuedAtMs": 1796280708000,
+   "playedAtMs": 1796280708000
+  },
+  {
+   "key": "q997933-35-story-qyyk1o",
+   "firstQueuedAtMs": 1796280816000,
+   "playedAtMs": 1796280816000
+  },
+  {
+   "key": "q997933-36-story-1tkb297",
+   "firstQueuedAtMs": 1796280929000,
+   "playedAtMs": 1796280929000
+  },
+  {
+   "key": "q997933-37-story-14tj25g",
+   "firstQueuedAtMs": 1796281054000,
+   "playedAtMs": 1796281054000
+  },
+  {
+   "key": "q997933-38-story-1mwgh4t",
+   "firstQueuedAtMs": 1796281068000,
+   "playedAtMs": 1796281068000
+  },
+  {
+   "key": "q997933-39-story-10o302i",
+   "firstQueuedAtMs": 1796281073000,
+   "playedAtMs": 1796281073000
+  },
+  {
+   "key": "q997933-40-story-1bq10d7",
+   "firstQueuedAtMs": 1796281088000,
+   "playedAtMs": 1796281088000
+  },
+  {
+   "key": "q997933-41-story-loauki",
+   "firstQueuedAtMs": 1796281117000,
+   "playedAtMs": 1796281117000
+  },
+  {
+   "key": "q997933-42-story-1p9ueog",
+   "firstQueuedAtMs": 1796281175000,
+   "playedAtMs": 1796281175000
+  },
+  {
+   "key": "q997933-43-story-1km77a4",
+   "firstQueuedAtMs": 1796281190000,
+   "playedAtMs": 1796281190000
   }
  ]
 }
