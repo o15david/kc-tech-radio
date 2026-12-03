@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T14:51:56.192Z",
- "lastSyncBucket": 997948,
- "lastSyncCarryInSeconds": 64.00000000000409,
+ "updatedAt": "2026-12-03T15:18:34.855Z",
+ "lastSyncBucket": 997949,
+ "lastSyncCarryInSeconds": 12.200000000004138,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -127229,6 +127229,416 @@
    "key": "q997948-35-story-1yeslhj",
    "firstQueuedAtMs": 1796308161000,
    "playedAtMs": 1796308161000
+  },
+  {
+   "key": "108563121",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/us/politics/edward-taub-death-peta-monkeys.html",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://apnews.com/article/healthcare-access-costs-inflation-insurance-f81241a9fa36bfc0710d5c97c1c9908a",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108563256",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.grilled.media/feed-a-bee/",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://lobste.rs/s/2uwktl",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108563433",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "news715512542",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "news715512261",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108563353",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651976/el-nino-when-peak-how-long-last-new-meteorologist-predictions",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "ab4b672b-2743-452c-bed0-30ac88e6f582",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108562583",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048236",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048953",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://github.com/giovantenne/nixorium",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "news715509754",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "641831fd-7b05-4d4e-b162-7eef350b5753",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194275",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "WP-MKTW-0005380336",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108563358",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108563216",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "WP-MKTW-0005378290",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43598",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "0a50d95e-76ad-40bb-bf52-584d3e42aa52",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108560362",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.engadget.com/2331559/plaud-one-review/",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651799/meta-muse-design-apple-brainstrust",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182351",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652187/ford-recall-today-deadly-carbon-monoxide-fears-full-list-of-vehicles",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "b03cdee8-1144-4e91-a2fa-7e49a8b1a053",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://lobste.rs/s/fyhs2z",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "WP-MKTW-0005378023",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.restaurantdive.com/news/qdoba-doherty-rose-mid-atlantic-franchising-deal/876207/",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108562525",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.restaurantdive.com/news/grubhub-chicago-17-million-dollar-settlement/876218/",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://formalverification.fail/",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "108562884",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://fortune.com/?p=4653843",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "fab083b6-b00e-4ad3-bca3-a578ec13fb87",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "https://fortune.com/?p=4656011&showAdminBar=true",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "ca0e95cf-60ad-4390-bae5-b1729d467a85",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "news715505782",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "news715503312",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "news715499304",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "news715497388",
+   "firstQueuedAtMs": 1796308200000,
+   "playedAtMs": 1796308200000
+  },
+  {
+   "key": "q997949-2-story-1uq2r2g",
+   "firstQueuedAtMs": 1796308211000,
+   "playedAtMs": 1796308211000
+  },
+  {
+   "key": "q997949-3-story-1yeslhj",
+   "firstQueuedAtMs": 1796308240000,
+   "playedAtMs": 1796308240000
+  },
+  {
+   "key": "q997949-4-story-1hot8as",
+   "firstQueuedAtMs": 1796308334000,
+   "playedAtMs": 1796308334000
+  },
+  {
+   "key": "q997949-5-story-1wdy3x0",
+   "firstQueuedAtMs": 1796308442000,
+   "playedAtMs": 1796308442000
+  },
+  {
+   "key": "q997949-6-story-1qdzl6t",
+   "firstQueuedAtMs": 1796308459000,
+   "playedAtMs": 1796308459000
+  },
+  {
+   "key": "q997949-7-story-eaka8p",
+   "firstQueuedAtMs": 1796308565000,
+   "playedAtMs": 1796308565000
+  },
+  {
+   "key": "q997949-8-story-ixmz25",
+   "firstQueuedAtMs": 1796308592000,
+   "playedAtMs": 1796308592000
+  },
+  {
+   "key": "q997949-9-story-qvmz03",
+   "firstQueuedAtMs": 1796308614000,
+   "playedAtMs": 1796308614000
+  },
+  {
+   "key": "q997949-10-story-sv7qie",
+   "firstQueuedAtMs": 1796308717000,
+   "playedAtMs": 1796308717000
+  },
+  {
+   "key": "q997949-11-story-2qnsy6",
+   "firstQueuedAtMs": 1796308734000,
+   "playedAtMs": 1796308734000
+  },
+  {
+   "key": "q997949-12-story-1irtoiu",
+   "firstQueuedAtMs": 1796308757000,
+   "playedAtMs": 1796308757000
+  },
+  {
+   "key": "q997949-13-story-wy73cb",
+   "firstQueuedAtMs": 1796308868000,
+   "playedAtMs": 1796308868000
+  },
+  {
+   "key": "q997949-14-story-1jp1mu9",
+   "firstQueuedAtMs": 1796308966000,
+   "playedAtMs": 1796308966000
+  },
+  {
+   "key": "q997949-15-story-zrm60e",
+   "firstQueuedAtMs": 1796308986000,
+   "playedAtMs": 1796308986000
+  },
+  {
+   "key": "q997949-16-story-6jmw9v",
+   "firstQueuedAtMs": 1796309014000,
+   "playedAtMs": 1796309014000
+  },
+  {
+   "key": "q997949-17-story-1oztzox",
+   "firstQueuedAtMs": 1796309033000,
+   "playedAtMs": 1796309033000
+  },
+  {
+   "key": "q997949-18-story-4bvwmg",
+   "firstQueuedAtMs": 1796309137000,
+   "playedAtMs": 1796309137000
+  },
+  {
+   "key": "q997949-19-story-10fz8by",
+   "firstQueuedAtMs": 1796309147000,
+   "playedAtMs": 1796309147000
+  },
+  {
+   "key": "q997949-20-story-7izwx5",
+   "firstQueuedAtMs": 1796309179000,
+   "playedAtMs": 1796309179000
+  },
+  {
+   "key": "q997949-21-story-e64xu5",
+   "firstQueuedAtMs": 1796309187000,
+   "playedAtMs": 1796309187000
+  },
+  {
+   "key": "q997949-22-story-e0i224",
+   "firstQueuedAtMs": 1796309205000,
+   "playedAtMs": 1796309205000
+  },
+  {
+   "key": "q997949-23-story-1q4mzkc",
+   "firstQueuedAtMs": 1796309305000,
+   "playedAtMs": 1796309305000
+  },
+  {
+   "key": "q997949-25-story-2stkif",
+   "firstQueuedAtMs": 1796309432000,
+   "playedAtMs": 1796309432000
+  },
+  {
+   "key": "q997949-26-story-7rgsqi",
+   "firstQueuedAtMs": 1796309452000,
+   "playedAtMs": 1796309452000
+  },
+  {
+   "key": "q997949-27-story-1ewkltn",
+   "firstQueuedAtMs": 1796309552000,
+   "playedAtMs": 1796309552000
+  },
+  {
+   "key": "q997949-28-story-si9u2l",
+   "firstQueuedAtMs": 1796309664000,
+   "playedAtMs": 1796309664000
+  },
+  {
+   "key": "q997949-29-story-n2wxkm",
+   "firstQueuedAtMs": 1796309682000,
+   "playedAtMs": 1796309682000
+  },
+  {
+   "key": "q997949-30-story-1m5ojgt",
+   "firstQueuedAtMs": 1796309722000,
+   "playedAtMs": 1796309722000
+  },
+  {
+   "key": "q997949-31-story-7x3c8l",
+   "firstQueuedAtMs": 1796309737000,
+   "playedAtMs": 1796309737000
+  },
+  {
+   "key": "q997949-32-story-1g0nyy4",
+   "firstQueuedAtMs": 1796309860000,
+   "playedAtMs": 1796309860000
+  },
+  {
+   "key": "q997949-33-story-16vt71",
+   "firstQueuedAtMs": 1796309872000,
+   "playedAtMs": 1796309872000
+  },
+  {
+   "key": "q997949-34-story-8422q8",
+   "firstQueuedAtMs": 1796309898000,
+   "playedAtMs": 1796309898000
+  },
+  {
+   "key": "q997949-35-story-zbq4y",
+   "firstQueuedAtMs": 1796309922000,
+   "playedAtMs": 1796309922000
   }
  ]
 }
