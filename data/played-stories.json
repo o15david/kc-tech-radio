@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T20:20:59.578Z",
- "lastSyncBucket": 997959,
- "lastSyncCarryInSeconds": 68.2000000000046,
+ "updatedAt": "2026-12-03T20:35:44.436Z",
+ "lastSyncBucket": 997960,
+ "lastSyncCarryInSeconds": 6.400000000004638,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -130624,6 +130624,351 @@
    "key": "q997959-46-story-rskl8w",
    "firstQueuedAtMs": 1796327978000,
    "playedAtMs": 1796327978000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/when-worry-about-your-homes-foundation/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/livestock-management/creating-a-pig-disease-surveillance-system",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://corridorbusiness.com/?p=136832",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/economy/there-are-now-more-than-3000-billionaires-around-the-world-as-their-combined-wealth-hits-nearly-20-trillion",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797849",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "d8b3dd99-453d-4bbb-8925-a6e43f48c50e",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/family-dog-mistaken-wolf-was-shot-killed-skinned-owner-says/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.defensenews.com/news/2026/12/03/us-general-outlines-gaza-peacekeeping-deployment-of-500-troops/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/high-school-business-teacher-accused-distributing-cocaine-following-dea-investigation/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.ciodive.com/news/cybersecurity-experts-urge-calm-as-government-encryption-warnings-spark-con/876294/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://thehill.com/?p=6257871",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.inc.com/soren-kaplan/most-leaders-make-1-big-mistake-when-announcing-big-changes-fedexs-ceo-did-this-instead/91446673",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=323456",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://statescoop.com/?p=78598",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://github.com/veniallc/cell-llm",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845432",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049817",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "74604080",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "74604055",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://thehill.com/?p=6257867",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59438",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/donations-fund-local-career-services/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://thebeaconnews.org/?p=36619",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "TPHD5TKK3NY900",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138154",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "TPHJCSKIP3IE00",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049862",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/local-event-venue-blends-historic-charm-with-modern-elegance/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "108562584",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/give-gift-new-pajamas-this-holiday-season/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4446395",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/heartland-mens-chorus-don-we-now/",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://fortune.com/?p=4656488",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "https://reason.com/?p=8413991",
+   "firstQueuedAtMs": 1796328000000,
+   "playedAtMs": 1796328000000
+  },
+  {
+   "key": "q997960-2-story-14izegf",
+   "firstQueuedAtMs": 1796328012000,
+   "playedAtMs": 1796328012000
+  },
+  {
+   "key": "q997960-3-story-160ipnu",
+   "firstQueuedAtMs": 1796328048000,
+   "playedAtMs": 1796328048000
+  },
+  {
+   "key": "q997960-4-story-1ekdgtm",
+   "firstQueuedAtMs": 1796328065000,
+   "playedAtMs": 1796328065000
+  },
+  {
+   "key": "q997960-5-story-7iuosm",
+   "firstQueuedAtMs": 1796328080000,
+   "playedAtMs": 1796328080000
+  },
+  {
+   "key": "q997960-6-story-myapin",
+   "firstQueuedAtMs": 1796328097000,
+   "playedAtMs": 1796328097000
+  },
+  {
+   "key": "q997960-7-story-1rj05hp",
+   "firstQueuedAtMs": 1796328130000,
+   "playedAtMs": 1796328130000
+  },
+  {
+   "key": "q997960-8-story-1fwv0mi",
+   "firstQueuedAtMs": 1796328141000,
+   "playedAtMs": 1796328141000
+  },
+  {
+   "key": "q997960-9-story-1bxfrwu",
+   "firstQueuedAtMs": 1796328167000,
+   "playedAtMs": 1796328167000
+  },
+  {
+   "key": "q997960-10-story-1tjrzwa",
+   "firstQueuedAtMs": 1796328182000,
+   "playedAtMs": 1796328182000
+  },
+  {
+   "key": "q997960-11-story-1x7dhvq",
+   "firstQueuedAtMs": 1796328195000,
+   "playedAtMs": 1796328195000
+  },
+  {
+   "key": "q997960-12-story-mcc3pb",
+   "firstQueuedAtMs": 1796328290000,
+   "playedAtMs": 1796328290000
+  },
+  {
+   "key": "q997960-13-story-1txsvnb",
+   "firstQueuedAtMs": 1796328404000,
+   "playedAtMs": 1796328404000
+  },
+  {
+   "key": "q997960-14-story-mai75s",
+   "firstQueuedAtMs": 1796328519000,
+   "playedAtMs": 1796328519000
+  },
+  {
+   "key": "q997960-15-story-17omg1j",
+   "firstQueuedAtMs": 1796328530000,
+   "playedAtMs": 1796328530000
+  },
+  {
+   "key": "q997960-16-story-11n6x3k",
+   "firstQueuedAtMs": 1796328615000,
+   "playedAtMs": 1796328615000
+  },
+  {
+   "key": "q997960-17-story-ru17m8",
+   "firstQueuedAtMs": 1796328633000,
+   "playedAtMs": 1796328633000
+  },
+  {
+   "key": "q997960-18-story-1mlp5el",
+   "firstQueuedAtMs": 1796328691000,
+   "playedAtMs": 1796328691000
+  },
+  {
+   "key": "q997960-19-story-1ib1d6j",
+   "firstQueuedAtMs": 1796328791000,
+   "playedAtMs": 1796328791000
+  },
+  {
+   "key": "q997960-20-story-1t5sqgb",
+   "firstQueuedAtMs": 1796328812000,
+   "playedAtMs": 1796328812000
+  },
+  {
+   "key": "q997960-21-story-17eyqcl",
+   "firstQueuedAtMs": 1796328934000,
+   "playedAtMs": 1796328934000
+  },
+  {
+   "key": "q997960-22-story-155fzkb",
+   "firstQueuedAtMs": 1796328947000,
+   "playedAtMs": 1796328947000
+  },
+  {
+   "key": "q997960-23-story-1p0jir2",
+   "firstQueuedAtMs": 1796329049000,
+   "playedAtMs": 1796329049000
+  },
+  {
+   "key": "q997960-24-story-106e1xu",
+   "firstQueuedAtMs": 1796329081000,
+   "playedAtMs": 1796329081000
+  },
+  {
+   "key": "q997960-26-story-1jvsqzy",
+   "firstQueuedAtMs": 1796329212000,
+   "playedAtMs": 1796329212000
+  },
+  {
+   "key": "q997960-27-story-1cp9tki",
+   "firstQueuedAtMs": 1796329231000,
+   "playedAtMs": 1796329231000
+  },
+  {
+   "key": "q997960-28-story-sxk27y",
+   "firstQueuedAtMs": 1796329332000,
+   "playedAtMs": 1796329332000
+  },
+  {
+   "key": "q997960-29-story-1a4y9wb",
+   "firstQueuedAtMs": 1796329431000,
+   "playedAtMs": 1796329431000
+  },
+  {
+   "key": "q997960-30-story-ihoven",
+   "firstQueuedAtMs": 1796329444000,
+   "playedAtMs": 1796329444000
+  },
+  {
+   "key": "q997960-31-story-1lpqzu9",
+   "firstQueuedAtMs": 1796329457000,
+   "playedAtMs": 1796329457000
+  },
+  {
+   "key": "q997960-32-story-eo9f47",
+   "firstQueuedAtMs": 1796329532000,
+   "playedAtMs": 1796329532000
+  },
+  {
+   "key": "q997960-33-story-1jztf3e",
+   "firstQueuedAtMs": 1796329550000,
+   "playedAtMs": 1796329550000
+  },
+  {
+   "key": "q997960-34-story-1rzqalf",
+   "firstQueuedAtMs": 1796329595000,
+   "playedAtMs": 1796329595000
+  },
+  {
+   "key": "q997960-35-story-dwvtk6",
+   "firstQueuedAtMs": 1796329708000,
+   "playedAtMs": 1796329708000
   }
  ]
 }
