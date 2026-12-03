@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T07:05:27.340Z",
- "lastSyncBucket": 997933,
- "lastSyncCarryInSeconds": 3.410605131648481e-12,
+ "updatedAt": "2026-12-03T07:40:24.301Z",
+ "lastSyncBucket": 997934,
+ "lastSyncCarryInSeconds": 20.200000000003456,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -122334,6 +122334,406 @@
    "key": "q997933-43-story-1km77a4",
    "firstQueuedAtMs": 1796281190000,
    "playedAtMs": 1796281190000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=75703",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122239",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=320327",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://abcnews.com/Politics/appeals-court-clears-nidal-hasan-execution/story?id=138615379",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122228",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/2026/11/18/uncategorized/h1-shop-with-cop-programs-seeks-donations-n-gt-h1/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.kshb.com/life/recalls/kind-recalls-oats-honey-granola-over-undeclared-peanuts",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p6#a261203p6",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "TPGK9HVTTCZT00",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://science.nasa.gov/?p=1529710",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://thehill.com/?p=6255640",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "TPGIB4KGZAJL00",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76084",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3198526",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/duffy-says-better-oversight-of-contractors-needed-to-prevent-air-traffic-control-system-disruptions",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "TPGJGPKGZAIR00",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://jiga.io/about-us/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651577/candle-making-running-a-bb-how-hallmark-jobs-warp-our-sense-of-work",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://thehill.com/?p=6255627",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3198649",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322348",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254332",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2334008/bmw-alpina-xb7-teaser-big-kidney-grilles/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.inc.com/olivia-bria/mcdonalds-pokemon-happy-meal-reseller-market/91445502",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805912",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.inc.com/stephanie-davis/michael-caine-john-wayne-startup-founders/91445526",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254151",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164994",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/willful-blindness-lawmakers-accuse-huang-of-not-taking-national-security-seriously",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122202",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218156/chiefs-bills-madden-simulation-week-12-happy-thanksgiving",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.inc.com/aaron-mok/warren-buffett-bet-billions-on-the-ai-boom-but-he-still-trusted-1-person-more-than-any-machine/91445516",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.nextgov.com/policy/2026/12/house-sends-sweeping-permitting-reform-bill-trump/417517/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.jalopnik.com/2333932/max-verstappen-rolex-24-daytona/",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651614/the-nyc-mayors-office-just-named-its-first-ever-artist-in-residence-mona-chalabi",
+   "firstQueuedAtMs": 1796281200000,
+   "playedAtMs": 1796281200000
+  },
+  {
+   "key": "q997934-2-story-1l5n4q2",
+   "firstQueuedAtMs": 1796281216000,
+   "playedAtMs": 1796281216000
+  },
+  {
+   "key": "q997934-3-story-1qsvref",
+   "firstQueuedAtMs": 1796281229000,
+   "playedAtMs": 1796281229000
+  },
+  {
+   "key": "q997934-4-story-uamfq1",
+   "firstQueuedAtMs": 1796281308000,
+   "playedAtMs": 1796281308000
+  },
+  {
+   "key": "q997934-5-story-a9z96u",
+   "firstQueuedAtMs": 1796281327000,
+   "playedAtMs": 1796281327000
+  },
+  {
+   "key": "q997934-6-story-hrpmpp",
+   "firstQueuedAtMs": 1796281343000,
+   "playedAtMs": 1796281343000
+  },
+  {
+   "key": "q997934-7-story-1t9t8ao",
+   "firstQueuedAtMs": 1796281371000,
+   "playedAtMs": 1796281371000
+  },
+  {
+   "key": "q997934-8-story-1agcakj",
+   "firstQueuedAtMs": 1796281476000,
+   "playedAtMs": 1796281476000
+  },
+  {
+   "key": "q997934-9-story-1gjvl4m",
+   "firstQueuedAtMs": 1796281504000,
+   "playedAtMs": 1796281504000
+  },
+  {
+   "key": "q997934-10-story-1leucu9",
+   "firstQueuedAtMs": 1796281520000,
+   "playedAtMs": 1796281520000
+  },
+  {
+   "key": "q997934-11-story-dzi5pg",
+   "firstQueuedAtMs": 1796281550000,
+   "playedAtMs": 1796281550000
+  },
+  {
+   "key": "q997934-12-story-avbzhb",
+   "firstQueuedAtMs": 1796281671000,
+   "playedAtMs": 1796281671000
+  },
+  {
+   "key": "q997934-13-story-8rhxjg",
+   "firstQueuedAtMs": 1796281684000,
+   "playedAtMs": 1796281684000
+  },
+  {
+   "key": "q997934-14-story-o2f5e7",
+   "firstQueuedAtMs": 1796281796000,
+   "playedAtMs": 1796281796000
+  },
+  {
+   "key": "q997934-15-story-xrngts",
+   "firstQueuedAtMs": 1796281808000,
+   "playedAtMs": 1796281808000
+  },
+  {
+   "key": "q997934-16-story-1q7s4ky",
+   "firstQueuedAtMs": 1796281834000,
+   "playedAtMs": 1796281834000
+  },
+  {
+   "key": "q997934-17-story-1y1d08c",
+   "firstQueuedAtMs": 1796281945000,
+   "playedAtMs": 1796281945000
+  },
+  {
+   "key": "q997934-18-story-z4qmbm",
+   "firstQueuedAtMs": 1796281964000,
+   "playedAtMs": 1796281964000
+  },
+  {
+   "key": "q997934-19-story-1h4rodx",
+   "firstQueuedAtMs": 1796281990000,
+   "playedAtMs": 1796281990000
+  },
+  {
+   "key": "q997934-20-story-wu9uj7",
+   "firstQueuedAtMs": 1796282007000,
+   "playedAtMs": 1796282007000
+  },
+  {
+   "key": "q997934-21-story-1pslfmq",
+   "firstQueuedAtMs": 1796282112000,
+   "playedAtMs": 1796282112000
+  },
+  {
+   "key": "q997934-22-story-qyyk1o",
+   "firstQueuedAtMs": 1796282129000,
+   "playedAtMs": 1796282129000
+  },
+  {
+   "key": "q997934-23-story-12ofluj",
+   "firstQueuedAtMs": 1796282242000,
+   "playedAtMs": 1796282242000
+  },
+  {
+   "key": "q997934-24-story-vfj556",
+   "firstQueuedAtMs": 1796282266000,
+   "playedAtMs": 1796282266000
+  },
+  {
+   "key": "q997934-25-story-1cbeouv",
+   "firstQueuedAtMs": 1796282286000,
+   "playedAtMs": 1796282286000
+  },
+  {
+   "key": "q997934-27-story-14tj25g",
+   "firstQueuedAtMs": 1796282414000,
+   "playedAtMs": 1796282414000
+  },
+  {
+   "key": "q997934-28-story-1mwgh4t",
+   "firstQueuedAtMs": 1796282428000,
+   "playedAtMs": 1796282428000
+  },
+  {
+   "key": "q997934-29-story-10o302i",
+   "firstQueuedAtMs": 1796282433000,
+   "playedAtMs": 1796282433000
+  },
+  {
+   "key": "q997934-30-story-loauki",
+   "firstQueuedAtMs": 1796282448000,
+   "playedAtMs": 1796282448000
+  },
+  {
+   "key": "q997934-31-story-pwbzwx",
+   "firstQueuedAtMs": 1796282506000,
+   "playedAtMs": 1796282506000
+  },
+  {
+   "key": "q997934-32-story-1p9ueog",
+   "firstQueuedAtMs": 1796282523000,
+   "playedAtMs": 1796282523000
+  },
+  {
+   "key": "q997934-33-story-1km77a4",
+   "firstQueuedAtMs": 1796282538000,
+   "playedAtMs": 1796282538000
+  },
+  {
+   "key": "q997934-34-story-gllc5o",
+   "firstQueuedAtMs": 1796282560000,
+   "playedAtMs": 1796282560000
+  },
+  {
+   "key": "q997934-35-story-5apird",
+   "firstQueuedAtMs": 1796282575000,
+   "playedAtMs": 1796282575000
+  },
+  {
+   "key": "q997934-36-story-efefyk",
+   "firstQueuedAtMs": 1796282594000,
+   "playedAtMs": 1796282594000
+  },
+  {
+   "key": "q997934-37-story-4659d8",
+   "firstQueuedAtMs": 1796282681000,
+   "playedAtMs": 1796282681000
+  },
+  {
+   "key": "q997934-38-story-1bq10d7",
+   "firstQueuedAtMs": 1796282699000,
+   "playedAtMs": 1796282699000
+  },
+  {
+   "key": "q997934-39-story-sr2gap",
+   "firstQueuedAtMs": 1796282728000,
+   "playedAtMs": 1796282728000
+  },
+  {
+   "key": "q997934-40-story-7fo4xt",
+   "firstQueuedAtMs": 1796282743000,
+   "playedAtMs": 1796282743000
+  },
+  {
+   "key": "q997934-41-story-1bkatje",
+   "firstQueuedAtMs": 1796282850000,
+   "playedAtMs": 1796282850000
+  },
+  {
+   "key": "q997934-42-story-v81m7h",
+   "firstQueuedAtMs": 1796282858000,
+   "playedAtMs": 1796282858000
+  },
+  {
+   "key": "q997934-43-story-1cnr7l9",
+   "firstQueuedAtMs": 1796282984000,
+   "playedAtMs": 1796282984000
+  },
+  {
+   "key": "q997934-44-story-s137ri",
+   "firstQueuedAtMs": 1796282999000,
+   "playedAtMs": 1796282999000
   }
  ]
 }
