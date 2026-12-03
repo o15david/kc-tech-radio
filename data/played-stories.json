@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T04:51:26.964Z",
- "lastSyncBucket": 997928,
- "lastSyncCarryInSeconds": 99.00000000000318,
+ "updatedAt": "2026-12-03T05:06:12.148Z",
+ "lastSyncBucket": 997929,
+ "lastSyncCarryInSeconds": 105.20000000000323,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -120619,6 +120619,336 @@
    "key": "q997928-36-story-bxbppv",
    "firstQueuedAtMs": 1796272100000,
    "playedAtMs": 1796272100000
+  },
+  {
+   "key": "74595900",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254778",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://thehill.com/?p=6255763",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194547",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.kshb.com/life/food-and-drink/america-is-running-out-of-uncrustables",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "TPF9XJT96OSJ00",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314179",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "ec56f9d6-0522-4aab-b389-1f2a8e5bb5e3",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p53#a261202p53",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254759",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "484917a3-17d9-47d6-b802-3faf67c0ade3",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "TPGCV2R24U8K00",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "TPGASUN3N08W00",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "c0c906db-7f5d-4cdf-9fbb-980359e3d7f1",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "TPGCQRR24U8100",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387304",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "TPGCPXR24U8500",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314169",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "55f4d4d4-a2d8-4a05-a315-e4fc4917199b",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/wyandotte-county/kck-man-trapped-by-storm-tree-getting-new-home-45k-still-needed",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314012",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216932",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=341094",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254652",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91799",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://electrek.co/?p=498167",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216806",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/2/datasette/",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "71414bec-f2da-4cab-b0fb-33d9bf8bc558",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/downtown-kansas-city-workers-residents-brace-for-nearly-2-years-of-delays-due-to-i-670-closure",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://news.berkeley.edu/?p=143111",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/a-supernovas-first-flash-lights-up-its-complex-surroundings",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650717/the-relief-you-felt-when-outlook-went-down-has-a-name",
+   "firstQueuedAtMs": 1796272200000,
+   "playedAtMs": 1796272200000
+  },
+  {
+   "key": "q997929-2-story-1ddao9g",
+   "firstQueuedAtMs": 1796272215000,
+   "playedAtMs": 1796272215000
+  },
+  {
+   "key": "q997929-3-story-11adgq8",
+   "firstQueuedAtMs": 1796272248000,
+   "playedAtMs": 1796272248000
+  },
+  {
+   "key": "q997929-4-story-1blmzba",
+   "firstQueuedAtMs": 1796272355000,
+   "playedAtMs": 1796272355000
+  },
+  {
+   "key": "q997929-5-story-1th9170",
+   "firstQueuedAtMs": 1796272373000,
+   "playedAtMs": 1796272373000
+  },
+  {
+   "key": "q997929-6-story-1yv1ral",
+   "firstQueuedAtMs": 1796272391000,
+   "playedAtMs": 1796272391000
+  },
+  {
+   "key": "q997929-7-story-lxkrd5",
+   "firstQueuedAtMs": 1796272414000,
+   "playedAtMs": 1796272414000
+  },
+  {
+   "key": "q997929-8-story-18ctbhk",
+   "firstQueuedAtMs": 1796272434000,
+   "playedAtMs": 1796272434000
+  },
+  {
+   "key": "q997929-9-story-cgvnqd",
+   "firstQueuedAtMs": 1796272457000,
+   "playedAtMs": 1796272457000
+  },
+  {
+   "key": "q997929-10-story-i0k76l",
+   "firstQueuedAtMs": 1796272490000,
+   "playedAtMs": 1796272490000
+  },
+  {
+   "key": "q997929-11-story-nxcz9j",
+   "firstQueuedAtMs": 1796272505000,
+   "playedAtMs": 1796272505000
+  },
+  {
+   "key": "q997929-12-story-9y8ua5",
+   "firstQueuedAtMs": 1796272522000,
+   "playedAtMs": 1796272522000
+  },
+  {
+   "key": "q997929-13-story-vpatah",
+   "firstQueuedAtMs": 1796272629000,
+   "playedAtMs": 1796272629000
+  },
+  {
+   "key": "q997929-14-story-1r39fzz",
+   "firstQueuedAtMs": 1796272655000,
+   "playedAtMs": 1796272655000
+  },
+  {
+   "key": "q997929-15-story-1ptvii5",
+   "firstQueuedAtMs": 1796272678000,
+   "playedAtMs": 1796272678000
+  },
+  {
+   "key": "q997929-16-story-1yrftb8",
+   "firstQueuedAtMs": 1796272758000,
+   "playedAtMs": 1796272758000
+  },
+  {
+   "key": "q997929-17-story-4ubxwq",
+   "firstQueuedAtMs": 1796272844000,
+   "playedAtMs": 1796272844000
+  },
+  {
+   "key": "q997929-18-story-ywuir2",
+   "firstQueuedAtMs": 1796272970000,
+   "playedAtMs": 1796272970000
+  },
+  {
+   "key": "q997929-19-story-1bpnxlk",
+   "firstQueuedAtMs": 1796272989000,
+   "playedAtMs": 1796272989000
+  },
+  {
+   "key": "q997929-20-story-rf3ag5",
+   "firstQueuedAtMs": 1796273092000,
+   "playedAtMs": 1796273092000
+  },
+  {
+   "key": "q997929-21-story-zcwpc6",
+   "firstQueuedAtMs": 1796273121000,
+   "playedAtMs": 1796273121000
+  },
+  {
+   "key": "q997929-22-story-15pnyxl",
+   "firstQueuedAtMs": 1796273159000,
+   "playedAtMs": 1796273159000
+  },
+  {
+   "key": "q997929-23-story-2avrd3",
+   "firstQueuedAtMs": 1796273292000,
+   "playedAtMs": 1796273292000
+  },
+  {
+   "key": "q997929-24-story-8zla0l",
+   "firstQueuedAtMs": 1796273320000,
+   "playedAtMs": 1796273320000
+  },
+  {
+   "key": "q997929-26-story-1nl7ow2",
+   "firstQueuedAtMs": 1796273374000,
+   "playedAtMs": 1796273374000
+  },
+  {
+   "key": "q997929-27-story-ms6x5x",
+   "firstQueuedAtMs": 1796273449000,
+   "playedAtMs": 1796273449000
+  },
+  {
+   "key": "q997929-28-story-18m16jt",
+   "firstQueuedAtMs": 1796273568000,
+   "playedAtMs": 1796273568000
+  },
+  {
+   "key": "q997929-29-story-t1my0z",
+   "firstQueuedAtMs": 1796273583000,
+   "playedAtMs": 1796273583000
+  },
+  {
+   "key": "q997929-30-story-mb5qv0",
+   "firstQueuedAtMs": 1796273605000,
+   "playedAtMs": 1796273605000
+  },
+  {
+   "key": "q997929-31-story-1u8q0cx",
+   "firstQueuedAtMs": 1796273630000,
+   "playedAtMs": 1796273630000
+  },
+  {
+   "key": "q997929-32-story-14qxn1h",
+   "firstQueuedAtMs": 1796273658000,
+   "playedAtMs": 1796273658000
+  },
+  {
+   "key": "q997929-33-story-1gtl643",
+   "firstQueuedAtMs": 1796273766000,
+   "playedAtMs": 1796273766000
+  },
+  {
+   "key": "q997929-34-story-mkj4o4",
+   "firstQueuedAtMs": 1796273793000,
+   "playedAtMs": 1796273793000
   }
  ]
 }
