@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T03:51:07.173Z",
- "lastSyncBucket": 997926,
- "lastSyncCarryInSeconds": 17.600000000003092,
+ "updatedAt": "2026-12-03T04:06:15.761Z",
+ "lastSyncBucket": 997927,
+ "lastSyncCarryInSeconds": 5.800000000003138,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -119879,6 +119879,416 @@
    "key": "https://news.harvard.edu/gazette/?p=435869",
    "firstQueuedAtMs": 1796266800000,
    "playedAtMs": 1796266800000
+  },
+  {
+   "key": "https://arkansasadvocate.com/?post_type=republished&p=31322",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/motorcyclist-killed-after-hitting-median-longview-road-roundabout/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/fact-finders-can-business-charge-you-extra-paying-with-debit-card/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.thefp.com/p/how-warren-buffett-changed-my-life",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "74595451",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.nbcnews.com/world/united-kingdom/prince-harry-meghan-are-denied-special-police-protection-rcna612511",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://kcsoccerjournal.com/?p=8875",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "108563090",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://lobste.rs/s/cytisv",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.nasa.gov/?p=1069584",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4461800",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "74592865",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "TheNextWeb=f76563954d408a6ba732106941fe0003",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/federal-disaster-funding-approved-wyandotte-county-commission-weighs-property-tax-policy/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.newcomer.co/p/scoop-khosla-ventures-to-back-uk",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138021",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "108562684",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "108562461",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/xi-and-kim-agree-to-deepen-cooperation-between-china-and-north-korea",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://openai.com/business/customer-stories/leave-a-nest",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "TheNextWeb=3e87b287c8f765413d22ba9973d12656",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138019",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.openssh.org/pq.html",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194440",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "TheNextWeb=9766844869c99fa45d1e3fbe085c8c9e",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "6b0da3b0d67f7187a57343c2",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "TheNextWeb=a35bc5205c1f56192b7a7af167c753fb",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "6b105225da98e6a4105bb98b",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194421",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138016",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194437",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048977",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "nn_ath_newschoollunchchanges_261202",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/technology/jensen-huang-nvidia-gtc-conference.html",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048776",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/johnson-county-consider-early-agreement-proposed-halo-ridge-arena-olathe/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://github.com/finiteloop/truss",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "TheNextWeb=4e610f0e8a64fc505478359080d76c23",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/modot-construction-project-affect-busy-springfield-street/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://jonchurch.com/npm-global-trend/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://codeberg.org/ziglang/zig/pulls/37793",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "TheNextWeb=e0a885f1e01321ea585586aef586d082",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/justice-department/judge-grills-doj-official-misconduct-claims-failed-caseagainst-ice-pro-rcna612401",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://8e9f.github.io/amber_eye/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194420",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "108562484",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.engadget.com/2333839/sony-has-integrated-newfangled-walkman-tech-into-its-latest-external-dac/",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1048879",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.nasa.gov/?post_type=image-article&p=1069279",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+   "firstQueuedAtMs": 1796268600000,
+   "playedAtMs": 1796268600000
+  },
+  {
+   "key": "q997927-2-story-386p0k",
+   "firstQueuedAtMs": 1796268615000,
+   "playedAtMs": 1796268615000
+  },
+  {
+   "key": "q997927-3-story-1hsp53b",
+   "firstQueuedAtMs": 1796268713000,
+   "playedAtMs": 1796268713000
+  },
+  {
+   "key": "q997927-4-story-17jzmp3",
+   "firstQueuedAtMs": 1796268719000,
+   "playedAtMs": 1796268719000
+  },
+  {
+   "key": "q997927-5-story-usw7fr",
+   "firstQueuedAtMs": 1796268740000,
+   "playedAtMs": 1796268740000
+  },
+  {
+   "key": "q997927-6-story-f6to6q",
+   "firstQueuedAtMs": 1796268755000,
+   "playedAtMs": 1796268755000
+  },
+  {
+   "key": "q997927-7-story-35jl96",
+   "firstQueuedAtMs": 1796268877000,
+   "playedAtMs": 1796268877000
+  },
+  {
+   "key": "q997927-8-story-1refm27",
+   "firstQueuedAtMs": 1796268992000,
+   "playedAtMs": 1796268992000
+  },
+  {
+   "key": "q997927-9-story-1th9170",
+   "firstQueuedAtMs": 1796269005000,
+   "playedAtMs": 1796269005000
+  },
+  {
+   "key": "q997927-10-story-1b94nan",
+   "firstQueuedAtMs": 1796269023000,
+   "playedAtMs": 1796269023000
+  },
+  {
+   "key": "q997927-11-story-ht3tmn",
+   "firstQueuedAtMs": 1796269128000,
+   "playedAtMs": 1796269128000
+  },
+  {
+   "key": "q997927-12-story-9y8ua5",
+   "firstQueuedAtMs": 1796269231000,
+   "playedAtMs": 1796269231000
+  },
+  {
+   "key": "q997927-13-story-wq45uf",
+   "firstQueuedAtMs": 1796269338000,
+   "playedAtMs": 1796269338000
+  },
+  {
+   "key": "q997927-14-story-4ubxwq",
+   "firstQueuedAtMs": 1796269362000,
+   "playedAtMs": 1796269362000
+  },
+  {
+   "key": "q997927-15-story-vmevwe",
+   "firstQueuedAtMs": 1796269488000,
+   "playedAtMs": 1796269488000
+  },
+  {
+   "key": "q997927-16-story-1ptvii5",
+   "firstQueuedAtMs": 1796269586000,
+   "playedAtMs": 1796269586000
+  },
+  {
+   "key": "q997927-17-story-1yrftb8",
+   "firstQueuedAtMs": 1796269666000,
+   "playedAtMs": 1796269666000
+  },
+  {
+   "key": "q997927-19-story-1bpnxlk",
+   "firstQueuedAtMs": 1796269769000,
+   "playedAtMs": 1796269769000
+  },
+  {
+   "key": "q997927-20-story-1s60nq2",
+   "firstQueuedAtMs": 1796269872000,
+   "playedAtMs": 1796269872000
+  },
+  {
+   "key": "q997927-21-story-zcwpc6",
+   "firstQueuedAtMs": 1796269900000,
+   "playedAtMs": 1796269900000
+  },
+  {
+   "key": "q997927-22-story-b2el3k",
+   "firstQueuedAtMs": 1796269938000,
+   "playedAtMs": 1796269938000
+  },
+  {
+   "key": "q997927-23-story-15pnyxl",
+   "firstQueuedAtMs": 1796269953000,
+   "playedAtMs": 1796269953000
+  },
+  {
+   "key": "q997927-24-story-1pajuns",
+   "firstQueuedAtMs": 1796270086000,
+   "playedAtMs": 1796270086000
+  },
+  {
+   "key": "q997927-25-story-yrxshv",
+   "firstQueuedAtMs": 1796270101000,
+   "playedAtMs": 1796270101000
+  },
+  {
+   "key": "q997927-26-story-ms6x5x",
+   "firstQueuedAtMs": 1796270118000,
+   "playedAtMs": 1796270118000
+  },
+  {
+   "key": "q997927-27-story-vpatah",
+   "firstQueuedAtMs": 1796270237000,
+   "playedAtMs": 1796270237000
+  },
+  {
+   "key": "q997927-28-story-8zla0l",
+   "firstQueuedAtMs": 1796270263000,
+   "playedAtMs": 1796270263000
+  },
+  {
+   "key": "q997927-29-story-t1my0z",
+   "firstQueuedAtMs": 1796270305000,
+   "playedAtMs": 1796270305000
+  },
+  {
+   "key": "q997927-30-story-126tew",
+   "firstQueuedAtMs": 1796270327000,
+   "playedAtMs": 1796270327000
+  },
+  {
+   "key": "q997927-31-story-yjh3vb",
+   "firstQueuedAtMs": 1796270340000,
+   "playedAtMs": 1796270340000
+  },
+  {
+   "key": "q997927-32-story-1nl7ow2",
+   "firstQueuedAtMs": 1796270359000,
+   "playedAtMs": 1796270359000
   }
  ]
 }
