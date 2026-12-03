@@ -59,6 +59,13 @@ export async function GET() {
     // (lib/language.js, applied in lib/ingest.js). Reported on every
     // response so the filter's work is measured, not asserted.
     languageFilter: pool.languageFilter || null,
+    // No-cartoons gate observability (David, Dec 2, 2026): how many
+    // items the last accepted refresh dropped as cartoons or comic
+    // strips (lib/cartoons.js, applied in lib/ingest.js). Reported
+    // on every response so the filter's work is measured, not
+    // asserted. A healthy refresh on a wire carrying New
+    // Scientist's weekly cartoons reads nonzero.
+    cartoonFilter: pool.cartoonFilter || null,
     // Performances date gate (David, Nov 24, 2026): ingest-side drops
     // from the performances feed (unverifiable dates, already-ended
     // runs) plus the queue-build drop count for listings whose run
