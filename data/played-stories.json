@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T22:27:02.901Z",
- "lastSyncBucket": 997963,
- "lastSyncCarryInSeconds": 12.000000000004775,
+ "updatedAt": "2026-12-03T22:37:29.750Z",
+ "lastSyncBucket": 997964,
+ "lastSyncCarryInSeconds": 48.20000000000482,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -132164,6 +132164,386 @@
    "key": "q997963-42-story-ry4eby",
    "firstQueuedAtMs": 1796335087000,
    "playedAtMs": 1796335087000
+  },
+  {
+   "key": "https://littlevillagemag.com/?p=543930",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/teen-accused-sexually-assaulting-children-while-playing-hide-and-seek-house/",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://wisconsinexaminer.com/?post_type=republished&p=49225",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "74588612",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138187",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "TPHQCGKGIFQO00",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "3242af32-9c56-4248-b69e-9aebb6fcd429",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "WP-MKTW-0005380832",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/bushnell-distribution-center-closing-olathe-location-73-jobs-affected",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=116936",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.highereddive.com/news/university-of-arkansas-system-board-green-lights-merger-plans-with-national/876351/",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "TPHO4GKK3NY900",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "74604627",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194990",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://electrek.co/?p=498542",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/trump-signs-63-pardons-and-commutations-including-those-for-drug-charges",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/style/jensen-huang-congress-jackets.html",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "news715530541",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "news715538705",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "news715539841",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.highereddive.com/news/fitch-moodys-issue-gloomy-forecasts-for-higher-ed-in-2027/876349/",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "9QaKBp3XG5GFW46UtwqNpX",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://reason.com/?p=8414057",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845442",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255633",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/health/3-things-to-know-about-ultraprocessed-food",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.kshb.com/life/holidays-and-celebrations/trump-to-light-the-national-christmas-tree-celebrating-a-washington-holiday-tradition",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194893",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "news715538041",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255664",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283825",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "d4b4846d-20c5-4950-95cc-833178fb1b16",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255657",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.nextgov.com/people/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417554/",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217732",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "https://fortune.com/?p=4656842&showAdminBar=true",
+   "firstQueuedAtMs": 1796335200000,
+   "playedAtMs": 1796335200000
+  },
+  {
+   "key": "q997964-2-story-hp9uio",
+   "firstQueuedAtMs": 1796335214000,
+   "playedAtMs": 1796335214000
+  },
+  {
+   "key": "q997964-3-story-10en3bl",
+   "firstQueuedAtMs": 1796335238000,
+   "playedAtMs": 1796335238000
+  },
+  {
+   "key": "q997964-4-story-1mha0q4",
+   "firstQueuedAtMs": 1796335307000,
+   "playedAtMs": 1796335307000
+  },
+  {
+   "key": "q997964-5-story-1jnbdis",
+   "firstQueuedAtMs": 1796335326000,
+   "playedAtMs": 1796335326000
+  },
+  {
+   "key": "q997964-6-story-l59e04",
+   "firstQueuedAtMs": 1796335341000,
+   "playedAtMs": 1796335341000
+  },
+  {
+   "key": "q997964-7-story-1r2lphq",
+   "firstQueuedAtMs": 1796335420000,
+   "playedAtMs": 1796335420000
+  },
+  {
+   "key": "q997964-8-story-1rnmi7i",
+   "firstQueuedAtMs": 1796335440000,
+   "playedAtMs": 1796335440000
+  },
+  {
+   "key": "q997964-9-story-8cz2xq",
+   "firstQueuedAtMs": 1796335548000,
+   "playedAtMs": 1796335548000
+  },
+  {
+   "key": "q997964-10-story-1n8zz4f",
+   "firstQueuedAtMs": 1796335611000,
+   "playedAtMs": 1796335611000
+  },
+  {
+   "key": "q997964-11-story-1dibyil",
+   "firstQueuedAtMs": 1796335630000,
+   "playedAtMs": 1796335630000
+  },
+  {
+   "key": "q997964-12-story-y0hbzd",
+   "firstQueuedAtMs": 1796335677000,
+   "playedAtMs": 1796335677000
+  },
+  {
+   "key": "q997964-13-story-2qpe4h",
+   "firstQueuedAtMs": 1796335769000,
+   "playedAtMs": 1796335769000
+  },
+  {
+   "key": "q997964-14-story-17hu50e",
+   "firstQueuedAtMs": 1796335867000,
+   "playedAtMs": 1796335867000
+  },
+  {
+   "key": "q997964-15-story-1nitqk6",
+   "firstQueuedAtMs": 1796335883000,
+   "playedAtMs": 1796335883000
+  },
+  {
+   "key": "q997964-16-story-q0iuyw",
+   "firstQueuedAtMs": 1796335907000,
+   "playedAtMs": 1796335907000
+  },
+  {
+   "key": "q997964-17-story-k9tiko",
+   "firstQueuedAtMs": 1796335942000,
+   "playedAtMs": 1796335942000
+  },
+  {
+   "key": "q997964-18-story-a3q30l",
+   "firstQueuedAtMs": 1796335964000,
+   "playedAtMs": 1796335964000
+  },
+  {
+   "key": "q997964-19-story-avw3wi",
+   "firstQueuedAtMs": 1796336011000,
+   "playedAtMs": 1796336011000
+  },
+  {
+   "key": "q997964-20-story-1v0q2vh",
+   "firstQueuedAtMs": 1796336039000,
+   "playedAtMs": 1796336039000
+  },
+  {
+   "key": "q997964-21-story-13z42of",
+   "firstQueuedAtMs": 1796336072000,
+   "playedAtMs": 1796336072000
+  },
+  {
+   "key": "q997964-22-story-bssr4u",
+   "firstQueuedAtMs": 1796336155000,
+   "playedAtMs": 1796336155000
+  },
+  {
+   "key": "q997964-23-story-1r4dzdj",
+   "firstQueuedAtMs": 1796336186000,
+   "playedAtMs": 1796336186000
+  },
+  {
+   "key": "q997964-24-story-131zjcy",
+   "firstQueuedAtMs": 1796336205000,
+   "playedAtMs": 1796336205000
+  },
+  {
+   "key": "q997964-25-story-kjw9rm",
+   "firstQueuedAtMs": 1796336297000,
+   "playedAtMs": 1796336297000
+  },
+  {
+   "key": "q997964-26-story-p9w9k6",
+   "firstQueuedAtMs": 1796336316000,
+   "playedAtMs": 1796336316000
+  },
+  {
+   "key": "q997964-27-story-cksswd",
+   "firstQueuedAtMs": 1796336331000,
+   "playedAtMs": 1796336331000
+  },
+  {
+   "key": "q997964-29-story-1icea5q",
+   "firstQueuedAtMs": 1796336360000,
+   "playedAtMs": 1796336360000
+  },
+  {
+   "key": "q997964-30-story-150o3b5",
+   "firstQueuedAtMs": 1796336387000,
+   "playedAtMs": 1796336387000
+  },
+  {
+   "key": "q997964-31-story-102t495",
+   "firstQueuedAtMs": 1796336425000,
+   "playedAtMs": 1796336425000
+  },
+  {
+   "key": "q997964-32-story-13t47yg",
+   "firstQueuedAtMs": 1796336525000,
+   "playedAtMs": 1796336525000
+  },
+  {
+   "key": "q997964-33-story-1xwarq5",
+   "firstQueuedAtMs": 1796336567000,
+   "playedAtMs": 1796336567000
+  },
+  {
+   "key": "q997964-34-story-10p73sk",
+   "firstQueuedAtMs": 1796336580000,
+   "playedAtMs": 1796336580000
+  },
+  {
+   "key": "q997964-35-story-1p5n0k7",
+   "firstQueuedAtMs": 1796336697000,
+   "playedAtMs": 1796336697000
+  },
+  {
+   "key": "q997964-36-story-1r0u3bh",
+   "firstQueuedAtMs": 1796336772000,
+   "playedAtMs": 1796336772000
+  },
+  {
+   "key": "q997964-37-story-784rle",
+   "firstQueuedAtMs": 1796336795000,
+   "playedAtMs": 1796336795000
+  },
+  {
+   "key": "q997964-38-story-1u8m457",
+   "firstQueuedAtMs": 1796336921000,
+   "playedAtMs": 1796336921000
+  },
+  {
+   "key": "q997964-39-story-35gur7",
+   "firstQueuedAtMs": 1796336980000,
+   "playedAtMs": 1796336980000
   }
  ]
 }
