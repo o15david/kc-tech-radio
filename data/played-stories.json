@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T08:21:13.097Z",
- "lastSyncBucket": 997935,
- "lastSyncCarryInSeconds": 111.4000000000035,
+ "updatedAt": "2026-12-03T08:35:56.110Z",
+ "lastSyncBucket": 997936,
+ "lastSyncCarryInSeconds": 0.600000000003547,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -123119,6 +123119,296 @@
    "key": "q997935-47-story-38ulni",
    "firstQueuedAtMs": 1796284773000,
    "playedAtMs": 1796284773000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=302997",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129523",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://thehill.com/?p=6255561",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76086",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236718",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.lightreading.com/6g/6g-kitchen-menaced-by-rat-infestation",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "TheNextWeb=a49a4377e679fcd78a427d6d6dbfe22b",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "108563176",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://thehill.com/?p=6255502",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "TPGJ64R24U8500",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236724",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337752",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284952",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254357",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303053",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284980",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-02/rhid-program-helps-small-town-dream-big",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284972",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-12-02/springfieldians-are-asked-to-share-what-they-know-about-flooding-with-city-officials",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284965",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129528",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/the-potential-environmental-impact-of-an-energy-permitting-overhaul",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64325",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284910",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://vincue.com/?p=28972",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340296",
+   "firstQueuedAtMs": 1796284800000,
+   "playedAtMs": 1796284800000
+  },
+  {
+   "key": "q997936-2-story-1d533ab",
+   "firstQueuedAtMs": 1796284812000,
+   "playedAtMs": 1796284812000
+  },
+  {
+   "key": "q997936-3-story-91pej5",
+   "firstQueuedAtMs": 1796284920000,
+   "playedAtMs": 1796284920000
+  },
+  {
+   "key": "q997936-4-story-vpiqu5",
+   "firstQueuedAtMs": 1796285038000,
+   "playedAtMs": 1796285038000
+  },
+  {
+   "key": "q997936-5-story-1if7j64",
+   "firstQueuedAtMs": 1796285065000,
+   "playedAtMs": 1796285065000
+  },
+  {
+   "key": "q997936-6-story-lw2z83",
+   "firstQueuedAtMs": 1796285086000,
+   "playedAtMs": 1796285086000
+  },
+  {
+   "key": "q997936-7-story-bhna8n",
+   "firstQueuedAtMs": 1796285193000,
+   "playedAtMs": 1796285193000
+  },
+  {
+   "key": "q997936-8-story-1q7s4ky",
+   "firstQueuedAtMs": 1796285212000,
+   "playedAtMs": 1796285212000
+  },
+  {
+   "key": "q997936-9-story-hi5gwz",
+   "firstQueuedAtMs": 1796285323000,
+   "playedAtMs": 1796285323000
+  },
+  {
+   "key": "q997936-10-story-1bjvybc",
+   "firstQueuedAtMs": 1796285351000,
+   "playedAtMs": 1796285351000
+  },
+  {
+   "key": "q997936-11-story-14tj25g",
+   "firstQueuedAtMs": 1796285367000,
+   "playedAtMs": 1796285367000
+  },
+  {
+   "key": "q997936-12-story-1mwgh4t",
+   "firstQueuedAtMs": 1796285381000,
+   "playedAtMs": 1796285381000
+  },
+  {
+   "key": "q997936-13-story-10o302i",
+   "firstQueuedAtMs": 1796285386000,
+   "playedAtMs": 1796285386000
+  },
+  {
+   "key": "q997936-14-story-loauki",
+   "firstQueuedAtMs": 1796285401000,
+   "playedAtMs": 1796285401000
+  },
+  {
+   "key": "q997936-15-story-moatxe",
+   "firstQueuedAtMs": 1796285459000,
+   "playedAtMs": 1796285459000
+  },
+  {
+   "key": "q997936-16-story-1rz3c23",
+   "firstQueuedAtMs": 1796285474000,
+   "playedAtMs": 1796285474000
+  },
+  {
+   "key": "q997936-17-story-1p9ueog",
+   "firstQueuedAtMs": 1796285584000,
+   "playedAtMs": 1796285584000
+  },
+  {
+   "key": "q997936-18-story-1km77a4",
+   "firstQueuedAtMs": 1796285599000,
+   "playedAtMs": 1796285599000
+  },
+  {
+   "key": "q997936-19-story-gllc5o",
+   "firstQueuedAtMs": 1796285621000,
+   "playedAtMs": 1796285621000
+  },
+  {
+   "key": "q997936-20-story-efefyk",
+   "firstQueuedAtMs": 1796285636000,
+   "playedAtMs": 1796285636000
+  },
+  {
+   "key": "q997936-21-story-8epve2",
+   "firstQueuedAtMs": 1796285723000,
+   "playedAtMs": 1796285723000
+  },
+  {
+   "key": "q997936-22-story-vcfgkx",
+   "firstQueuedAtMs": 1796285734000,
+   "playedAtMs": 1796285734000
+  },
+  {
+   "key": "q997936-23-story-sr2gap",
+   "firstQueuedAtMs": 1796285747000,
+   "playedAtMs": 1796285747000
+  },
+  {
+   "key": "q997936-24-story-7fo4xt",
+   "firstQueuedAtMs": 1796285762000,
+   "playedAtMs": 1796285762000
+  },
+  {
+   "key": "q997936-25-story-snn47g",
+   "firstQueuedAtMs": 1796285869000,
+   "playedAtMs": 1796285869000
+  },
+  {
+   "key": "q997936-26-story-1r57wzn",
+   "firstQueuedAtMs": 1796285883000,
+   "playedAtMs": 1796285883000
+  },
+  {
+   "key": "q997936-27-story-s137ri",
+   "firstQueuedAtMs": 1796285914000,
+   "playedAtMs": 1796285914000
+  },
+  {
+   "key": "q997936-28-story-38ulni",
+   "firstQueuedAtMs": 1796285928000,
+   "playedAtMs": 1796285928000
+  },
+  {
+   "key": "q997936-30-story-l7jvrw",
+   "firstQueuedAtMs": 1796286062000,
+   "playedAtMs": 1796286062000
+  },
+  {
+   "key": "q997936-31-story-1jvphgo",
+   "firstQueuedAtMs": 1796286172000,
+   "playedAtMs": 1796286172000
+  },
+  {
+   "key": "q997936-32-story-ysaj4o",
+   "firstQueuedAtMs": 1796286281000,
+   "playedAtMs": 1796286281000
+  },
+  {
+   "key": "q997936-33-story-1578kfq",
+   "firstQueuedAtMs": 1796286383000,
+   "playedAtMs": 1796286383000
   }
  ]
 }
