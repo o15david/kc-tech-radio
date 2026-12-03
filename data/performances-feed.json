@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:58:46.694Z",
+  "generatedAt": "2026-12-03T12:58:19.858Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
@@ -529,6 +529,30 @@
       "timeText": "7:30 PM",
       "preview": "Steve Harvey Morning Show co-host Thomas Miles doing big-character stand-up with the prank-call energy he is famous for, live on stage.",
       "url": "https://www.ticketmaster.com/uptown-theater-tickets-kansas-city/venue/341181"
+    },
+    {
+      "id": 69,
+      "title": "Fannie: The Music and Life of Fannie Lou Hamer",
+      "venue": "KC Rep",
+      "category": "theatre",
+      "kind": "Play with music",
+      "startDate": "2027-02-16",
+      "endDate": "2027-03-07",
+      "timeText": "",
+      "preview": "One-woman play with music celebrating civil rights leader Fannie Lou Hamer, her humor and her fight for voting rights, told through story, gospel and blues.",
+      "url": "https://kcrep.org/2026-27-season/"
+    },
+    {
+      "id": 77,
+      "title": "The Outsiders",
+      "venue": "Kansas City Music Hall",
+      "category": "theatre",
+      "kind": "Musical · Broadway tour",
+      "startDate": "2027-02-16",
+      "endDate": "2027-02-21",
+      "timeText": "",
+      "preview": "Musical of S.E. Hinton's novel: Ponyboy and the Greasers face off with the Socs in 1960s Tulsa, a story about loyalty, class and staying gold. Winner of the Tony for Best Musical.",
+      "url": "http://am.ticketmaster.com/atguildkc/2627seasonem?spReportId=MjU2MDE1Mjk3NAS2"
     }
   ]
 }
