@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T02:02:45.811Z",
- "lastSyncBucket": 997923,
- "lastSyncCarryInSeconds": 65.00000000000296,
+ "updatedAt": "2026-12-03T03:02:35.021Z",
+ "lastSyncBucket": 997925,
+ "lastSyncCarryInSeconds": 2.400000000003047,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -119134,6 +119134,596 @@
    "key": "q997923-25-story-1v88of1",
    "firstQueuedAtMs": 1796263047000,
    "playedAtMs": 1796263047000
+  },
+  {
+   "key": "https://www.wcpo.com/life/food-and-drink/want-your-kids-to-eat-healthier-at-school-start-at-home-study-suggests",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "e22df04f-7913-4a36-9626-6ca75e978e01",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/johnson-county/kc-first-responders-tackle-first-day-of-downtown-detours-with-i-670-closure",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "dff7a9ae-d2a6-4caa-9097-65660a23d0e7",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "c05f87b2-e098-4e9e-89ab-43ba8efe1a78",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p48#a261202p48",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049204",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "8ecd77da-9ecf-4e52-9396-5519e509263f",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4444043",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "news715427448",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194696",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "108563075",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "news715443946",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://spacenews.com/?p=631709",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "33fdf138-8805-443e-83da-97d7a270a2c3",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p47#a261202p47",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.thefp.com/p/ross-douthat-no-one-watching-tv",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "b6d5e227-2f4c-484c-bbdc-5401e2251ee5",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194642",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3198740",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "news715443885",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "74594949",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p46#a261202p46",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4443998",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/kansas-city-audit-finds-citys-rental-inspection-program-missed-code-requirements",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://lobste.rs/s/ltlc5f",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387289",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3198687",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "b7b0476a-dcd2-4198-963f-3c195a3b5cef",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.nsf.gov/news/nsf-statement-advancing-thirty-meter-telescope-final-design",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445723",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://themaneater.com/?p=138236",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445726",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431869",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "a8a5bf55-9a4e-48dd-88be-ec916cb76915",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/mavericks-hosting-annual-teddy-bear-toss-bring-holiday-cheer-hospitalized-children/",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p37#a261202p37",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=341095",
+   "firstQueuedAtMs": 1796263200000,
+   "playedAtMs": 1796263200000
+  },
+  {
+   "key": "q997924-2-story-3zgewo",
+   "firstQueuedAtMs": 1796263214000,
+   "playedAtMs": 1796263214000
+  },
+  {
+   "key": "q997924-3-story-jdvcbg",
+   "firstQueuedAtMs": 1796263309000,
+   "playedAtMs": 1796263309000
+  },
+  {
+   "key": "q997924-4-story-1v88of1",
+   "firstQueuedAtMs": 1796263416000,
+   "playedAtMs": 1796263416000
+  },
+  {
+   "key": "q997924-5-story-1m1tg20",
+   "firstQueuedAtMs": 1796263518000,
+   "playedAtMs": 1796263518000
+  },
+  {
+   "key": "q997924-6-story-1y6x65",
+   "firstQueuedAtMs": 1796263537000,
+   "playedAtMs": 1796263537000
+  },
+  {
+   "key": "q997924-7-story-fpca9r",
+   "firstQueuedAtMs": 1796263552000,
+   "playedAtMs": 1796263552000
+  },
+  {
+   "key": "q997924-8-story-1cegm0i",
+   "firstQueuedAtMs": 1796263565000,
+   "playedAtMs": 1796263565000
+  },
+  {
+   "key": "q997924-9-story-ht3tmn",
+   "firstQueuedAtMs": 1796263579000,
+   "playedAtMs": 1796263579000
+  },
+  {
+   "key": "q997924-10-story-1g9ib4q",
+   "firstQueuedAtMs": 1796263682000,
+   "playedAtMs": 1796263682000
+  },
+  {
+   "key": "q997924-11-story-18j2lz6",
+   "firstQueuedAtMs": 1796263697000,
+   "playedAtMs": 1796263697000
+  },
+  {
+   "key": "q997924-12-story-epvmfy",
+   "firstQueuedAtMs": 1796263713000,
+   "playedAtMs": 1796263713000
+  },
+  {
+   "key": "q997924-13-story-nwz3xw",
+   "firstQueuedAtMs": 1796263747000,
+   "playedAtMs": 1796263747000
+  },
+  {
+   "key": "q997924-14-story-zpeiyr",
+   "firstQueuedAtMs": 1796263838000,
+   "playedAtMs": 1796263838000
+  },
+  {
+   "key": "q997924-15-story-1t2i4ky",
+   "firstQueuedAtMs": 1796263901000,
+   "playedAtMs": 1796263901000
+  },
+  {
+   "key": "q997924-16-story-6wt8m9",
+   "firstQueuedAtMs": 1796263921000,
+   "playedAtMs": 1796263921000
+  },
+  {
+   "key": "q997924-17-story-1m20t97",
+   "firstQueuedAtMs": 1796263949000,
+   "playedAtMs": 1796263949000
+  },
+  {
+   "key": "q997924-18-story-le1eq9",
+   "firstQueuedAtMs": 1796263965000,
+   "playedAtMs": 1796263965000
+  },
+  {
+   "key": "q997924-19-story-1f6cto2",
+   "firstQueuedAtMs": 1796263980000,
+   "playedAtMs": 1796263980000
+  },
+  {
+   "key": "q997924-20-story-vwtxld",
+   "firstQueuedAtMs": 1796264002000,
+   "playedAtMs": 1796264002000
+  },
+  {
+   "key": "q997924-21-story-1x2lwba",
+   "firstQueuedAtMs": 1796264009000,
+   "playedAtMs": 1796264009000
+  },
+  {
+   "key": "q997924-22-story-q5wdhv",
+   "firstQueuedAtMs": 1796264114000,
+   "playedAtMs": 1796264114000
+  },
+  {
+   "key": "q997924-23-story-1vl3ivm",
+   "firstQueuedAtMs": 1796264226000,
+   "playedAtMs": 1796264226000
+  },
+  {
+   "key": "q997924-24-story-1c1di82",
+   "firstQueuedAtMs": 1796264231000,
+   "playedAtMs": 1796264231000
+  },
+  {
+   "key": "q997924-25-story-kqqw8p",
+   "firstQueuedAtMs": 1796264245000,
+   "playedAtMs": 1796264245000
+  },
+  {
+   "key": "q997924-27-story-1esw00m",
+   "firstQueuedAtMs": 1796264364000,
+   "playedAtMs": 1796264364000
+  },
+  {
+   "key": "q997924-28-story-2avrd3",
+   "firstQueuedAtMs": 1796264388000,
+   "playedAtMs": 1796264388000
+  },
+  {
+   "key": "q997924-29-story-1trofot",
+   "firstQueuedAtMs": 1796264416000,
+   "playedAtMs": 1796264416000
+  },
+  {
+   "key": "q997924-30-story-6gshk0",
+   "firstQueuedAtMs": 1796264484000,
+   "playedAtMs": 1796264484000
+  },
+  {
+   "key": "q997924-31-story-3hinij",
+   "firstQueuedAtMs": 1796264498000,
+   "playedAtMs": 1796264498000
+  },
+  {
+   "key": "q997924-32-story-hggx4s",
+   "firstQueuedAtMs": 1796264515000,
+   "playedAtMs": 1796264515000
+  },
+  {
+   "key": "q997924-33-story-1dix6lv",
+   "firstQueuedAtMs": 1796264520000,
+   "playedAtMs": 1796264520000
+  },
+  {
+   "key": "q997924-34-story-wp7shh",
+   "firstQueuedAtMs": 1796264542000,
+   "playedAtMs": 1796264542000
+  },
+  {
+   "key": "q997924-35-story-1ezycg2",
+   "firstQueuedAtMs": 1796264559000,
+   "playedAtMs": 1796264559000
+  },
+  {
+   "key": "q997924-36-story-1pnx05h",
+   "firstQueuedAtMs": 1796264665000,
+   "playedAtMs": 1796264665000
+  },
+  {
+   "key": "q997924-37-story-1o6cyhu",
+   "firstQueuedAtMs": 1796264684000,
+   "playedAtMs": 1796264684000
+  },
+  {
+   "key": "q997924-38-story-12h3eep",
+   "firstQueuedAtMs": 1796264712000,
+   "playedAtMs": 1796264712000
+  },
+  {
+   "key": "q997924-39-story-9y8ua5",
+   "firstQueuedAtMs": 1796264820000,
+   "playedAtMs": 1796264820000
+  },
+  {
+   "key": "q997924-40-story-63s5v5",
+   "firstQueuedAtMs": 1796264927000,
+   "playedAtMs": 1796264927000
+  },
+  {
+   "key": "74595215",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236965",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "6c045a99-dcf6-47de-875b-064de133a953",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340239",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "74595168",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "1a7f5c80-093e-425c-a280-da12b08990cd",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://lobste.rs/s/seegdh",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.inc.com/jason-aten/meta-just-made-the-most-compelling-case-against-buying-its-own-299-ai-gadget/91446331",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "74594858",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "108563060",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387292",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129567",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "news715444333",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/03/see-nutcrackers-that-ended-up-13-billion-holiday-stamps/",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445729",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "a46a3cb0-007f-4053-9fec-0253901e739b",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "15beeead-96ee-41b2-821b-6ee2c0ae0e6c",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://electrek.co/?p=498139",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=170178",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.techmeme.com/261202/p36#a261202p36",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445732",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3236831",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.thefp.com/p/lloyd-blankfein-remembering-warren-buffett",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194381",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64328",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085409",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.inc.com/chloe-aiello/warren-buffetts-secrets-to-longevity-include-these-habits-you-might-try-and-1-to-avoid/91445999",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805945",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://guitarist.tools",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/climate-change/crazy-november-record-heat-was-so-far-above-normal-it-hit-levels-not-expected-until-the-2030s",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.nasa.gov/blogs/spacestation/2026/12/02/tons-of-new-science-and-supplies-unpacked-and-activated-aboard-station/",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "a87dca33-e607-4857-afb4-a7986840e918",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://lobste.rs/s/mnzi2g",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.engadget.com/2334163/new-york-wins-court-order-blocking-kalshi-for-users-under-21/",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.genengnews.com/?p=341010",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.thefp.com/p/tucker-carlson-national-security-council-report",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.inc.com/annabel-burba/medicubes-parent-company-acquires-majority-stake-in-dr-melaxin-brand501/91445609",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "WP-MKTW-0005378995",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805933",
+   "firstQueuedAtMs": 1796265000000,
+   "playedAtMs": 1796265000000
   }
  ]
 }
