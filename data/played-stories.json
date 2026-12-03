@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T21:20:57.476Z",
- "lastSyncBucket": 997961,
- "lastSyncCarryInSeconds": 85.60000000000468,
+ "updatedAt": "2026-12-03T21:36:13.292Z",
+ "lastSyncBucket": 997962,
+ "lastSyncCarryInSeconds": 60.80000000000473,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -131354,6 +131354,426 @@
    "key": "q997961-41-story-ru17m8",
    "firstQueuedAtMs": 1796331580000,
    "playedAtMs": 1796331580000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303197",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/nyregion/mamdani-senate-majority-leader-mayer.html",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "WP-MKTW-0005382397",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "108563963",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049855",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "47defa5f-56fd-4777-8cfe-1295bf138fa7",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "WP-MKTW-0005381356",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "108563825",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.jalopnik.com/2332831/american-mind-cant-comprehend-vinfast-taxis-and-volkswagen-id-buzz-in-europe/",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085785",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74604219",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445751",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74604483",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74604579",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3237739",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "TPHNA1VTTCZP00",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4446992",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74604426",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://9to5google.com/?p=741939",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.inc.com/chloe-aiello/cloudflares-ceo-says-this-is-no-longer-a-drill-your-company-should-take-the-encryption-threat-very-seriously/91446802",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/more-than-1-million-damage-done-campground-over-thanksgiving-weekend/",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101806203",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74604510",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445753",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "336bd4bc-7dc5-4293-838f-e7ecb3772c9b",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74604039",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74603803",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797868",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74479922",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "74603413",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "108564002",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "TPHMRMN3N09M00",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445755",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961441",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432180",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "TPHGYJKGIFPE00",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.inc.com/victoria-salves/paul-smith-leaving-314-million-dollar-estate-foundation-reason-dates-back-50-years/91446438",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/news/2026/12/03/us-general-discusses-peacekeeping-force-in-southern-gaza/",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337933",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=nasa-blog&p=1531776",
+   "firstQueuedAtMs": 1796331600000,
+   "playedAtMs": 1796331600000
+  },
+  {
+   "key": "q997962-2-story-i3drdf",
+   "firstQueuedAtMs": 1796331616000,
+   "playedAtMs": 1796331616000
+  },
+  {
+   "key": "q997962-3-story-784rle",
+   "firstQueuedAtMs": 1796331713000,
+   "playedAtMs": 1796331713000
+  },
+  {
+   "key": "q997962-4-story-s6f1px",
+   "firstQueuedAtMs": 1796331839000,
+   "playedAtMs": 1796331839000
+  },
+  {
+   "key": "q997962-5-story-kjw9rm",
+   "firstQueuedAtMs": 1796331854000,
+   "playedAtMs": 1796331854000
+  },
+  {
+   "key": "q997962-6-story-q3ag3c",
+   "firstQueuedAtMs": 1796331873000,
+   "playedAtMs": 1796331873000
+  },
+  {
+   "key": "q997962-7-story-1rcpe3d",
+   "firstQueuedAtMs": 1796331991000,
+   "playedAtMs": 1796331991000
+  },
+  {
+   "key": "q997962-8-story-118mhgm",
+   "firstQueuedAtMs": 1796332015000,
+   "playedAtMs": 1796332015000
+  },
+  {
+   "key": "q997962-9-story-1b0es0o",
+   "firstQueuedAtMs": 1796332033000,
+   "playedAtMs": 1796332033000
+  },
+  {
+   "key": "q997962-10-story-1kkonay",
+   "firstQueuedAtMs": 1796332064000,
+   "playedAtMs": 1796332064000
+  },
+  {
+   "key": "q997962-11-story-16szz49",
+   "firstQueuedAtMs": 1796332082000,
+   "playedAtMs": 1796332082000
+  },
+  {
+   "key": "q997962-12-story-1qzfqz6",
+   "firstQueuedAtMs": 1796332111000,
+   "playedAtMs": 1796332111000
+  },
+  {
+   "key": "q997962-13-story-1puhkmu",
+   "firstQueuedAtMs": 1796332175000,
+   "playedAtMs": 1796332175000
+  },
+  {
+   "key": "q997962-14-story-1qxw99g",
+   "firstQueuedAtMs": 1796332191000,
+   "playedAtMs": 1796332191000
+  },
+  {
+   "key": "q997962-15-story-1t8weiy",
+   "firstQueuedAtMs": 1796332204000,
+   "playedAtMs": 1796332204000
+  },
+  {
+   "key": "q997962-16-story-z0yvdu",
+   "firstQueuedAtMs": 1796332223000,
+   "playedAtMs": 1796332223000
+  },
+  {
+   "key": "q997962-17-story-1884ggj",
+   "firstQueuedAtMs": 1796332237000,
+   "playedAtMs": 1796332237000
+  },
+  {
+   "key": "q997962-18-story-2qaied",
+   "firstQueuedAtMs": 1796332256000,
+   "playedAtMs": 1796332256000
+  },
+  {
+   "key": "q997962-19-story-1uc1ofd",
+   "firstQueuedAtMs": 1796332274000,
+   "playedAtMs": 1796332274000
+  },
+  {
+   "key": "q997962-20-story-1hddyfz",
+   "firstQueuedAtMs": 1796332291000,
+   "playedAtMs": 1796332291000
+  },
+  {
+   "key": "q997962-21-story-b38nl4",
+   "firstQueuedAtMs": 1796332402000,
+   "playedAtMs": 1796332402000
+  },
+  {
+   "key": "q997962-22-story-nczblu",
+   "firstQueuedAtMs": 1796332414000,
+   "playedAtMs": 1796332414000
+  },
+  {
+   "key": "q997962-23-story-1vachlb",
+   "firstQueuedAtMs": 1796332502000,
+   "playedAtMs": 1796332502000
+  },
+  {
+   "key": "q997962-24-story-1r0u3bh",
+   "firstQueuedAtMs": 1796332596000,
+   "playedAtMs": 1796332596000
+  },
+  {
+   "key": "q997962-25-story-6co0zv",
+   "firstQueuedAtMs": 1796332619000,
+   "playedAtMs": 1796332619000
+  },
+  {
+   "key": "q997962-26-story-chbj1",
+   "firstQueuedAtMs": 1796332636000,
+   "playedAtMs": 1796332636000
+  },
+  {
+   "key": "q997962-27-story-14ohr5t",
+   "firstQueuedAtMs": 1796332651000,
+   "playedAtMs": 1796332651000
+  },
+  {
+   "key": "q997962-28-story-10btxsi",
+   "firstQueuedAtMs": 1796332661000,
+   "playedAtMs": 1796332661000
+  },
+  {
+   "key": "q997962-29-story-17sigvv",
+   "firstQueuedAtMs": 1796332688000,
+   "playedAtMs": 1796332688000
+  },
+  {
+   "key": "q997962-31-story-72f1le",
+   "firstQueuedAtMs": 1796332784000,
+   "playedAtMs": 1796332784000
+  },
+  {
+   "key": "q997962-32-story-7ibsd6",
+   "firstQueuedAtMs": 1796332811000,
+   "playedAtMs": 1796332811000
+  },
+  {
+   "key": "q997962-33-story-tmo9c1",
+   "firstQueuedAtMs": 1796332828000,
+   "playedAtMs": 1796332828000
+  },
+  {
+   "key": "q997962-34-story-amyqjj",
+   "firstQueuedAtMs": 1796332843000,
+   "playedAtMs": 1796332843000
+  },
+  {
+   "key": "q997962-35-story-1e9oy46",
+   "firstQueuedAtMs": 1796332855000,
+   "playedAtMs": 1796332855000
+  },
+  {
+   "key": "q997962-36-story-17sb6aj",
+   "firstQueuedAtMs": 1796332887000,
+   "playedAtMs": 1796332887000
+  },
+  {
+   "key": "q997962-37-story-1g4r3bf",
+   "firstQueuedAtMs": 1796332987000,
+   "playedAtMs": 1796332987000
+  },
+  {
+   "key": "q997962-38-story-17n62tp",
+   "firstQueuedAtMs": 1796333079000,
+   "playedAtMs": 1796333079000
+  },
+  {
+   "key": "q997962-39-story-19z0x49",
+   "firstQueuedAtMs": 1796333093000,
+   "playedAtMs": 1796333093000
+  },
+  {
+   "key": "q997962-40-story-1sb86y1",
+   "firstQueuedAtMs": 1796333222000,
+   "playedAtMs": 1796333222000
+  },
+  {
+   "key": "q997962-41-story-vxd98f",
+   "firstQueuedAtMs": 1796333227000,
+   "playedAtMs": 1796333227000
+  },
+  {
+   "key": "q997962-42-story-1u3nxa0",
+   "firstQueuedAtMs": 1796333235000,
+   "playedAtMs": 1796333235000
   }
  ]
 }
