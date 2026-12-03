@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-03T06:20:58.840Z",
- "lastSyncBucket": 997931,
- "lastSyncCarryInSeconds": 90.60000000000332,
+ "updatedAt": "2026-12-03T06:35:43.527Z",
+ "lastSyncBucket": 997932,
+ "lastSyncCarryInSeconds": 9.800000000003365,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -121644,6 +121644,361 @@
    "key": "q997931-40-story-1t9t8ao",
    "firstQueuedAtMs": 1796277428000,
    "playedAtMs": 1796277428000
+  },
+  {
+   "key": "9cfbe065-f531-4201-aaab-de5cd670c7c1",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/military/pentagon-says-china-recently-tested-a-space-weapon",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216970",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133665",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76066",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p3#a261203p3",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p2#a261203p2",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "0d693679-127f-40de-888a-ac5a1e58b6fd",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "TPG8XUR24U8400",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://hackaday.com/?p=1431844",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216882",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "67d855d0dbfd501733b277c9",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "690d12ea0bcd6d7c5eccd47d",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "6a5a8edaf482b4b505ef51ab",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "67aa62e78cb5e6355c678d27",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.kshb.com/health/trump-admin-proposes-new-school-lunch-rules-definition-of-ultraprocessed-food",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "698f495a35011a6870d1abf0",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91648397/3-neuroscience-backed-tips-for-regulating-your-emotions-as-a-leader",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216885",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413884",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651594/workers-are-languishing-new-data-says-the-remedy-is-this",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3254519",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/02/missouri-lawmaker-pre-files-bill-make-mailing-abortion-pills-felony/",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164946",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961413",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.inc.com/henna-pryor/during-his-worst-crisis-warren-buffett-opened-with-an-apology-try-it-for-your-next-pitch/91445943",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://thehill.com/?p=6255654",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://9to5toys.com/2026/12/02/todays-highlight-google-play-deals-56/",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://news.climate.columbia.edu/?p=129228",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://fortune.com/?p=4655487&showAdminBar=true",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "https://www.nextgov.com/artificial-intelligence/2026/12/jensen-huang-calls-stronger-government-partnership-surprise-conference-appearance/417518/",
+   "firstQueuedAtMs": 1796277600000,
+   "playedAtMs": 1796277600000
+  },
+  {
+   "key": "q997932-2-story-n06uih",
+   "firstQueuedAtMs": 1796277616000,
+   "playedAtMs": 1796277616000
+  },
+  {
+   "key": "q997932-3-story-15rcy1w",
+   "firstQueuedAtMs": 1796277724000,
+   "playedAtMs": 1796277724000
+  },
+  {
+   "key": "q997932-4-story-2avrd3",
+   "firstQueuedAtMs": 1796277820000,
+   "playedAtMs": 1796277820000
+  },
+  {
+   "key": "q997932-5-story-3finh1",
+   "firstQueuedAtMs": 1796277848000,
+   "playedAtMs": 1796277848000
+  },
+  {
+   "key": "q997932-6-story-u00j9y",
+   "firstQueuedAtMs": 1796277858000,
+   "playedAtMs": 1796277858000
+  },
+  {
+   "key": "q997932-7-story-1o6cyhu",
+   "firstQueuedAtMs": 1796277880000,
+   "playedAtMs": 1796277880000
+  },
+  {
+   "key": "q997932-8-story-5k4pml",
+   "firstQueuedAtMs": 1796277908000,
+   "playedAtMs": 1796277908000
+  },
+  {
+   "key": "q997932-9-story-1u8q0cx",
+   "firstQueuedAtMs": 1796278020000,
+   "playedAtMs": 1796278020000
+  },
+  {
+   "key": "q997932-10-story-1amccc1",
+   "firstQueuedAtMs": 1796278048000,
+   "playedAtMs": 1796278048000
+  },
+  {
+   "key": "q997932-11-story-qamnhn",
+   "firstQueuedAtMs": 1796278059000,
+   "playedAtMs": 1796278059000
+  },
+  {
+   "key": "q997932-12-story-1qp5qww",
+   "firstQueuedAtMs": 1796278074000,
+   "playedAtMs": 1796278074000
+  },
+  {
+   "key": "q997932-13-story-19hqfm7",
+   "firstQueuedAtMs": 1796278083000,
+   "playedAtMs": 1796278083000
+  },
+  {
+   "key": "q997932-14-story-4x5ht9",
+   "firstQueuedAtMs": 1796278096000,
+   "playedAtMs": 1796278096000
+  },
+  {
+   "key": "q997932-15-story-1oxxpsa",
+   "firstQueuedAtMs": 1796278109000,
+   "playedAtMs": 1796278109000
+  },
+  {
+   "key": "q997932-16-story-1czqwxl",
+   "firstQueuedAtMs": 1796278124000,
+   "playedAtMs": 1796278124000
+  },
+  {
+   "key": "q997932-17-story-bxbppv",
+   "firstQueuedAtMs": 1796278232000,
+   "playedAtMs": 1796278232000
+  },
+  {
+   "key": "q997932-18-story-1uipm1w",
+   "firstQueuedAtMs": 1796278339000,
+   "playedAtMs": 1796278339000
+  },
+  {
+   "key": "q997932-19-story-imwzzj",
+   "firstQueuedAtMs": 1796278358000,
+   "playedAtMs": 1796278358000
+  },
+  {
+   "key": "q997932-20-story-1gevca2",
+   "firstQueuedAtMs": 1796278396000,
+   "playedAtMs": 1796278396000
+  },
+  {
+   "key": "q997932-21-story-1fklw6q",
+   "firstQueuedAtMs": 1796278415000,
+   "playedAtMs": 1796278415000
+  },
+  {
+   "key": "q997932-22-story-17rksef",
+   "firstQueuedAtMs": 1796278429000,
+   "playedAtMs": 1796278429000
+  },
+  {
+   "key": "q997932-23-story-1cb4c4e",
+   "firstQueuedAtMs": 1796278440000,
+   "playedAtMs": 1796278440000
+  },
+  {
+   "key": "q997932-24-story-ysoxrk",
+   "firstQueuedAtMs": 1796278539000,
+   "playedAtMs": 1796278539000
+  },
+  {
+   "key": "q997932-25-story-1etuuj7",
+   "firstQueuedAtMs": 1796278633000,
+   "playedAtMs": 1796278633000
+  },
+  {
+   "key": "q997932-26-story-z64iuk",
+   "firstQueuedAtMs": 1796278646000,
+   "playedAtMs": 1796278646000
+  },
+  {
+   "key": "q997932-28-story-1omhlbs",
+   "firstQueuedAtMs": 1796278778000,
+   "playedAtMs": 1796278778000
+  },
+  {
+   "key": "q997932-29-story-1ylfd49",
+   "firstQueuedAtMs": 1796278896000,
+   "playedAtMs": 1796278896000
+  },
+  {
+   "key": "q997932-30-story-13y8fl5",
+   "firstQueuedAtMs": 1796278922000,
+   "playedAtMs": 1796278922000
+  },
+  {
+   "key": "q997932-31-story-l9fvlq",
+   "firstQueuedAtMs": 1796278938000,
+   "playedAtMs": 1796278938000
+  },
+  {
+   "key": "q997932-32-story-kdwlru",
+   "firstQueuedAtMs": 1796278954000,
+   "playedAtMs": 1796278954000
+  },
+  {
+   "key": "q997932-33-story-1vu2irv",
+   "firstQueuedAtMs": 1796278977000,
+   "playedAtMs": 1796278977000
+  },
+  {
+   "key": "q997932-34-story-1te2k2w",
+   "firstQueuedAtMs": 1796278994000,
+   "playedAtMs": 1796278994000
+  },
+  {
+   "key": "q997932-35-story-as3w8s",
+   "firstQueuedAtMs": 1796279005000,
+   "playedAtMs": 1796279005000
+  },
+  {
+   "key": "q997932-36-story-ylqtlz",
+   "firstQueuedAtMs": 1796279105000,
+   "playedAtMs": 1796279105000
+  },
+  {
+   "key": "q997932-37-story-1du20r5",
+   "firstQueuedAtMs": 1796279123000,
+   "playedAtMs": 1796279123000
+  },
+  {
+   "key": "q997932-38-story-yg0dti",
+   "firstQueuedAtMs": 1796279139000,
+   "playedAtMs": 1796279139000
+  },
+  {
+   "key": "q997932-39-story-wuh4mj",
+   "firstQueuedAtMs": 1796279155000,
+   "playedAtMs": 1796279155000
+  },
+  {
+   "key": "q997932-40-story-igwj2r",
+   "firstQueuedAtMs": 1796279268000,
+   "playedAtMs": 1796279268000
+  },
+  {
+   "key": "q997932-41-story-1ctp822",
+   "firstQueuedAtMs": 1796279291000,
+   "playedAtMs": 1796279291000
+  },
+  {
+   "key": "q997932-42-story-1ar0r10",
+   "firstQueuedAtMs": 1796279307000,
+   "playedAtMs": 1796279307000
   }
  ]
 }
