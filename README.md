@@ -104,6 +104,31 @@ by `/api/health`; `scripts/dedupe-check.mjs` verifies the rule against
 the live wire (every raw cluster collapses to one survivor, no flagged
 pairs remain, below-threshold control stories survive).
 
+**No cartoons.** (David's hard rule, Dec 2, 2026.) Cartoons and
+comic strips never air, ever: a cartoon's substance is the image,
+so read aloud it collapses to its caption and there is nothing to
+listen to. Ingestion drops them at the same chokepoint as the
+Spanish-language gate (`lib/language.js`), via the deterministic
+three-layer check in `lib/cartoons.js`: source identity (a feed
+named for cartoons/comics, or a link to a cartoon-primary domain
+like xkcd or GoComics), known cartoon features carried inside
+general feeds (New Scientist's weekly cartoons by Twisteddoodles
+and Tom Gauld are the standing example; their items were sitting
+in the built queue on Dec 2, 2026, which is what prompted the
+rule, and FOSS Comics strips aired in November 2026 through
+aggregator links), and form signals in title + summary ("this
+week's cartoon", "comic strip", "webcomic", "editorial cartoon",
+a bare "cartoon" mention with a caption-length summary).
+Substantive text coverage that merely mentions comics (a buying
+guide for reading manga, a media story about an animated series)
+passes: the gate drops the cartoon itself, not reporting about
+cartoons. Music and performance listings are exempt. The Dec 2,
+2026 roster audit found no feed that is primarily cartoons or
+comics, so no source was removed; the drop count is surfaced as
+`cartoonFilter` by `/api/health`, and `scripts/cartoon-proof.mjs`
+verifies the gate against the real leaked items, the controls
+that must survive, and the built queues.
+
 **Wire resilience.** A collapsed refresh never replaces the last good
 pool. On Nov 19, 2026 at 12:22 PM CT one refresh timed out on 57 of 58
 feeds and swapped a healthy ~1,045-item pool for 5 items; the station
