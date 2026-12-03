@@ -2,44 +2,44 @@
   "station": "KC Tech Radio",
   "timeZone": "America/Chicago",
   "bucket": 997935,
-  "generatedAt": "2026-12-03T07:33:32.964Z",
-  "queueSeconds": 13633.099999999999,
-  "bufferSeconds": 13633.099999999999,
-  "bufferMinutes": 227.2,
+  "generatedAt": "2026-12-03T07:36:03.727Z",
+  "queueSeconds": 13649.099999999999,
+  "bufferSeconds": 13649.099999999999,
+  "bufferMinutes": 227.5,
   "callerCount": 0,
   "topicGuardSkipped": 1,
   "entityBudgetSkipped": 4,
   "expiredStories": 0,
   "expiredPerformances": 0,
   "ageCappedStories": 0,
-  "neverAiredStories": 233,
+  "neverAiredStories": 234,
   "recycledStories": 0,
-  "poolNeverAired": 2723,
-  "poolRecycled": 3209,
-  "playedExcludedStories": 3209,
+  "poolNeverAired": 2742,
+  "poolRecycled": 3246,
+  "playedExcludedStories": 3246,
   "playedStoreSize": 24466,
   "servicePadSeconds": 0,
   "timeline": {
     "epochMs": 1795327200000,
     "bucketStartMs": 1796283000000,
-    "liveOffsetSeconds": 213,
+    "liveOffsetSeconds": 363.7,
     "onAir": {
-      "index": 6,
-      "segmentId": "q997935-7-story-hrpmpp",
+      "index": 9,
+      "segmentId": "q997935-10-story-1gjvl4m",
       "kind": "story",
-      "offsetSeconds": 8
+      "offsetSeconds": 7.7
     }
   },
   "mix": {
     "tech": {
       "targetPct": 65,
-      "stories": 139,
-      "countPct": 59.7,
-      "seconds": 8308,
+      "stories": 140,
+      "countPct": 59.8,
+      "seconds": 8321,
       "airtimePct": 64.7,
-      "targetSeconds": 8353,
-      "poolCandidates": 1160,
-      "poolSeconds": 72400,
+      "targetSeconds": 8361,
+      "poolCandidates": 1180,
+      "poolSeconds": 72763,
       "shortfall": false,
       "shortfallSeconds": 0,
       "shortfallPctPoints": 0,
@@ -50,8 +50,8 @@
       "stories": 25,
       "countPct": 10.7,
       "seconds": 2553,
-      "airtimePct": 19.9,
-      "targetSeconds": 2570,
+      "airtimePct": 19.8,
+      "targetSeconds": 2573,
       "poolCandidates": 32,
       "poolSeconds": 3537,
       "shortfall": false,
@@ -62,10 +62,10 @@
     "state": {
       "targetPct": 10,
       "stories": 37,
-      "countPct": 15.9,
+      "countPct": 15.8,
       "seconds": 1294,
       "airtimePct": 10.1,
-      "targetSeconds": 1285,
+      "targetSeconds": 1286,
       "poolCandidates": 1038,
       "poolSeconds": 70790,
       "shortfall": false,
@@ -80,8 +80,8 @@
       "seconds": 695,
       "airtimePct": 5.4,
       "targetSeconds": 643,
-      "poolCandidates": 493,
-      "poolSeconds": 10199,
+      "poolCandidates": 492,
+      "poolSeconds": 10193,
       "shortfall": false,
       "shortfallSeconds": 0,
       "shortfallPctPoints": 0,
@@ -3661,7 +3661,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=K-B-U-N-K-C%2C+broadcasting+on+pure+vacuum-tube+nerve+from+beneath+Union+Station.+No+commercials%2C+no+sponsored+segments%2C+no+mercy+for+vaporware.+The+tubes+are+warm+and+the+coffee+is+terrible.&s=q997935-353-station-id"
     },
     {
-      "id": "q997935-354-story-2oidnj",
+      "id": "q997935-354-story-1lq0kbj",
+      "kind": "story",
+      "blockKey": "science",
+      "category": "science",
+      "mixBand": "tech",
+      "title": "Science & Discovery",
+      "headline": "Researchers capture nanoparticles in 4D",
+      "source": "Illinois News Bureau",
+      "link": "https://news.illinois.edu/researchers-capture-nanoparticles-in-4d/",
+      "script": "Researchers capture nanoparticles in 4D. The study marks the first 4D “nanovideos,” enabling researchers to watch 3D dynamics and evolution over time at nanometer resolution. From Illinois News Bureau.",
+      "estSeconds": 13,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Researchers+capture+nanoparticles+in+4D.+The+study+marks+the+first+4D+%E2%80%9Cnanovideos%2C%E2%80%9D+enabling+researchers+to+watch+3D+dynamics+and+evolution+over+time+at+nanometer+resolution.+From+Illinois+News+Bureau.&s=q997935-354-story-1lq0kbj"
+    },
+    {
+      "id": "q997935-356-story-2oidnj",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -3673,10 +3688,10 @@
       "script": "Physicists crack the biomechanics of eggshells. Eggs are built to break from the inside but need to be robust to external pressure The post Physicists crack the biomechanics of eggshells appeared first on Physics World . From Physics World.",
       "estSeconds": 17,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Physicists+crack+the+biomechanics+of+eggshells.+Eggs+are+built+to+break+from+the+inside+but+need+to+be+robust+to+external+pressure+The+post+Physicists+crack+the+biomechanics+of+eggshells+appeared+first+on+Physics+World+.+From+Physics+World.&s=q997935-354-story-2oidnj"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Physicists+crack+the+biomechanics+of+eggshells.+Eggs+are+built+to+break+from+the+inside+but+need+to+be+robust+to+external+pressure+The+post+Physicists+crack+the+biomechanics+of+eggshells+appeared+first+on+Physics+World+.+From+Physics+World.&s=q997935-356-story-2oidnj"
     },
     {
-      "id": "q997935-356-story-1ge0n67",
+      "id": "q997935-358-story-1ge0n67",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -3688,10 +3703,10 @@
       "script": "A Christian brick startup shows faith-based consumerism entering the toy aisle. Christian brands are heading into Christmas with a new pitch: Faith-based toys can be as polished as anything else under the tree. Why it matters: Christian companies are trying to shed a long-running reputation for message-first, second-rate products — professionalizing at the same moment church affiliation and attendance are weakening. Driving the news: Tektones , a Menlo Park, Calif.-based Christian building-brick company, is putting an 879-piece Nativity set at the center of its Christmas push after launching its first premium Bible-themed toy. State of play: Tektones is part of a broader push by Christian creators to make faith-based products that do not feel like cheap knockoffs. The big picture : That shift is unfolding after decades of secularization , as church attendance declines and thousands of congregations struggle to stay open. Zoom in: The company Bible Bricks also sells LEGO-compatible Bible sets for families, classrooms and Sunday school. The intrigue: The Christian consumer movement is broader than toys. Elevated Faith , for example, sells Christian apparel and jewelry as \"conversation starters.\" What they're saying: \"I think people are yearning for ways to get their kids awesome, wholesome products that align with who they are and what they want and the mark they want to leave in the world,\" Norvell said. Flashback: For decades, Christian entertainment and consumer products carried a reputation for message-first, low-budget production. Zoom out: Rev. Chris Hope, founder of the Hope Group, said Christian creators are facing a higher bar today because their products now compete directly with mainstream ones. From Axios.",
       "estSeconds": 109,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=A+Christian+brick+startup+shows+faith-based+consumerism+entering+the+toy+aisle.+Christian+brands+are+heading+into+Christmas+with+a+new+pitch%3A+Faith-based+toys+can+be+as+polished+as+anything+else+under+the+tree.+Why+it+matters%3A+Christian+companies+are+trying+to+shed+a+long-running+reputation+for+message-first%2C+second-rate+products+%E2%80%94+professionalizing+at+the+same+moment+church+affiliation+and+attendance+are+weakening.+Driving+the+news%3A+Tektones+%2C+a+Menlo+Park%2C+Calif.-based+Christian+building-brick+company%2C+is+putting+an+879-piece+Nativity+set+at+the+center+of+its+Christmas+push+after+launching+its+first+premium+Bible-themed+toy.+State+of+play%3A+Tektones+is+part+of+a+broader+push+by+Christian+creators+to+make+faith-based+products+that+do+not+feel+like+cheap+knockoffs.+The+big+picture+%3A+That+shift+is+unfolding+after+decades+of+secularization+%2C+as+church+attendance+declines+and+thousands+of+congregations+struggle+to+stay+open.+Zoom+in%3A+The+company+Bible+Bricks+also+sells+LEGO-compatible+Bible+sets+for+families%2C+classrooms+and+Sunday+school.+The+intrigue%3A+The+Christian+consumer+movement+is+broader+than+toys.+Elevated+Faith+%2C+for+example%2C+sells+Christian+apparel+and+jewelry+as+%22conversation+starters.%22+What+they%27re+saying%3A+%22I+think+people+are+yearning+for+ways+to+get+their+kids+awesome%2C+wholesome+products+that+align+with+who+they+are+and+what+they+want+and+the+mark+they+want+to+leave+in+the+world%2C%22+Norvell+said.+Flashback%3A+For+decades%2C+Christian+entertainment+and+consumer+products+carried+a+reputation+for+message-first%2C+low-budget+production.+Zoom+out%3A+Rev.+Chris+Hope%2C+founder+of+the+Hope+Group%2C+said+Christian+creators+are+facing+a+higher+bar+today+because+their+products+now+compete+directly+with+mainstream+ones.+From+Axios.&s=q997935-356-story-1ge0n67"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=A+Christian+brick+startup+shows+faith-based+consumerism+entering+the+toy+aisle.+Christian+brands+are+heading+into+Christmas+with+a+new+pitch%3A+Faith-based+toys+can+be+as+polished+as+anything+else+under+the+tree.+Why+it+matters%3A+Christian+companies+are+trying+to+shed+a+long-running+reputation+for+message-first%2C+second-rate+products+%E2%80%94+professionalizing+at+the+same+moment+church+affiliation+and+attendance+are+weakening.+Driving+the+news%3A+Tektones+%2C+a+Menlo+Park%2C+Calif.-based+Christian+building-brick+company%2C+is+putting+an+879-piece+Nativity+set+at+the+center+of+its+Christmas+push+after+launching+its+first+premium+Bible-themed+toy.+State+of+play%3A+Tektones+is+part+of+a+broader+push+by+Christian+creators+to+make+faith-based+products+that+do+not+feel+like+cheap+knockoffs.+The+big+picture+%3A+That+shift+is+unfolding+after+decades+of+secularization+%2C+as+church+attendance+declines+and+thousands+of+congregations+struggle+to+stay+open.+Zoom+in%3A+The+company+Bible+Bricks+also+sells+LEGO-compatible+Bible+sets+for+families%2C+classrooms+and+Sunday+school.+The+intrigue%3A+The+Christian+consumer+movement+is+broader+than+toys.+Elevated+Faith+%2C+for+example%2C+sells+Christian+apparel+and+jewelry+as+%22conversation+starters.%22+What+they%27re+saying%3A+%22I+think+people+are+yearning+for+ways+to+get+their+kids+awesome%2C+wholesome+products+that+align+with+who+they+are+and+what+they+want+and+the+mark+they+want+to+leave+in+the+world%2C%22+Norvell+said.+Flashback%3A+For+decades%2C+Christian+entertainment+and+consumer+products+carried+a+reputation+for+message-first%2C+low-budget+production.+Zoom+out%3A+Rev.+Chris+Hope%2C+founder+of+the+Hope+Group%2C+said+Christian+creators+are+facing+a+higher+bar+today+because+their+products+now+compete+directly+with+mainstream+ones.+From+Axios.&s=q997935-358-story-1ge0n67"
     },
     {
-      "id": "q997935-358-story-evvk8h",
+      "id": "q997935-360-story-evvk8h",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -3703,10 +3718,10 @@
       "script": "GOP rallies around stricter stock trading legislation. House Republicans are set to rally around a new stock trading ban that would apply to all three branches of government after conservative rebels clashed with leadership over existing legislation they argued lacked teeth. The new bill, which will be authored by Republican Reps. Anna Paulina Luna (Fla.), Tim Burchett (Tenn.) From The Hill.",
       "estSeconds": 27,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=GOP+rallies+around+stricter+stock+trading+legislation.+House+Republicans+are+set+to+rally+around+a+new+stock+trading+ban+that+would+apply+to+all+three+branches+of+government+after+conservative+rebels+clashed+with+leadership+over+existing+legislation+they+argued+lacked+teeth.+The+new+bill%2C+which+will+be+authored+by+Republican+Reps.+Anna+Paulina+Luna+%28Fla.%29%2C+Tim+Burchett+%28Tenn.%29+From+The+Hill.&s=q997935-358-story-evvk8h"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=GOP+rallies+around+stricter+stock+trading+legislation.+House+Republicans+are+set+to+rally+around+a+new+stock+trading+ban+that+would+apply+to+all+three+branches+of+government+after+conservative+rebels+clashed+with+leadership+over+existing+legislation+they+argued+lacked+teeth.+The+new+bill%2C+which+will+be+authored+by+Republican+Reps.+Anna+Paulina+Luna+%28Fla.%29%2C+Tim+Burchett+%28Tenn.%29+From+The+Hill.&s=q997935-360-story-evvk8h"
     },
     {
-      "id": "q997935-360-story-1854oh7",
+      "id": "q997935-362-story-1854oh7",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -3718,10 +3733,10 @@
       "script": "Google sued by parents in 8 states over Gemini AI in schools. Google is facing a growing backlash over its push to embed artificial intelligence tools into schools, including a class action lawsuit from parents of school-aged children and lawmakers calling for a investigations of the company. Parents from eight states filed a lawsuit Tuesday in federal court in Marshall, Texas, seeking no financial damages but an order to “eliminate” Google’s Gemini AI technology from its education products. Less than a month ago, Google said that students using its software in the classroom will not be allowed to access the company’s search engine unless their school system also opts in to using artificial intelligence . “Google is irreparably damaging the education and well-being of youth in American schools through its unchecked and insatiable quest for market share and profits in the technology sector,” the lawsuit says. “To Google, a company that once famously vowed to live by the maxim ‘Don’t Be Evil,’ America’s youth are now nothing more than a business opportunity and another market to corner.” Google is the dominant provider of education technology for America’s classrooms . Beyond its low-cost Chromebooks, the most widely used student laptops, Google’s suite of education apps like Google Docs and Classroom has become integral among students and teachers. More than 150 million students use Google products in schools worldwide, according to the lawsuit, and Chromebooks are used in about 80% of U.S. classrooms. In September, the country’s two largest school districts — New York and LA — announced one-year moratoriums on student use of generative AI. From Fast Company.",
       "estSeconds": 110,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Google+sued+by+parents+in+8+states+over+Gemini+AI+in+schools.+Google+is+facing+a+growing+backlash+over+its+push+to+embed+artificial+intelligence+tools+into+schools%2C+including+a+class+action+lawsuit+from+parents+of+school-aged+children+and+lawmakers+calling+for+a+investigations+of+the+company.+Parents+from+eight+states+filed+a+lawsuit+Tuesday+in+federal+court+in+Marshall%2C+Texas%2C+seeking+no+financial+damages+but+an+order+to+%E2%80%9Celiminate%E2%80%9D+Google%E2%80%99s+Gemini+AI+technology+from+its+education+products.+Less+than+a+month+ago%2C+Google+said+that+students+using+its+software+in+the+classroom+will+not+be+allowed+to+access+the+company%E2%80%99s+search+engine+unless+their+school+system+also+opts+in+to+using+artificial+intelligence+.+%E2%80%9CGoogle+is+irreparably+damaging+the+education+and+well-being+of+youth+in+American+schools+through+its+unchecked+and+insatiable+quest+for+market+share+and+profits+in+the+technology+sector%2C%E2%80%9D+the+lawsuit+says.+%E2%80%9CTo+Google%2C+a+company+that+once+famously+vowed+to+live+by+the+maxim+%E2%80%98Don%E2%80%99t+Be+Evil%2C%E2%80%99+America%E2%80%99s+youth+are+now+nothing+more+than+a+business+opportunity+and+another+market+to+corner.%E2%80%9D+Google+is+the+dominant+provider+of+education+technology+for+America%E2%80%99s+classrooms+.+Beyond+its+low-cost+Chromebooks%2C+the+most+widely+used+student+laptops%2C+Google%E2%80%99s+suite+of+education+apps+like+Google+Docs+and+Classroom+has+become+integral+among+students+and+teachers.+More+than+150+million+students+use+Google+products+in+schools+worldwide%2C+according+to+the+lawsuit%2C+and+Chromebooks+are+used+in+about+80%25+of+U.S.+classrooms.+In+September%2C+the+country%E2%80%99s+two+largest+school+districts+%E2%80%94+New+York+and+LA+%E2%80%94+announced+one-year+moratoriums+on+student+use+of+generative+AI.+From+Fast+Company.&s=q997935-360-story-1854oh7"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Google+sued+by+parents+in+8+states+over+Gemini+AI+in+schools.+Google+is+facing+a+growing+backlash+over+its+push+to+embed+artificial+intelligence+tools+into+schools%2C+including+a+class+action+lawsuit+from+parents+of+school-aged+children+and+lawmakers+calling+for+a+investigations+of+the+company.+Parents+from+eight+states+filed+a+lawsuit+Tuesday+in+federal+court+in+Marshall%2C+Texas%2C+seeking+no+financial+damages+but+an+order+to+%E2%80%9Celiminate%E2%80%9D+Google%E2%80%99s+Gemini+AI+technology+from+its+education+products.+Less+than+a+month+ago%2C+Google+said+that+students+using+its+software+in+the+classroom+will+not+be+allowed+to+access+the+company%E2%80%99s+search+engine+unless+their+school+system+also+opts+in+to+using+artificial+intelligence+.+%E2%80%9CGoogle+is+irreparably+damaging+the+education+and+well-being+of+youth+in+American+schools+through+its+unchecked+and+insatiable+quest+for+market+share+and+profits+in+the+technology+sector%2C%E2%80%9D+the+lawsuit+says.+%E2%80%9CTo+Google%2C+a+company+that+once+famously+vowed+to+live+by+the+maxim+%E2%80%98Don%E2%80%99t+Be+Evil%2C%E2%80%99+America%E2%80%99s+youth+are+now+nothing+more+than+a+business+opportunity+and+another+market+to+corner.%E2%80%9D+Google+is+the+dominant+provider+of+education+technology+for+America%E2%80%99s+classrooms+.+Beyond+its+low-cost+Chromebooks%2C+the+most+widely+used+student+laptops%2C+Google%E2%80%99s+suite+of+education+apps+like+Google+Docs+and+Classroom+has+become+integral+among+students+and+teachers.+More+than+150+million+students+use+Google+products+in+schools+worldwide%2C+according+to+the+lawsuit%2C+and+Chromebooks+are+used+in+about+80%25+of+U.S.+classrooms.+In+September%2C+the+country%E2%80%99s+two+largest+school+districts+%E2%80%94+New+York+and+LA+%E2%80%94+announced+one-year+moratoriums+on+student+use+of+generative+AI.+From+Fast+Company.&s=q997935-362-story-1854oh7"
     },
     {
-      "id": "q997935-362-story-q8rv3y",
+      "id": "q997935-364-story-q8rv3y",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -3733,10 +3748,10 @@
       "script": "Meta will start penalizing accounts that don't label 'realistic' AI content. Creators who don't disclose AI use will have their reach reduced on Facebook and Instagram. From Engadget.",
       "estSeconds": 12,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Meta+will+start+penalizing+accounts+that+don%27t+label+%27realistic%27+AI+content.+Creators+who+don%27t+disclose+AI+use+will+have+their+reach+reduced+on+Facebook+and+Instagram.+From+Engadget.&s=q997935-362-story-q8rv3y"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Meta+will+start+penalizing+accounts+that+don%27t+label+%27realistic%27+AI+content.+Creators+who+don%27t+disclose+AI+use+will+have+their+reach+reduced+on+Facebook+and+Instagram.+From+Engadget.&s=q997935-364-story-q8rv3y"
     },
     {
-      "id": "q997935-364-story-qhtgt1",
+      "id": "q997935-366-story-qhtgt1",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -3748,10 +3763,10 @@
       "script": "Bond-breaking reactions have a surprising preference for loops. For the first time, chemists have shown that some enzymes preferentially target bonds based on the three-dimensional connectivity of the molecule where they’re located. From MIT News.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Bond-breaking+reactions+have+a+surprising+preference+for+loops.+For+the+first+time%2C+chemists+have+shown+that+some+enzymes+preferentially+target+bonds+based+on+the+three-dimensional+connectivity+of+the+molecule+where+they%E2%80%99re+located.+From+MIT+News.&s=q997935-364-story-qhtgt1"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Bond-breaking+reactions+have+a+surprising+preference+for+loops.+For+the+first+time%2C+chemists+have+shown+that+some+enzymes+preferentially+target+bonds+based+on+the+three-dimensional+connectivity+of+the+molecule+where+they%E2%80%99re+located.+From+MIT+News.&s=q997935-366-story-qhtgt1"
     },
     {
-      "id": "q997935-366-story-1q5g23h",
+      "id": "q997935-368-story-1q5g23h",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -3763,10 +3778,10 @@
       "script": "Scientists expected their ideas to raise support for a carbon tax, but the effects were very small. One idea for winning support for a carbon tax is to tell people the money will go toward protecting the climate. International research teams submitted proposals like that one for a large online experiment, and every team that took part expected its proposal to work. The experiment tested 55 of the proposals on almost 20,000 U.S. residents. On average, the ideas raised support for a carbon price by about two percentage points. Tested one at a time, 44 of the 55 had effects too small to rule out chance. Michael Kirchler, a behavioral economist in the Department of Banking and Finance at the University of Innsbruck in Austria, led the project with four Innsbruck colleagues. They are Rene Schwaiger, Armando Holzknecht, Esther Blanco, and Jürgen Huber. In an interview with Earth.com, Kirchler and Schwaiger answered questions together. “What surprised us most was how much researchers overestimated the effects of their own ideas,” they said. A carbon price, such as a carbon tax, is a charge on each ton of carbon dioxide released into the air. Only 28% of global carbon emissions were covered by one in 2025, the World Bank reported. The average price was $19 per metric ton. The U.S. Environmental Protection Agency has put its low-end estimate of the climate damage from each additional metric ton at $120. “We know from research that policy measures are more effective than appeals to individuals, because they change the behavior of many people at once,” Kirchler said. “At the same time, there is a lot of resistance to exactly these measures.” Kirchler’s team chose the United States for the experiment. From Earth.com.",
       "estSeconds": 118,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Scientists+expected+their+ideas+to+raise+support+for+a+carbon+tax%2C+but+the+effects+were+very+small.+One+idea+for+winning+support+for+a+carbon+tax+is+to+tell+people+the+money+will+go+toward+protecting+the+climate.+International+research+teams+submitted+proposals+like+that+one+for+a+large+online+experiment%2C+and+every+team+that+took+part+expected+its+proposal+to+work.+The+experiment+tested+55+of+the+proposals+on+almost+20%2C000+U.S.+residents.+On+average%2C+the+ideas+raised+support+for+a+carbon+price+by+about+two+percentage+points.+Tested+one+at+a+time%2C+44+of+the+55+had+effects+too+small+to+rule+out+chance.+Michael+Kirchler%2C+a+behavioral+economist+in+the+Department+of+Banking+and+Finance+at+the+University+of+Innsbruck+in+Austria%2C+led+the+project+with+four+Innsbruck+colleagues.+They+are+Rene+Schwaiger%2C+Armando+Holzknecht%2C+Esther+Blanco%2C+and+J%C3%BCrgen+Huber.+In+an+interview+with+Earth.com%2C+Kirchler+and+Schwaiger+answered+questions+together.+%E2%80%9CWhat+surprised+us+most+was+how+much+researchers+overestimated+the+effects+of+their+own+ideas%2C%E2%80%9D+they+said.+A+carbon+price%2C+such+as+a+carbon+tax%2C+is+a+charge+on+each+ton+of+carbon+dioxide+released+into+the+air.+Only+28%25+of+global+carbon+emissions+were+covered+by+one+in+2025%2C+the+World+Bank+reported.+The+average+price+was+%2419+per+metric+ton.+The+U.S.+Environmental+Protection+Agency+has+put+its+low-end+estimate+of+the+climate+damage+from+each+additional+metric+ton+at+%24120.+%E2%80%9CWe+know+from+research+that+policy+measures+are+more+effective+than+appeals+to+individuals%2C+because+they+change+the+behavior+of+many+people+at+once%2C%E2%80%9D+Kirchler+said.+%E2%80%9CAt+the+same+time%2C+there+is+a+lot+of+resistance+to+exactly+these+measures.%E2%80%9D+Kirchler%E2%80%99s+team+chose+the+United+States+for+the+experiment.+From+Earth.com.&s=q997935-366-story-1q5g23h"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Scientists+expected+their+ideas+to+raise+support+for+a+carbon+tax%2C+but+the+effects+were+very+small.+One+idea+for+winning+support+for+a+carbon+tax+is+to+tell+people+the+money+will+go+toward+protecting+the+climate.+International+research+teams+submitted+proposals+like+that+one+for+a+large+online+experiment%2C+and+every+team+that+took+part+expected+its+proposal+to+work.+The+experiment+tested+55+of+the+proposals+on+almost+20%2C000+U.S.+residents.+On+average%2C+the+ideas+raised+support+for+a+carbon+price+by+about+two+percentage+points.+Tested+one+at+a+time%2C+44+of+the+55+had+effects+too+small+to+rule+out+chance.+Michael+Kirchler%2C+a+behavioral+economist+in+the+Department+of+Banking+and+Finance+at+the+University+of+Innsbruck+in+Austria%2C+led+the+project+with+four+Innsbruck+colleagues.+They+are+Rene+Schwaiger%2C+Armando+Holzknecht%2C+Esther+Blanco%2C+and+J%C3%BCrgen+Huber.+In+an+interview+with+Earth.com%2C+Kirchler+and+Schwaiger+answered+questions+together.+%E2%80%9CWhat+surprised+us+most+was+how+much+researchers+overestimated+the+effects+of+their+own+ideas%2C%E2%80%9D+they+said.+A+carbon+price%2C+such+as+a+carbon+tax%2C+is+a+charge+on+each+ton+of+carbon+dioxide+released+into+the+air.+Only+28%25+of+global+carbon+emissions+were+covered+by+one+in+2025%2C+the+World+Bank+reported.+The+average+price+was+%2419+per+metric+ton.+The+U.S.+Environmental+Protection+Agency+has+put+its+low-end+estimate+of+the+climate+damage+from+each+additional+metric+ton+at+%24120.+%E2%80%9CWe+know+from+research+that+policy+measures+are+more+effective+than+appeals+to+individuals%2C+because+they+change+the+behavior+of+many+people+at+once%2C%E2%80%9D+Kirchler+said.+%E2%80%9CAt+the+same+time%2C+there+is+a+lot+of+resistance+to+exactly+these+measures.%E2%80%9D+Kirchler%E2%80%99s+team+chose+the+United+States+for+the+experiment.+From+Earth.com.&s=q997935-368-story-1q5g23h"
     },
     {
-      "id": "q997935-368-story-221ybc",
+      "id": "q997935-370-story-221ybc",
       "kind": "story",
       "blockKey": "kc-local",
       "category": "local",
@@ -3778,10 +3793,10 @@
       "script": "KC Tech Specs v.09: the data defining KC’s tech economy. New KC Tech Council report shows growing employer demand, a $13.1 billion regional tech economy and an opportunity to better connect job opportunities with tech talent. KANSAS CITY, Mo. (Sept. 17, 2026) — Kansas City’s demand for technology talent is accelerating. Tech job postings grew 7.4% from 2024 to 2025, nearly five times the 1.6% national growth rate , according to KC Tech Specs v.09 , released today by KC Tech Council. The big picture: Three findings define Kansas City’s tech economy: “The data is telling us where we’re gaining ground, as well as where we need to compete harder,” said Kara Lowe, CEO of the KC Tech Council. “The goal is growth: more Kansas Citians moving into high-value tech careers, more employers finding the talent and conditions they need to grow, and greater recognition of Kansas City as a place where technology companies and careers can thrive.” Why it matters: Technology talent powers nearly every major industry in Kansas City. Turning growing demand into more high-value careers strengthens both KC’s talent base and its broader economy. KC Tech Specs v.09 draws from CompTIA’s State of the Tech Workforce 2026, JobsEQ, the U.S. Bureau of Labor Statistics and KC TechBridge. The post KC Tech Specs v.09: the data defining KC’s tech economy appeared first on KC Tech Council . From KC Tech Council.",
       "estSeconds": 96,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=KC+Tech+Specs+v.09%3A+the+data+defining+KC%E2%80%99s+tech+economy.+New+KC+Tech+Council+report+shows+growing+employer+demand%2C+a+%2413.1+billion+regional+tech+economy+and+an+opportunity+to+better+connect+job+opportunities+with+tech+talent.+KANSAS+CITY%2C+Mo.+%28Sept.+17%2C+2026%29+%E2%80%94+Kansas+City%E2%80%99s+demand+for+technology+talent+is+accelerating.+Tech+job+postings+grew+7.4%25+from+2024+to+2025%2C+nearly+five+times+the+1.6%25+national+growth+rate+%2C+according+to+KC+Tech+Specs+v.09+%2C+released+today+by+KC+Tech+Council.+The+big+picture%3A+Three+findings+define+Kansas+City%E2%80%99s+tech+economy%3A+%E2%80%9CThe+data+is+telling+us+where+we%E2%80%99re+gaining+ground%2C+as+well+as+where+we+need+to+compete+harder%2C%E2%80%9D+said+Kara+Lowe%2C+CEO+of+the+KC+Tech+Council.+%E2%80%9CThe+goal+is+growth%3A+more+Kansas+Citians+moving+into+high-value+tech+careers%2C+more+employers+finding+the+talent+and+conditions+they+need+to+grow%2C+and+greater+recognition+of+Kansas+City+as+a+place+where+technology+companies+and+careers+can+thrive.%E2%80%9D+Why+it+matters%3A+Technology+talent+powers+nearly+every+major+industry+in+Kansas+City.+Turning+growing+demand+into+more+high-value+careers+strengthens+both+KC%E2%80%99s+talent+base+and+its+broader+economy.+KC+Tech+Specs+v.09+draws+from+CompTIA%E2%80%99s+State+of+the+Tech+Workforce+2026%2C+JobsEQ%2C+the+U.S.+Bureau+of+Labor+Statistics+and+KC+TechBridge.+The+post+KC+Tech+Specs+v.09%3A+the+data+defining+KC%E2%80%99s+tech+economy+appeared+first+on+KC+Tech+Council+.+From+KC+Tech+Council.&s=q997935-368-story-221ybc"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=KC+Tech+Specs+v.09%3A+the+data+defining+KC%E2%80%99s+tech+economy.+New+KC+Tech+Council+report+shows+growing+employer+demand%2C+a+%2413.1+billion+regional+tech+economy+and+an+opportunity+to+better+connect+job+opportunities+with+tech+talent.+KANSAS+CITY%2C+Mo.+%28Sept.+17%2C+2026%29+%E2%80%94+Kansas+City%E2%80%99s+demand+for+technology+talent+is+accelerating.+Tech+job+postings+grew+7.4%25+from+2024+to+2025%2C+nearly+five+times+the+1.6%25+national+growth+rate+%2C+according+to+KC+Tech+Specs+v.09+%2C+released+today+by+KC+Tech+Council.+The+big+picture%3A+Three+findings+define+Kansas+City%E2%80%99s+tech+economy%3A+%E2%80%9CThe+data+is+telling+us+where+we%E2%80%99re+gaining+ground%2C+as+well+as+where+we+need+to+compete+harder%2C%E2%80%9D+said+Kara+Lowe%2C+CEO+of+the+KC+Tech+Council.+%E2%80%9CThe+goal+is+growth%3A+more+Kansas+Citians+moving+into+high-value+tech+careers%2C+more+employers+finding+the+talent+and+conditions+they+need+to+grow%2C+and+greater+recognition+of+Kansas+City+as+a+place+where+technology+companies+and+careers+can+thrive.%E2%80%9D+Why+it+matters%3A+Technology+talent+powers+nearly+every+major+industry+in+Kansas+City.+Turning+growing+demand+into+more+high-value+careers+strengthens+both+KC%E2%80%99s+talent+base+and+its+broader+economy.+KC+Tech+Specs+v.09+draws+from+CompTIA%E2%80%99s+State+of+the+Tech+Workforce+2026%2C+JobsEQ%2C+the+U.S.+Bureau+of+Labor+Statistics+and+KC+TechBridge.+The+post+KC+Tech+Specs+v.09%3A+the+data+defining+KC%E2%80%99s+tech+economy+appeared+first+on+KC+Tech+Council+.+From+KC+Tech+Council.&s=q997935-370-story-221ybc"
     },
     {
-      "id": "q997935-370-story-1dj1fss",
+      "id": "q997935-372-story-1dj1fss",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -3793,10 +3808,10 @@
       "script": "Royals sign closer Craig Kimbrel to one-year extension. The Kansas City Royals signed closing pitcher Craig Kimbrel to a one-year extension worth $1.5 million. From KSNT Topeka.",
       "estSeconds": 12,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Royals+sign+closer+Craig+Kimbrel+to+one-year+extension.+The+Kansas+City+Royals+signed+closing+pitcher+Craig+Kimbrel+to+a+one-year+extension+worth+%241.5+million.+From+KSNT+Topeka.&s=q997935-370-story-1dj1fss"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Royals+sign+closer+Craig+Kimbrel+to+one-year+extension.+The+Kansas+City+Royals+signed+closing+pitcher+Craig+Kimbrel+to+a+one-year+extension+worth+%241.5+million.+From+KSNT+Topeka.&s=q997935-372-story-1dj1fss"
     },
     {
-      "id": "q997935-372-story-i7mgpd",
+      "id": "q997935-374-story-i7mgpd",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -3808,40 +3823,10 @@
       "script": "How Government Licensing Is Worsening America's Teacher Shortage. Teachers with classroom experience, like substitutes, do about as well as certified teachers. So why does the government require certification? From Reason.",
       "estSeconds": 13,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=How+Government+Licensing+Is+Worsening+America%27s+Teacher+Shortage.+Teachers+with+classroom+experience%2C+like+substitutes%2C+do+about+as+well+as+certified+teachers.+So+why+does+the+government+require+certification%3F+From+Reason.&s=q997935-372-story-i7mgpd"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=How+Government+Licensing+Is+Worsening+America%27s+Teacher+Shortage.+Teachers+with+classroom+experience%2C+like+substitutes%2C+do+about+as+well+as+certified+teachers.+So+why+does+the+government+require+certification%3F+From+Reason.&s=q997935-374-story-i7mgpd"
     },
     {
-      "id": "q997935-374-story-198sah2",
-      "kind": "story",
-      "blockKey": "tech-headlines",
-      "category": "tech",
-      "mixBand": "tech",
-      "title": "Tech Headlines",
-      "headline": "NSA advises immediate transition to post-quantum cryptography",
-      "source": "Hacker News",
-      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-      "script": "NSA advises immediate transition to post-quantum cryptography. Comments. From Hacker News.",
-      "estSeconds": 5,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=NSA+advises+immediate+transition+to+post-quantum+cryptography.+Comments.+From+Hacker+News.&s=q997935-374-story-198sah2"
-    },
-    {
-      "id": "q997935-376-story-1ud3mgs",
-      "kind": "story",
-      "blockKey": "tech-headlines",
-      "category": "tech",
-      "mixBand": "tech",
-      "title": "Tech Headlines",
-      "headline": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
-      "source": "9to5Google",
-      "link": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
-      "script": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive. OpenAI is today expanding its Dots AI agent to ChatGPT users in Europe, the UK, and Switzerland. From 9to5Google.",
-      "estSeconds": 13,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=OpenAI+expands+ChatGPT+Dots+to+Europe+as+new+capabilities+arrive.+OpenAI+is+today+expanding+its+Dots+AI+agent+to+ChatGPT+users+in+Europe%2C+the+UK%2C+and+Switzerland.+From+9to5Google.&s=q997935-376-story-1ud3mgs"
-    },
-    {
-      "id": "q997935-378-story-1io8d5",
+      "id": "q997935-376-story-1io8d5",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -3853,10 +3838,40 @@
       "script": "71-year-old Colorado woman sets powerlifting world record. Maribeth Gustafson, a 71-year-old Colorado woman, became a world champion powerlifter and set a record in her age and weight class with a 304-pound deadlift. From KSDK St. Louis.",
       "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=71-year-old+Colorado+woman+sets+powerlifting+world+record.+Maribeth+Gustafson%2C+a+71-year-old+Colorado+woman%2C+became+a+world+champion+powerlifter+and+set+a+record+in+her+age+and+weight+class+with+a+304-pound+deadlift.+From+KSDK+St.+Louis.&s=q997935-378-story-1io8d5"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=71-year-old+Colorado+woman+sets+powerlifting+world+record.+Maribeth+Gustafson%2C+a+71-year-old+Colorado+woman%2C+became+a+world+champion+powerlifter+and+set+a+record+in+her+age+and+weight+class+with+a+304-pound+deadlift.+From+KSDK+St.+Louis.&s=q997935-376-story-1io8d5"
     },
     {
-      "id": "q997935-380-story-sisigi",
+      "id": "q997935-378-story-198sah2",
+      "kind": "story",
+      "blockKey": "tech-headlines",
+      "category": "tech",
+      "mixBand": "tech",
+      "title": "Tech Headlines",
+      "headline": "NSA advises immediate transition to post-quantum cryptography",
+      "source": "Hacker News",
+      "link": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "script": "NSA advises immediate transition to post-quantum cryptography. Comments. From Hacker News.",
+      "estSeconds": 5,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=NSA+advises+immediate+transition+to+post-quantum+cryptography.+Comments.+From+Hacker+News.&s=q997935-378-story-198sah2"
+    },
+    {
+      "id": "q997935-380-story-1ud3mgs",
+      "kind": "story",
+      "blockKey": "tech-headlines",
+      "category": "tech",
+      "mixBand": "tech",
+      "title": "Tech Headlines",
+      "headline": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive",
+      "source": "9to5Google",
+      "link": "https://9to5google.com/2026/12/02/openai-expands-chatgpt-dots-to-europe-as-new-capabilities-arrive/",
+      "script": "OpenAI expands ChatGPT Dots to Europe as new capabilities arrive. OpenAI is today expanding its Dots AI agent to ChatGPT users in Europe, the UK, and Switzerland. From 9to5Google.",
+      "estSeconds": 13,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=OpenAI+expands+ChatGPT+Dots+to+Europe+as+new+capabilities+arrive.+OpenAI+is+today+expanding+its+Dots+AI+agent+to+ChatGPT+users+in+Europe%2C+the+UK%2C+and+Switzerland.+From+9to5Google.&s=q997935-380-story-1ud3mgs"
+    },
+    {
+      "id": "q997935-382-story-sisigi",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -3868,10 +3883,10 @@
       "script": "This groundbreaking satellite aims to map the entire UV sky. Berkeley scientists are building it. The $590 million UltraViolet EXplorer, or UVEX mission, is managed by the Space Sciences Lab. As Berkeley astronomers plan observations, SSL engineers are building a massive clean room to assemble and calibrate the telescope. The post This groundbreaking satellite aims to map the entire UV sky. Berkeley scientists are building it. appeared first on Berkeley News . From Berkeley News.",
       "estSeconds": 31,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=This+groundbreaking+satellite+aims+to+map+the+entire+UV+sky.+Berkeley+scientists+are+building+it.+The+%24590+million+UltraViolet+EXplorer%2C+or+UVEX+mission%2C+is+managed+by+the+Space+Sciences+Lab.+As+Berkeley+astronomers+plan+observations%2C+SSL+engineers+are+building+a+massive+clean+room+to+assemble+and+calibrate+the+telescope.+The+post+This+groundbreaking+satellite+aims+to+map+the+entire+UV+sky.+Berkeley+scientists+are+building+it.+appeared+first+on+Berkeley+News+.+From+Berkeley+News.&s=q997935-380-story-sisigi"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=This+groundbreaking+satellite+aims+to+map+the+entire+UV+sky.+Berkeley+scientists+are+building+it.+The+%24590+million+UltraViolet+EXplorer%2C+or+UVEX+mission%2C+is+managed+by+the+Space+Sciences+Lab.+As+Berkeley+astronomers+plan+observations%2C+SSL+engineers+are+building+a+massive+clean+room+to+assemble+and+calibrate+the+telescope.+The+post+This+groundbreaking+satellite+aims+to+map+the+entire+UV+sky.+Berkeley+scientists+are+building+it.+appeared+first+on+Berkeley+News+.+From+Berkeley+News.&s=q997935-382-story-sisigi"
     },
     {
-      "id": "q997935-382-story-c971l5",
+      "id": "q997935-384-story-c971l5",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -3883,22 +3898,7 @@
       "script": "Dollar Tree feels weight of tighter trucking market, fuel costs. The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates. From Supply Chain Dive.",
       "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Dollar+Tree+feels+weight+of+tighter+trucking+market%2C+fuel+costs.+The+retailer+has+found+mitigating+higher+transport+expenses+a+challenge+given+a+dearth+of+drivers+and+shifting+contract+rates.+From+Supply+Chain+Dive.&s=q997935-382-story-c971l5"
-    },
-    {
-      "id": "q997935-384-story-1rzo4jn",
-      "kind": "story",
-      "blockKey": "science",
-      "category": "science",
-      "mixBand": "tech",
-      "title": "Science & Discovery",
-      "headline": "Why cities may face worse flash floods in a drier future",
-      "source": "Earth.com",
-      "link": "https://www.earth.com/climate/why-cities-may-face-worse-flash-floods-in-a-drier-future/",
-      "script": "Why cities may face worse flash floods in a drier future. You’d think a drier city would flood less. A new study suggests that in some cities, the worst floods could get worse anyway. Rain there could fall in shorter and heavier bursts. In simulations of one urban catchment in central Israel, smaller floods generally had lower peak flows under future conditions, while the largest floods had higher peaks. Researchers at the Hebrew University of Jerusalem started with global rainfall projections, then zoomed in on a single city to see how changes in storms could affect flooding. PhD student Raz Nussbaum led the study with Moshe Armon and Efrat Morin of the Institute of Earth Sciences. “Climate change is not simply making cities wetter or drier. It is fundamentally changing how rain falls,” said Nussbaum. All of the runoff work was done on one urban catchment in central Israel. The projections assume high emissions, so they don’t describe floods that already happened. The analysis started at the global scale with 32 climate models. Two numbers were pulled for every patch of land: the year’s total rain, and what fell on its wettest day. The late 20th century was the baseline, set against projections for the late 21st. About 18% of land came out split under SSP5-8.5, a high-emissions scenario. Yearly totals dropped there, while the wettest days got wetter. About 26% of today’s urban areas fall in that zone. Some 1.5 billion people live there. For about 16% of urban areas, the models strongly agreed. Hotspots include the Mediterranean, western and southern Africa, southeastern Australia and parts of the Americas. Much of the Mediterranean basin is already seeing a decline in winter rainfall . The map has limits. From Earth.com.",
-      "estSeconds": 119,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Why+cities+may+face+worse+flash+floods+in+a+drier+future.+You%E2%80%99d+think+a+drier+city+would+flood+less.+A+new+study+suggests+that+in+some+cities%2C+the+worst+floods+could+get+worse+anyway.+Rain+there+could+fall+in+shorter+and+heavier+bursts.+In+simulations+of+one+urban+catchment+in+central+Israel%2C+smaller+floods+generally+had+lower+peak+flows+under+future+conditions%2C+while+the+largest+floods+had+higher+peaks.+Researchers+at+the+Hebrew+University+of+Jerusalem+started+with+global+rainfall+projections%2C+then+zoomed+in+on+a+single+city+to+see+how+changes+in+storms+could+affect+flooding.+PhD+student+Raz+Nussbaum+led+the+study+with+Moshe+Armon+and+Efrat+Morin+of+the+Institute+of+Earth+Sciences.+%E2%80%9CClimate+change+is+not+simply+making+cities+wetter+or+drier.+It+is+fundamentally+changing+how+rain+falls%2C%E2%80%9D+said+Nussbaum.+All+of+the+runoff+work+was+done+on+one+urban+catchment+in+central+Israel.+The+projections+assume+high+emissions%2C+so+they+don%E2%80%99t+describe+floods+that+already+happened.+The+analysis+started+at+the+global+scale+with+32+climate+models.+Two+numbers+were+pulled+for+every+patch+of+land%3A+the+year%E2%80%99s+total+rain%2C+and+what+fell+on+its+wettest+day.+The+late+20th+century+was+the+baseline%2C+set+against+projections+for+the+late+21st.+About+18%25+of+land+came+out+split+under+SSP5-8.5%2C+a+high-emissions+scenario.+Yearly+totals+dropped+there%2C+while+the+wettest+days+got+wetter.+About+26%25+of+today%E2%80%99s+urban+areas+fall+in+that+zone.+Some+1.5+billion+people+live+there.+For+about+16%25+of+urban+areas%2C+the+models+strongly+agreed.+Hotspots+include+the+Mediterranean%2C+western+and+southern+Africa%2C+southeastern+Australia+and+parts+of+the+Americas.+Much+of+the+Mediterranean+basin+is+already+seeing+a+decline+in+winter+rainfall+.+The+map+has+limits.+From+Earth.com.&s=q997935-384-story-1rzo4jn"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Dollar+Tree+feels+weight+of+tighter+trucking+market%2C+fuel+costs.+The+retailer+has+found+mitigating+higher+transport+expenses+a+challenge+given+a+dearth+of+drivers+and+shifting+contract+rates.+From+Supply+Chain+Dive.&s=q997935-384-story-c971l5"
     },
     {
       "id": "q997935-386-story-ml1ioi",
@@ -3916,7 +3916,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Spotify+Wrapped+2026+has+arrived.+How+to+see+yours+and+what%27s+new.+Spotify+Wrapped+is+here%21+Spotify+users+can+now+see+their+top+artists%2C+songs%2C+genres%2C+albums+and+podcasts+for+2026.+Here%27s+how+to+find+yours.+From+KSDK+St.+Louis.&s=q997935-386-story-ml1ioi"
     },
     {
-      "id": "q997935-388-story-n1fkba",
+      "id": "q997935-388-story-1rzo4jn",
+      "kind": "story",
+      "blockKey": "science",
+      "category": "science",
+      "mixBand": "tech",
+      "title": "Science & Discovery",
+      "headline": "Why cities may face worse flash floods in a drier future",
+      "source": "Earth.com",
+      "link": "https://www.earth.com/climate/why-cities-may-face-worse-flash-floods-in-a-drier-future/",
+      "script": "Why cities may face worse flash floods in a drier future. You’d think a drier city would flood less. A new study suggests that in some cities, the worst floods could get worse anyway. Rain there could fall in shorter and heavier bursts. In simulations of one urban catchment in central Israel, smaller floods generally had lower peak flows under future conditions, while the largest floods had higher peaks. Researchers at the Hebrew University of Jerusalem started with global rainfall projections, then zoomed in on a single city to see how changes in storms could affect flooding. PhD student Raz Nussbaum led the study with Moshe Armon and Efrat Morin of the Institute of Earth Sciences. “Climate change is not simply making cities wetter or drier. It is fundamentally changing how rain falls,” said Nussbaum. All of the runoff work was done on one urban catchment in central Israel. The projections assume high emissions, so they don’t describe floods that already happened. The analysis started at the global scale with 32 climate models. Two numbers were pulled for every patch of land: the year’s total rain, and what fell on its wettest day. The late 20th century was the baseline, set against projections for the late 21st. About 18% of land came out split under SSP5-8.5, a high-emissions scenario. Yearly totals dropped there, while the wettest days got wetter. About 26% of today’s urban areas fall in that zone. Some 1.5 billion people live there. For about 16% of urban areas, the models strongly agreed. Hotspots include the Mediterranean, western and southern Africa, southeastern Australia and parts of the Americas. Much of the Mediterranean basin is already seeing a decline in winter rainfall . The map has limits. From Earth.com.",
+      "estSeconds": 119,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Why+cities+may+face+worse+flash+floods+in+a+drier+future.+You%E2%80%99d+think+a+drier+city+would+flood+less.+A+new+study+suggests+that+in+some+cities%2C+the+worst+floods+could+get+worse+anyway.+Rain+there+could+fall+in+shorter+and+heavier+bursts.+In+simulations+of+one+urban+catchment+in+central+Israel%2C+smaller+floods+generally+had+lower+peak+flows+under+future+conditions%2C+while+the+largest+floods+had+higher+peaks.+Researchers+at+the+Hebrew+University+of+Jerusalem+started+with+global+rainfall+projections%2C+then+zoomed+in+on+a+single+city+to+see+how+changes+in+storms+could+affect+flooding.+PhD+student+Raz+Nussbaum+led+the+study+with+Moshe+Armon+and+Efrat+Morin+of+the+Institute+of+Earth+Sciences.+%E2%80%9CClimate+change+is+not+simply+making+cities+wetter+or+drier.+It+is+fundamentally+changing+how+rain+falls%2C%E2%80%9D+said+Nussbaum.+All+of+the+runoff+work+was+done+on+one+urban+catchment+in+central+Israel.+The+projections+assume+high+emissions%2C+so+they+don%E2%80%99t+describe+floods+that+already+happened.+The+analysis+started+at+the+global+scale+with+32+climate+models.+Two+numbers+were+pulled+for+every+patch+of+land%3A+the+year%E2%80%99s+total+rain%2C+and+what+fell+on+its+wettest+day.+The+late+20th+century+was+the+baseline%2C+set+against+projections+for+the+late+21st.+About+18%25+of+land+came+out+split+under+SSP5-8.5%2C+a+high-emissions+scenario.+Yearly+totals+dropped+there%2C+while+the+wettest+days+got+wetter.+About+26%25+of+today%E2%80%99s+urban+areas+fall+in+that+zone.+Some+1.5+billion+people+live+there.+For+about+16%25+of+urban+areas%2C+the+models+strongly+agreed.+Hotspots+include+the+Mediterranean%2C+western+and+southern+Africa%2C+southeastern+Australia+and+parts+of+the+Americas.+Much+of+the+Mediterranean+basin+is+already+seeing+a+decline+in+winter+rainfall+.+The+map+has+limits.+From+Earth.com.&s=q997935-388-story-1rzo4jn"
+    },
+    {
+      "id": "q997935-390-story-n1fkba",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -3928,10 +3943,10 @@
       "script": "Chinese tech reels amid US chip crackdown. The Chinese gray-market price of advanced Nvidia’s chips has reportedly jumped by nearly 50%. From Semafor.",
       "estSeconds": 10,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Chinese+tech+reels+amid+US+chip+crackdown.+The+Chinese+gray-market+price+of+advanced+Nvidia%E2%80%99s+chips+has+reportedly+jumped+by+nearly+50%25.+From+Semafor.&s=q997935-388-story-n1fkba"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Chinese+tech+reels+amid+US+chip+crackdown.+The+Chinese+gray-market+price+of+advanced+Nvidia%E2%80%99s+chips+has+reportedly+jumped+by+nearly+50%25.+From+Semafor.&s=q997935-390-story-n1fkba"
     },
     {
-      "id": "q997935-390-story-2gd3w5",
+      "id": "q997935-392-story-2gd3w5",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -3943,22 +3958,7 @@
       "script": "Shooting suspect at large after wounding 2 inside Godfrey, Illinois, restaurant, police say. The preliminary investigation found that DeAndre Jones got into an argument with someone else and pulled out a gun. Police said he opened fire, shooting two people. From KSDK St. Louis.",
       "estSeconds": 19,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Shooting+suspect+at+large+after+wounding+2+inside+Godfrey%2C+Illinois%2C+restaurant%2C+police+say.+The+preliminary+investigation+found+that+DeAndre+Jones+got+into+an+argument+with+someone+else+and+pulled+out+a+gun.+Police+said+he+opened+fire%2C+shooting+two+people.+From+KSDK+St.+Louis.&s=q997935-390-story-2gd3w5"
-    },
-    {
-      "id": "q997935-392-story-126aq3u",
-      "kind": "story",
-      "blockKey": "business-headlines",
-      "category": "business",
-      "mixBand": "tech",
-      "title": "Business & Markets",
-      "headline": "Inside Block’s $1.6B legal spending",
-      "source": "Payments Dive",
-      "link": "https://www.paymentsdive.com/news/inside-blocks-16b-legal-spending/876142/",
-      "script": "Inside Block’s $1.6B legal spending. The Cash App parent appears keen to resolve legal issues arising from compliance issues, with three recent settlements of nearly $1.6 billion. From Payments Dive.",
-      "estSeconds": 13,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Inside+Block%E2%80%99s+%241.6B+legal+spending.+The+Cash+App+parent+appears+keen+to+resolve+legal+issues+arising+from+compliance+issues%2C+with+three+recent+settlements+of+nearly+%241.6+billion.+From+Payments+Dive.&s=q997935-392-story-126aq3u"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Shooting+suspect+at+large+after+wounding+2+inside+Godfrey%2C+Illinois%2C+restaurant%2C+police+say.+The+preliminary+investigation+found+that+DeAndre+Jones+got+into+an+argument+with+someone+else+and+pulled+out+a+gun.+Police+said+he+opened+fire%2C+shooting+two+people.+From+KSDK+St.+Louis.&s=q997935-392-story-2gd3w5"
     },
     {
       "id": "q997935-394-story-ndfopy",
@@ -3976,7 +3976,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%244M+grant+fuels+KC+TechBridge%E2%80%99s+future+path.+Ewing+Marion+Kauffman+Foundation+Invests+%244+Million+in+KC+Tech+Council+Initiative+to+Strengthen+Kansas+City%E2%80%99s+Tech+Hiring+Grant+will+fund+KC+TechBridge%E2%80%99s+new+Technology+Hiring+Center+of+Excellence%2C+connecting+tech+career+opportunities+with+local+talent+KANSAS+CITY%2C+Mo.+%28September+10%2C+2026%29+%E2%80%93+The+KC+Tech+Council+%28KCTC%29+announced+a+three-year+%244+million+Project+Grant+from+the+Ewing+Marion+Kauffman+Foundation+to+establish+a+Technology+Hiring+Center+of+Excellence%2C+part+of+KCTC%E2%80%99s+regional+tech+talent+initiative%2C+KC+TechBridge+.+Launched+in+early+2025%2C+KC+TechBridge+will+work+directly+with+Kansas+City+employers+to+build+more+effective%2C+skills-based+hiring+practices+for+regional+tech+talent+seeking+their+first+job+in+the+industry.+Technology+jobs+span+nearly+every+sector+of+the+Kansas+City+regional+economy%2C+offer+above-average+wages+and+increasingly+provide+multiple+pathways+to+entry%2C+making+them+a+key+driver+of+economic+mobility+for+the+region.+%E2%80%9CThrough+months+of+listening+to+employers%2C+educators+and+talent+across+Kansas+City%2C+one+thing+became+abundantly+clear%3A+we+don%E2%80%99t+have+a+tech+pipeline+problem%2C+we+have+a+connectivity+problem%2C%E2%80%9D+said+Kara+Lowe%2C+president+and+CEO+of+KC+Tech+Council.+%E2%80%9CKC+TechBridge+is+about+fixing+the+point+where+talent+and+opportunity+too+often+fail+to+meet.+This+investment+gives+Kansas+City+the+opportunity+to+turn+the+talent+we%E2%80%99re+already+developing+into+careers%2C+and+the+hiring+needs+employers+already+have+into+opportunity.%E2%80%9D+KC+TechBridge+builds+on+engagement+with+more+than+1%2C400+stakeholders+across+Kansas+City%E2%80%99s+tech+ecosystem.+From+KC+Tech+Council.&s=q997935-394-story-ndfopy"
     },
     {
-      "id": "q997935-396-story-8hnmvr",
+      "id": "q997935-396-story-126aq3u",
+      "kind": "story",
+      "blockKey": "business-headlines",
+      "category": "business",
+      "mixBand": "tech",
+      "title": "Business & Markets",
+      "headline": "Inside Block’s $1.6B legal spending",
+      "source": "Payments Dive",
+      "link": "https://www.paymentsdive.com/news/inside-blocks-16b-legal-spending/876142/",
+      "script": "Inside Block’s $1.6B legal spending. The Cash App parent appears keen to resolve legal issues arising from compliance issues, with three recent settlements of nearly $1.6 billion. From Payments Dive.",
+      "estSeconds": 13,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Inside+Block%E2%80%99s+%241.6B+legal+spending.+The+Cash+App+parent+appears+keen+to+resolve+legal+issues+arising+from+compliance+issues%2C+with+three+recent+settlements+of+nearly+%241.6+billion.+From+Payments+Dive.&s=q997935-396-story-126aq3u"
+    },
+    {
+      "id": "q997935-398-story-8hnmvr",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -3988,10 +4003,10 @@
       "script": "Scientists Found a 2,200-Year-Old Roman Shipwreck’s Waterproofing Secret, and It Was Hiding in Pollen. A 2,200-year-old Roman Republic-era shipwreck off Croatia has yielded two distinct waterproofing recipes , one of them blending pine tar with beeswax. Pollen grains trapped in the coatings are also helping researchers trace where the vessel was built and repaired . Keeping the sea out has always been the shipbuilder’s headache. Beyond leaks, vessels had to be protected from saltwater, microorganisms and shipworms, which, despite the name, are marine mollusks that burrow into wood and can cause extensive damage. Strangely, until the mid-20th century archaeologists studying old ships concentrated mostly on the timber. The protective materials got comparatively little attention, and waterproofing is still an understudied part of ancient maritime technology. A new study in Frontiers in Materials , led by researchers from France and Croatia, looks at the coatings of Ilovik-Paržine 1, found in 2016. The team studied 10 coating samples and the chemical signatures typical of pine trees appeared throughout, showing that the main material was pitch , derived from heated conifer resin or tar. When heated, pitch spreads more easily over surfaces and into gaps between timbers. And as explained in the paper , one sample told a the study team a totally different story, the pine tar mixed with beeswax , a combination Greek shipbuilders called zopissa . The wax made the coating more flexible and easier to apply hot, a useful quality on a wooden ship whose timbers shift and flex with the waves. From Daily Galaxy.",
       "estSeconds": 105,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Scientists+Found+a+2%2C200-Year-Old+Roman+Shipwreck%E2%80%99s+Waterproofing+Secret%2C+and+It+Was+Hiding+in+Pollen.+A+2%2C200-year-old+Roman+Republic-era+shipwreck+off+Croatia+has+yielded+two+distinct+waterproofing+recipes+%2C+one+of+them+blending+pine+tar+with+beeswax.+Pollen+grains+trapped+in+the+coatings+are+also+helping+researchers+trace+where+the+vessel+was+built+and+repaired+.+Keeping+the+sea+out+has+always+been+the+shipbuilder%E2%80%99s+headache.+Beyond+leaks%2C+vessels+had+to+be+protected+from+saltwater%2C+microorganisms+and+shipworms%2C+which%2C+despite+the+name%2C+are+marine+mollusks+that+burrow+into+wood+and+can+cause+extensive+damage.+Strangely%2C+until+the+mid-20th+century+archaeologists+studying+old+ships+concentrated+mostly+on+the+timber.+The+protective+materials+got+comparatively+little+attention%2C+and+waterproofing+is+still+an+understudied+part+of+ancient+maritime+technology.+A+new+study+in+Frontiers+in+Materials+%2C+led+by+researchers+from+France+and+Croatia%2C+looks+at+the+coatings+of+Ilovik-Par%C5%BEine+1%2C+found+in+2016.+The+team+studied+10+coating+samples+and+the+chemical+signatures+typical+of+pine+trees+appeared+throughout%2C+showing+that+the+main+material+was+pitch+%2C+derived+from+heated+conifer+resin+or+tar.+When+heated%2C+pitch+spreads+more+easily+over+surfaces+and+into+gaps+between+timbers.+And+as+explained+in+the+paper+%2C+one+sample+told+a+the+study+team+a+totally+different+story%2C+the+pine+tar+mixed+with+beeswax+%2C+a+combination+Greek+shipbuilders+called+zopissa+.+The+wax+made+the+coating+more+flexible+and+easier+to+apply+hot%2C+a+useful+quality+on+a+wooden+ship+whose+timbers+shift+and+flex+with+the+waves.+From+Daily+Galaxy.&s=q997935-396-story-8hnmvr"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Scientists+Found+a+2%2C200-Year-Old+Roman+Shipwreck%E2%80%99s+Waterproofing+Secret%2C+and+It+Was+Hiding+in+Pollen.+A+2%2C200-year-old+Roman+Republic-era+shipwreck+off+Croatia+has+yielded+two+distinct+waterproofing+recipes+%2C+one+of+them+blending+pine+tar+with+beeswax.+Pollen+grains+trapped+in+the+coatings+are+also+helping+researchers+trace+where+the+vessel+was+built+and+repaired+.+Keeping+the+sea+out+has+always+been+the+shipbuilder%E2%80%99s+headache.+Beyond+leaks%2C+vessels+had+to+be+protected+from+saltwater%2C+microorganisms+and+shipworms%2C+which%2C+despite+the+name%2C+are+marine+mollusks+that+burrow+into+wood+and+can+cause+extensive+damage.+Strangely%2C+until+the+mid-20th+century+archaeologists+studying+old+ships+concentrated+mostly+on+the+timber.+The+protective+materials+got+comparatively+little+attention%2C+and+waterproofing+is+still+an+understudied+part+of+ancient+maritime+technology.+A+new+study+in+Frontiers+in+Materials+%2C+led+by+researchers+from+France+and+Croatia%2C+looks+at+the+coatings+of+Ilovik-Par%C5%BEine+1%2C+found+in+2016.+The+team+studied+10+coating+samples+and+the+chemical+signatures+typical+of+pine+trees+appeared+throughout%2C+showing+that+the+main+material+was+pitch+%2C+derived+from+heated+conifer+resin+or+tar.+When+heated%2C+pitch+spreads+more+easily+over+surfaces+and+into+gaps+between+timbers.+And+as+explained+in+the+paper+%2C+one+sample+told+a+the+study+team+a+totally+different+story%2C+the+pine+tar+mixed+with+beeswax+%2C+a+combination+Greek+shipbuilders+called+zopissa+.+The+wax+made+the+coating+more+flexible+and+easier+to+apply+hot%2C+a+useful+quality+on+a+wooden+ship+whose+timbers+shift+and+flex+with+the+waves.+From+Daily+Galaxy.&s=q997935-398-story-8hnmvr"
     },
     {
-      "id": "q997935-398-story-x2vt2b",
+      "id": "q997935-400-story-x2vt2b",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -4003,10 +4018,10 @@
       "script": "Russian demographic crisis worsens amid HIV epidemic and war casualties. New figures released by the World Health Organization — which may themselves be an undercount — show that the country accounted for nearly twice as many HIV diagnoses as the rest of Europe combined in 2025. From Semafor.",
       "estSeconds": 21,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Russian+demographic+crisis+worsens+amid+HIV+epidemic+and+war+casualties.+New+figures+released+by+the+World+Health+Organization+%E2%80%94+which+may+themselves+be+an+undercount+%E2%80%94+show+that+the+country+accounted+for+nearly+twice+as+many+HIV+diagnoses+as+the+rest+of+Europe+combined+in+2025.+From+Semafor.&s=q997935-398-story-x2vt2b"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Russian+demographic+crisis+worsens+amid+HIV+epidemic+and+war+casualties.+New+figures+released+by+the+World+Health+Organization+%E2%80%94+which+may+themselves+be+an+undercount+%E2%80%94+show+that+the+country+accounted+for+nearly+twice+as+many+HIV+diagnoses+as+the+rest+of+Europe+combined+in+2025.+From+Semafor.&s=q997935-400-story-x2vt2b"
     },
     {
-      "id": "q997935-400-story-189se3",
+      "id": "q997935-402-story-189se3",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -4018,10 +4033,10 @@
       "script": "Seminaries cut ties with Kanakuk Institute. The recent news follows years of accusations, lawsuits and prosecutions surrounding the affiliated Kanakuk Kamps. From KSMU Springfield.",
       "estSeconds": 11,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Seminaries+cut+ties+with+Kanakuk+Institute.+The+recent+news+follows+years+of+accusations%2C+lawsuits+and+prosecutions+surrounding+the+affiliated+Kanakuk+Kamps.+From+KSMU+Springfield.&s=q997935-400-story-189se3"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Seminaries+cut+ties+with+Kanakuk+Institute.+The+recent+news+follows+years+of+accusations%2C+lawsuits+and+prosecutions+surrounding+the+affiliated+Kanakuk+Kamps.+From+KSMU+Springfield.&s=q997935-402-story-189se3"
     },
     {
-      "id": "q997935-402-story-1ch14ex",
+      "id": "q997935-404-story-1ch14ex",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4033,10 +4048,10 @@
       "script": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’. Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself. From CNBC.",
       "estSeconds": 18,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Warren+Buffett%E2%80%99s+wisdom+will+long+outlive+him%3A+%E2%80%98You%E2%80%99ll+always+get+back+more+than+you+give+away%E2%80%99.+Berkshire+Hathaway+is+in+itself+an+extraordinary+legacy+to+leave+behind%2C+but+Buffett+also+shared+business+and+life+lessons%2C+like+invest+in+yourself.+From+CNBC.&s=q997935-402-story-1ch14ex"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Warren+Buffett%E2%80%99s+wisdom+will+long+outlive+him%3A+%E2%80%98You%E2%80%99ll+always+get+back+more+than+you+give+away%E2%80%99.+Berkshire+Hathaway+is+in+itself+an+extraordinary+legacy+to+leave+behind%2C+but+Buffett+also+shared+business+and+life+lessons%2C+like+invest+in+yourself.+From+CNBC.&s=q997935-404-story-1ch14ex"
     },
     {
-      "id": "q997935-404-story-1wfkeyk",
+      "id": "q997935-406-story-1wfkeyk",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4048,10 +4063,10 @@
       "script": "Nvidia partners with SpaceX to launch datacenters into space. Comments. From Hacker News.",
       "estSeconds": 6,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Nvidia+partners+with+SpaceX+to+launch+datacenters+into+space.+Comments.+From+Hacker+News.&s=q997935-404-story-1wfkeyk"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Nvidia+partners+with+SpaceX+to+launch+datacenters+into+space.+Comments.+From+Hacker+News.&s=q997935-406-story-1wfkeyk"
     },
     {
-      "id": "q997935-406-story-15qexn2",
+      "id": "q997935-408-story-15qexn2",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4063,10 +4078,10 @@
       "script": "Care New England names new CEO. The Rhode Island-based health system has tapped Lisa Colombo, the leader of UMass Chan Medical School, s consulting arm, as its new CEO. She will assume her new role in February. From Healthcare Dive.",
       "estSeconds": 18,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Care+New+England+names+new+CEO.+The+Rhode+Island-based+health+system+has+tapped+Lisa+Colombo%2C+the+leader+of+UMass+Chan+Medical+School%2C+s+consulting+arm%2C+as+its+new+CEO.+She+will+assume+her+new+role+in+February.+From+Healthcare+Dive.&s=q997935-406-story-15qexn2"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Care+New+England+names+new+CEO.+The+Rhode+Island-based+health+system+has+tapped+Lisa+Colombo%2C+the+leader+of+UMass+Chan+Medical+School%2C+s+consulting+arm%2C+as+its+new+CEO.+She+will+assume+her+new+role+in+February.+From+Healthcare+Dive.&s=q997935-408-story-15qexn2"
     },
     {
-      "id": "q997935-408-story-fh3r5p",
+      "id": "q997935-410-story-fh3r5p",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4078,23 +4093,23 @@
       "script": "John Whelan named VP for human resources. John Whelan has been appointed Harvard University’s vice president for human resources, Executive Vice President Meredith Weenick announced Wednesday. An experienced human resources and employment leader with a record of success in the corporate sector and in higher education, Whelan joins Harvard from Yale University, where he has served as vice president and chief human resources officer since 2021. During his tenure at Yale, Whelan strengthened collaboration across the HR organization, championed new strategies to attract and retain a talented workforce, enhanced leadership continuity, and successfully maintained constructive labor relationships. “John comes to Harvard with extensive leadership experience navigating the complex landscape of a major research university,” said Weenick. “He understands how to balance key local priorities and university-wide needs with a steady focus on engagement and trust. By consistently bringing people together around shared approaches to complex work — experience that will be incredibly valuable here — he is uniquely suited to guide the University’s efforts in building modern frameworks for workforce planning and talent development that empower our staff to advance Harvard’s academic and research mission. I am thrilled to welcome him to Harvard.” “I am very excited to join Harvard, a place that is extraordinary because of its people,” said Whelan. “I look forward to working with HR colleagues across the Schools and central administration to support the staff and faculty who advance Harvard’s mission. From Harvard Gazette.",
       "estSeconds": 98,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=John+Whelan+named+VP+for+human+resources.+John+Whelan+has+been+appointed+Harvard+University%E2%80%99s+vice+president+for+human+resources%2C+Executive+Vice+President+Meredith+Weenick+announced+Wednesday.+An+experienced+human+resources+and+employment+leader+with+a+record+of+success+in+the+corporate+sector+and+in+higher+education%2C+Whelan+joins+Harvard+from+Yale+University%2C+where+he+has+served+as+vice+president+and+chief+human+resources+officer+since+2021.+During+his+tenure+at+Yale%2C+Whelan+strengthened+collaboration+across+the+HR+organization%2C+championed+new+strategies+to+attract+and+retain+a+talented+workforce%2C+enhanced+leadership+continuity%2C+and+successfully+maintained+constructive+labor+relationships.+%E2%80%9CJohn+comes+to+Harvard+with+extensive+leadership+experience+navigating+the+complex+landscape+of+a+major+research+university%2C%E2%80%9D+said+Weenick.+%E2%80%9CHe+understands+how+to+balance+key+local+priorities+and+university-wide+needs+with+a+steady+focus+on+engagement+and+trust.+By+consistently+bringing+people+together+around+shared+approaches+to+complex+work+%E2%80%94+experience+that+will+be+incredibly+valuable+here+%E2%80%94+he+is+uniquely+suited+to+guide+the+University%E2%80%99s+efforts+in+building+modern+frameworks+for+workforce+planning+and+talent+development+that+empower+our+staff+to+advance+Harvard%E2%80%99s+academic+and+research+mission.+I+am+thrilled+to+welcome+him+to+Harvard.%E2%80%9D+%E2%80%9CI+am+very+excited+to+join+Harvard%2C+a+place+that+is+extraordinary+because+of+its+people%2C%E2%80%9D+said+Whelan.+%E2%80%9CI+look+forward+to+working+with+HR+colleagues+across+the+Schools+and+central+administration+to+support+the+staff+and+faculty+who+advance+Harvard%E2%80%99s+mission.+From+Harvard+Gazette.&s=q997935-408-story-fh3r5p"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=John+Whelan+named+VP+for+human+resources.+John+Whelan+has+been+appointed+Harvard+University%E2%80%99s+vice+president+for+human+resources%2C+Executive+Vice+President+Meredith+Weenick+announced+Wednesday.+An+experienced+human+resources+and+employment+leader+with+a+record+of+success+in+the+corporate+sector+and+in+higher+education%2C+Whelan+joins+Harvard+from+Yale+University%2C+where+he+has+served+as+vice+president+and+chief+human+resources+officer+since+2021.+During+his+tenure+at+Yale%2C+Whelan+strengthened+collaboration+across+the+HR+organization%2C+championed+new+strategies+to+attract+and+retain+a+talented+workforce%2C+enhanced+leadership+continuity%2C+and+successfully+maintained+constructive+labor+relationships.+%E2%80%9CJohn+comes+to+Harvard+with+extensive+leadership+experience+navigating+the+complex+landscape+of+a+major+research+university%2C%E2%80%9D+said+Weenick.+%E2%80%9CHe+understands+how+to+balance+key+local+priorities+and+university-wide+needs+with+a+steady+focus+on+engagement+and+trust.+By+consistently+bringing+people+together+around+shared+approaches+to+complex+work+%E2%80%94+experience+that+will+be+incredibly+valuable+here+%E2%80%94+he+is+uniquely+suited+to+guide+the+University%E2%80%99s+efforts+in+building+modern+frameworks+for+workforce+planning+and+talent+development+that+empower+our+staff+to+advance+Harvard%E2%80%99s+academic+and+research+mission.+I+am+thrilled+to+welcome+him+to+Harvard.%E2%80%9D+%E2%80%9CI+am+very+excited+to+join+Harvard%2C+a+place+that+is+extraordinary+because+of+its+people%2C%E2%80%9D+said+Whelan.+%E2%80%9CI+look+forward+to+working+with+HR+colleagues+across+the+Schools+and+central+administration+to+support+the+staff+and+faculty+who+advance+Harvard%E2%80%99s+mission.+From+Harvard+Gazette.&s=q997935-410-story-fh3r5p"
     },
     {
-      "id": "q997935-409-station-id",
+      "id": "q997935-411-station-id",
       "kind": "station-id",
       "blockKey": "station-id",
       "category": "station",
       "title": "Station ID",
       "headline": "KC Tech Radio",
       "source": "KC Tech Radio",
-      "script": "You have reached KC Tech Radio. If this were an actual emergency, we would interrupt the tech news. It is not. It is a product launch. There is a difference, and this station exists to enforce it.",
-      "estSeconds": 16,
+      "script": "You are listening to K-B-U-N-K-C, the Bunker: KC Tech Radio, the last clear signal in the Midwest. If your dial found us through the static, congratulations, your set still works and so does your judgment.",
+      "estSeconds": 15,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=You+have+reached+KC+Tech+Radio.+If+this+were+an+actual+emergency%2C+we+would+interrupt+the+tech+news.+It+is+not.+It+is+a+product+launch.+There+is+a+difference%2C+and+this+station+exists+to+enforce+it.&s=q997935-409-station-id"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=You+are+listening+to+K-B-U-N-K-C%2C+the+Bunker%3A+KC+Tech+Radio%2C+the+last+clear+signal+in+the+Midwest.+If+your+dial+found+us+through+the+static%2C+congratulations%2C+your+set+still+works+and+so+does+your+judgment.&s=q997935-411-station-id"
     },
     {
-      "id": "q997935-410-story-d6nrmk",
+      "id": "q997935-412-story-d6nrmk",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -4106,10 +4121,10 @@
       "script": "Missouri maternal mortality expert leaves state government for Planned Parenthood. After a decade studying maternal deaths for the Missouri Department of Health and Senior Services, Sarah Ehrhard Reid is joining Planned Parenthood as the organization looks to expand access to reproductive health care. Ehrhard Reid, who led the state’s Office on Women’s Health and helped develop recommendations to address Missouri’s high maternal mortality rates, was named Planned Parenthood Great Rivers’ first chief strategy officer in November, shortly after Missouri voters rejected an attempt to reinstate an abortion ban. The affiliate, based in the St. Louis region, also operates clinics in Springfield and Illinois’ Metro East region. After two ballot fights in two years, Ehrhard Reid said Planned Parenthood’s focus can shift from defending abortion rights to expanding access to reproductive healthcare. “Having heard just time and time again all the ways in which systems have failed people, it makes me so excited to be here in this space and time to say ‘ok, they’ve tried to hold us back. What can we do now?’” she told The Independent. Last month’s vote came two years after Missourians narrowly approved an amendment legalizing abortion up until the point of fetal viability. Missourians this year also approved an amendment that makes it much more difficult for lawmakers to overturn voter-approved constitutional amendments , as lawmakers attempted to do by placing abortion back on the ballot this year. “When I think about the moment we’re in, we need to take advantage of it and continue to build the support that we’ve garnered,” Ehrhard Reid said. From Missouri Independent.",
       "estSeconds": 108,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Missouri+maternal+mortality+expert+leaves+state+government+for+Planned+Parenthood.+After+a+decade+studying+maternal+deaths+for+the+Missouri+Department+of+Health+and+Senior+Services%2C+Sarah+Ehrhard+Reid+is+joining+Planned+Parenthood+as+the+organization+looks+to+expand+access+to+reproductive+health+care.+Ehrhard+Reid%2C+who+led+the+state%E2%80%99s+Office+on+Women%E2%80%99s+Health+and+helped+develop+recommendations+to+address+Missouri%E2%80%99s+high+maternal+mortality+rates%2C+was+named+Planned+Parenthood+Great+Rivers%E2%80%99+first+chief+strategy+officer+in+November%2C+shortly+after+Missouri+voters+rejected+an+attempt+to+reinstate+an+abortion+ban.+The+affiliate%2C+based+in+the+St.+Louis+region%2C+also+operates+clinics+in+Springfield+and+Illinois%E2%80%99+Metro+East+region.+After+two+ballot+fights+in+two+years%2C+Ehrhard+Reid+said+Planned+Parenthood%E2%80%99s+focus+can+shift+from+defending+abortion+rights+to+expanding+access+to+reproductive+healthcare.+%E2%80%9CHaving+heard+just+time+and+time+again+all+the+ways+in+which+systems+have+failed+people%2C+it+makes+me+so+excited+to+be+here+in+this+space+and+time+to+say+%E2%80%98ok%2C+they%E2%80%99ve+tried+to+hold+us+back.+What+can+we+do+now%3F%E2%80%99%E2%80%9D+she+told+The+Independent.+Last+month%E2%80%99s+vote+came+two+years+after+Missourians+narrowly+approved+an+amendment+legalizing+abortion+up+until+the+point+of+fetal+viability.+Missourians+this+year+also+approved+an+amendment+that+makes+it+much+more+difficult+for+lawmakers+to+overturn+voter-approved+constitutional+amendments+%2C+as+lawmakers+attempted+to+do+by+placing+abortion+back+on+the+ballot+this+year.+%E2%80%9CWhen+I+think+about+the+moment+we%E2%80%99re+in%2C+we+need+to+take+advantage+of+it+and+continue+to+build+the+support+that+we%E2%80%99ve+garnered%2C%E2%80%9D+Ehrhard+Reid+said.+From+Missouri+Independent.&s=q997935-410-story-d6nrmk"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Missouri+maternal+mortality+expert+leaves+state+government+for+Planned+Parenthood.+After+a+decade+studying+maternal+deaths+for+the+Missouri+Department+of+Health+and+Senior+Services%2C+Sarah+Ehrhard+Reid+is+joining+Planned+Parenthood+as+the+organization+looks+to+expand+access+to+reproductive+health+care.+Ehrhard+Reid%2C+who+led+the+state%E2%80%99s+Office+on+Women%E2%80%99s+Health+and+helped+develop+recommendations+to+address+Missouri%E2%80%99s+high+maternal+mortality+rates%2C+was+named+Planned+Parenthood+Great+Rivers%E2%80%99+first+chief+strategy+officer+in+November%2C+shortly+after+Missouri+voters+rejected+an+attempt+to+reinstate+an+abortion+ban.+The+affiliate%2C+based+in+the+St.+Louis+region%2C+also+operates+clinics+in+Springfield+and+Illinois%E2%80%99+Metro+East+region.+After+two+ballot+fights+in+two+years%2C+Ehrhard+Reid+said+Planned+Parenthood%E2%80%99s+focus+can+shift+from+defending+abortion+rights+to+expanding+access+to+reproductive+healthcare.+%E2%80%9CHaving+heard+just+time+and+time+again+all+the+ways+in+which+systems+have+failed+people%2C+it+makes+me+so+excited+to+be+here+in+this+space+and+time+to+say+%E2%80%98ok%2C+they%E2%80%99ve+tried+to+hold+us+back.+What+can+we+do+now%3F%E2%80%99%E2%80%9D+she+told+The+Independent.+Last+month%E2%80%99s+vote+came+two+years+after+Missourians+narrowly+approved+an+amendment+legalizing+abortion+up+until+the+point+of+fetal+viability.+Missourians+this+year+also+approved+an+amendment+that+makes+it+much+more+difficult+for+lawmakers+to+overturn+voter-approved+constitutional+amendments+%2C+as+lawmakers+attempted+to+do+by+placing+abortion+back+on+the+ballot+this+year.+%E2%80%9CWhen+I+think+about+the+moment+we%E2%80%99re+in%2C+we+need+to+take+advantage+of+it+and+continue+to+build+the+support+that+we%E2%80%99ve+garnered%2C%E2%80%9D+Ehrhard+Reid+said.+From+Missouri+Independent.&s=q997935-412-story-d6nrmk"
     },
     {
-      "id": "q997935-412-story-xvnq0u",
+      "id": "q997935-414-story-xvnq0u",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4121,10 +4136,10 @@
       "script": "Slower U.S. foodservice sales, spotty promos pressure bellies. RaboResearch says rising Mexican hog production, Brazilian competition and trade tensions likely to limit near-term upside. From National Hog Farmer.",
       "estSeconds": 12,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Slower+U.S.+foodservice+sales%2C+spotty+promos+pressure+bellies.+RaboResearch+says+rising+Mexican+hog+production%2C+Brazilian+competition+and+trade+tensions+likely+to+limit+near-term+upside.+From+National+Hog+Farmer.&s=q997935-412-story-xvnq0u"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Slower+U.S.+foodservice+sales%2C+spotty+promos+pressure+bellies.+RaboResearch+says+rising+Mexican+hog+production%2C+Brazilian+competition+and+trade+tensions+likely+to+limit+near-term+upside.+From+National+Hog+Farmer.&s=q997935-414-story-xvnq0u"
     },
     {
-      "id": "q997935-414-story-1vvzyzr",
+      "id": "q997935-416-story-1vvzyzr",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4136,10 +4151,10 @@
       "script": "Amazon flags nearly 3,900 attempts by suspected North Korean operatives to land jobs. The company’s tally has roughly doubled in the last year. In a Q&A with Nextgov/FCW, Amazon security executive CJ Moses explained how applicants are using AI to make false work histories harder to spot. From Nextgov.",
       "estSeconds": 22,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Amazon+flags+nearly+3%2C900+attempts+by+suspected+North+Korean+operatives+to+land+jobs.+The+company%E2%80%99s+tally+has+roughly+doubled+in+the+last+year.+In+a+Q%26A+with+Nextgov%2FFCW%2C+Amazon+security+executive+CJ+Moses+explained+how+applicants+are+using+AI+to+make+false+work+histories+harder+to+spot.+From+Nextgov.&s=q997935-414-story-1vvzyzr"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Amazon+flags+nearly+3%2C900+attempts+by+suspected+North+Korean+operatives+to+land+jobs.+The+company%E2%80%99s+tally+has+roughly+doubled+in+the+last+year.+In+a+Q%26A+with+Nextgov%2FFCW%2C+Amazon+security+executive+CJ+Moses+explained+how+applicants+are+using+AI+to+make+false+work+histories+harder+to+spot.+From+Nextgov.&s=q997935-416-story-1vvzyzr"
     },
     {
-      "id": "q997935-416-story-wfj7z1",
+      "id": "q997935-418-story-wfj7z1",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4151,10 +4166,10 @@
       "script": "HPE breathes new life into DDR4 memory in servers built for DDR5. HPE plans to let customers reuse DDR4 memory in newer enterprise servers through a compute express link (CXL) expansion card, offering an alternative to buying more expensive DDR5 capacity. Announced at the company's Discover event in Barcelona, the card accompanies a revamped refurbished hardware program and financing offers aimed at customers facing rising equipment costs. The CXL card will support selected ProLiant Gen12 and Gen13 configurations from July 2027. Reused memory must undergo refurbishment, testing, assembly, and certification. HPE is also consolidating its existing refurbished-hardware offerings under HPE Recertified, a global program offering pre-owned kit from the company across current and previous generations, including servers, storage, networking, and even GPU-accelerated AI infrastructure. HPE pitches the program as a way to stretch IT budgets and reduce waste by extending equipment life. \"Customers need fast, affordable access to the technology they need, and that's where HPE Recertified comes in,\" said Maeve Culloty, president and CEO of HPE Financial Services. \"For me, it comes down to three things. Availability – it's fast, affordable access to HPE technology customers need; it's trust – the confidence of HPE and its OEM quality, expertise, warranty, and support; and lastly, but importantly, sustainability – it extends the life of technology and helps reduce e-waste,\" she explained. HPE Recertified combines the existing HPE Renew, HPE Certified Pre-Owned, and Juniper Certified Pre-Owned programs into a unified scheme, the firm said, and will initially be sold through selected HPE partners. From The Register.",
       "estSeconds": 105,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=HPE+breathes+new+life+into+DDR4+memory+in+servers+built+for+DDR5.+HPE+plans+to+let+customers+reuse+DDR4+memory+in+newer+enterprise+servers+through+a+compute+express+link+%28CXL%29+expansion+card%2C+offering+an+alternative+to+buying+more+expensive+DDR5+capacity.+Announced+at+the+company%27s+Discover+event+in+Barcelona%2C+the+card+accompanies+a+revamped+refurbished+hardware+program+and+financing+offers+aimed+at+customers+facing+rising+equipment+costs.+The+CXL+card+will+support+selected+ProLiant+Gen12+and+Gen13+configurations+from+July+2027.+Reused+memory+must+undergo+refurbishment%2C+testing%2C+assembly%2C+and+certification.+HPE+is+also+consolidating+its+existing+refurbished-hardware+offerings+under+HPE+Recertified%2C+a+global+program+offering+pre-owned+kit+from+the+company+across+current+and+previous+generations%2C+including+servers%2C+storage%2C+networking%2C+and+even+GPU-accelerated+AI+infrastructure.+HPE+pitches+the+program+as+a+way+to+stretch+IT+budgets+and+reduce+waste+by+extending+equipment+life.+%22Customers+need+fast%2C+affordable+access+to+the+technology+they+need%2C+and+that%27s+where+HPE+Recertified+comes+in%2C%22+said+Maeve+Culloty%2C+president+and+CEO+of+HPE+Financial+Services.+%22For+me%2C+it+comes+down+to+three+things.+Availability+%E2%80%93+it%27s+fast%2C+affordable+access+to+HPE+technology+customers+need%3B+it%27s+trust+%E2%80%93+the+confidence+of+HPE+and+its+OEM+quality%2C+expertise%2C+warranty%2C+and+support%3B+and+lastly%2C+but+importantly%2C+sustainability+%E2%80%93+it+extends+the+life+of+technology+and+helps+reduce+e-waste%2C%22+she+explained.+HPE+Recertified+combines+the+existing+HPE+Renew%2C+HPE+Certified+Pre-Owned%2C+and+Juniper+Certified+Pre-Owned+programs+into+a+unified+scheme%2C+the+firm+said%2C+and+will+initially+be+sold+through+selected+HPE+partners.+From+The+Register.&s=q997935-416-story-wfj7z1"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=HPE+breathes+new+life+into+DDR4+memory+in+servers+built+for+DDR5.+HPE+plans+to+let+customers+reuse+DDR4+memory+in+newer+enterprise+servers+through+a+compute+express+link+%28CXL%29+expansion+card%2C+offering+an+alternative+to+buying+more+expensive+DDR5+capacity.+Announced+at+the+company%27s+Discover+event+in+Barcelona%2C+the+card+accompanies+a+revamped+refurbished+hardware+program+and+financing+offers+aimed+at+customers+facing+rising+equipment+costs.+The+CXL+card+will+support+selected+ProLiant+Gen12+and+Gen13+configurations+from+July+2027.+Reused+memory+must+undergo+refurbishment%2C+testing%2C+assembly%2C+and+certification.+HPE+is+also+consolidating+its+existing+refurbished-hardware+offerings+under+HPE+Recertified%2C+a+global+program+offering+pre-owned+kit+from+the+company+across+current+and+previous+generations%2C+including+servers%2C+storage%2C+networking%2C+and+even+GPU-accelerated+AI+infrastructure.+HPE+pitches+the+program+as+a+way+to+stretch+IT+budgets+and+reduce+waste+by+extending+equipment+life.+%22Customers+need+fast%2C+affordable+access+to+the+technology+they+need%2C+and+that%27s+where+HPE+Recertified+comes+in%2C%22+said+Maeve+Culloty%2C+president+and+CEO+of+HPE+Financial+Services.+%22For+me%2C+it+comes+down+to+three+things.+Availability+%E2%80%93+it%27s+fast%2C+affordable+access+to+HPE+technology+customers+need%3B+it%27s+trust+%E2%80%93+the+confidence+of+HPE+and+its+OEM+quality%2C+expertise%2C+warranty%2C+and+support%3B+and+lastly%2C+but+importantly%2C+sustainability+%E2%80%93+it+extends+the+life+of+technology+and+helps+reduce+e-waste%2C%22+she+explained.+HPE+Recertified+combines+the+existing+HPE+Renew%2C+HPE+Certified+Pre-Owned%2C+and+Juniper+Certified+Pre-Owned+programs+into+a+unified+scheme%2C+the+firm+said%2C+and+will+initially+be+sold+through+selected+HPE+partners.+From+The+Register.&s=q997935-418-story-wfj7z1"
     },
     {
-      "id": "q997935-417-weather",
+      "id": "q997935-419-weather",
       "kind": "weather",
       "blockKey": "weather",
       "category": "station",
@@ -4164,10 +4179,10 @@
       "script": "Surface conditions in Kansas City: currently 52 degrees with overcast skies, and winds around 4 miles per hour.",
       "estSeconds": 8,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+52+degrees+with+overcast+skies%2C+and+winds+around+4+miles+per+hour.&s=q997935-417-weather"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Surface+conditions+in+Kansas+City%3A+currently+52+degrees+with+overcast+skies%2C+and+winds+around+4+miles+per+hour.&s=q997935-419-weather"
     },
     {
-      "id": "q997935-418-story-8s6wbl",
+      "id": "q997935-420-story-8s6wbl",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -4179,10 +4194,10 @@
       "script": "EU naval force boards vessel in the Indian Ocean, ‘tightening the net’ around Russian shadow fleet. BRUSSELS — Spanish naval commandos on a European Union mission in the Indian Ocean boarded a vessel suspected of being part of Russia’s shadow fleet that attempts to thwart sanctions enacted in the wake of Moscow’s full-scale invasion of Ukraine in 2022, officials said Wednesday. From NBC News.",
       "estSeconds": 28,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=EU+naval+force+boards+vessel+in+the+Indian+Ocean%2C+%E2%80%98tightening+the+net%E2%80%99+around+Russian+shadow+fleet.+BRUSSELS+%E2%80%94+Spanish+naval+commandos+on+a+European+Union+mission+in+the+Indian+Ocean+boarded+a+vessel+suspected+of+being+part+of+Russia%E2%80%99s+shadow+fleet+that+attempts+to+thwart+sanctions+enacted+in+the+wake+of+Moscow%E2%80%99s+full-scale+invasion+of+Ukraine+in+2022%2C+officials+said+Wednesday.+From+NBC+News.&s=q997935-418-story-8s6wbl"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=EU+naval+force+boards+vessel+in+the+Indian+Ocean%2C+%E2%80%98tightening+the+net%E2%80%99+around+Russian+shadow+fleet.+BRUSSELS+%E2%80%94+Spanish+naval+commandos+on+a+European+Union+mission+in+the+Indian+Ocean+boarded+a+vessel+suspected+of+being+part+of+Russia%E2%80%99s+shadow+fleet+that+attempts+to+thwart+sanctions+enacted+in+the+wake+of+Moscow%E2%80%99s+full-scale+invasion+of+Ukraine+in+2022%2C+officials+said+Wednesday.+From+NBC+News.&s=q997935-420-story-8s6wbl"
     },
     {
-      "id": "q997935-420-story-1b3c9yv",
+      "id": "q997935-422-story-1b3c9yv",
       "kind": "story",
       "blockKey": "kc-local",
       "category": "local",
@@ -4194,10 +4209,10 @@
       "script": "Digital government discovery in the AI era: How to make a government page easy to find. This is the second chapter in our two-part series about how AI tools and search engines help residents find digital services. You don’t need a background in web development or SEO to benefit from this series. Part 1 provides a framework for a quick audit. Part 2 decodes all the technical language so you know what to ask. Search and AI Optimization can sound complicated, and the people who do this for a living use a ton of acronyms and terminology. But it’s actually not that complicated. Use this blog post to have a great conversation with your web team about what you need. These are the fundamentals of search engine optimization (SEO) and optimization for AI answers and what each one actually means for your team. The .gov advantage. If your services live on a .gov domain , you already hold a real edge, so use it. A .gov address is restricted to verified US government organizations, and both search engines and AI models treat it as an authoritative source by default. If your services aren’t all on your .gov yet, moving them there is one of the most valuable things you can do. And if you don’t have a .gov at all (and can’t persuade your team to make a switch), the other steps below matter even more, so focus your energy there. Machine readability. Before anything can rank you or quote you, a machine has to be able to read your page. That sounds obvious, but a lot of government content fails here. Machines usually can’t read text that’s trapped in: Tip: If you can highlight the words on the page with your cursor, a search engine can read them too. If you can’t, that content is close to invisible. From PayIt.",
       "estSeconds": 127,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Digital+government+discovery+in+the+AI+era%3A+How+to+make+a+government+page+easy+to+find.+This+is+the+second+chapter+in+our+two-part+series+about+how+AI+tools+and+search+engines+help+residents+find+digital+services.+You+don%E2%80%99t+need+a+background+in+web+development+or+SEO+to+benefit+from+this+series.+Part+1+provides+a+framework+for+a+quick+audit.+Part+2+decodes+all+the+technical+language+so+you+know+what+to+ask.+Search+and+AI+Optimization+can+sound+complicated%2C+and+the+people+who+do+this+for+a+living+use+a+ton+of+acronyms+and+terminology.+But+it%E2%80%99s+actually+not+that+complicated.+Use+this+blog+post+to+have+a+great+conversation+with+your+web+team+about+what+you+need.+These+are+the+fundamentals+of+search+engine+optimization+%28SEO%29+and+optimization+for+AI+answers+and+what+each+one+actually+means+for+your+team.+The+.gov+advantage.+If+your+services+live+on+a+.gov+domain+%2C+you+already+hold+a+real+edge%2C+so+use+it.+A+.gov+address+is+restricted+to+verified+US+government+organizations%2C+and+both+search+engines+and+AI+models+treat+it+as+an+authoritative+source+by+default.+If+your+services+aren%E2%80%99t+all+on+your+.gov+yet%2C+moving+them+there+is+one+of+the+most+valuable+things+you+can+do.+And+if+you+don%E2%80%99t+have+a+.gov+at+all+%28and+can%E2%80%99t+persuade+your+team+to+make+a+switch%29%2C+the+other+steps+below+matter+even+more%2C+so+focus+your+energy+there.+Machine+readability.+Before+anything+can+rank+you+or+quote+you%2C+a+machine+has+to+be+able+to+read+your+page.+That+sounds+obvious%2C+but+a+lot+of+government+content+fails+here.+Machines+usually+can%E2%80%99t+read+text+that%E2%80%99s+trapped+in%3A+Tip%3A+If+you+can+highlight+the+words+on+the+page+with+your+cursor%2C+a+search+engine+can+read+them+too.+If+you+can%E2%80%99t%2C+that+content+is+close+to+invisible.+From+PayIt.&s=q997935-420-story-1b3c9yv"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Digital+government+discovery+in+the+AI+era%3A+How+to+make+a+government+page+easy+to+find.+This+is+the+second+chapter+in+our+two-part+series+about+how+AI+tools+and+search+engines+help+residents+find+digital+services.+You+don%E2%80%99t+need+a+background+in+web+development+or+SEO+to+benefit+from+this+series.+Part+1+provides+a+framework+for+a+quick+audit.+Part+2+decodes+all+the+technical+language+so+you+know+what+to+ask.+Search+and+AI+Optimization+can+sound+complicated%2C+and+the+people+who+do+this+for+a+living+use+a+ton+of+acronyms+and+terminology.+But+it%E2%80%99s+actually+not+that+complicated.+Use+this+blog+post+to+have+a+great+conversation+with+your+web+team+about+what+you+need.+These+are+the+fundamentals+of+search+engine+optimization+%28SEO%29+and+optimization+for+AI+answers+and+what+each+one+actually+means+for+your+team.+The+.gov+advantage.+If+your+services+live+on+a+.gov+domain+%2C+you+already+hold+a+real+edge%2C+so+use+it.+A+.gov+address+is+restricted+to+verified+US+government+organizations%2C+and+both+search+engines+and+AI+models+treat+it+as+an+authoritative+source+by+default.+If+your+services+aren%E2%80%99t+all+on+your+.gov+yet%2C+moving+them+there+is+one+of+the+most+valuable+things+you+can+do.+And+if+you+don%E2%80%99t+have+a+.gov+at+all+%28and+can%E2%80%99t+persuade+your+team+to+make+a+switch%29%2C+the+other+steps+below+matter+even+more%2C+so+focus+your+energy+there.+Machine+readability.+Before+anything+can+rank+you+or+quote+you%2C+a+machine+has+to+be+able+to+read+your+page.+That+sounds+obvious%2C+but+a+lot+of+government+content+fails+here.+Machines+usually+can%E2%80%99t+read+text+that%E2%80%99s+trapped+in%3A+Tip%3A+If+you+can+highlight+the+words+on+the+page+with+your+cursor%2C+a+search+engine+can+read+them+too.+If+you+can%E2%80%99t%2C+that+content+is+close+to+invisible.+From+PayIt.&s=q997935-422-story-1b3c9yv"
     },
     {
-      "id": "q997935-422-story-1fh5wo9",
+      "id": "q997935-424-story-1fh5wo9",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4209,10 +4224,10 @@
       "script": "US module prices reach over $0.40/W after Section 232 rules. Global solar module prices are climbing across major markets even as upstream manufacturing oversupply persists worldwide. According to Intertek CEA’s Q3 2026 PV Price Forecasting Report sample, the gap between expected global PV component manufacturing capacity and installation volume in 2026 spans roughly 430 GW to 1,190 GW across supply chain nodes, leaving suppliers with excess capacity amid flat global demand growth. Rather than driving prices down uniformly, policy floors, tariff stacking, and domestic content mandates are lifting benchmarks in key regions before pricing stabilizes around 2029. From Section 232 price floors in the United States to domestic cell mandates in India and proposed Union-made rules in Europe, buyers face markedly different cost trajectories depending on origin and delivery window. In the United States, module pricing has shifted upward following the Section 232 trade actions set to take effect on December 4, 2026. Intertek CEA reports that new U.S. orders are clustering at $0.40 per watt or higher, with overseas modules expected around $0.46 per watt landed once freight and duties are factored in. Under the Section 232 framework, covered imports face a minimum import price alongside a 15% ad valorem tariff for most countries and 10% for the United Kingdom. For modules, a $0.38 per watt minimum import price creates a $0.437 per watt effective minimum floor before additional stacking duties such as Section 301 or antidumping and countervailing duties, while polysilicon carries a $21 per kilogram minimum import price and cells carry a $0.22 per watt floor or $0.253 per watt with the 15% tariff. From PV Magazine.",
       "estSeconds": 111,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=US+module+prices+reach+over+%240.40%2FW+after+Section+232+rules.+Global+solar+module+prices+are+climbing+across+major+markets+even+as+upstream+manufacturing+oversupply+persists+worldwide.+According+to+Intertek+CEA%E2%80%99s+Q3+2026+PV+Price+Forecasting+Report+sample%2C+the+gap+between+expected+global+PV+component+manufacturing+capacity+and+installation+volume+in+2026+spans+roughly+430+GW+to+1%2C190+GW+across+supply+chain+nodes%2C+leaving+suppliers+with+excess+capacity+amid+flat+global+demand+growth.+Rather+than+driving+prices+down+uniformly%2C+policy+floors%2C+tariff+stacking%2C+and+domestic+content+mandates+are+lifting+benchmarks+in+key+regions+before+pricing+stabilizes+around+2029.+From+Section+232+price+floors+in+the+United+States+to+domestic+cell+mandates+in+India+and+proposed+Union-made+rules+in+Europe%2C+buyers+face+markedly+different+cost+trajectories+depending+on+origin+and+delivery+window.+In+the+United+States%2C+module+pricing+has+shifted+upward+following+the+Section+232+trade+actions+set+to+take+effect+on+December+4%2C+2026.+Intertek+CEA+reports+that+new+U.S.+orders+are+clustering+at+%240.40+per+watt+or+higher%2C+with+overseas+modules+expected+around+%240.46+per+watt+landed+once+freight+and+duties+are+factored+in.+Under+the+Section+232+framework%2C+covered+imports+face+a+minimum+import+price+alongside+a+15%25+ad+valorem+tariff+for+most+countries+and+10%25+for+the+United+Kingdom.+For+modules%2C+a+%240.38+per+watt+minimum+import+price+creates+a+%240.437+per+watt+effective+minimum+floor+before+additional+stacking+duties+such+as+Section+301+or+antidumping+and+countervailing+duties%2C+while+polysilicon+carries+a+%2421+per+kilogram+minimum+import+price+and+cells+carry+a+%240.22+per+watt+floor+or+%240.253+per+watt+with+the+15%25+tariff.+From+PV+Magazine.&s=q997935-422-story-1fh5wo9"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=US+module+prices+reach+over+%240.40%2FW+after+Section+232+rules.+Global+solar+module+prices+are+climbing+across+major+markets+even+as+upstream+manufacturing+oversupply+persists+worldwide.+According+to+Intertek+CEA%E2%80%99s+Q3+2026+PV+Price+Forecasting+Report+sample%2C+the+gap+between+expected+global+PV+component+manufacturing+capacity+and+installation+volume+in+2026+spans+roughly+430+GW+to+1%2C190+GW+across+supply+chain+nodes%2C+leaving+suppliers+with+excess+capacity+amid+flat+global+demand+growth.+Rather+than+driving+prices+down+uniformly%2C+policy+floors%2C+tariff+stacking%2C+and+domestic+content+mandates+are+lifting+benchmarks+in+key+regions+before+pricing+stabilizes+around+2029.+From+Section+232+price+floors+in+the+United+States+to+domestic+cell+mandates+in+India+and+proposed+Union-made+rules+in+Europe%2C+buyers+face+markedly+different+cost+trajectories+depending+on+origin+and+delivery+window.+In+the+United+States%2C+module+pricing+has+shifted+upward+following+the+Section+232+trade+actions+set+to+take+effect+on+December+4%2C+2026.+Intertek+CEA+reports+that+new+U.S.+orders+are+clustering+at+%240.40+per+watt+or+higher%2C+with+overseas+modules+expected+around+%240.46+per+watt+landed+once+freight+and+duties+are+factored+in.+Under+the+Section+232+framework%2C+covered+imports+face+a+minimum+import+price+alongside+a+15%25+ad+valorem+tariff+for+most+countries+and+10%25+for+the+United+Kingdom.+For+modules%2C+a+%240.38+per+watt+minimum+import+price+creates+a+%240.437+per+watt+effective+minimum+floor+before+additional+stacking+duties+such+as+Section+301+or+antidumping+and+countervailing+duties%2C+while+polysilicon+carries+a+%2421+per+kilogram+minimum+import+price+and+cells+carry+a+%240.22+per+watt+floor+or+%240.253+per+watt+with+the+15%25+tariff.+From+PV+Magazine.&s=q997935-424-story-1fh5wo9"
     },
     {
-      "id": "q997935-424-story-1lbrgnb",
+      "id": "q997935-426-story-1lbrgnb",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4224,10 +4239,10 @@
       "script": "VinFast Will Build a Factory in the Philippines. They are building in the North but explored South Luzon sites first VIETNAMESE conglomerate Vingroup, the parent company of electric vehicle maker VinFast, considered several locations in Luzon, including Batangas and established automotive manufacturing areas in Calabarzon, before signing a preliminary agreement with the Bases Conversion and Development Authority (BCDA) ... [continued] The post VinFast Will Build a Factory in the Philippines appeared first on CleanTechnica . From CleanTechnica.",
       "estSeconds": 32,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=VinFast+Will+Build+a+Factory+in+the+Philippines.+They+are+building+in+the+North+but+explored+South+Luzon+sites+first+VIETNAMESE+conglomerate+Vingroup%2C+the+parent+company+of+electric+vehicle+maker+VinFast%2C+considered+several+locations+in+Luzon%2C+including+Batangas+and+established+automotive+manufacturing+areas+in+Calabarzon%2C+before+signing+a+preliminary+agreement+with+the+Bases+Conversion+and+Development+Authority+%28BCDA%29+...+%5Bcontinued%5D+The+post+VinFast+Will+Build+a+Factory+in+the+Philippines+appeared+first+on+CleanTechnica+.+From+CleanTechnica.&s=q997935-424-story-1lbrgnb"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=VinFast+Will+Build+a+Factory+in+the+Philippines.+They+are+building+in+the+North+but+explored+South+Luzon+sites+first+VIETNAMESE+conglomerate+Vingroup%2C+the+parent+company+of+electric+vehicle+maker+VinFast%2C+considered+several+locations+in+Luzon%2C+including+Batangas+and+established+automotive+manufacturing+areas+in+Calabarzon%2C+before+signing+a+preliminary+agreement+with+the+Bases+Conversion+and+Development+Authority+%28BCDA%29+...+%5Bcontinued%5D+The+post+VinFast+Will+Build+a+Factory+in+the+Philippines+appeared+first+on+CleanTechnica+.+From+CleanTechnica.&s=q997935-426-story-1lbrgnb"
     },
     {
-      "id": "q997935-426-story-1w2anbt",
+      "id": "q997935-428-story-1w2anbt",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4239,10 +4254,10 @@
       "script": "Samsung’s second One UI 9.5 beta is rolling out with these fixes. While the stable release is still a good ways out, Samsung is rolling out its second One UI 9.5 beta with a host of fixes for Galaxy S26 users. From 9to5Google.",
       "estSeconds": 19,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Samsung%E2%80%99s+second+One+UI+9.5+beta+is+rolling+out+with+these+fixes.+While+the+stable+release+is+still+a+good+ways+out%2C+Samsung+is+rolling+out+its+second+One+UI+9.5+beta+with+a+host+of+fixes+for+Galaxy+S26+users.+From+9to5Google.&s=q997935-426-story-1w2anbt"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Samsung%E2%80%99s+second+One+UI+9.5+beta+is+rolling+out+with+these+fixes.+While+the+stable+release+is+still+a+good+ways+out%2C+Samsung+is+rolling+out+its+second+One+UI+9.5+beta+with+a+host+of+fixes+for+Galaxy+S26+users.+From+9to5Google.&s=q997935-428-story-1w2anbt"
     },
     {
-      "id": "q997935-428-story-154gp3v",
+      "id": "q997935-430-story-154gp3v",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4254,10 +4269,10 @@
       "script": "The bitter rivalry that set the stage for modern physics. It is only relatively recently in the saga of science that we’ve been able to “see” atoms. The first experiments that mapped out their structure and behavior happened in the early 20th century. Individual atoms weren’t directly pictured until 1970, when University of Chicago physicist Albert Crewe used a high-resolution electron microscope to take blurry pictures of thorium and uranium atoms, two of the relative giants of the atomic world. Even then, it wasn’t until 2008 that the smallest atom, hydrogen, was directly imaged. Given the current abundance of proof for atoms, it is startling to realize that throughout the late 19th century their existence as physical entities was very much in doubt. When English chemist John Dalton showed in 1808 how atomic theory could explain why chemical elements combine in certain proportions in experiments, some scientists embraced the reality of atoms and began to refer to them in their work. However, as the century progressed, others started to consider that result simply an organizing tool and began to seek a deeper explanation. Those naysayers dubbed atomism, the belief in atoms, “metaphysics” — speculative philosophy — rather than genuine physics. Lacking even the rudimentary evidence of atoms from collision experiments, let alone photo proof, doubters urged that atomism shouldn’t count as true science. They confronted atomists in the lecture halls of lively conferences and on the pages of prestigious research journals, challenging them to speak only of physically measurable properties rather than speculate about unseen entities. From Big Think.",
       "estSeconds": 106,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+bitter+rivalry+that+set+the+stage+for+modern+physics.+It+is+only+relatively+recently+in+the+saga+of+science+that+we%E2%80%99ve+been+able+to+%E2%80%9Csee%E2%80%9D+atoms.+The+first+experiments+that+mapped+out+their+structure+and+behavior+happened+in+the+early+20th+century.+Individual+atoms+weren%E2%80%99t+directly+pictured+until+1970%2C+when+University+of+Chicago+physicist+Albert+Crewe+used+a+high-resolution+electron+microscope+to+take+blurry+pictures+of+thorium+and+uranium+atoms%2C+two+of+the+relative+giants+of+the+atomic+world.+Even+then%2C+it+wasn%E2%80%99t+until+2008+that+the+smallest+atom%2C+hydrogen%2C+was+directly+imaged.+Given+the+current+abundance+of+proof+for+atoms%2C+it+is+startling+to+realize+that+throughout+the+late+19th+century+their+existence+as+physical+entities+was+very+much+in+doubt.+When+English+chemist+John+Dalton+showed+in+1808+how+atomic+theory+could+explain+why+chemical+elements+combine+in+certain+proportions+in+experiments%2C+some+scientists+embraced+the+reality+of+atoms+and+began+to+refer+to+them+in+their+work.+However%2C+as+the+century+progressed%2C+others+started+to+consider+that+result+simply+an+organizing+tool+and+began+to+seek+a+deeper+explanation.+Those+naysayers+dubbed+atomism%2C+the+belief+in+atoms%2C+%E2%80%9Cmetaphysics%E2%80%9D+%E2%80%94+speculative+philosophy+%E2%80%94+rather+than+genuine+physics.+Lacking+even+the+rudimentary+evidence+of+atoms+from+collision+experiments%2C+let+alone+photo+proof%2C+doubters+urged+that+atomism+shouldn%E2%80%99t+count+as+true+science.+They+confronted+atomists+in+the+lecture+halls+of+lively+conferences+and+on+the+pages+of+prestigious+research+journals%2C+challenging+them+to+speak+only+of+physically+measurable+properties+rather+than+speculate+about+unseen+entities.+From+Big+Think.&s=q997935-428-story-154gp3v"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+bitter+rivalry+that+set+the+stage+for+modern+physics.+It+is+only+relatively+recently+in+the+saga+of+science+that+we%E2%80%99ve+been+able+to+%E2%80%9Csee%E2%80%9D+atoms.+The+first+experiments+that+mapped+out+their+structure+and+behavior+happened+in+the+early+20th+century.+Individual+atoms+weren%E2%80%99t+directly+pictured+until+1970%2C+when+University+of+Chicago+physicist+Albert+Crewe+used+a+high-resolution+electron+microscope+to+take+blurry+pictures+of+thorium+and+uranium+atoms%2C+two+of+the+relative+giants+of+the+atomic+world.+Even+then%2C+it+wasn%E2%80%99t+until+2008+that+the+smallest+atom%2C+hydrogen%2C+was+directly+imaged.+Given+the+current+abundance+of+proof+for+atoms%2C+it+is+startling+to+realize+that+throughout+the+late+19th+century+their+existence+as+physical+entities+was+very+much+in+doubt.+When+English+chemist+John+Dalton+showed+in+1808+how+atomic+theory+could+explain+why+chemical+elements+combine+in+certain+proportions+in+experiments%2C+some+scientists+embraced+the+reality+of+atoms+and+began+to+refer+to+them+in+their+work.+However%2C+as+the+century+progressed%2C+others+started+to+consider+that+result+simply+an+organizing+tool+and+began+to+seek+a+deeper+explanation.+Those+naysayers+dubbed+atomism%2C+the+belief+in+atoms%2C+%E2%80%9Cmetaphysics%E2%80%9D+%E2%80%94+speculative+philosophy+%E2%80%94+rather+than+genuine+physics.+Lacking+even+the+rudimentary+evidence+of+atoms+from+collision+experiments%2C+let+alone+photo+proof%2C+doubters+urged+that+atomism+shouldn%E2%80%99t+count+as+true+science.+They+confronted+atomists+in+the+lecture+halls+of+lively+conferences+and+on+the+pages+of+prestigious+research+journals%2C+challenging+them+to+speak+only+of+physically+measurable+properties+rather+than+speculate+about+unseen+entities.+From+Big+Think.&s=q997935-430-story-154gp3v"
     },
     {
-      "id": "q997935-430-story-103d8i",
+      "id": "q997935-432-story-103d8i",
       "kind": "story",
       "blockKey": "news",
       "category": "national",
@@ -4269,10 +4284,10 @@
       "script": "USDA, HHS announce proposed federal definition of ultraprocessed foods, new school meal requirements. The Trump administration on Wednesday unveiled long-awaited definition of ultraprocessed food (UPF), a significant win for Health and Human Services (HHS) Secretary Robert F. Kennedy Jr and the Make America Healthy Again (MAHA) movement. The proposed definition will include food with dozens of common ingredients like artificial colors; chemical preservatives; modifiers that affect sweetness, flavor or texture; and zero-calorie sweeteners. From The Hill.",
       "estSeconds": 32,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=USDA%2C+HHS+announce+proposed+federal+definition+of+ultraprocessed+foods%2C+new+school+meal+requirements.+The+Trump+administration+on+Wednesday+unveiled+long-awaited+definition+of+ultraprocessed+food+%28UPF%29%2C+a+significant+win+for+Health+and+Human+Services+%28HHS%29+Secretary+Robert+F.+Kennedy+Jr+and+the+Make+America+Healthy+Again+%28MAHA%29+movement.+The+proposed+definition+will+include+food+with+dozens+of+common+ingredients+like+artificial+colors%3B+chemical+preservatives%3B+modifiers+that+affect+sweetness%2C+flavor+or+texture%3B+and+zero-calorie+sweeteners.+From+The+Hill.&s=q997935-430-story-103d8i"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=USDA%2C+HHS+announce+proposed+federal+definition+of+ultraprocessed+foods%2C+new+school+meal+requirements.+The+Trump+administration+on+Wednesday+unveiled+long-awaited+definition+of+ultraprocessed+food+%28UPF%29%2C+a+significant+win+for+Health+and+Human+Services+%28HHS%29+Secretary+Robert+F.+Kennedy+Jr+and+the+Make+America+Healthy+Again+%28MAHA%29+movement.+The+proposed+definition+will+include+food+with+dozens+of+common+ingredients+like+artificial+colors%3B+chemical+preservatives%3B+modifiers+that+affect+sweetness%2C+flavor+or+texture%3B+and+zero-calorie+sweeteners.+From+The+Hill.&s=q997935-432-story-103d8i"
     },
     {
-      "id": "q997935-432-story-1wshzzx",
+      "id": "q997935-434-story-1wshzzx",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4284,10 +4299,10 @@
       "script": "Nissan's Cost-Cutting Is Over, Now Is The Time Of Growth. Plus, we're looking at Nissan's new era, the concerning world of auto loans, Volvo's rough couple of months, and Renault's pleas to count as European. From Jalopnik.",
       "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Nissan%27s+Cost-Cutting+Is+Over%2C+Now+Is+The+Time+Of+Growth.+Plus%2C+we%27re+looking+at+Nissan%27s+new+era%2C+the+concerning+world+of+auto+loans%2C+Volvo%27s+rough+couple+of+months%2C+and+Renault%27s+pleas+to+count+as+European.+From+Jalopnik.&s=q997935-432-story-1wshzzx"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Nissan%27s+Cost-Cutting+Is+Over%2C+Now+Is+The+Time+Of+Growth.+Plus%2C+we%27re+looking+at+Nissan%27s+new+era%2C+the+concerning+world+of+auto+loans%2C+Volvo%27s+rough+couple+of+months%2C+and+Renault%27s+pleas+to+count+as+European.+From+Jalopnik.&s=q997935-434-story-1wshzzx"
     },
     {
-      "id": "q997935-434-story-m0koxm",
+      "id": "q997935-436-story-m0koxm",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4299,23 +4314,23 @@
       "script": "Right-wing think tank again wrongly wants Apple News punished for bias. The FTC is again being pressured to investigate Apple News over a left-leaning bias, by a group who doesn't understand how the service works. Its own \"research\" methods are creating the issue they're complaining about. That would be Apple News+ on an iPhone that is showing an article falsely accusing Apple News+ of bias. Whether or not you like Apple News+, you know this. You know that as with YouTube, Amazon, and just about everything online, what you see is curated by an algorithm. If you spend your days searching for articles about chicken farming in Europe, you are going to be shown more news about French poultry farms than you can count. You'll probably also get travel vlogs about visiting Turkey, but that's a different problem. From AppleInsider.",
       "estSeconds": 58,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Right-wing+think+tank+again+wrongly+wants+Apple+News+punished+for+bias.+The+FTC+is+again+being+pressured+to+investigate+Apple+News+over+a+left-leaning+bias%2C+by+a+group+who+doesn%27t+understand+how+the+service+works.+Its+own+%22research%22+methods+are+creating+the+issue+they%27re+complaining+about.+That+would+be+Apple+News%2B+on+an+iPhone+that+is+showing+an+article+falsely+accusing+Apple+News%2B+of+bias.+Whether+or+not+you+like+Apple+News%2B%2C+you+know+this.+You+know+that+as+with+YouTube%2C+Amazon%2C+and+just+about+everything+online%2C+what+you+see+is+curated+by+an+algorithm.+If+you+spend+your+days+searching+for+articles+about+chicken+farming+in+Europe%2C+you+are+going+to+be+shown+more+news+about+French+poultry+farms+than+you+can+count.+You%27ll+probably+also+get+travel+vlogs+about+visiting+Turkey%2C+but+that%27s+a+different+problem.+From+AppleInsider.&s=q997935-434-story-m0koxm"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Right-wing+think+tank+again+wrongly+wants+Apple+News+punished+for+bias.+The+FTC+is+again+being+pressured+to+investigate+Apple+News+over+a+left-leaning+bias%2C+by+a+group+who+doesn%27t+understand+how+the+service+works.+Its+own+%22research%22+methods+are+creating+the+issue+they%27re+complaining+about.+That+would+be+Apple+News%2B+on+an+iPhone+that+is+showing+an+article+falsely+accusing+Apple+News%2B+of+bias.+Whether+or+not+you+like+Apple+News%2B%2C+you+know+this.+You+know+that+as+with+YouTube%2C+Amazon%2C+and+just+about+everything+online%2C+what+you+see+is+curated+by+an+algorithm.+If+you+spend+your+days+searching+for+articles+about+chicken+farming+in+Europe%2C+you+are+going+to+be+shown+more+news+about+French+poultry+farms+than+you+can+count.+You%27ll+probably+also+get+travel+vlogs+about+visiting+Turkey%2C+but+that%27s+a+different+problem.+From+AppleInsider.&s=q997935-436-story-m0koxm"
     },
     {
-      "id": "q997935-436-intro",
+      "id": "q997935-438-intro",
       "kind": "intro",
       "blockKey": "kc-stage",
       "category": "performance",
       "title": "The Marquee",
       "headline": "The Marquee",
       "source": "KC Tech Radio",
-      "script": "The Marquee. Theatre and comedy around the metro: what is on stage, where, and when, verified at the source.",
-      "estSeconds": 8,
+      "script": "The Marquee, on KC Tech Radio. Live performance is the other honest business in town. Here is what is on.",
+      "estSeconds": 9,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Marquee.+Theatre+and+comedy+around+the+metro%3A+what+is+on+stage%2C+where%2C+and+when%2C+verified+at+the+source.&s=q997935-436-intro"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Marquee%2C+on+KC+Tech+Radio.+Live+performance+is+the+other+honest+business+in+town.+Here+is+what+is+on.&s=q997935-438-intro"
     },
     {
-      "id": "q997935-437-performance-12497lk",
+      "id": "q997935-439-performance-12497lk",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -4328,13 +4343,13 @@
       "startDate": "2026-11-10",
       "endDate": "2026-12-31",
       "eventDate": "2026-12-03",
-      "script": "On the boards: The Pigeon Gets a Big Time Holiday Extravaganza! at The Coterie Theatre, now playing through Thursday, December 31. Mo Willems' Pigeon tries to run the holidays single-handedly and learns he cannot do it alone. Silly songs and big laughs for young kids and their grown-ups.",
-      "estSeconds": 21,
+      "script": "From the theatre beat: The Pigeon Gets a Big Time Holiday Extravaganza! at The Coterie Theatre, now playing through Thursday, December 31. Mo Willems' Pigeon tries to run the holidays single-handedly and learns he cannot do it alone. Silly songs and big laughs for young kids and their grown-ups.",
+      "estSeconds": 22,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+the+boards%3A+The+Pigeon+Gets+a+Big+Time+Holiday+Extravaganza%21+at+The+Coterie+Theatre%2C+now+playing+through+Thursday%2C+December+31.+Mo+Willems%27+Pigeon+tries+to+run+the+holidays+single-handedly+and+learns+he+cannot+do+it+alone.+Silly+songs+and+big+laughs+for+young+kids+and+their+grown-ups.&s=q997935-437-performance-12497lk"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=From+the+theatre+beat%3A+The+Pigeon+Gets+a+Big+Time+Holiday+Extravaganza%21+at+The+Coterie+Theatre%2C+now+playing+through+Thursday%2C+December+31.+Mo+Willems%27+Pigeon+tries+to+run+the+holidays+single-handedly+and+learns+he+cannot+do+it+alone.+Silly+songs+and+big+laughs+for+young+kids+and+their+grown-ups.&s=q997935-439-performance-12497lk"
     },
     {
-      "id": "q997935-438-performance-eo1yn",
+      "id": "q997935-440-performance-eo1yn",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -4347,13 +4362,13 @@
       "startDate": "2026-11-19",
       "endDate": "2027-01-31",
       "eventDate": "2026-12-03",
-      "script": "Curtain up: Always... Patsy Cline at New Theatre & Restaurant, now playing through Sunday, January 31. Dinner-theatre favorite: superfan Louise tells how she met Patsy Cline, woven through 27 songs including 'Crazy,' 'I Fall to Pieces' and 'Walkin' After Midnight,' all over dinner.",
-      "estSeconds": 19,
+      "script": "From the theatre beat: Always... Patsy Cline at New Theatre & Restaurant, now playing through Sunday, January 31. Dinner-theatre favorite: superfan Louise tells how she met Patsy Cline, woven through 27 songs including 'Crazy,' 'I Fall to Pieces' and 'Walkin' After Midnight,' all over dinner.",
+      "estSeconds": 20,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Curtain+up%3A+Always...+Patsy+Cline+at+New+Theatre+%26+Restaurant%2C+now+playing+through+Sunday%2C+January+31.+Dinner-theatre+favorite%3A+superfan+Louise+tells+how+she+met+Patsy+Cline%2C+woven+through+27+songs+including+%27Crazy%2C%27+%27I+Fall+to+Pieces%27+and+%27Walkin%27+After+Midnight%2C%27+all+over+dinner.&s=q997935-438-performance-eo1yn"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=From+the+theatre+beat%3A+Always...+Patsy+Cline+at+New+Theatre+%26+Restaurant%2C+now+playing+through+Sunday%2C+January+31.+Dinner-theatre+favorite%3A+superfan+Louise+tells+how+she+met+Patsy+Cline%2C+woven+through+27+songs+including+%27Crazy%2C%27+%27I+Fall+to+Pieces%27+and+%27Walkin%27+After+Midnight%2C%27+all+over+dinner.&s=q997935-440-performance-eo1yn"
     },
     {
-      "id": "q997935-439-performance-12y4v6i",
+      "id": "q997935-441-performance-12y4v6i",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -4366,13 +4381,13 @@
       "startDate": "2026-11-21",
       "endDate": "2026-12-24",
       "eventDate": "2026-12-03",
-      "script": "On stage: A Christmas Carol at KC Rep, now playing through Thursday, December 24. KC Rep's beloved holiday tradition: Ebenezer Scrooge, three ghosts and a big-hearted redemption story. The classic Dickens tale staged for the whole family.",
-      "estSeconds": 16,
+      "script": "On the boards: A Christmas Carol at KC Rep, now playing through Thursday, December 24. KC Rep's beloved holiday tradition: Ebenezer Scrooge, three ghosts and a big-hearted redemption story. The classic Dickens tale staged for the whole family.",
+      "estSeconds": 17,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+stage%3A+A+Christmas+Carol+at+KC+Rep%2C+now+playing+through+Thursday%2C+December+24.+KC+Rep%27s+beloved+holiday+tradition%3A+Ebenezer+Scrooge%2C+three+ghosts+and+a+big-hearted+redemption+story.+The+classic+Dickens+tale+staged+for+the+whole+family.&s=q997935-439-performance-12y4v6i"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+the+boards%3A+A+Christmas+Carol+at+KC+Rep%2C+now+playing+through+Thursday%2C+December+24.+KC+Rep%27s+beloved+holiday+tradition%3A+Ebenezer+Scrooge%2C+three+ghosts+and+a+big-hearted+redemption+story.+The+classic+Dickens+tale+staged+for+the+whole+family.&s=q997935-441-performance-12y4v6i"
     },
     {
-      "id": "q997935-440-performance-1387mdg",
+      "id": "q997935-442-performance-1387mdg",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -4385,13 +4400,13 @@
       "startDate": "2026-12-02",
       "endDate": "2026-12-13",
       "eventDate": "2026-12-03",
-      "script": "On stage: The Phantom of the Opera at Kansas City Music Hall, now playing through Sunday, December 13. Andrew Lloyd Webber's gothic blockbuster: a masked composer haunts the Paris Opera and falls for young singer Christine.",
+      "script": "Curtain up: The Phantom of the Opera at Kansas City Music Hall, now playing through Sunday, December 13. Andrew Lloyd Webber's gothic blockbuster: a masked composer haunts the Paris Opera and falls for young singer Christine.",
       "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+stage%3A+The+Phantom+of+the+Opera+at+Kansas+City+Music+Hall%2C+now+playing+through+Sunday%2C+December+13.+Andrew+Lloyd+Webber%27s+gothic+blockbuster%3A+a+masked+composer+haunts+the+Paris+Opera+and+falls+for+young+singer+Christine.&s=q997935-440-performance-1387mdg"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Curtain+up%3A+The+Phantom+of+the+Opera+at+Kansas+City+Music+Hall%2C+now+playing+through+Sunday%2C+December+13.+Andrew+Lloyd+Webber%27s+gothic+blockbuster%3A+a+masked+composer+haunts+the+Paris+Opera+and+falls+for+young+singer+Christine.&s=q997935-442-performance-1387mdg"
     },
     {
-      "id": "q997935-441-performance-er7gm",
+      "id": "q997935-443-performance-er7gm",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -4404,13 +4419,13 @@
       "startDate": "2026-12-03",
       "endDate": "2026-12-05",
       "eventDate": "2026-12-03",
-      "script": "On the comedy calendar: Ron Funches at The Comedy Club of Kansas City, tonight, and running through Saturday, December 5. The gentle giant of comedy, voice of Cooper in Trolls and a Bob's Burgers regular, with a soft delivery and joyful, weird takes on fatherhood, gaming and kindness. Lovably offbeat.",
+      "script": "For a laugh: Ron Funches at The Comedy Club of Kansas City, tonight, and running through Saturday, December 5. The gentle giant of comedy, voice of Cooper in Trolls and a Bob's Burgers regular, with a soft delivery and joyful, weird takes on fatherhood, gaming and kindness. Lovably offbeat.",
       "estSeconds": 22,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+the+comedy+calendar%3A+Ron+Funches+at+The+Comedy+Club+of+Kansas+City%2C+tonight%2C+and+running+through+Saturday%2C+December+5.+The+gentle+giant+of+comedy%2C+voice+of+Cooper+in+Trolls+and+a+Bob%27s+Burgers+regular%2C+with+a+soft+delivery+and+joyful%2C+weird+takes+on+fatherhood%2C+gaming+and+kindness.+Lovably+offbeat.&s=q997935-441-performance-er7gm"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+a+laugh%3A+Ron+Funches+at+The+Comedy+Club+of+Kansas+City%2C+tonight%2C+and+running+through+Saturday%2C+December+5.+The+gentle+giant+of+comedy%2C+voice+of+Cooper+in+Trolls+and+a+Bob%27s+Burgers+regular%2C+with+a+soft+delivery+and+joyful%2C+weird+takes+on+fatherhood%2C+gaming+and+kindness.+Lovably+offbeat.&s=q997935-443-performance-er7gm"
     },
     {
-      "id": "q997935-442-performance-cmyvzl",
+      "id": "q997935-444-performance-cmyvzl",
       "kind": "performance",
       "blockKey": "kc-stage",
       "category": "performance",
@@ -4423,13 +4438,13 @@
       "startDate": "2026-12-03",
       "endDate": "2026-12-03",
       "eventDate": "2026-12-03",
-      "script": "For a laugh: Training Center Fall 2026 Showcase at The Bird Comedy Theater, tonight, 7:00 PM, final show. Students from The Bird's improv classes show what they have learned. A raw, supportive graduation show that is often surprisingly funny.",
-      "estSeconds": 17,
+      "script": "On the comedy calendar: Training Center Fall 2026 Showcase at The Bird Comedy Theater, tonight, 7:00 PM, final show. Students from The Bird's improv classes show what they have learned. A raw, supportive graduation show that is often surprisingly funny.",
+      "estSeconds": 18,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+a+laugh%3A+Training+Center+Fall+2026+Showcase+at+The+Bird+Comedy+Theater%2C+tonight%2C+7%3A00+PM%2C+final+show.+Students+from+The+Bird%27s+improv+classes+show+what+they+have+learned.+A+raw%2C+supportive+graduation+show+that+is+often+surprisingly+funny.&s=q997935-442-performance-cmyvzl"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=On+the+comedy+calendar%3A+Training+Center+Fall+2026+Showcase+at+The+Bird+Comedy+Theater%2C+tonight%2C+7%3A00+PM%2C+final+show.+Students+from+The+Bird%27s+improv+classes+show+what+they+have+learned.+A+raw%2C+supportive+graduation+show+that+is+often+surprisingly+funny.&s=q997935-444-performance-cmyvzl"
     },
     {
-      "id": "q997935-443-story-154iw90",
+      "id": "q997935-445-story-154iw90",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4441,10 +4456,10 @@
       "script": "Jensen Huang says the U.S. can lead the AI race by selling advanced chips to China. Not everyone agrees. Even from the hot seat on Capitol Hill , Nvidia CEO Jensen Huang is doubling down on his position that Nvidia should be able to sell its chips to China . Ahead of questioning by Congress this week, the newly reinstated leader of the chipmaker wrote in his remarks that while the company is determined to help keep America in the lead on AI , he believes banning all chip sales to China would push the country to ramp up its own domestic industry. The U.S., he said, cannot “cede AI infrastructure leadership to China.” It’s an argument backed by members of the Trump administration but debated in both Congress and the AI industry. To keep China from gaining ground on the U.S., some American tech titans say it would be better to block sales of the technology altogether. Huang’s own lobbying for fewer restrictions on chip sales has come under scrutiny following his admission to an affair . In his remarks Tuesday, he addressed what he called his “relationship” with a woman reportedly linked to Chinese intelligence . Here is a look at the debate around putting constraints on the sale of Nvidia’s chips, which are prized for their utility for data centers and cloud computing systems that train and run AI models. Huang has long made the case for Nvidia’s access to the Chinese market Huang and Nvidia have a financial incentive to pursue access to China. In an earnings call last year, Huang complained that China’s $50 billion AI market was “effectively closed to U.S. industry.” From Fast Company.",
       "estSeconds": 115,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Jensen+Huang+says+the+U.S.+can+lead+the+AI+race+by+selling+advanced+chips+to+China.+Not+everyone+agrees.+Even+from+the+hot+seat+on+Capitol+Hill+%2C+Nvidia+CEO+Jensen+Huang+is+doubling+down+on+his+position+that+Nvidia+should+be+able+to+sell+its+chips+to+China+.+Ahead+of+questioning+by+Congress+this+week%2C+the+newly+reinstated+leader+of+the+chipmaker+wrote+in+his+remarks+that+while+the+company+is+determined+to+help+keep+America+in+the+lead+on+AI+%2C+he+believes+banning+all+chip+sales+to+China+would+push+the+country+to+ramp+up+its+own+domestic+industry.+The+U.S.%2C+he+said%2C+cannot+%E2%80%9Ccede+AI+infrastructure+leadership+to+China.%E2%80%9D+It%E2%80%99s+an+argument+backed+by+members+of+the+Trump+administration+but+debated+in+both+Congress+and+the+AI+industry.+To+keep+China+from+gaining+ground+on+the+U.S.%2C+some+American+tech+titans+say+it+would+be+better+to+block+sales+of+the+technology+altogether.+Huang%E2%80%99s+own+lobbying+for+fewer+restrictions+on+chip+sales+has+come+under+scrutiny+following+his+admission+to+an+affair+.+In+his+remarks+Tuesday%2C+he+addressed+what+he+called+his+%E2%80%9Crelationship%E2%80%9D+with+a+woman+reportedly+linked+to+Chinese+intelligence+.+Here+is+a+look+at+the+debate+around+putting+constraints+on+the+sale+of+Nvidia%E2%80%99s+chips%2C+which+are+prized+for+their+utility+for+data+centers+and+cloud+computing+systems+that+train+and+run+AI+models.+Huang+has+long+made+the+case+for+Nvidia%E2%80%99s+access+to+the+Chinese+market+Huang+and+Nvidia+have+a+financial+incentive+to+pursue+access+to+China.+In+an+earnings+call+last+year%2C+Huang+complained+that+China%E2%80%99s+%2450+billion+AI+market+was+%E2%80%9Ceffectively+closed+to+U.S.+industry.%E2%80%9D+From+Fast+Company.&s=q997935-443-story-154iw90"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Jensen+Huang+says+the+U.S.+can+lead+the+AI+race+by+selling+advanced+chips+to+China.+Not+everyone+agrees.+Even+from+the+hot+seat+on+Capitol+Hill+%2C+Nvidia+CEO+Jensen+Huang+is+doubling+down+on+his+position+that+Nvidia+should+be+able+to+sell+its+chips+to+China+.+Ahead+of+questioning+by+Congress+this+week%2C+the+newly+reinstated+leader+of+the+chipmaker+wrote+in+his+remarks+that+while+the+company+is+determined+to+help+keep+America+in+the+lead+on+AI+%2C+he+believes+banning+all+chip+sales+to+China+would+push+the+country+to+ramp+up+its+own+domestic+industry.+The+U.S.%2C+he+said%2C+cannot+%E2%80%9Ccede+AI+infrastructure+leadership+to+China.%E2%80%9D+It%E2%80%99s+an+argument+backed+by+members+of+the+Trump+administration+but+debated+in+both+Congress+and+the+AI+industry.+To+keep+China+from+gaining+ground+on+the+U.S.%2C+some+American+tech+titans+say+it+would+be+better+to+block+sales+of+the+technology+altogether.+Huang%E2%80%99s+own+lobbying+for+fewer+restrictions+on+chip+sales+has+come+under+scrutiny+following+his+admission+to+an+affair+.+In+his+remarks+Tuesday%2C+he+addressed+what+he+called+his+%E2%80%9Crelationship%E2%80%9D+with+a+woman+reportedly+linked+to+Chinese+intelligence+.+Here+is+a+look+at+the+debate+around+putting+constraints+on+the+sale+of+Nvidia%E2%80%99s+chips%2C+which+are+prized+for+their+utility+for+data+centers+and+cloud+computing+systems+that+train+and+run+AI+models.+Huang+has+long+made+the+case+for+Nvidia%E2%80%99s+access+to+the+Chinese+market+Huang+and+Nvidia+have+a+financial+incentive+to+pursue+access+to+China.+In+an+earnings+call+last+year%2C+Huang+complained+that+China%E2%80%99s+%2450+billion+AI+market+was+%E2%80%9Ceffectively+closed+to+U.S.+industry.%E2%80%9D+From+Fast+Company.&s=q997935-445-story-154iw90"
     },
     {
-      "id": "q997935-445-story-19sz3yt",
+      "id": "q997935-447-story-19sz3yt",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4456,10 +4471,10 @@
       "script": "These Are Our Readers' Favorite Toyotas. At some point, every young enthusiast has to go through a phase where they think Toyotas are the best. From Jalopnik.",
       "estSeconds": 12,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=These+Are+Our+Readers%27+Favorite+Toyotas.+At+some+point%2C+every+young+enthusiast+has+to+go+through+a+phase+where+they+think+Toyotas+are+the+best.+From+Jalopnik.&s=q997935-445-story-19sz3yt"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=These+Are+Our+Readers%27+Favorite+Toyotas.+At+some+point%2C+every+young+enthusiast+has+to+go+through+a+phase+where+they+think+Toyotas+are+the+best.+From+Jalopnik.&s=q997935-447-story-19sz3yt"
     },
     {
-      "id": "q997935-447-story-1bvq8ru",
+      "id": "q997935-449-story-1bvq8ru",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4471,10 +4486,10 @@
       "script": "How B2B payments are evolving. Technology catalysts may finally help steer business-to-business payments to electronic rails, benefitting supplier-buyer transactions. From Payments Dive.",
       "estSeconds": 10,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=How+B2B+payments+are+evolving.+Technology+catalysts+may+finally+help+steer+business-to-business+payments+to+electronic+rails%2C+benefitting+supplier-buyer+transactions.+From+Payments+Dive.&s=q997935-447-story-1bvq8ru"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=How+B2B+payments+are+evolving.+Technology+catalysts+may+finally+help+steer+business-to-business+payments+to+electronic+rails%2C+benefitting+supplier-buyer+transactions.+From+Payments+Dive.&s=q997935-449-story-1bvq8ru"
     },
     {
-      "id": "q997935-449-story-jspk4h",
+      "id": "q997935-451-story-jspk4h",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4486,10 +4501,10 @@
       "script": "Better than Black Friday - PROLED MacBook Pro & iMac deals reach $1,000 off. Amazon's post-Black Friday Mac deals have knocked $1,000 off Apple's redesigned 16-inch MacBook Pro with PROLED XDR Display and $150 off the M6 iMac. iMac Both Macs went on sale November 6, and they're already available at lower prices than during Black Friday week. Amazon sells and ships both configurations directly, although the discounts vary by color. Amazon has dropped the silver 16-inch MacBook Pro with M5 Max to $3,799, down from $4,799. That's another $710 off the price we covered on Black Friday. From AppleInsider.",
       "estSeconds": 41,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Better+than+Black+Friday+-+PROLED+MacBook+Pro+%26+iMac+deals+reach+%241%2C000+off.+Amazon%27s+post-Black+Friday+Mac+deals+have+knocked+%241%2C000+off+Apple%27s+redesigned+16-inch+MacBook+Pro+with+PROLED+XDR+Display+and+%24150+off+the+M6+iMac.+iMac+Both+Macs+went+on+sale+November+6%2C+and+they%27re+already+available+at+lower+prices+than+during+Black+Friday+week.+Amazon+sells+and+ships+both+configurations+directly%2C+although+the+discounts+vary+by+color.+Amazon+has+dropped+the+silver+16-inch+MacBook+Pro+with+M5+Max+to+%243%2C799%2C+down+from+%244%2C799.+That%27s+another+%24710+off+the+price+we+covered+on+Black+Friday.+From+AppleInsider.&s=q997935-449-story-jspk4h"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Better+than+Black+Friday+-+PROLED+MacBook+Pro+%26+iMac+deals+reach+%241%2C000+off.+Amazon%27s+post-Black+Friday+Mac+deals+have+knocked+%241%2C000+off+Apple%27s+redesigned+16-inch+MacBook+Pro+with+PROLED+XDR+Display+and+%24150+off+the+M6+iMac.+iMac+Both+Macs+went+on+sale+November+6%2C+and+they%27re+already+available+at+lower+prices+than+during+Black+Friday+week.+Amazon+sells+and+ships+both+configurations+directly%2C+although+the+discounts+vary+by+color.+Amazon+has+dropped+the+silver+16-inch+MacBook+Pro+with+M5+Max+to+%243%2C799%2C+down+from+%244%2C799.+That%27s+another+%24710+off+the+price+we+covered+on+Black+Friday.+From+AppleInsider.&s=q997935-451-story-jspk4h"
     },
     {
-      "id": "q997935-451-jingle",
+      "id": "q997935-453-jingle",
       "kind": "jingle",
       "blockKey": "station-id",
       "category": "station",
@@ -4502,20 +4517,20 @@
       "voice": "en-US-ChristopherNeural"
     },
     {
-      "id": "q997935-452-intro",
+      "id": "q997935-454-intro",
       "kind": "intro",
       "blockKey": "kc-music",
       "category": "music",
       "title": "The Wasteland Jukebox",
       "headline": "The Wasteland Jukebox",
       "source": "KC Tech Radio",
-      "script": "Time to feed the Wasteland Jukebox: Kansas City live music, from dive bars to the big rooms, read straight off the venue calendars.",
-      "estSeconds": 10,
+      "script": "The Wasteland Jukebox. Somewhere tonight there is a drummer earning every penny the hard way. This is where, and when.",
+      "estSeconds": 9,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Time+to+feed+the+Wasteland+Jukebox%3A+Kansas+City+live+music%2C+from+dive+bars+to+the+big+rooms%2C+read+straight+off+the+venue+calendars.&s=q997935-452-intro"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=The+Wasteland+Jukebox.+Somewhere+tonight+there+is+a+drummer+earning+every+penny+the+hard+way.+This+is+where%2C+and+when.&s=q997935-454-intro"
     },
     {
-      "id": "q997935-453-music-z7udq8",
+      "id": "q997935-455-music-z7udq8",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -4528,13 +4543,13 @@
       "when": "Thursday, December 3",
       "eventDate": "2026-12-03",
       "musicKind": "announced",
-      "script": "Just added: TRSH at recordBar, Thursday, December 3.",
+      "script": "New on the calendar: TRSH at recordBar, Thursday, December 3.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Just+added%3A+TRSH+at+recordBar%2C+Thursday%2C+December+3.&s=q997935-453-music-z7udq8"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=New+on+the+calendar%3A+TRSH+at+recordBar%2C+Thursday%2C+December+3.&s=q997935-455-music-z7udq8"
     },
     {
-      "id": "q997935-454-music-marhct",
+      "id": "q997935-456-music-marhct",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -4547,13 +4562,13 @@
       "when": "Friday, December 4",
       "eventDate": "2026-12-04",
       "musicKind": "weekend",
-      "script": "This weekend: Agga Dagga at miniBar, Friday, December 4.",
+      "script": "For the weekend warriors: Agga Dagga at miniBar, Friday, December 4.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=This+weekend%3A+Agga+Dagga+at+miniBar%2C+Friday%2C+December+4.&s=q997935-454-music-marhct"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=For+the+weekend+warriors%3A+Agga+Dagga+at+miniBar%2C+Friday%2C+December+4.&s=q997935-456-music-marhct"
     },
     {
-      "id": "q997935-455-music-1mr4hw6",
+      "id": "q997935-457-music-1mr4hw6",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -4566,13 +4581,13 @@
       "when": "Friday, December 4",
       "eventDate": "2026-12-04",
       "musicKind": "weekend",
-      "script": "Coming up this weekend: Common Room at Replay Lounge, Friday, December 4.",
+      "script": "Weekend pick: Common Room at Replay Lounge, Friday, December 4.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Coming+up+this+weekend%3A+Common+Room+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997935-455-music-1mr4hw6"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Weekend+pick%3A+Common+Room+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997935-457-music-1mr4hw6"
     },
     {
-      "id": "q997935-456-music-1yh03d3",
+      "id": "q997935-458-music-1yh03d3",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -4585,13 +4600,13 @@
       "when": "Friday, December 4",
       "eventDate": "2026-12-04",
       "musicKind": "weekend",
-      "script": "Weekend pick: Doobie NM at Replay Lounge, Friday, December 4.",
+      "script": "Coming up this weekend: Doobie NM at Replay Lounge, Friday, December 4.",
       "estSeconds": 5,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Weekend+pick%3A+Doobie+NM+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997935-456-music-1yh03d3"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Coming+up+this+weekend%3A+Doobie+NM+at+Replay+Lounge%2C+Friday%2C+December+4.&s=q997935-458-music-1yh03d3"
     },
     {
-      "id": "q997935-457-music-1ddyeaf",
+      "id": "q997935-459-music-1ddyeaf",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -4604,13 +4619,13 @@
       "when": "Friday, December 4, 8:00 PM",
       "eventDate": "2026-12-04",
       "musicKind": "jazz",
-      "script": "From the jazz watch: Victor Wooten and The Wooten Brothers at Granada Theater, Friday, December 4, 8:00 PM.",
-      "estSeconds": 8,
+      "script": "Jazz pick: Victor Wooten and The Wooten Brothers at Granada Theater, Friday, December 4, 8:00 PM.",
+      "estSeconds": 7,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=From+the+jazz+watch%3A+Victor+Wooten+and+The+Wooten+Brothers+at+Granada+Theater%2C+Friday%2C+December+4%2C+8%3A00+PM.&s=q997935-457-music-1ddyeaf"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Jazz+pick%3A+Victor+Wooten+and+The+Wooten+Brothers+at+Granada+Theater%2C+Friday%2C+December+4%2C+8%3A00+PM.&s=q997935-459-music-1ddyeaf"
     },
     {
-      "id": "q997935-458-music-73wt79",
+      "id": "q997935-460-music-73wt79",
       "kind": "music",
       "blockKey": "kc-music",
       "category": "music",
@@ -4623,13 +4638,13 @@
       "when": "Friday, December 4, 8:30 PM and 10:00 PM",
       "eventDate": "2026-12-04",
       "musicKind": "jazz",
-      "script": "From the jazz watch: Eboni Fondren at The Blue Room, Friday, December 4, 8:30 PM and 10:00 PM.",
-      "estSeconds": 8,
+      "script": "And for the big band faithful: Eboni Fondren at The Blue Room, Friday, December 4, 8:30 PM and 10:00 PM.",
+      "estSeconds": 9,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=From+the+jazz+watch%3A+Eboni+Fondren+at+The+Blue+Room%2C+Friday%2C+December+4%2C+8%3A30+PM+and+10%3A00+PM.&s=q997935-458-music-73wt79"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=And+for+the+big+band+faithful%3A+Eboni+Fondren+at+The+Blue+Room%2C+Friday%2C+December+4%2C+8%3A30+PM+and+10%3A00+PM.&s=q997935-460-music-73wt79"
     },
     {
-      "id": "q997935-461-story-5cqxid",
+      "id": "q997935-463-story-5cqxid",
       "kind": "story",
       "blockKey": "news",
       "category": "state",
@@ -4641,10 +4656,10 @@
       "script": "Grading the 2026 Mizzou season. When the preseason win totals came out, Vegas set Mizzou’s over/under at 6.5 wins. The Tigers finished 7-5, so they pretty much landed where the oddsmakers expected them to. I wasn’t far off either as in my preseason season prediction , I picked Mizzou to finish 7-5 as well. That said, the path I envisioned getting there looked considerably different from what actually happened. Meeting expectations is one thing, but that doesn’t necessarily make for a stellar season. This marks the third consecutive year of declining win totals since Eli Drinkwitz’s high-water mark in 2023, and while the SEC schedule has gotten more difficult, the Tigers haven’t quite demonstrated that they’re ready to match that increased level of competition at an elite level. There were some encouraging developments in 2026, particularly in the passing game, but there were also enough shortcomings to make this feel like another year of waiting for the next step forward. I’ve graded out all three major areas of the team based on how they performed and the contributions they made to the Tigers’ 7-5 (and pretty “meh” season.) The biggest question entering 2026 was whether Mizzou could fix its passing game after thoroughly disappointing production through the air in 2025. Drinkwitz made two significant moves to address that problem, bringing in the talented quarterback Austin Simmons through the transfer portal and hiring Chip Lindsey to take over the offense. The results through the air were considerably better. Mizzou went from 2,444 passing yards, 15 touchdowns and 11 interceptions in 2025 to 3,192 yards, 28 touchdowns and just six interceptions this season. From Rock M Nation.",
       "estSeconds": 113,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Grading+the+2026+Mizzou+season.+When+the+preseason+win+totals+came+out%2C+Vegas+set+Mizzou%E2%80%99s+over%2Funder+at+6.5+wins.+The+Tigers+finished+7-5%2C+so+they+pretty+much+landed+where+the+oddsmakers+expected+them+to.+I+wasn%E2%80%99t+far+off+either+as+in+my+preseason+season+prediction+%2C+I+picked+Mizzou+to+finish+7-5+as+well.+That+said%2C+the+path+I+envisioned+getting+there+looked+considerably+different+from+what+actually+happened.+Meeting+expectations+is+one+thing%2C+but+that+doesn%E2%80%99t+necessarily+make+for+a+stellar+season.+This+marks+the+third+consecutive+year+of+declining+win+totals+since+Eli+Drinkwitz%E2%80%99s+high-water+mark+in+2023%2C+and+while+the+SEC+schedule+has+gotten+more+difficult%2C+the+Tigers+haven%E2%80%99t+quite+demonstrated+that+they%E2%80%99re+ready+to+match+that+increased+level+of+competition+at+an+elite+level.+There+were+some+encouraging+developments+in+2026%2C+particularly+in+the+passing+game%2C+but+there+were+also+enough+shortcomings+to+make+this+feel+like+another+year+of+waiting+for+the+next+step+forward.+I%E2%80%99ve+graded+out+all+three+major+areas+of+the+team+based+on+how+they+performed+and+the+contributions+they+made+to+the+Tigers%E2%80%99+7-5+%28and+pretty+%E2%80%9Cmeh%E2%80%9D+season.%29+The+biggest+question+entering+2026+was+whether+Mizzou+could+fix+its+passing+game+after+thoroughly+disappointing+production+through+the+air+in+2025.+Drinkwitz+made+two+significant+moves+to+address+that+problem%2C+bringing+in+the+talented+quarterback+Austin+Simmons+through+the+transfer+portal+and+hiring+Chip+Lindsey+to+take+over+the+offense.+The+results+through+the+air+were+considerably+better.+Mizzou+went+from+2%2C444+passing+yards%2C+15+touchdowns+and+11+interceptions+in+2025+to+3%2C192+yards%2C+28+touchdowns+and+just+six+interceptions+this+season.+From+Rock+M+Nation.&s=q997935-461-story-5cqxid"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Grading+the+2026+Mizzou+season.+When+the+preseason+win+totals+came+out%2C+Vegas+set+Mizzou%E2%80%99s+over%2Funder+at+6.5+wins.+The+Tigers+finished+7-5%2C+so+they+pretty+much+landed+where+the+oddsmakers+expected+them+to.+I+wasn%E2%80%99t+far+off+either+as+in+my+preseason+season+prediction+%2C+I+picked+Mizzou+to+finish+7-5+as+well.+That+said%2C+the+path+I+envisioned+getting+there+looked+considerably+different+from+what+actually+happened.+Meeting+expectations+is+one+thing%2C+but+that+doesn%E2%80%99t+necessarily+make+for+a+stellar+season.+This+marks+the+third+consecutive+year+of+declining+win+totals+since+Eli+Drinkwitz%E2%80%99s+high-water+mark+in+2023%2C+and+while+the+SEC+schedule+has+gotten+more+difficult%2C+the+Tigers+haven%E2%80%99t+quite+demonstrated+that+they%E2%80%99re+ready+to+match+that+increased+level+of+competition+at+an+elite+level.+There+were+some+encouraging+developments+in+2026%2C+particularly+in+the+passing+game%2C+but+there+were+also+enough+shortcomings+to+make+this+feel+like+another+year+of+waiting+for+the+next+step+forward.+I%E2%80%99ve+graded+out+all+three+major+areas+of+the+team+based+on+how+they+performed+and+the+contributions+they+made+to+the+Tigers%E2%80%99+7-5+%28and+pretty+%E2%80%9Cmeh%E2%80%9D+season.%29+The+biggest+question+entering+2026+was+whether+Mizzou+could+fix+its+passing+game+after+thoroughly+disappointing+production+through+the+air+in+2025.+Drinkwitz+made+two+significant+moves+to+address+that+problem%2C+bringing+in+the+talented+quarterback+Austin+Simmons+through+the+transfer+portal+and+hiring+Chip+Lindsey+to+take+over+the+offense.+The+results+through+the+air+were+considerably+better.+Mizzou+went+from+2%2C444+passing+yards%2C+15+touchdowns+and+11+interceptions+in+2025+to+3%2C192+yards%2C+28+touchdowns+and+just+six+interceptions+this+season.+From+Rock+M+Nation.&s=q997935-463-story-5cqxid"
     },
     {
-      "id": "q997935-462-station-id",
+      "id": "q997935-464-station-id",
       "kind": "jingle",
       "blockKey": "station-id",
       "category": "station",
@@ -4657,7 +4672,7 @@
       "voice": "en-US-ChristopherNeural"
     },
     {
-      "id": "q997935-463-story-16f2388",
+      "id": "q997935-465-story-16f2388",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4669,10 +4684,10 @@
       "script": "'All Day Long' ad highlights Apple accessibility features used by disabled parents. The ad, showing the day-to-day of parents with disabilities assisted by Apple technologies, is out one day before International Day of Persons with Disabilities day. The in-house campaign will extend onto social media with \"Shot on iPhone\" images taken with assistive technologies. It's worth a watch for all, and I'm not just saying that because some of my family needs these technologies. From AppleInsider.",
       "estSeconds": 32,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%27All+Day+Long%27+ad+highlights+Apple+accessibility+features+used+by+disabled+parents.+The+ad%2C+showing+the+day-to-day+of+parents+with+disabilities+assisted+by+Apple+technologies%2C+is+out+one+day+before+International+Day+of+Persons+with+Disabilities+day.+The+in-house+campaign+will+extend+onto+social+media+with+%22Shot+on+iPhone%22+images+taken+with+assistive+technologies.+It%27s+worth+a+watch+for+all%2C+and+I%27m+not+just+saying+that+because+some+of+my+family+needs+these+technologies.+From+AppleInsider.&s=q997935-463-story-16f2388"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=%27All+Day+Long%27+ad+highlights+Apple+accessibility+features+used+by+disabled+parents.+The+ad%2C+showing+the+day-to-day+of+parents+with+disabilities+assisted+by+Apple+technologies%2C+is+out+one+day+before+International+Day+of+Persons+with+Disabilities+day.+The+in-house+campaign+will+extend+onto+social+media+with+%22Shot+on+iPhone%22+images+taken+with+assistive+technologies.+It%27s+worth+a+watch+for+all%2C+and+I%27m+not+just+saying+that+because+some+of+my+family+needs+these+technologies.+From+AppleInsider.&s=q997935-465-story-16f2388"
     },
     {
-      "id": "q997935-465-story-17m1qxf",
+      "id": "q997935-467-story-17m1qxf",
       "kind": "story",
       "blockKey": "tech-headlines",
       "category": "tech",
@@ -4684,10 +4699,10 @@
       "script": "Stop killing your management survivors: the hidden cost of AI layoffs. In the rush to gain a competitive edge, organizations everywhere are spending eye-watering amounts on artificial intelligence ($307 billion in 2025, forecast to rise to $632 billion by 2028 ). According to recent McKinsey findings , an astounding 88% of organizations now regularly use AI in at least one business function. As a result, managers are being laid off as businesses cut costs to claw back revenue and aim for a more efficient structure. Traditional roles are being flattened, and staff are terrified, wondering whether their jobs will still exist in 12 months. It’s not hard to find multiple examples of this. Uber just announced it’s cutting 3,300 jobs to shrink management layers; Barclays announced 5,000; and earlier this year, Oracle laid thousands of people off in favor of AI spending. But as businesses flatten structures, cut management numbers, and redirect budgets toward AI adoption to operate more leanly, one group risks becoming collateral damage: the managers left behind. While the logic of delayering may look compelling on a spreadsheet, it comes with a hidden cost for these managerial survivors. They inherit bigger teams, heavier workloads, and responsibility for guiding anxious employees through one of the biggest workplace transformations in decades, and most of them simply don’t have the tools to handle it. So what skills do the remaining managers need to get through this seismic shift? And how can businesses ensure they don’t kill the survivors of AI layoffs and actually reap the promised efficiency benefits? From Fast Company.",
       "estSeconds": 107,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Stop+killing+your+management+survivors%3A+the+hidden+cost+of+AI+layoffs.+In+the+rush+to+gain+a+competitive+edge%2C+organizations+everywhere+are+spending+eye-watering+amounts+on+artificial+intelligence+%28%24307+billion+in+2025%2C+forecast+to+rise+to+%24632+billion+by+2028+%29.+According+to+recent+McKinsey+findings+%2C+an+astounding+88%25+of+organizations+now+regularly+use+AI+in+at+least+one+business+function.+As+a+result%2C+managers+are+being+laid+off+as+businesses+cut+costs+to+claw+back+revenue+and+aim+for+a+more+efficient+structure.+Traditional+roles+are+being+flattened%2C+and+staff+are+terrified%2C+wondering+whether+their+jobs+will+still+exist+in+12+months.+It%E2%80%99s+not+hard+to+find+multiple+examples+of+this.+Uber+just+announced+it%E2%80%99s+cutting+3%2C300+jobs+to+shrink+management+layers%3B+Barclays+announced+5%2C000%3B+and+earlier+this+year%2C+Oracle+laid+thousands+of+people+off+in+favor+of+AI+spending.+But+as+businesses+flatten+structures%2C+cut+management+numbers%2C+and+redirect+budgets+toward+AI+adoption+to+operate+more+leanly%2C+one+group+risks+becoming+collateral+damage%3A+the+managers+left+behind.+While+the+logic+of+delayering+may+look+compelling+on+a+spreadsheet%2C+it+comes+with+a+hidden+cost+for+these+managerial+survivors.+They+inherit+bigger+teams%2C+heavier+workloads%2C+and+responsibility+for+guiding+anxious+employees+through+one+of+the+biggest+workplace+transformations+in+decades%2C+and+most+of+them+simply+don%E2%80%99t+have+the+tools+to+handle+it.+So+what+skills+do+the+remaining+managers+need+to+get+through+this+seismic+shift%3F+And+how+can+businesses+ensure+they+don%E2%80%99t+kill+the+survivors+of+AI+layoffs+and+actually+reap+the+promised+efficiency+benefits%3F+From+Fast+Company.&s=q997935-465-story-17m1qxf"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Stop+killing+your+management+survivors%3A+the+hidden+cost+of+AI+layoffs.+In+the+rush+to+gain+a+competitive+edge%2C+organizations+everywhere+are+spending+eye-watering+amounts+on+artificial+intelligence+%28%24307+billion+in+2025%2C+forecast+to+rise+to+%24632+billion+by+2028+%29.+According+to+recent+McKinsey+findings+%2C+an+astounding+88%25+of+organizations+now+regularly+use+AI+in+at+least+one+business+function.+As+a+result%2C+managers+are+being+laid+off+as+businesses+cut+costs+to+claw+back+revenue+and+aim+for+a+more+efficient+structure.+Traditional+roles+are+being+flattened%2C+and+staff+are+terrified%2C+wondering+whether+their+jobs+will+still+exist+in+12+months.+It%E2%80%99s+not+hard+to+find+multiple+examples+of+this.+Uber+just+announced+it%E2%80%99s+cutting+3%2C300+jobs+to+shrink+management+layers%3B+Barclays+announced+5%2C000%3B+and+earlier+this+year%2C+Oracle+laid+thousands+of+people+off+in+favor+of+AI+spending.+But+as+businesses+flatten+structures%2C+cut+management+numbers%2C+and+redirect+budgets+toward+AI+adoption+to+operate+more+leanly%2C+one+group+risks+becoming+collateral+damage%3A+the+managers+left+behind.+While+the+logic+of+delayering+may+look+compelling+on+a+spreadsheet%2C+it+comes+with+a+hidden+cost+for+these+managerial+survivors.+They+inherit+bigger+teams%2C+heavier+workloads%2C+and+responsibility+for+guiding+anxious+employees+through+one+of+the+biggest+workplace+transformations+in+decades%2C+and+most+of+them+simply+don%E2%80%99t+have+the+tools+to+handle+it.+So+what+skills+do+the+remaining+managers+need+to+get+through+this+seismic+shift%3F+And+how+can+businesses+ensure+they+don%E2%80%99t+kill+the+survivors+of+AI+layoffs+and+actually+reap+the+promised+efficiency+benefits%3F+From+Fast+Company.&s=q997935-467-story-17m1qxf"
     },
     {
-      "id": "q997935-467-story-18j9di5",
+      "id": "q997935-469-story-18j9di5",
       "kind": "story",
       "blockKey": "business-headlines",
       "category": "business",
@@ -4699,22 +4714,7 @@
       "script": "Main named Lora and Russ Talbot Endowed Director of VDL. He also served as the principal investigator of a USDA sponsored initiative to pilot the highly collaborative U.S. Swine Health Improvement Plan. From National Hog Farmer.",
       "estSeconds": 16,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Main+named+Lora+and+Russ+Talbot+Endowed+Director+of+VDL.+He+also+served+as+the+principal+investigator+of+a+USDA+sponsored+initiative+to+pilot+the+highly+collaborative+U.S.+Swine+Health+Improvement+Plan.+From+National+Hog+Farmer.&s=q997935-467-story-18j9di5"
-    },
-    {
-      "id": "q997935-469-story-pf9i3c",
-      "kind": "story",
-      "blockKey": "business-headlines",
-      "category": "business",
-      "mixBand": "tech",
-      "title": "Business & Markets",
-      "headline": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
-      "source": "Supply Chain Dive",
-      "link": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
-      "script": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul. The furniture maker is consolidating 15 facilities into three centralized hubs, scheduled to open by next April. From Supply Chain Dive.",
-      "estSeconds": 13,
-      "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=La-Z-Boy+targets+fiscal+2028+finish+for+distribution+overhaul.+The+furniture+maker+is+consolidating+15+facilities+into+three+centralized+hubs%2C+scheduled+to+open+by+next+April.+From+Supply+Chain+Dive.&s=q997935-469-story-pf9i3c"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Main+named+Lora+and+Russ+Talbot+Endowed+Director+of+VDL.+He+also+served+as+the+principal+investigator+of+a+USDA+sponsored+initiative+to+pilot+the+highly+collaborative+U.S.+Swine+Health+Improvement+Plan.+From+National+Hog+Farmer.&s=q997935-469-story-18j9di5"
     },
     {
       "id": "q997935-471-story-llt8gx",
@@ -4732,7 +4732,22 @@
       "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=Hours+after+MLB+starts+lockout%2C+union+head+vows+players+will+not+be+bullied+into+salary+cap.+Hours+after+baseball+owners+started+a+lockout+in+support+of+their+salary-cap+proposal%2C+major+league+players+and+their+union+head+vowed+to+vigorously+resist+what+they+called+a+blatant+effort+by+owners+to+%22line+their+pockets.%22+From+PBS+NewsHour.&s=q997935-471-story-llt8gx"
     },
     {
-      "id": "q997935-473-story-bx8k7w",
+      "id": "q997935-473-story-pf9i3c",
+      "kind": "story",
+      "blockKey": "business-headlines",
+      "category": "business",
+      "mixBand": "tech",
+      "title": "Business & Markets",
+      "headline": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul",
+      "source": "Supply Chain Dive",
+      "link": "https://www.supplychaindive.com/news/la-z-boy-targets-fiscal-2028-finish-for-distribution-overhaul/876020/",
+      "script": "La-Z-Boy targets fiscal 2028 finish for distribution overhaul. The furniture maker is consolidating 15 facilities into three centralized hubs, scheduled to open by next April. From Supply Chain Dive.",
+      "estSeconds": 13,
+      "voice": "en-US-ChristopherNeural",
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=La-Z-Boy+targets+fiscal+2028+finish+for+distribution+overhaul.+The+furniture+maker+is+consolidating+15+facilities+into+three+centralized+hubs%2C+scheduled+to+open+by+next+April.+From+Supply+Chain+Dive.&s=q997935-473-story-pf9i3c"
+    },
+    {
+      "id": "q997935-475-story-bx8k7w",
       "kind": "story",
       "blockKey": "science",
       "category": "science",
@@ -4744,10 +4759,10 @@
       "script": "After Nearly 20 Years of Digging, Archaeologist Claims She Has Found Alexander the Great’s Lost Burial Site. When Alexander the Great died in Babylon in 323 BC, his body became one of the most valuable objects in the ancient world. One of his generals, Ptolemy, seized it and brought it to Egypt, where it would eventually rest in Alexandria, the city Alexander had founded on the Mediterranean coast. For centuries, the tomb drew kings, generals and emperors. Then it vanished from the record, and despite countless searches, no one has been able to say for sure where it stood. Now a Greek archaeologist who has spent nearly two decades digging beneath a public park in the heart of Alexandria says she has found it, or at least the monumental complex that once held it. Not everyone is ready to agree. The claim comes from Calliope Limneos-Papakosta, who leads the Hellenic Research Institute of Alexandrian Civilization and has been excavating in the Shallalat Gardens since the mid-2000s. The park lies in what was once the Royal Quarter of ancient Alexandria, a walled district of palaces and official buildings that has long been considered a prime candidate for the lost tomb. Digging there is anything but easy. The Ptolemaic levels of the city lie below the modern water table, so trenches have to be drained before the team can work. In October 2015, at a depth of about 11 meters, the excavators reached heavy limestone construction, and seasons of work since then have slowly exposed a massive building beneath the lawns and paths. The site had already made headlines in 2009, when the same team found a statue that they believe depicts Alexander himself. From Daily Galaxy.",
       "estSeconds": 117,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=After+Nearly+20+Years+of+Digging%2C+Archaeologist+Claims+She+Has+Found+Alexander+the+Great%E2%80%99s+Lost+Burial+Site.+When+Alexander+the+Great+died+in+Babylon+in+323+BC%2C+his+body+became+one+of+the+most+valuable+objects+in+the+ancient+world.+One+of+his+generals%2C+Ptolemy%2C+seized+it+and+brought+it+to+Egypt%2C+where+it+would+eventually+rest+in+Alexandria%2C+the+city+Alexander+had+founded+on+the+Mediterranean+coast.+For+centuries%2C+the+tomb+drew+kings%2C+generals+and+emperors.+Then+it+vanished+from+the+record%2C+and+despite+countless+searches%2C+no+one+has+been+able+to+say+for+sure+where+it+stood.+Now+a+Greek+archaeologist+who+has+spent+nearly+two+decades+digging+beneath+a+public+park+in+the+heart+of+Alexandria+says+she+has+found+it%2C+or+at+least+the+monumental+complex+that+once+held+it.+Not+everyone+is+ready+to+agree.+The+claim+comes+from+Calliope+Limneos-Papakosta%2C+who+leads+the+Hellenic+Research+Institute+of+Alexandrian+Civilization+and+has+been+excavating+in+the+Shallalat+Gardens+since+the+mid-2000s.+The+park+lies+in+what+was+once+the+Royal+Quarter+of+ancient+Alexandria%2C+a+walled+district+of+palaces+and+official+buildings+that+has+long+been+considered+a+prime+candidate+for+the+lost+tomb.+Digging+there+is+anything+but+easy.+The+Ptolemaic+levels+of+the+city+lie+below+the+modern+water+table%2C+so+trenches+have+to+be+drained+before+the+team+can+work.+In+October+2015%2C+at+a+depth+of+about+11+meters%2C+the+excavators+reached+heavy+limestone+construction%2C+and+seasons+of+work+since+then+have+slowly+exposed+a+massive+building+beneath+the+lawns+and+paths.+The+site+had+already+made+headlines+in+2009%2C+when+the+same+team+found+a+statue+that+they+believe+depicts+Alexander+himself.+From+Daily+Galaxy.&s=q997935-473-story-bx8k7w"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=After+Nearly+20+Years+of+Digging%2C+Archaeologist+Claims+She+Has+Found+Alexander+the+Great%E2%80%99s+Lost+Burial+Site.+When+Alexander+the+Great+died+in+Babylon+in+323+BC%2C+his+body+became+one+of+the+most+valuable+objects+in+the+ancient+world.+One+of+his+generals%2C+Ptolemy%2C+seized+it+and+brought+it+to+Egypt%2C+where+it+would+eventually+rest+in+Alexandria%2C+the+city+Alexander+had+founded+on+the+Mediterranean+coast.+For+centuries%2C+the+tomb+drew+kings%2C+generals+and+emperors.+Then+it+vanished+from+the+record%2C+and+despite+countless+searches%2C+no+one+has+been+able+to+say+for+sure+where+it+stood.+Now+a+Greek+archaeologist+who+has+spent+nearly+two+decades+digging+beneath+a+public+park+in+the+heart+of+Alexandria+says+she+has+found+it%2C+or+at+least+the+monumental+complex+that+once+held+it.+Not+everyone+is+ready+to+agree.+The+claim+comes+from+Calliope+Limneos-Papakosta%2C+who+leads+the+Hellenic+Research+Institute+of+Alexandrian+Civilization+and+has+been+excavating+in+the+Shallalat+Gardens+since+the+mid-2000s.+The+park+lies+in+what+was+once+the+Royal+Quarter+of+ancient+Alexandria%2C+a+walled+district+of+palaces+and+official+buildings+that+has+long+been+considered+a+prime+candidate+for+the+lost+tomb.+Digging+there+is+anything+but+easy.+The+Ptolemaic+levels+of+the+city+lie+below+the+modern+water+table%2C+so+trenches+have+to+be+drained+before+the+team+can+work.+In+October+2015%2C+at+a+depth+of+about+11+meters%2C+the+excavators+reached+heavy+limestone+construction%2C+and+seasons+of+work+since+then+have+slowly+exposed+a+massive+building+beneath+the+lawns+and+paths.+The+site+had+already+made+headlines+in+2009%2C+when+the+same+team+found+a+statue+that+they+believe+depicts+Alexander+himself.+From+Daily+Galaxy.&s=q997935-475-story-bx8k7w"
     },
     {
-      "id": "q997935-475-story-1o05ja8",
+      "id": "q997935-477-story-1o05ja8",
       "kind": "story",
       "blockKey": "kc-local",
       "category": "local",
@@ -4759,7 +4774,7 @@
       "script": "A Week of Access: How KC Tech Council Connected Lawmakers, Congress and Industry. Why it matters: Advocacy is critical before votes happen, and this strategic coordination builds lawmaker fluency on the issues that matter most to our members. We brought together 20 leaders from across the region’s tech economy for a roundtable with U.S. Senator Roger Marshall (KS) at Cboe Global Markets. Business leaders from each company took a couple minutes to share their opportunities and challenges tied to Marshall’s work on the Senate Committee on Health, Education, Labor and Pensions (HELP). His workforce read: community colleges give the region its biggest lever, and he sees AI’s job impact echoing the agriculture sector, where employment share was lost over generations without collapsing the labor market. Netrality Data Centers opened its facility to Kansas legislators and staff twice, ahead of the next legislative session. The groups walked the floor of a working facility, standing next to the server rooms and hearing the backup generators. The point: show lawmakers what these buildings look and sound like and explain how they work day-to-day before they vote on them. KC Tech Council Data Center Alliance experts provided answers to power, water and neighborhood impact questions that these leaders receive from communities regularly. Why it matters: These tours give legislators a clear picture of what they’re regulating — sharing facts on economic and workforce impact, and answering community questions on siting, construction, jobs, revenue and utility costs. From KC Tech Council.",
       "estSeconds": 101,
       "voice": "en-US-ChristopherNeural",
-      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=A+Week+of+Access%3A+How+KC+Tech+Council+Connected+Lawmakers%2C+Congress+and+Industry.+Why+it+matters%3A+Advocacy+is+critical+before+votes+happen%2C+and+this+strategic+coordination+builds+lawmaker+fluency+on+the+issues+that+matter+most+to+our+members.+We+brought+together+20+leaders+from+across+the+region%E2%80%99s+tech+economy+for+a+roundtable+with+U.S.+Senator+Roger+Marshall+%28KS%29+at+Cboe+Global+Markets.+Business+leaders+from+each+company+took+a+couple+minutes+to+share+their+opportunities+and+challenges+tied+to+Marshall%E2%80%99s+work+on+the+Senate+Committee+on+Health%2C+Education%2C+Labor+and+Pensions+%28HELP%29.+His+workforce+read%3A+community+colleges+give+the+region+its+biggest+lever%2C+and+he+sees+AI%E2%80%99s+job+impact+echoing+the+agriculture+sector%2C+where+employment+share+was+lost+over+generations+without+collapsing+the+labor+market.+Netrality+Data+Centers+opened+its+facility+to+Kansas+legislators+and+staff+twice%2C+ahead+of+the+next+legislative+session.+The+groups+walked+the+floor+of+a+working+facility%2C+standing+next+to+the+server+rooms+and+hearing+the+backup+generators.+The+point%3A+show+lawmakers+what+these+buildings+look+and+sound+like+and+explain+how+they+work+day-to-day+before+they+vote+on+them.+KC+Tech+Council+Data+Center+Alliance+experts+provided+answers+to+power%2C+water+and+neighborhood+impact+questions+that+these+leaders+receive+from+communities+regularly.+Why+it+matters%3A+These+tours+give+legislators+a+clear+picture+of+what+they%E2%80%99re+regulating+%E2%80%94+sharing+facts+on+economic+and+workforce+impact%2C+and+answering+community+questions+on+siting%2C+construction%2C+jobs%2C+revenue+and+utility+costs.+From+KC+Tech+Council.&s=q997935-475-story-1o05ja8"
+      "audioUrl": "/api/audio?v=en-US-ChristopherNeural&t=A+Week+of+Access%3A+How+KC+Tech+Council+Connected+Lawmakers%2C+Congress+and+Industry.+Why+it+matters%3A+Advocacy+is+critical+before+votes+happen%2C+and+this+strategic+coordination+builds+lawmaker+fluency+on+the+issues+that+matter+most+to+our+members.+We+brought+together+20+leaders+from+across+the+region%E2%80%99s+tech+economy+for+a+roundtable+with+U.S.+Senator+Roger+Marshall+%28KS%29+at+Cboe+Global+Markets.+Business+leaders+from+each+company+took+a+couple+minutes+to+share+their+opportunities+and+challenges+tied+to+Marshall%E2%80%99s+work+on+the+Senate+Committee+on+Health%2C+Education%2C+Labor+and+Pensions+%28HELP%29.+His+workforce+read%3A+community+colleges+give+the+region+its+biggest+lever%2C+and+he+sees+AI%E2%80%99s+job+impact+echoing+the+agriculture+sector%2C+where+employment+share+was+lost+over+generations+without+collapsing+the+labor+market.+Netrality+Data+Centers+opened+its+facility+to+Kansas+legislators+and+staff+twice%2C+ahead+of+the+next+legislative+session.+The+groups+walked+the+floor+of+a+working+facility%2C+standing+next+to+the+server+rooms+and+hearing+the+backup+generators.+The+point%3A+show+lawmakers+what+these+buildings+look+and+sound+like+and+explain+how+they+work+day-to-day+before+they+vote+on+them.+KC+Tech+Council+Data+Center+Alliance+experts+provided+answers+to+power%2C+water+and+neighborhood+impact+questions+that+these+leaders+receive+from+communities+regularly.+Why+it+matters%3A+These+tours+give+legislators+a+clear+picture+of+what+they%E2%80%99re+regulating+%E2%80%94+sharing+facts+on+economic+and+workforce+impact%2C+and+answering+community+questions+on+siting%2C+construction%2C+jobs%2C+revenue+and+utility+costs.+From+KC+Tech+Council.&s=q997935-477-story-1o05ja8"
     }
   ]
 }
