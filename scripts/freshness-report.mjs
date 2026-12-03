@@ -91,6 +91,7 @@ try {
     lines.push(`  FAIL ${f.name}: ${f.error || 'unknown error'}`);
   }
   if (h.languageFilter) lines.push(`Spanish filter drops this cycle: ${h.languageFilter.dropped}`);
+  if (h.cartoonFilter) lines.push(`Cartoon filter drops this cycle: ${h.cartoonFilter.dropped}`);
 } catch (err) {
   lines.push(`Health fetch failed: ${err && err.message ? err.message : err}`);
 }
