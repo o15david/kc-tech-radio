@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:58:19.858Z",
+  "generatedAt": "2026-12-04T12:58:14.772Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
@@ -61,18 +61,6 @@
       "timeText": "Thu 7:00 PM · Fri & Sat 6:00 & 8:30 PM",
       "preview": "The gentle giant of comedy, voice of Cooper in Trolls and a Bob's Burgers regular, with a soft delivery and joyful, weird takes on fatherhood, gaming and kindness. Lovably offbeat.",
       "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
-    },
-    {
-      "id": 106,
-      "title": "Training Center Fall 2026 Showcase",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Improv showcase",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-03",
-      "timeText": "7:00 PM",
-      "preview": "Students from The Bird's improv classes show what they have learned. A raw, supportive graduation show that is often surprisingly funny.",
-      "url": "https://thebirdkc.com/category/shows/"
     },
     {
       "id": 85,
