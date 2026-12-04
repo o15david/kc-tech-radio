@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T13:21:24.257Z",
- "lastSyncBucket": 997993,
- "lastSyncCarryInSeconds": 84.00000000000614,
+ "updatedAt": "2026-12-04T14:19:06.260Z",
+ "lastSyncBucket": 997995,
+ "lastSyncCarryInSeconds": 110.40000000000623,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -142699,6 +142699,556 @@
    "key": "https://interestingengineering.com/?p=340373",
    "firstQueuedAtMs": 1796387400000,
    "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.stlmag.com/uncategorized/where-to-eat-on-christmas-eve-christmas-day-st-louis/",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "74611727",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/jackson-county/blue-springs-community-garden-closes-as-central-park-phase-2-revamp-set-to-begin-this-winter",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-04/its-brutally-important-former-head-of-toyota-mexico-talks-trade-facing-chinese-competition-in-auto-industry",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.hppr.org/2026-12-03/kansas-city-passport-office-state-department",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303189",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-04/with-another-ruling-the-fort-hood-shooters-execution-is-back-on",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33947",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "74611368",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.kshb.com/dont-waste-your-money/thrift-your-gifts-how-to-save-money-shopping-secondhand-this-holiday-season",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.kcur.org/2026-12-04/bombardier-aircraft-certified-as-worlds-fastest-civilian-plane",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4462938",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4462577",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-04/texas-voters-said-no-to-school-bonds-statewide-whats-next-for-districts",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3237750",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "c40f801a-9d86-4d14-bc16-5f99dfdc8e94",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://thehill.com/?p=6257165",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218171",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33844",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:39-689403",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://thehill.com/?p=6258730/",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "a3c7dee9-8948-40cb-8584-4a59eabd7cc9",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8414084",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322548",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://fortune.com/?p=4642360",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085912",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552763&preview=true&preview_id=552763",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://reason.com/?p=8413948",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/smithfield-reservoir-distillery-unveil-new-bourbon-whiskey",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "108564226",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p12#a261204p12",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "news715593498",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/a-semafor-guide-to-abu-dhabi",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1556008",
+   "firstQueuedAtMs": 1796389200000,
+   "playedAtMs": 1796389200000
+  },
+  {
+   "key": "q997994-2-story-1h3ft2r",
+   "firstQueuedAtMs": 1796389211000,
+   "playedAtMs": 1796389211000
+  },
+  {
+   "key": "q997994-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796389328000,
+   "playedAtMs": 1796389328000
+  },
+  {
+   "key": "q997994-4-story-w5gxw5",
+   "firstQueuedAtMs": 1796389342000,
+   "playedAtMs": 1796389342000
+  },
+  {
+   "key": "q997994-5-story-1jucbjh",
+   "firstQueuedAtMs": 1796389361000,
+   "playedAtMs": 1796389361000
+  },
+  {
+   "key": "q997994-6-story-1u7n457",
+   "firstQueuedAtMs": 1796389389000,
+   "playedAtMs": 1796389389000
+  },
+  {
+   "key": "q997994-7-story-mj5e6m",
+   "firstQueuedAtMs": 1796389480000,
+   "playedAtMs": 1796389480000
+  },
+  {
+   "key": "q997994-8-story-x8vd54",
+   "firstQueuedAtMs": 1796389498000,
+   "playedAtMs": 1796389498000
+  },
+  {
+   "key": "q997994-9-story-1s7qypn",
+   "firstQueuedAtMs": 1796389515000,
+   "playedAtMs": 1796389515000
+  },
+  {
+   "key": "q997994-10-story-12e3oxz",
+   "firstQueuedAtMs": 1796389604000,
+   "playedAtMs": 1796389604000
+  },
+  {
+   "key": "q997994-11-story-10as3te",
+   "firstQueuedAtMs": 1796389618000,
+   "playedAtMs": 1796389618000
+  },
+  {
+   "key": "q997994-12-story-1l0s9y8",
+   "firstQueuedAtMs": 1796389729000,
+   "playedAtMs": 1796389729000
+  },
+  {
+   "key": "q997994-13-story-1h2rpeh",
+   "firstQueuedAtMs": 1796389846000,
+   "playedAtMs": 1796389846000
+  },
+  {
+   "key": "q997994-14-story-17rqkmm",
+   "firstQueuedAtMs": 1796389866000,
+   "playedAtMs": 1796389866000
+  },
+  {
+   "key": "q997994-15-story-1enyobw",
+   "firstQueuedAtMs": 1796389876000,
+   "playedAtMs": 1796389876000
+  },
+  {
+   "key": "q997994-16-story-1tvqnab",
+   "firstQueuedAtMs": 1796389911000,
+   "playedAtMs": 1796389911000
+  },
+  {
+   "key": "q997994-17-story-11719l1",
+   "firstQueuedAtMs": 1796389926000,
+   "playedAtMs": 1796389926000
+  },
+  {
+   "key": "q997994-18-story-zk1xeg",
+   "firstQueuedAtMs": 1796389944000,
+   "playedAtMs": 1796389944000
+  },
+  {
+   "key": "q997994-19-story-1dkf2eq",
+   "firstQueuedAtMs": 1796389964000,
+   "playedAtMs": 1796389964000
+  },
+  {
+   "key": "q997994-20-story-16bpqi1",
+   "firstQueuedAtMs": 1796389987000,
+   "playedAtMs": 1796389987000
+  },
+  {
+   "key": "q997994-21-story-17p4pfx",
+   "firstQueuedAtMs": 1796390087000,
+   "playedAtMs": 1796390087000
+  },
+  {
+   "key": "q997994-22-story-14b2lpf",
+   "firstQueuedAtMs": 1796390113000,
+   "playedAtMs": 1796390113000
+  },
+  {
+   "key": "q997994-23-story-8kdkrr",
+   "firstQueuedAtMs": 1796390121000,
+   "playedAtMs": 1796390121000
+  },
+  {
+   "key": "q997994-24-story-1mtfd58",
+   "firstQueuedAtMs": 1796390181000,
+   "playedAtMs": 1796390181000
+  },
+  {
+   "key": "q997994-25-story-wc95dd",
+   "firstQueuedAtMs": 1796390277000,
+   "playedAtMs": 1796390277000
+  },
+  {
+   "key": "q997994-26-story-qluz99",
+   "firstQueuedAtMs": 1796390288000,
+   "playedAtMs": 1796390288000
+  },
+  {
+   "key": "q997994-27-story-7lugku",
+   "firstQueuedAtMs": 1796390303000,
+   "playedAtMs": 1796390303000
+  },
+  {
+   "key": "q997994-28-story-v8dqqw",
+   "firstQueuedAtMs": 1796390321000,
+   "playedAtMs": 1796390321000
+  },
+  {
+   "key": "q997994-29-story-19mpkux",
+   "firstQueuedAtMs": 1796390334000,
+   "playedAtMs": 1796390334000
+  },
+  {
+   "key": "q997994-31-story-1i2506",
+   "firstQueuedAtMs": 1796390459000,
+   "playedAtMs": 1796390459000
+  },
+  {
+   "key": "q997994-32-story-1wih5wg",
+   "firstQueuedAtMs": 1796390472000,
+   "playedAtMs": 1796390472000
+  },
+  {
+   "key": "q997994-33-story-kzpsy",
+   "firstQueuedAtMs": 1796390494000,
+   "playedAtMs": 1796390494000
+  },
+  {
+   "key": "q997994-34-story-jwtlxx",
+   "firstQueuedAtMs": 1796390541000,
+   "playedAtMs": 1796390541000
+  },
+  {
+   "key": "q997994-35-story-18egi1b",
+   "firstQueuedAtMs": 1796390556000,
+   "playedAtMs": 1796390556000
+  },
+  {
+   "key": "q997994-36-story-16c8cpt",
+   "firstQueuedAtMs": 1796390584000,
+   "playedAtMs": 1796390584000
+  },
+  {
+   "key": "q997994-37-story-1fz4i6t",
+   "firstQueuedAtMs": 1796390607000,
+   "playedAtMs": 1796390607000
+  },
+  {
+   "key": "q997994-38-story-e5ofz9",
+   "firstQueuedAtMs": 1796390708000,
+   "playedAtMs": 1796390708000
+  },
+  {
+   "key": "q997994-39-story-1967j7e",
+   "firstQueuedAtMs": 1796390743000,
+   "playedAtMs": 1796390743000
+  },
+  {
+   "key": "q997994-40-story-1jj9k31",
+   "firstQueuedAtMs": 1796390755000,
+   "playedAtMs": 1796390755000
+  },
+  {
+   "key": "q997994-41-story-papzwd",
+   "firstQueuedAtMs": 1796390855000,
+   "playedAtMs": 1796390855000
+  },
+  {
+   "key": "q997994-42-story-17ic0ky",
+   "firstQueuedAtMs": 1796390866000,
+   "playedAtMs": 1796390866000
+  },
+  {
+   "key": "q997994-43-story-1ohczb2",
+   "firstQueuedAtMs": 1796390877000,
+   "playedAtMs": 1796390877000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255998",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322497",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322537",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.kshb.com/politics/economy/us-hiring-unexpectedly-stalls-as-employers-cut-6-000-jobs-in-november",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/hill-politics/us-economy-lost-6000-jobs-in-november-far-short-of-expectations/",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "74611958",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33951",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "74612090",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/platte-county/christmas-on-the-river-returns-to-parkville-with-santa-carols-fireworks",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://thehill.com/?p=6257955",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689660",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689659",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322490",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.govexec.com/workforce/2026/12/judge-allows-challenge-trump-administrations-article-ii-firing-immigration-judge/417559/",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049015",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182462",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "jUnHCP3brit3962hNtQMFN",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://thehill.com/?p=6258707",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.inc.com/kamya-marwah/gen-z-holiday-spending-little-treats-luxury-brands/91446685",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.inc.com/bill-fotsch/warren-buffett-understood-compounding-heres-the-human-side-business-owners-often-miss/91446024",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=167616//",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2602642-auto-draft/",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2602472-auto-draft/",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "5b2bd776-ec30-46ba-ab60-9b4e28046d54",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://payloadspace.com/?p=33934",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "597a6cfd-cd8f-415b-96c8-375d3a71fa15",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.lightreading.com/finance/cable-one-preps-for-bankruptcy-as-mega-broadband-fight-drags-on-report",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://eos.org/?p=253114",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.rockmnation.com/166261/commute-mizzou-legacy-to-visit-this-weekend",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "ea0943d7-dea6-431c-a1b3-cd119df13400",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845398",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
+  },
+  {
+   "key": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
+   "firstQueuedAtMs": 1796391000000,
+   "playedAtMs": 1796391000000
   }
  ]
 }
