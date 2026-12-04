@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T00:51:17.781Z",
- "lastSyncBucket": 997968,
- "lastSyncCarryInSeconds": 13.000000000005002,
+ "updatedAt": "2026-12-04T01:06:10.513Z",
+ "lastSyncBucket": 997969,
+ "lastSyncCarryInSeconds": 15.200000000005048,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -133829,6 +133829,386 @@
    "key": "q997968-37-story-1wm2gdd",
    "firstQueuedAtMs": 1796344143000,
    "playedAtMs": 1796344143000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/long-live-the-water-bears-maybe",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/johnson-county/johnson-county-votes-against-sports-authority-new-hockey-arena-tied-to-hunt-family-in-olathe",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "b570141a-2140-479e-80c8-aa4acae457dc",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.sci.news/?p=113015",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://drawsolve.com/blog/building-with-ai",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387378",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387368",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3237821",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://electrek.co/?p=498588",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195199",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "108564191",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://nautil.us/?p=1287320",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://thehill.com/?p=6258628",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255822",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://electrek.co/?p=498566",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://fortune.com/?p=4656716&showAdminBar=true",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/christian-county-emergency-management-exploring-ai-aid-emergency-calls-dispatch/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "74603417",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "WP-MKTW-0005382228",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "WP-MKTW-0005382131",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://lobste.rs/s/qdmolf",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://fortune.com/?p=4656686&showAdminBar=true",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "0d5f165f-b87c-4535-9f55-7a8af2430d8d",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "6b1083a83cc76fc73cf8a202",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://electrek.co/?p=498511",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049976",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.kshb.com/sports/football/chiefs/chiefs-face-rams-future-hof-filled-defensive-line-with-depleted-offensive-line",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://github.com/NebuSec/ArtexPot",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165210",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "dab6c0c4-1da9-4bcd-901a-9e5be542c565",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://retractionwatch.com/?p=136860",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/democrats-lament-crumbling-bipartisanship-of-eeoc-at-zandi-hearing/876315/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/10-human-skills-for-working-with-ai/876324/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/american-franchise-act-passes-in-house/876319/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/all-employees-want-for-the-holidays-is-a-bonus-not-a-party/876298/",
+   "firstQueuedAtMs": 1796344200000,
+   "playedAtMs": 1796344200000
+  },
+  {
+   "key": "q997969-2-story-1ls7wu0",
+   "firstQueuedAtMs": 1796344211000,
+   "playedAtMs": 1796344211000
+  },
+  {
+   "key": "q997969-3-story-153uii",
+   "firstQueuedAtMs": 1796344228000,
+   "playedAtMs": 1796344228000
+  },
+  {
+   "key": "q997969-4-story-1lailuj",
+   "firstQueuedAtMs": 1796344300000,
+   "playedAtMs": 1796344300000
+  },
+  {
+   "key": "q997969-5-story-1r3a7jz",
+   "firstQueuedAtMs": 1796344416000,
+   "playedAtMs": 1796344416000
+  },
+  {
+   "key": "q997969-6-story-ds7g7j",
+   "firstQueuedAtMs": 1796344423000,
+   "playedAtMs": 1796344423000
+  },
+  {
+   "key": "q997969-7-story-e9qcwo",
+   "firstQueuedAtMs": 1796344535000,
+   "playedAtMs": 1796344535000
+  },
+  {
+   "key": "q997969-8-story-1632z0k",
+   "firstQueuedAtMs": 1796344550000,
+   "playedAtMs": 1796344550000
+  },
+  {
+   "key": "q997969-9-story-1aun94x",
+   "firstQueuedAtMs": 1796344557000,
+   "playedAtMs": 1796344557000
+  },
+  {
+   "key": "q997969-10-story-153vvjp",
+   "firstQueuedAtMs": 1796344574000,
+   "playedAtMs": 1796344574000
+  },
+  {
+   "key": "q997969-11-story-1k08qsv",
+   "firstQueuedAtMs": 1796344685000,
+   "playedAtMs": 1796344685000
+  },
+  {
+   "key": "q997969-12-story-vrkffq",
+   "firstQueuedAtMs": 1796344789000,
+   "playedAtMs": 1796344789000
+  },
+  {
+   "key": "q997969-13-story-3i5m5y",
+   "firstQueuedAtMs": 1796344887000,
+   "playedAtMs": 1796344887000
+  },
+  {
+   "key": "q997969-14-story-a451qi",
+   "firstQueuedAtMs": 1796344907000,
+   "playedAtMs": 1796344907000
+  },
+  {
+   "key": "q997969-15-story-11oc4w8",
+   "firstQueuedAtMs": 1796344929000,
+   "playedAtMs": 1796344929000
+  },
+  {
+   "key": "q997969-16-story-szbpji",
+   "firstQueuedAtMs": 1796345041000,
+   "playedAtMs": 1796345041000
+  },
+  {
+   "key": "q997969-17-story-1gvdmsz",
+   "firstQueuedAtMs": 1796345050000,
+   "playedAtMs": 1796345050000
+  },
+  {
+   "key": "q997969-18-story-a3q30l",
+   "firstQueuedAtMs": 1796345065000,
+   "playedAtMs": 1796345065000
+  },
+  {
+   "key": "q997969-19-story-avw3wi",
+   "firstQueuedAtMs": 1796345112000,
+   "playedAtMs": 1796345112000
+  },
+  {
+   "key": "q997969-20-story-15fxqjx",
+   "firstQueuedAtMs": 1796345140000,
+   "playedAtMs": 1796345140000
+  },
+  {
+   "key": "q997969-21-story-1y9g9se",
+   "firstQueuedAtMs": 1796345239000,
+   "playedAtMs": 1796345239000
+  },
+  {
+   "key": "q997969-22-story-102t495",
+   "firstQueuedAtMs": 1796345244000,
+   "playedAtMs": 1796345244000
+  },
+  {
+   "key": "q997969-24-story-rp3oci",
+   "firstQueuedAtMs": 1796345358000,
+   "playedAtMs": 1796345358000
+  },
+  {
+   "key": "q997969-25-story-1qxw99g",
+   "firstQueuedAtMs": 1796345373000,
+   "playedAtMs": 1796345373000
+  },
+  {
+   "key": "q997969-26-story-1t8weiy",
+   "firstQueuedAtMs": 1796345386000,
+   "playedAtMs": 1796345386000
+  },
+  {
+   "key": "q997969-27-story-z0yvdu",
+   "firstQueuedAtMs": 1796345405000,
+   "playedAtMs": 1796345405000
+  },
+  {
+   "key": "q997969-28-story-1884ggj",
+   "firstQueuedAtMs": 1796345419000,
+   "playedAtMs": 1796345419000
+  },
+  {
+   "key": "q997969-29-story-2qaied",
+   "firstQueuedAtMs": 1796345438000,
+   "playedAtMs": 1796345438000
+  },
+  {
+   "key": "q997969-30-story-lxgqh4",
+   "firstQueuedAtMs": 1796345456000,
+   "playedAtMs": 1796345456000
+  },
+  {
+   "key": "q997969-31-story-1uc1ofd",
+   "firstQueuedAtMs": 1796345473000,
+   "playedAtMs": 1796345473000
+  },
+  {
+   "key": "q997969-32-story-1hddyfz",
+   "firstQueuedAtMs": 1796345490000,
+   "playedAtMs": 1796345490000
+  },
+  {
+   "key": "q997969-33-story-1xqee09",
+   "firstQueuedAtMs": 1796345601000,
+   "playedAtMs": 1796345601000
+  },
+  {
+   "key": "q997969-34-story-1ndlbi1",
+   "firstQueuedAtMs": 1796345725000,
+   "playedAtMs": 1796345725000
+  },
+  {
+   "key": "q997969-35-story-105hz00",
+   "firstQueuedAtMs": 1796345738000,
+   "playedAtMs": 1796345738000
+  },
+  {
+   "key": "q997969-36-story-1vachlb",
+   "firstQueuedAtMs": 1796345840000,
+   "playedAtMs": 1796345840000
+  },
+  {
+   "key": "q997969-37-story-17sigvv",
+   "firstQueuedAtMs": 1796345934000,
+   "playedAtMs": 1796345934000
   }
  ]
 }
