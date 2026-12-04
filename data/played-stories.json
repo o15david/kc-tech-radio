@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T17:21:05.428Z",
- "lastSyncBucket": 998001,
- "lastSyncCarryInSeconds": 3.600000000006503,
+ "updatedAt": "2026-12-04T17:36:11.476Z",
+ "lastSyncBucket": 998002,
+ "lastSyncCarryInSeconds": 8.800000000006548,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -145024,6 +145024,326 @@
    "key": "q998001-47-story-b1rn31",
    "firstQueuedAtMs": 1796403523000,
    "playedAtMs": 1796403523000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/doordash-uncovered-cyberattack-november-ai-tools/876443/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166269",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://globalvoices.org/?p=861266",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125310",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/the-friday-checkout-thanksgiving-foot-traffic-grocery-supermarkets/876347/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125308",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://globalvoices.org/?p=861172",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125306",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125304",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://martincitytelegraph.com/?p=82297",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://globalvoices.org/?p=861149",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/ahold-delhaize-w23-global-AI-technology-investments/876412/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125302",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.truckingdive.com/news/mid-west-truckers-association-president-to-retire/876297/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125300",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://globalvoices.org/?p=861162",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125298",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/meet-guttercup-kck-sewer-crew-saves-dog-trapped-underground-now-she-needs-home/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125296",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125287",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.restaurantdive.com/news/value-wars-end-in-defeat-quality-competition/876304/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.restaurantdive.com/news/ai-or-not-dynamic-restaurant-pricing-is-nothing-new/876354/",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125279",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4463759",
+   "firstQueuedAtMs": 1796403600000,
+   "playedAtMs": 1796403600000
+  },
+  {
+   "key": "q998002-2-story-15ngrh7",
+   "firstQueuedAtMs": 1796403614000,
+   "playedAtMs": 1796403614000
+  },
+  {
+   "key": "q998002-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796403694000,
+   "playedAtMs": 1796403694000
+  },
+  {
+   "key": "q998002-4-story-pw0dqy",
+   "firstQueuedAtMs": 1796403708000,
+   "playedAtMs": 1796403708000
+  },
+  {
+   "key": "q998002-5-story-1bbdctl",
+   "firstQueuedAtMs": 1796403725000,
+   "playedAtMs": 1796403725000
+  },
+  {
+   "key": "q998002-6-story-24udg4",
+   "firstQueuedAtMs": 1796403736000,
+   "playedAtMs": 1796403736000
+  },
+  {
+   "key": "q998002-7-story-mydtys",
+   "firstQueuedAtMs": 1796403836000,
+   "playedAtMs": 1796403836000
+  },
+  {
+   "key": "q998002-8-story-1fmzsu",
+   "firstQueuedAtMs": 1796403854000,
+   "playedAtMs": 1796403854000
+  },
+  {
+   "key": "q998002-9-story-1pyv1i3",
+   "firstQueuedAtMs": 1796403873000,
+   "playedAtMs": 1796403873000
+  },
+  {
+   "key": "q998002-10-story-66s8r4",
+   "firstQueuedAtMs": 1796403950000,
+   "playedAtMs": 1796403950000
+  },
+  {
+   "key": "q998002-11-story-kfokrm",
+   "firstQueuedAtMs": 1796404075000,
+   "playedAtMs": 1796404075000
+  },
+  {
+   "key": "q998002-12-story-7itwkb",
+   "firstQueuedAtMs": 1796404175000,
+   "playedAtMs": 1796404175000
+  },
+  {
+   "key": "q998002-13-story-1k335z8",
+   "firstQueuedAtMs": 1796404193000,
+   "playedAtMs": 1796404193000
+  },
+  {
+   "key": "q998002-14-story-kjzupw",
+   "firstQueuedAtMs": 1796404216000,
+   "playedAtMs": 1796404216000
+  },
+  {
+   "key": "q998002-15-story-kbqvto",
+   "firstQueuedAtMs": 1796404251000,
+   "playedAtMs": 1796404251000
+  },
+  {
+   "key": "q998002-16-story-ctnn62",
+   "firstQueuedAtMs": 1796404284000,
+   "playedAtMs": 1796404284000
+  },
+  {
+   "key": "q998002-17-story-1hxsxuf",
+   "firstQueuedAtMs": 1796404390000,
+   "playedAtMs": 1796404390000
+  },
+  {
+   "key": "q998002-18-story-1woo0j3",
+   "firstQueuedAtMs": 1796404405000,
+   "playedAtMs": 1796404405000
+  },
+  {
+   "key": "q998002-19-story-e8qdyj",
+   "firstQueuedAtMs": 1796404421000,
+   "playedAtMs": 1796404421000
+  },
+  {
+   "key": "q998002-20-story-ul3dkg",
+   "firstQueuedAtMs": 1796404454000,
+   "playedAtMs": 1796404454000
+  },
+  {
+   "key": "q998002-21-story-nujccw",
+   "firstQueuedAtMs": 1796404467000,
+   "playedAtMs": 1796404467000
+  },
+  {
+   "key": "q998002-22-story-51qjgw",
+   "firstQueuedAtMs": 1796404589000,
+   "playedAtMs": 1796404589000
+  },
+  {
+   "key": "q998002-23-story-tm5dbv",
+   "firstQueuedAtMs": 1796404601000,
+   "playedAtMs": 1796404601000
+  },
+  {
+   "key": "q998002-24-story-j1ojp8",
+   "firstQueuedAtMs": 1796404651000,
+   "playedAtMs": 1796404651000
+  },
+  {
+   "key": "q998002-25-story-1f8gi9h",
+   "firstQueuedAtMs": 1796404669000,
+   "playedAtMs": 1796404669000
+  },
+  {
+   "key": "q998002-26-story-1n96pfq",
+   "firstQueuedAtMs": 1796404736000,
+   "playedAtMs": 1796404736000
+  },
+  {
+   "key": "q998002-28-story-1w3fhg5",
+   "firstQueuedAtMs": 1796404853000,
+   "playedAtMs": 1796404853000
+  },
+  {
+   "key": "q998002-29-story-bgia8y",
+   "firstQueuedAtMs": 1796404905000,
+   "playedAtMs": 1796404905000
+  },
+  {
+   "key": "q998002-30-story-10dqrab",
+   "firstQueuedAtMs": 1796404923000,
+   "playedAtMs": 1796404923000
+  },
+  {
+   "key": "q998002-31-story-g30qg4",
+   "firstQueuedAtMs": 1796404954000,
+   "playedAtMs": 1796404954000
+  },
+  {
+   "key": "q998002-32-story-1q8q0k0",
+   "firstQueuedAtMs": 1796404968000,
+   "playedAtMs": 1796404968000
+  },
+  {
+   "key": "q998002-33-story-1xic9a0",
+   "firstQueuedAtMs": 1796405004000,
+   "playedAtMs": 1796405004000
+  },
+  {
+   "key": "q998002-34-story-1lg4c40",
+   "firstQueuedAtMs": 1796405016000,
+   "playedAtMs": 1796405016000
+  },
+  {
+   "key": "q998002-35-story-ifacqb",
+   "firstQueuedAtMs": 1796405045000,
+   "playedAtMs": 1796405045000
+  },
+  {
+   "key": "q998002-36-story-ex5pfc",
+   "firstQueuedAtMs": 1796405065000,
+   "playedAtMs": 1796405065000
+  },
+  {
+   "key": "q998002-37-story-arjy36",
+   "firstQueuedAtMs": 1796405183000,
+   "playedAtMs": 1796405183000
+  },
+  {
+   "key": "q998002-38-story-tuvxh1",
+   "firstQueuedAtMs": 1796405208000,
+   "playedAtMs": 1796405208000
+  },
+  {
+   "key": "q998002-39-story-bgy9r6",
+   "firstQueuedAtMs": 1796405306000,
+   "playedAtMs": 1796405306000
+  },
+  {
+   "key": "q998002-40-story-1je1flo",
+   "firstQueuedAtMs": 1796405323000,
+   "playedAtMs": 1796405323000
+  },
+  {
+   "key": "q998002-41-story-m7ze7l",
+   "firstQueuedAtMs": 1796405339000,
+   "playedAtMs": 1796405339000
   }
  ]
 }
