@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T18:21:11.755Z",
- "lastSyncBucket": 998003,
- "lastSyncCarryInSeconds": 55.000000000006594,
+ "updatedAt": "2026-12-04T18:36:02.547Z",
+ "lastSyncBucket": 998004,
+ "lastSyncCarryInSeconds": 16.20000000000664,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -145759,6 +145759,356 @@
    "key": "q998003-37-story-djs55h",
    "firstQueuedAtMs": 1796407184000,
    "playedAtMs": 1796407184000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316294",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/springfield-nonprofit-receives-5m-federal-grant-support-foster-kids-families/",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/christian-music-artist-forrest-frank-announces-jesus-generation-tour-stop-kansas-city/",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://thehill.com/?p=6258884",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "74614645",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218425/kingdom-keys-revisited-chiefs-turn-two-keys-in-win-over-falcons",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://abcnews.com/US/wireStory/houston-area-shooting-injured-4-deputies-child-left-138670448",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33933",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://www.kshb.com/entertainment/movies/you-can-see-everything-the-odyssey-top-ap-film-critics-top-movies-of-2026",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/federal-judge-allows-kennedy-center-to-close-for-2-year-renovation-in-win-for-trump-controlled-board",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "019f4843-fc27-4d0a-94ca-1457a91a091d",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/judge-clears-way-for-kennedy-center-to-close-for-2-years-of-renovations",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://thehill.com/?p=6259819",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "WP-MKTW-0005381527",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "108564699",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33958",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "TPJ9ULN3N08Y00",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "TPJ9QQKGZAJV00",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "TPJ9P2KIP3JL00",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "108563036",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "57290053-a4b8-45a8-b4fb-185f13f983d3",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "news715606382",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303250",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "news715600641",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "pDozMRdoGrtd3LwjmjRUsc",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "60fa8cad-4bad-4adf-8848-2e62aaefc43a",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "WP-MKTW-0005383938",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://fortune.com/?p=4657635&showAdminBar=true",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "https://thehill.com/?p=6258756",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "108564388",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "WP-MKTW-0005383478",
+   "firstQueuedAtMs": 1796407200000,
+   "playedAtMs": 1796407200000
+  },
+  {
+   "key": "q998004-2-story-16saxij",
+   "firstQueuedAtMs": 1796407216000,
+   "playedAtMs": 1796407216000
+  },
+  {
+   "key": "q998004-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796407236000,
+   "playedAtMs": 1796407236000
+  },
+  {
+   "key": "q998004-4-story-3lg4a0",
+   "firstQueuedAtMs": 1796407250000,
+   "playedAtMs": 1796407250000
+  },
+  {
+   "key": "q998004-5-story-4z5gvw",
+   "firstQueuedAtMs": 1796407264000,
+   "playedAtMs": 1796407264000
+  },
+  {
+   "key": "q998004-6-story-83o3dl",
+   "firstQueuedAtMs": 1796407289000,
+   "playedAtMs": 1796407289000
+  },
+  {
+   "key": "q998004-7-story-1w9xqrh",
+   "firstQueuedAtMs": 1796407403000,
+   "playedAtMs": 1796407403000
+  },
+  {
+   "key": "q998004-8-story-547ev",
+   "firstQueuedAtMs": 1796407519000,
+   "playedAtMs": 1796407519000
+  },
+  {
+   "key": "q998004-9-story-tqk8bs",
+   "firstQueuedAtMs": 1796407531000,
+   "playedAtMs": 1796407531000
+  },
+  {
+   "key": "q998004-10-story-15cps83",
+   "firstQueuedAtMs": 1796407536000,
+   "playedAtMs": 1796407536000
+  },
+  {
+   "key": "q998004-11-story-1ptlpak",
+   "firstQueuedAtMs": 1796407555000,
+   "playedAtMs": 1796407555000
+  },
+  {
+   "key": "q998004-12-story-vrj8e0",
+   "firstQueuedAtMs": 1796407671000,
+   "playedAtMs": 1796407671000
+  },
+  {
+   "key": "q998004-13-story-11is4s6",
+   "firstQueuedAtMs": 1796407687000,
+   "playedAtMs": 1796407687000
+  },
+  {
+   "key": "q998004-14-story-1svh3lz",
+   "firstQueuedAtMs": 1796407813000,
+   "playedAtMs": 1796407813000
+  },
+  {
+   "key": "q998004-15-story-8a6339",
+   "firstQueuedAtMs": 1796407940000,
+   "playedAtMs": 1796407940000
+  },
+  {
+   "key": "q998004-16-story-v6zaoz",
+   "firstQueuedAtMs": 1796407950000,
+   "playedAtMs": 1796407950000
+  },
+  {
+   "key": "q998004-17-story-10t8rzx",
+   "firstQueuedAtMs": 1796408055000,
+   "playedAtMs": 1796408055000
+  },
+  {
+   "key": "q998004-18-story-11to7al",
+   "firstQueuedAtMs": 1796408070000,
+   "playedAtMs": 1796408070000
+  },
+  {
+   "key": "q998004-19-story-13an8ru",
+   "firstQueuedAtMs": 1796408096000,
+   "playedAtMs": 1796408096000
+  },
+  {
+   "key": "q998004-20-story-iznqpg",
+   "firstQueuedAtMs": 1796408104000,
+   "playedAtMs": 1796408104000
+  },
+  {
+   "key": "q998004-21-story-1w740mj",
+   "firstQueuedAtMs": 1796408216000,
+   "playedAtMs": 1796408216000
+  },
+  {
+   "key": "q998004-22-story-1nxlkv8",
+   "firstQueuedAtMs": 1796408236000,
+   "playedAtMs": 1796408236000
+  },
+  {
+   "key": "q998004-23-story-1n3hy2f",
+   "firstQueuedAtMs": 1796408261000,
+   "playedAtMs": 1796408261000
+  },
+  {
+   "key": "q998004-24-story-5u898l",
+   "firstQueuedAtMs": 1796408275000,
+   "playedAtMs": 1796408275000
+  },
+  {
+   "key": "q998004-25-story-13p40ic",
+   "firstQueuedAtMs": 1796408295000,
+   "playedAtMs": 1796408295000
+  },
+  {
+   "key": "q998004-26-story-19hw9wa",
+   "firstQueuedAtMs": 1796408332000,
+   "playedAtMs": 1796408332000
+  },
+  {
+   "key": "q998004-27-story-86w5ae",
+   "firstQueuedAtMs": 1796408339000,
+   "playedAtMs": 1796408339000
+  },
+  {
+   "key": "q998004-29-story-hp5ftk",
+   "firstQueuedAtMs": 1796408371000,
+   "playedAtMs": 1796408371000
+  },
+  {
+   "key": "q998004-30-story-1hd1nk3",
+   "firstQueuedAtMs": 1796408386000,
+   "playedAtMs": 1796408386000
+  },
+  {
+   "key": "q998004-31-story-47aczu",
+   "firstQueuedAtMs": 1796408508000,
+   "playedAtMs": 1796408508000
+  },
+  {
+   "key": "q998004-32-story-oj72qu",
+   "firstQueuedAtMs": 1796408528000,
+   "playedAtMs": 1796408528000
+  },
+  {
+   "key": "q998004-33-story-1ytlmmd",
+   "firstQueuedAtMs": 1796408563000,
+   "playedAtMs": 1796408563000
+  },
+  {
+   "key": "q998004-34-story-1ko9rz5",
+   "firstQueuedAtMs": 1796408580000,
+   "playedAtMs": 1796408580000
+  },
+  {
+   "key": "q998004-35-story-ipraig",
+   "firstQueuedAtMs": 1796408669000,
+   "playedAtMs": 1796408669000
+  },
+  {
+   "key": "q998004-36-story-1woo0j3",
+   "firstQueuedAtMs": 1796408791000,
+   "playedAtMs": 1796408791000
+  },
+  {
+   "key": "q998004-37-story-4dkv4t",
+   "firstQueuedAtMs": 1796408807000,
+   "playedAtMs": 1796408807000
+  },
+  {
+   "key": "q998004-38-story-1ubtiu6",
+   "firstQueuedAtMs": 1796408812000,
+   "playedAtMs": 1796408812000
+  },
+  {
+   "key": "q998004-39-story-1x4vj4a",
+   "firstQueuedAtMs": 1796408882000,
+   "playedAtMs": 1796408882000
+  },
+  {
+   "key": "q998004-40-story-o6z19y",
+   "firstQueuedAtMs": 1796408895000,
+   "playedAtMs": 1796408895000
   }
  ]
 }
