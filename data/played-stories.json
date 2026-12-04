@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T20:51:15.701Z",
- "lastSyncBucket": 998008,
- "lastSyncCarryInSeconds": 88.00000000000682,
+ "updatedAt": "2026-12-04T21:07:08.442Z",
+ "lastSyncBucket": 998009,
+ "lastSyncCarryInSeconds": 0.20000000000686668,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -147639,6 +147639,386 @@
    "key": "q998008-27-story-zicxbd",
    "firstQueuedAtMs": 1796416156000,
    "playedAtMs": 1796416156000
+  },
+  {
+   "key": "https://www.twz.com/?p=6613403",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/death-investigation-underway-rolla-mo/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "4f64f2ba-db00-4b27-ae07-9d00098ce7e8",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231749",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.ciodive.com/news/november-technology-hiring-AI-comptia/876493/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.macrumors.com/review/bmx-solidsafe-duo-power-bank?post_date=1796428710/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "74615949",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/man-unexpectedly-dies-hours-after-eating-cheesesteak-report-says/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/actress-jaime-pressly-accused-drunk-driving-while-3-times-over-legal-limit-reports-say/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.ciodive.com/news/cisa-shares-advice-for-repelling-agentic-ai-fueled-cyberattacks/876492/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=338191",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195473",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086066",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/welcome-to-the-new-zero-labor-market/876455/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/nexstar-prevails-in-fmla-case-despite-directors-awkward-text-message/876478/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.hrdive.com/news/employees-are-staying-at-their-jobs-longer-as-hiring-and-quitting-slow/876444/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "a31470f2-ca0d-4311-a88e-a224a8c4f212",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341464",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.inc.com/melissa-angell/ed-markey-senate-small-business-chair-tariff-refunds/91446588",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.inc.com/chloe-aiello/doordash-says-hackers-used-ai-tools-to-breach-its-customer-data-this-is-the-info-they-stole/91447342",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://lobste.rs/s/xibh7v",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.truckingdive.com/news/old-dominion-freight-line-makes-q4-gains-in-yield/876355/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.twz.com/?p=6613552",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.kshb.com/life/food-and-drink/guinness-unveils-first-mini-keg-complete-with-its-signature-pour",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "166c76e3-db76-459f-96fd-115806b4634e",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086043",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "TheNextWeb=6157a9a9ea69fa96b20a16e674bee9ce",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086040",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=338175",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "67c1c597-5f29-406c-9919-2afd1a89f1da",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.inc.com/robert-gillespie/vendor-ai-playbooks-marketing-teams-hubspot-google-workspace/91445011",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.inc.com/moses-jeanfrancois/toms-once-valued-625-million-dollars-new-owners-betting-on-more-than-shoes/91446896",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.inc.com/sadiya-kherani/rockstar-games-employees-voted-against-unionizing-it-wasnt-just-about-money/91447138",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://9to5google.com/?p=742303",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.inc.com/alisa-cohn/managers-are-using-ai-to-write-performance-reviews-use-this-10-question-prompt-to-get-it-right/91446549",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=338145",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341191",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/12-year-old-born-without-limbs-uses-adaptive-hunting-gear-bag-his-first-8-point-buck/",
+   "firstQueuedAtMs": 1796416200000,
+   "playedAtMs": 1796416200000
+  },
+  {
+   "key": "q998009-2-story-19g2aoq",
+   "firstQueuedAtMs": 1796416217000,
+   "playedAtMs": 1796416217000
+  },
+  {
+   "key": "q998009-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796416255000,
+   "playedAtMs": 1796416255000
+  },
+  {
+   "key": "q998009-4-story-1blh5ud",
+   "firstQueuedAtMs": 1796416269000,
+   "playedAtMs": 1796416269000
+  },
+  {
+   "key": "q998009-5-story-p5jm9i",
+   "firstQueuedAtMs": 1796416348000,
+   "playedAtMs": 1796416348000
+  },
+  {
+   "key": "q998009-6-story-16saxij",
+   "firstQueuedAtMs": 1796416364000,
+   "playedAtMs": 1796416364000
+  },
+  {
+   "key": "q998009-7-story-mngn4c",
+   "firstQueuedAtMs": 1796416384000,
+   "playedAtMs": 1796416384000
+  },
+  {
+   "key": "q998009-8-story-83o3dl",
+   "firstQueuedAtMs": 1796416485000,
+   "playedAtMs": 1796416485000
+  },
+  {
+   "key": "q998009-9-story-1lv8c8d",
+   "firstQueuedAtMs": 1796416599000,
+   "playedAtMs": 1796416599000
+  },
+  {
+   "key": "q998009-10-story-1ubthkt",
+   "firstQueuedAtMs": 1796416690000,
+   "playedAtMs": 1796416690000
+  },
+  {
+   "key": "q998009-11-story-1hb5m4m",
+   "firstQueuedAtMs": 1796416701000,
+   "playedAtMs": 1796416701000
+  },
+  {
+   "key": "q998009-12-story-15clwfn",
+   "firstQueuedAtMs": 1796416730000,
+   "playedAtMs": 1796416730000
+  },
+  {
+   "key": "q998009-13-story-1bhx8th",
+   "firstQueuedAtMs": 1796416735000,
+   "playedAtMs": 1796416735000
+  },
+  {
+   "key": "q998009-14-story-lseo1c",
+   "firstQueuedAtMs": 1796416750000,
+   "playedAtMs": 1796416750000
+  },
+  {
+   "key": "q998009-15-story-1vrfaer",
+   "firstQueuedAtMs": 1796416784000,
+   "playedAtMs": 1796416784000
+  },
+  {
+   "key": "q998009-16-story-qs74n2",
+   "firstQueuedAtMs": 1796416797000,
+   "playedAtMs": 1796416797000
+  },
+  {
+   "key": "q998009-17-story-1xlieu0",
+   "firstQueuedAtMs": 1796416901000,
+   "playedAtMs": 1796416901000
+  },
+  {
+   "key": "q998009-18-story-cjntb0",
+   "firstQueuedAtMs": 1796417017000,
+   "playedAtMs": 1796417017000
+  },
+  {
+   "key": "q998009-19-story-12tdlof",
+   "firstQueuedAtMs": 1796417035000,
+   "playedAtMs": 1796417035000
+  },
+  {
+   "key": "q998009-20-story-1akeq7p",
+   "firstQueuedAtMs": 1796417064000,
+   "playedAtMs": 1796417064000
+  },
+  {
+   "key": "q998009-21-story-ddmmdx",
+   "firstQueuedAtMs": 1796417079000,
+   "playedAtMs": 1796417079000
+  },
+  {
+   "key": "q998009-22-story-vgir6i",
+   "firstQueuedAtMs": 1796417102000,
+   "playedAtMs": 1796417102000
+  },
+  {
+   "key": "q998009-23-story-1rmso02",
+   "firstQueuedAtMs": 1796417130000,
+   "playedAtMs": 1796417130000
+  },
+  {
+   "key": "q998009-24-story-3locjw",
+   "firstQueuedAtMs": 1796417253000,
+   "playedAtMs": 1796417253000
+  },
+  {
+   "key": "q998009-25-story-1eo0ncn",
+   "firstQueuedAtMs": 1796417282000,
+   "playedAtMs": 1796417282000
+  },
+  {
+   "key": "q998009-26-story-6d3wh5",
+   "firstQueuedAtMs": 1796417299000,
+   "playedAtMs": 1796417299000
+  },
+  {
+   "key": "q998009-27-story-12pmdzf",
+   "firstQueuedAtMs": 1796417312000,
+   "playedAtMs": 1796417312000
+  },
+  {
+   "key": "q998009-29-story-7avrhq",
+   "firstQueuedAtMs": 1796417425000,
+   "playedAtMs": 1796417425000
+  },
+  {
+   "key": "q998009-30-story-k8t5ty",
+   "firstQueuedAtMs": 1796417449000,
+   "playedAtMs": 1796417449000
+  },
+  {
+   "key": "q998009-31-story-usk1iz",
+   "firstQueuedAtMs": 1796417468000,
+   "playedAtMs": 1796417468000
+  },
+  {
+   "key": "q998009-32-story-lfd877",
+   "firstQueuedAtMs": 1796417578000,
+   "playedAtMs": 1796417578000
+  },
+  {
+   "key": "q998009-33-story-1y7m02x",
+   "firstQueuedAtMs": 1796417609000,
+   "playedAtMs": 1796417609000
+  },
+  {
+   "key": "q998009-34-story-eq2kg7",
+   "firstQueuedAtMs": 1796417623000,
+   "playedAtMs": 1796417623000
+  },
+  {
+   "key": "q998009-35-story-1n7pvq5",
+   "firstQueuedAtMs": 1796417638000,
+   "playedAtMs": 1796417638000
+  },
+  {
+   "key": "q998009-36-story-aco8mg",
+   "firstQueuedAtMs": 1796417748000,
+   "playedAtMs": 1796417748000
+  },
+  {
+   "key": "q998009-37-story-11wxqp1",
+   "firstQueuedAtMs": 1796417764000,
+   "playedAtMs": 1796417764000
+  },
+  {
+   "key": "q998009-38-story-1pli7wb",
+   "firstQueuedAtMs": 1796417783000,
+   "playedAtMs": 1796417783000
+  },
+  {
+   "key": "q998009-39-story-150gkbl",
+   "firstQueuedAtMs": 1796417802000,
+   "playedAtMs": 1796417802000
+  },
+  {
+   "key": "q998009-40-story-11n9myf",
+   "firstQueuedAtMs": 1796417907000,
+   "playedAtMs": 1796417907000
   }
  ]
 }
