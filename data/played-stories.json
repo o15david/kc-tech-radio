@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T06:20:44.284Z",
- "lastSyncBucket": 997979,
- "lastSyncCarryInSeconds": 39.2000000000055,
+ "updatedAt": "2026-12-04T06:36:02.101Z",
+ "lastSyncBucket": 997980,
+ "lastSyncCarryInSeconds": 27.400000000005548,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -138254,6 +138254,341 @@
    "key": "q997979-44-story-1se9hwe",
    "firstQueuedAtMs": 1796363893000,
    "playedAtMs": 1796363893000
+  },
+  {
+   "key": "80d7d25b-91c3-4a4f-bdd1-167bb7fb1905",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "74608164",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/president-trump-first-lady-light-national-christmas-tree/",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133732",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "35cbd674-80ac-4fa4-8de9-b1361051a960",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "3b9bb6b2-17a9-4438-8c19-733a54924c7b",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.kshb.com/sports/football/chiefs/how-chiefs-te-travis-kelces-14-yard-performance-was-still-a-master-class",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "979639d3-5285-47d3-af67-a82b792ec0ff",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "e8b6ad16-8b50-4527-88ec-6c79fa4624ca",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8414112",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "108564296",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "TPI1PSKK3NYA00",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p3#a261204p3",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314532",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://thehill.com/?p=6258689",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432229",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/sheriff-woman-dead-after-apparent-attack-by-dogs-she-was-hired-watch-thanksgiving/",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://thehill.com/?p=6258636",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "TPGXW4T9NJLS00",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://9to5google.com/?p=742167",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340846",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "22035bc4-34c3-49a9-900d-ef013d4fc551",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "TPI51AKK3NY900",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p72#a261203p72",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552777&preview=true&preview_id=552777",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218037",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129203",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129201",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/family-reunification-nonprofit-expands-to-new-independence-location-with-goal-of-helping-more-families",
+   "firstQueuedAtMs": 1796364000000,
+   "playedAtMs": 1796364000000
+  },
+  {
+   "key": "q997980-2-story-1t8elz9",
+   "firstQueuedAtMs": 1796364014000,
+   "playedAtMs": 1796364014000
+  },
+  {
+   "key": "q997980-3-story-qk580o",
+   "firstQueuedAtMs": 1796364104000,
+   "playedAtMs": 1796364104000
+  },
+  {
+   "key": "q997980-4-story-1tn3yvy",
+   "firstQueuedAtMs": 1796364220000,
+   "playedAtMs": 1796364220000
+  },
+  {
+   "key": "q997980-5-story-1v3yfdi",
+   "firstQueuedAtMs": 1796364237000,
+   "playedAtMs": 1796364237000
+  },
+  {
+   "key": "q997980-6-story-57og28",
+   "firstQueuedAtMs": 1796364249000,
+   "playedAtMs": 1796364249000
+  },
+  {
+   "key": "q997980-7-story-cqehvb",
+   "firstQueuedAtMs": 1796364274000,
+   "playedAtMs": 1796364274000
+  },
+  {
+   "key": "q997980-8-story-12ikdds",
+   "firstQueuedAtMs": 1796364302000,
+   "playedAtMs": 1796364302000
+  },
+  {
+   "key": "q997980-9-story-xx13yt",
+   "firstQueuedAtMs": 1796364328000,
+   "playedAtMs": 1796364328000
+  },
+  {
+   "key": "q997980-10-story-1pi7vy5",
+   "firstQueuedAtMs": 1796364457000,
+   "playedAtMs": 1796364457000
+  },
+  {
+   "key": "q997980-11-story-15rqj43",
+   "firstQueuedAtMs": 1796364469000,
+   "playedAtMs": 1796364469000
+  },
+  {
+   "key": "q997980-12-story-ymk7pj",
+   "firstQueuedAtMs": 1796364562000,
+   "playedAtMs": 1796364562000
+  },
+  {
+   "key": "q997980-13-story-1svz98e",
+   "firstQueuedAtMs": 1796364581000,
+   "playedAtMs": 1796364581000
+  },
+  {
+   "key": "q997980-14-story-2azrmf",
+   "firstQueuedAtMs": 1796364607000,
+   "playedAtMs": 1796364607000
+  },
+  {
+   "key": "q997980-15-story-1rbcu64",
+   "firstQueuedAtMs": 1796364633000,
+   "playedAtMs": 1796364633000
+  },
+  {
+   "key": "q997980-16-story-1j40b03",
+   "firstQueuedAtMs": 1796364650000,
+   "playedAtMs": 1796364650000
+  },
+  {
+   "key": "q997980-17-story-9h18ff",
+   "firstQueuedAtMs": 1796364667000,
+   "playedAtMs": 1796364667000
+  },
+  {
+   "key": "q997980-18-story-18rlt4c",
+   "firstQueuedAtMs": 1796364686000,
+   "playedAtMs": 1796364686000
+  },
+  {
+   "key": "q997980-19-story-1wi45oi",
+   "firstQueuedAtMs": 1796364783000,
+   "playedAtMs": 1796364783000
+  },
+  {
+   "key": "q997980-20-story-n29mmc",
+   "firstQueuedAtMs": 1796364902000,
+   "playedAtMs": 1796364902000
+  },
+  {
+   "key": "q997980-21-story-l3p89h",
+   "firstQueuedAtMs": 1796364921000,
+   "playedAtMs": 1796364921000
+  },
+  {
+   "key": "q997980-22-story-99253y",
+   "firstQueuedAtMs": 1796364945000,
+   "playedAtMs": 1796364945000
+  },
+  {
+   "key": "q997980-23-story-73irzw",
+   "firstQueuedAtMs": 1796364976000,
+   "playedAtMs": 1796364976000
+  },
+  {
+   "key": "q997980-24-story-vw7ce0",
+   "firstQueuedAtMs": 1796365106000,
+   "playedAtMs": 1796365106000
+  },
+  {
+   "key": "q997980-25-story-6qrn1s",
+   "firstQueuedAtMs": 1796365132000,
+   "playedAtMs": 1796365132000
+  },
+  {
+   "key": "q997980-26-story-hlcbd3",
+   "firstQueuedAtMs": 1796365145000,
+   "playedAtMs": 1796365145000
+  },
+  {
+   "key": "q997980-28-story-nptw7l",
+   "firstQueuedAtMs": 1796365174000,
+   "playedAtMs": 1796365174000
+  },
+  {
+   "key": "q997980-29-story-1dmxw79",
+   "firstQueuedAtMs": 1796365240000,
+   "playedAtMs": 1796365240000
+  },
+  {
+   "key": "q997980-30-story-18g3rvs",
+   "firstQueuedAtMs": 1796365327000,
+   "playedAtMs": 1796365327000
+  },
+  {
+   "key": "q997980-31-story-85k8nn",
+   "firstQueuedAtMs": 1796365358000,
+   "playedAtMs": 1796365358000
+  },
+  {
+   "key": "q997980-32-story-s2ci1s",
+   "firstQueuedAtMs": 1796365455000,
+   "playedAtMs": 1796365455000
+  },
+  {
+   "key": "q997980-33-story-sl6va0",
+   "firstQueuedAtMs": 1796365565000,
+   "playedAtMs": 1796365565000
+  },
+  {
+   "key": "q997980-34-story-rjsst1",
+   "firstQueuedAtMs": 1796365624000,
+   "playedAtMs": 1796365624000
+  },
+  {
+   "key": "q997980-35-story-1atfjfj",
+   "firstQueuedAtMs": 1796365640000,
+   "playedAtMs": 1796365640000
+  },
+  {
+   "key": "q997980-36-story-1yaoyf6",
+   "firstQueuedAtMs": 1796365669000,
+   "playedAtMs": 1796365669000
+  },
+  {
+   "key": "q997980-37-story-f3nta1",
+   "firstQueuedAtMs": 1796365702000,
+   "playedAtMs": 1796365702000
   }
  ]
 }
