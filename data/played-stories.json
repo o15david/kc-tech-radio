@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T07:50:58.396Z",
- "lastSyncBucket": 997982,
- "lastSyncCarryInSeconds": 72.80000000000564,
+ "updatedAt": "2026-12-04T08:05:56.494Z",
+ "lastSyncBucket": 997983,
+ "lastSyncCarryInSeconds": 60.000000000005684,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -139289,6 +139289,331 @@
    "key": "q997982-38-story-4qk4s9",
    "firstQueuedAtMs": 1796369371000,
    "playedAtMs": 1796369371000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76144",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303167",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "60ef04d0-696b-4353-be4a-deb93177e7ca",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8413896",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133740",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340935",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.ksn.com/sports/ap-agent-aikman-gone-after-the-seasons-over-hes-not-going-to-be-returning-to-espn/",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://thehill.com/?p=6258400",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217917",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316275",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76133",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "54120d41-bbec-4fa7-b94e-015b6493713e",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/03/scott-wiener-rep-elect-ai",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76142",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303160",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255624",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p5#a261204p5",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.stlpr.org/news-briefs/2026-12-03/judge-denies-request-dismiss-sam-page",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p69#a261203p69",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432202",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340875",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://kcstudio.org/?p=125439",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340876",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4462635",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961444",
+   "firstQueuedAtMs": 1796369400000,
+   "playedAtMs": 1796369400000
+  },
+  {
+   "key": "q997983-2-story-hf67d3",
+   "firstQueuedAtMs": 1796369417000,
+   "playedAtMs": 1796369417000
+  },
+  {
+   "key": "q997983-3-story-1y4u41z",
+   "firstQueuedAtMs": 1796369430000,
+   "playedAtMs": 1796369430000
+  },
+  {
+   "key": "q997983-4-story-1jyv57o",
+   "firstQueuedAtMs": 1796369546000,
+   "playedAtMs": 1796369546000
+  },
+  {
+   "key": "q997983-5-story-5oxtkb",
+   "firstQueuedAtMs": 1796369563000,
+   "playedAtMs": 1796369563000
+  },
+  {
+   "key": "q997983-6-story-18b70ez",
+   "firstQueuedAtMs": 1796369579000,
+   "playedAtMs": 1796369579000
+  },
+  {
+   "key": "q997983-7-story-jf8b8w",
+   "firstQueuedAtMs": 1796369603000,
+   "playedAtMs": 1796369603000
+  },
+  {
+   "key": "q997983-8-story-1cdcpoa",
+   "firstQueuedAtMs": 1796369714000,
+   "playedAtMs": 1796369714000
+  },
+  {
+   "key": "q997983-9-story-3ful9z",
+   "firstQueuedAtMs": 1796369729000,
+   "playedAtMs": 1796369729000
+  },
+  {
+   "key": "q997983-10-story-3e0i3b",
+   "firstQueuedAtMs": 1796369760000,
+   "playedAtMs": 1796369760000
+  },
+  {
+   "key": "q997983-11-story-17ep17l",
+   "firstQueuedAtMs": 1796369873000,
+   "playedAtMs": 1796369873000
+  },
+  {
+   "key": "q997983-12-story-31ms9r",
+   "firstQueuedAtMs": 1796369886000,
+   "playedAtMs": 1796369886000
+  },
+  {
+   "key": "q997983-13-story-k7hewm",
+   "firstQueuedAtMs": 1796369919000,
+   "playedAtMs": 1796369919000
+  },
+  {
+   "key": "q997983-14-story-1fps1nq",
+   "firstQueuedAtMs": 1796369939000,
+   "playedAtMs": 1796369939000
+  },
+  {
+   "key": "q997983-15-story-b91lka",
+   "firstQueuedAtMs": 1796369974000,
+   "playedAtMs": 1796369974000
+  },
+  {
+   "key": "q997983-16-story-16gsjmm",
+   "firstQueuedAtMs": 1796369998000,
+   "playedAtMs": 1796369998000
+  },
+  {
+   "key": "q997983-17-story-1xavaz2",
+   "firstQueuedAtMs": 1796370032000,
+   "playedAtMs": 1796370032000
+  },
+  {
+   "key": "q997983-18-story-1se9hwe",
+   "firstQueuedAtMs": 1796370149000,
+   "playedAtMs": 1796370149000
+  },
+  {
+   "key": "q997983-19-story-1fx5fwm",
+   "firstQueuedAtMs": 1796370244000,
+   "playedAtMs": 1796370244000
+  },
+  {
+   "key": "q997983-20-story-eipz0e",
+   "firstQueuedAtMs": 1796370266000,
+   "playedAtMs": 1796370266000
+  },
+  {
+   "key": "q997983-21-story-1i5ti8v",
+   "firstQueuedAtMs": 1796370368000,
+   "playedAtMs": 1796370368000
+  },
+  {
+   "key": "q997983-22-story-e8qdbf",
+   "firstQueuedAtMs": 1796370447000,
+   "playedAtMs": 1796370447000
+  },
+  {
+   "key": "q997983-24-story-1wm2gdd",
+   "firstQueuedAtMs": 1796370568000,
+   "playedAtMs": 1796370568000
+  },
+  {
+   "key": "q997983-25-story-1e27jlq",
+   "firstQueuedAtMs": 1796370596000,
+   "playedAtMs": 1796370596000
+  },
+  {
+   "key": "q997983-26-story-1m3x9kb",
+   "firstQueuedAtMs": 1796370633000,
+   "playedAtMs": 1796370633000
+  },
+  {
+   "key": "q997983-27-story-aopbev",
+   "firstQueuedAtMs": 1796370639000,
+   "playedAtMs": 1796370639000
+  },
+  {
+   "key": "q997983-28-story-1ab896x",
+   "firstQueuedAtMs": 1796370646000,
+   "playedAtMs": 1796370646000
+  },
+  {
+   "key": "q997983-29-story-hsf51f",
+   "firstQueuedAtMs": 1796370653000,
+   "playedAtMs": 1796370653000
+  },
+  {
+   "key": "q997983-30-story-1v9lppz",
+   "firstQueuedAtMs": 1796370669000,
+   "playedAtMs": 1796370669000
+  },
+  {
+   "key": "q997983-31-story-1xri6f9",
+   "firstQueuedAtMs": 1796370773000,
+   "playedAtMs": 1796370773000
+  },
+  {
+   "key": "q997983-32-story-1nvbrfh",
+   "firstQueuedAtMs": 1796370793000,
+   "playedAtMs": 1796370793000
+  },
+  {
+   "key": "q997983-33-story-dynm4h",
+   "firstQueuedAtMs": 1796370814000,
+   "playedAtMs": 1796370814000
+  },
+  {
+   "key": "q997983-34-story-kye38g",
+   "firstQueuedAtMs": 1796370916000,
+   "playedAtMs": 1796370916000
+  },
+  {
+   "key": "q997983-35-story-1w7htfy",
+   "firstQueuedAtMs": 1796371016000,
+   "playedAtMs": 1796371016000
+  },
+  {
+   "key": "q997983-36-story-n903z1",
+   "firstQueuedAtMs": 1796371038000,
+   "playedAtMs": 1796371038000
+  },
+  {
+   "key": "q997983-37-story-bubq1f",
+   "firstQueuedAtMs": 1796371061000,
+   "playedAtMs": 1796371061000
   }
  ]
 }
