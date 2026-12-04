@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T19:21:24.404Z",
- "lastSyncBucket": 998005,
- "lastSyncCarryInSeconds": 3.400000000006685,
+ "updatedAt": "2026-12-04T19:36:07.336Z",
+ "lastSyncBucket": 998006,
+ "lastSyncCarryInSeconds": 111.60000000000673,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -146594,6 +146594,331 @@
    "key": "q998005-52-story-1eeith8",
    "firstQueuedAtMs": 1796410769000,
    "playedAtMs": 1796410769000
+  },
+  {
+   "key": "https://www.inc.com/michael-tasner/taylor-swift-vintage-chiefs-sweater-westside-storey-small-business-preparation/91447268",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/springfield-kickapoo-graduate-rookie-actor-brent-huff-discusses-new-book/",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "74615461",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "74615473",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/woman-sentenced-9-years-fentanyl-death-spring-hill-resident/",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-04/field-reports-from-the-high-plains-earn-moore-top-kab-trophies-in-2026",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "74614976",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20269",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/carne-diem-fine-meats-pantry/",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.kshb.com/sports/nfl-nflpa-launch-independent-review-of-jalen-hurts-blood-clot-diagnosis",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303247",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome/",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "WP-MKTW-0005383482",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/nation/chinese-neuroscience-researcher-at-princeton-released-from-ice-detention",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "108564871",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.inc.com/liyana-illyas/amazon-pay-driver-5-dollars-when-you-say-thanks-payoff-isnt-money/91446423",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.inc.com/dan-schawbel/jack-dorsey-says-dont-force-new-technology-on-reluctant-employees-start-with-this-1-minute-technique-instead/91447289",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "TPJ8MGKIP3JU00",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.kshb.com/life/good-news/slow-reader-returns-library-book-more-than-40-years-overdue",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43680",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://eos.org/?p=253250",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "TPHXCBR24U8300",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://thehill.com/?p=6259996",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "108564823",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "108564831",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125315",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4463741",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.kshb.com/sports/illinois-approves-stadium-framework-as-chicago-bears-consider-indiana-move",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "VRhmup5mYJjXrPRF6S3VxM",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/sheriff-woman-dead-after-apparent-attack-by-dogs-she-was-hired-watch-thanksgiving/",
+   "firstQueuedAtMs": 1796410800000,
+   "playedAtMs": 1796410800000
+  },
+  {
+   "key": "q998006-2-story-1km1l7x",
+   "firstQueuedAtMs": 1796410816000,
+   "playedAtMs": 1796410816000
+  },
+  {
+   "key": "q998006-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796410835000,
+   "playedAtMs": 1796410835000
+  },
+  {
+   "key": "q998006-4-story-umn1ps",
+   "firstQueuedAtMs": 1796410849000,
+   "playedAtMs": 1796410849000
+  },
+  {
+   "key": "q998006-5-story-adufdj",
+   "firstQueuedAtMs": 1796410899000,
+   "playedAtMs": 1796410899000
+  },
+  {
+   "key": "q998006-6-story-16saxij",
+   "firstQueuedAtMs": 1796410913000,
+   "playedAtMs": 1796410913000
+  },
+  {
+   "key": "q998006-7-story-83o3dl",
+   "firstQueuedAtMs": 1796410933000,
+   "playedAtMs": 1796410933000
+  },
+  {
+   "key": "q998006-8-story-787bel",
+   "firstQueuedAtMs": 1796411047000,
+   "playedAtMs": 1796411047000
+  },
+  {
+   "key": "q998006-9-story-11ricm3",
+   "firstQueuedAtMs": 1796411070000,
+   "playedAtMs": 1796411070000
+  },
+  {
+   "key": "q998006-10-story-1ku5il9",
+   "firstQueuedAtMs": 1796411092000,
+   "playedAtMs": 1796411092000
+  },
+  {
+   "key": "q998006-11-story-1tg4bs6",
+   "firstQueuedAtMs": 1796411200000,
+   "playedAtMs": 1796411200000
+  },
+  {
+   "key": "q998006-12-story-1gfktet",
+   "firstQueuedAtMs": 1796411209000,
+   "playedAtMs": 1796411209000
+  },
+  {
+   "key": "q998006-13-story-1ab2ypn",
+   "firstQueuedAtMs": 1796411220000,
+   "playedAtMs": 1796411220000
+  },
+  {
+   "key": "q998006-14-story-1983693",
+   "firstQueuedAtMs": 1796411324000,
+   "playedAtMs": 1796411324000
+  },
+  {
+   "key": "q998006-15-story-gzb96w",
+   "firstQueuedAtMs": 1796411443000,
+   "playedAtMs": 1796411443000
+  },
+  {
+   "key": "q998006-16-story-13i13il",
+   "firstQueuedAtMs": 1796411461000,
+   "playedAtMs": 1796411461000
+  },
+  {
+   "key": "q998006-17-story-1timwrp",
+   "firstQueuedAtMs": 1796411477000,
+   "playedAtMs": 1796411477000
+  },
+  {
+   "key": "q998006-18-story-j86tsh",
+   "firstQueuedAtMs": 1796411583000,
+   "playedAtMs": 1796411583000
+  },
+  {
+   "key": "q998006-19-story-1m1chih",
+   "firstQueuedAtMs": 1796411599000,
+   "playedAtMs": 1796411599000
+  },
+  {
+   "key": "q998006-20-story-1p4rv3k",
+   "firstQueuedAtMs": 1796411683000,
+   "playedAtMs": 1796411683000
+  },
+  {
+   "key": "q998006-21-story-ipraig",
+   "firstQueuedAtMs": 1796411698000,
+   "playedAtMs": 1796411698000
+  },
+  {
+   "key": "q998006-22-story-ryh1m5",
+   "firstQueuedAtMs": 1796411819000,
+   "playedAtMs": 1796411819000
+  },
+  {
+   "key": "q998006-23-story-vmpuwn",
+   "firstQueuedAtMs": 1796411928000,
+   "playedAtMs": 1796411928000
+  },
+  {
+   "key": "q998006-24-story-1frh2ek",
+   "firstQueuedAtMs": 1796411943000,
+   "playedAtMs": 1796411943000
+  },
+  {
+   "key": "q998006-26-story-ugmhwm",
+   "firstQueuedAtMs": 1796412073000,
+   "playedAtMs": 1796412073000
+  },
+  {
+   "key": "q998006-27-story-gq2ryu",
+   "firstQueuedAtMs": 1796412099000,
+   "playedAtMs": 1796412099000
+  },
+  {
+   "key": "q998006-28-story-ppppdb",
+   "firstQueuedAtMs": 1796412119000,
+   "playedAtMs": 1796412119000
+  },
+  {
+   "key": "q998006-29-story-582wk",
+   "firstQueuedAtMs": 1796412214000,
+   "playedAtMs": 1796412214000
+  },
+  {
+   "key": "q998006-30-story-zicxbd",
+   "firstQueuedAtMs": 1796412233000,
+   "playedAtMs": 1796412233000
+  },
+  {
+   "key": "q998006-31-story-88mtg4",
+   "firstQueuedAtMs": 1796412345000,
+   "playedAtMs": 1796412345000
+  },
+  {
+   "key": "q998006-32-story-4uzqh4",
+   "firstQueuedAtMs": 1796412359000,
+   "playedAtMs": 1796412359000
+  },
+  {
+   "key": "q998006-33-story-1nsbpks",
+   "firstQueuedAtMs": 1796412443000,
+   "playedAtMs": 1796412443000
+  },
+  {
+   "key": "q998006-34-story-afdmhj",
+   "firstQueuedAtMs": 1796412466000,
+   "playedAtMs": 1796412466000
+  },
+  {
+   "key": "q998006-35-story-111030r",
+   "firstQueuedAtMs": 1796412581000,
+   "playedAtMs": 1796412581000
   }
  ]
 }
