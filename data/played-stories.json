@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T11:19:53.490Z",
- "lastSyncBucket": 997989,
- "lastSyncCarryInSeconds": 68.20000000000596,
+ "updatedAt": "2026-12-04T11:31:05.193Z",
+ "lastSyncBucket": 997990,
+ "lastSyncCarryInSeconds": 59.400000000006,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -141614,6 +141614,321 @@
    "key": "q997989-39-story-14orujh",
    "firstQueuedAtMs": 1796381962000,
    "playedAtMs": 1796381962000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652847/warren-buffett-was-bullish-on-women-leadership-women-at-work-warren-buffet",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "74610761",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256130",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "c9af4242-6308-4c17-b4d8-84a9d6e822b5",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218389/chiefs-news-chiefs-bills-matchup-set-nbc-ratings-record",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.stlpr.org/economy-business/2026-12-04/northern-village-st-louis-county-housing-code-enforcement",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.thefp.com/p/tgif-password-protector-i-barely-know-her-jensen-congress-ai",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.snexplores.org/?p=246327",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340315",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://reason.com/?p=8411587",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43639",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "WP-MKTW-0005383047",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43638",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "cbf949f9-7a15-4bdf-a2b8-0daff47edf7f",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "EoA6AbDXCdt7DiAkEvcx9k",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p8#a261204p8",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316222",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/04/bbc-iplayer-uhd-streaming-apple-tv-4k/",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://thehill.com/?p=6258246",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050286",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.stlpr.org/health-science-environment/2026-12-04/mizzou-launches-new-program-alpha-gal-syndrome",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p7#a261204p7",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314260",
+   "firstQueuedAtMs": 1796382000000,
+   "playedAtMs": 1796382000000
+  },
+  {
+   "key": "q997990-2-story-17noas2",
+   "firstQueuedAtMs": 1796382017000,
+   "playedAtMs": 1796382017000
+  },
+  {
+   "key": "q997990-3-story-1dj1fss",
+   "firstQueuedAtMs": 1796382041000,
+   "playedAtMs": 1796382041000
+  },
+  {
+   "key": "q997990-4-story-eh2aub",
+   "firstQueuedAtMs": 1796382053000,
+   "playedAtMs": 1796382053000
+  },
+  {
+   "key": "q997990-5-story-p33yr6",
+   "firstQueuedAtMs": 1796382069000,
+   "playedAtMs": 1796382069000
+  },
+  {
+   "key": "q997990-6-story-15wqg8m",
+   "firstQueuedAtMs": 1796382089000,
+   "playedAtMs": 1796382089000
+  },
+  {
+   "key": "q997990-7-story-d6nrmk",
+   "firstQueuedAtMs": 1796382200000,
+   "playedAtMs": 1796382200000
+  },
+  {
+   "key": "q997990-8-story-7unyz9",
+   "firstQueuedAtMs": 1796382308000,
+   "playedAtMs": 1796382308000
+  },
+  {
+   "key": "q997990-9-story-fa08yq",
+   "firstQueuedAtMs": 1796382416000,
+   "playedAtMs": 1796382416000
+  },
+  {
+   "key": "q997990-10-story-jnw4o6",
+   "firstQueuedAtMs": 1796382435000,
+   "playedAtMs": 1796382435000
+  },
+  {
+   "key": "q997990-11-story-dy01by",
+   "firstQueuedAtMs": 1796382451000,
+   "playedAtMs": 1796382451000
+  },
+  {
+   "key": "q997990-12-story-21xbph",
+   "firstQueuedAtMs": 1796382467000,
+   "playedAtMs": 1796382467000
+  },
+  {
+   "key": "q997990-13-story-10694lf",
+   "firstQueuedAtMs": 1796382484000,
+   "playedAtMs": 1796382484000
+  },
+  {
+   "key": "q997990-14-story-84xpam",
+   "firstQueuedAtMs": 1796382503000,
+   "playedAtMs": 1796382503000
+  },
+  {
+   "key": "q997990-15-story-1muy3f9",
+   "firstQueuedAtMs": 1796382616000,
+   "playedAtMs": 1796382616000
+  },
+  {
+   "key": "q997990-16-story-puzu6p",
+   "firstQueuedAtMs": 1796382638000,
+   "playedAtMs": 1796382638000
+  },
+  {
+   "key": "q997990-17-story-19yefxf",
+   "firstQueuedAtMs": 1796382643000,
+   "playedAtMs": 1796382643000
+  },
+  {
+   "key": "q997990-18-story-1kmxzuh",
+   "firstQueuedAtMs": 1796382679000,
+   "playedAtMs": 1796382679000
+  },
+  {
+   "key": "q997990-19-story-1lmeqpu",
+   "firstQueuedAtMs": 1796382739000,
+   "playedAtMs": 1796382739000
+  },
+  {
+   "key": "q997990-20-story-1tfnwtj",
+   "firstQueuedAtMs": 1796382844000,
+   "playedAtMs": 1796382844000
+  },
+  {
+   "key": "q997990-21-story-185ybau",
+   "firstQueuedAtMs": 1796382933000,
+   "playedAtMs": 1796382933000
+  },
+  {
+   "key": "q997990-22-story-16cgte5",
+   "firstQueuedAtMs": 1796382962000,
+   "playedAtMs": 1796382962000
+  },
+  {
+   "key": "q997990-23-story-u60gs3",
+   "firstQueuedAtMs": 1796382973000,
+   "playedAtMs": 1796382973000
+  },
+  {
+   "key": "q997990-24-story-5cqxid",
+   "firstQueuedAtMs": 1796383071000,
+   "playedAtMs": 1796383071000
+  },
+  {
+   "key": "q997990-26-story-1izh5p1",
+   "firstQueuedAtMs": 1796383200000,
+   "playedAtMs": 1796383200000
+  },
+  {
+   "key": "q997990-27-story-jnvqr",
+   "firstQueuedAtMs": 1796383303000,
+   "playedAtMs": 1796383303000
+  },
+  {
+   "key": "q997990-28-story-2we1si",
+   "firstQueuedAtMs": 1796383318000,
+   "playedAtMs": 1796383318000
+  },
+  {
+   "key": "q997990-29-story-q38k5j",
+   "firstQueuedAtMs": 1796383431000,
+   "playedAtMs": 1796383431000
+  },
+  {
+   "key": "q997990-30-story-14orujh",
+   "firstQueuedAtMs": 1796383450000,
+   "playedAtMs": 1796383450000
+  },
+  {
+   "key": "q997990-31-story-3e0i3b",
+   "firstQueuedAtMs": 1796383554000,
+   "playedAtMs": 1796383554000
+  },
+  {
+   "key": "q997990-32-story-1k3ty4t",
+   "firstQueuedAtMs": 1796383667000,
+   "playedAtMs": 1796383667000
+  },
+  {
+   "key": "q997990-33-story-1xj5cns",
+   "firstQueuedAtMs": 1796383677000,
+   "playedAtMs": 1796383677000
+  },
+  {
+   "key": "q997990-34-story-1t5nepc",
+   "firstQueuedAtMs": 1796383682000,
+   "playedAtMs": 1796383682000
+  },
+  {
+   "key": "q997990-35-story-nxbpg3",
+   "firstQueuedAtMs": 1796383687000,
+   "playedAtMs": 1796383687000
+  },
+  {
+   "key": "q997990-36-story-1hdunw0",
+   "firstQueuedAtMs": 1796383692000,
+   "playedAtMs": 1796383692000
+  },
+  {
+   "key": "q997990-37-story-1kmsb05",
+   "firstQueuedAtMs": 1796383711000,
+   "playedAtMs": 1796383711000
+  },
+  {
+   "key": "q997990-38-story-it16rs",
+   "firstQueuedAtMs": 1796383716000,
+   "playedAtMs": 1796383716000
+  },
+  {
+   "key": "q997990-39-story-78r5cz",
+   "firstQueuedAtMs": 1796383731000,
+   "playedAtMs": 1796383731000
   }
  ]
 }
