@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T00:15:48.582Z",
- "lastSyncBucket": 997967,
- "lastSyncCarryInSeconds": 40.80000000000496,
+ "updatedAt": "2026-12-04T00:32:22.512Z",
+ "lastSyncBucket": 997968,
+ "lastSyncCarryInSeconds": 13.000000000005002,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -133519,6 +133519,316 @@
    "key": "https://news.osu.edu/trustees-highlight-continued-ascent-of-research-rankings/",
    "firstQueuedAtMs": 1796340600000,
    "playedAtMs": 1796340600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/kansas-city-public-schools-unveils-new-dr-martin-luther-king-jr-elementary/",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/first-alert-weather-rain-ending-late-tonight/",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "2968fbd9-4475-49e7-a5f9-8f1be30c18b8",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=nasa-blog&p=1531824",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387352",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195185",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.earth.com/plants/plants-respond-to-anesthesia-form-memories-and-warn-each-other-but-scientists-still-debate-whether-that-makes-them-conscious/",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.earth.com/animals/racehorses-that-sleep-poorly-show-more-signs-of-stress/",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049833",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/owners-killed-by-pet-dogs-deputies-say/",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "98037d1d-b892-41b5-b50e-e6b535e5cb7f",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387362",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432170",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4447360",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://thehill.com/?p=6258514",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "108563120",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4447350",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/missouri-democrats-pre-file-bills-add-oversight-school-choice-program/",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100466",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "TPHHULT96OSG00",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100483",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "0b317821-6ca8-4c4e-af36-c5183e7d82c7",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "a215be4e-f4cd-4310-9cca-5f7823712845",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129669",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "https://fortune.com/?p=4656901&showAdminBar=true",
+   "firstQueuedAtMs": 1796342400000,
+   "playedAtMs": 1796342400000
+  },
+  {
+   "key": "q997968-2-story-15278rp",
+   "firstQueuedAtMs": 1796342412000,
+   "playedAtMs": 1796342412000
+  },
+  {
+   "key": "q997968-3-story-1ip91q0",
+   "firstQueuedAtMs": 1796342453000,
+   "playedAtMs": 1796342453000
+  },
+  {
+   "key": "q997968-4-story-lxgqh4",
+   "firstQueuedAtMs": 1796342533000,
+   "playedAtMs": 1796342533000
+  },
+  {
+   "key": "q997968-5-story-p7i6c2",
+   "firstQueuedAtMs": 1796342550000,
+   "playedAtMs": 1796342550000
+  },
+  {
+   "key": "q997968-6-story-d1fzpx",
+   "firstQueuedAtMs": 1796342565000,
+   "playedAtMs": 1796342565000
+  },
+  {
+   "key": "q997968-7-story-nsop52",
+   "firstQueuedAtMs": 1796342598000,
+   "playedAtMs": 1796342598000
+  },
+  {
+   "key": "q997968-8-story-1xqee09",
+   "firstQueuedAtMs": 1796342632000,
+   "playedAtMs": 1796342632000
+  },
+  {
+   "key": "q997968-9-story-14o6fof",
+   "firstQueuedAtMs": 1796342756000,
+   "playedAtMs": 1796342756000
+  },
+  {
+   "key": "q997968-10-story-1uiu4v1",
+   "firstQueuedAtMs": 1796342768000,
+   "playedAtMs": 1796342768000
+  },
+  {
+   "key": "q997968-11-story-18ajbn7",
+   "firstQueuedAtMs": 1796342801000,
+   "playedAtMs": 1796342801000
+  },
+  {
+   "key": "q997968-12-story-5oxtkb",
+   "firstQueuedAtMs": 1796342919000,
+   "playedAtMs": 1796342919000
+  },
+  {
+   "key": "q997968-13-story-iul3sv",
+   "firstQueuedAtMs": 1796342935000,
+   "playedAtMs": 1796342935000
+  },
+  {
+   "key": "q997968-14-story-1r59vb2",
+   "firstQueuedAtMs": 1796343036000,
+   "playedAtMs": 1796343036000
+  },
+  {
+   "key": "q997968-15-story-bsw2vy",
+   "firstQueuedAtMs": 1796343055000,
+   "playedAtMs": 1796343055000
+  },
+  {
+   "key": "q997968-16-story-31ms9r",
+   "firstQueuedAtMs": 1796343168000,
+   "playedAtMs": 1796343168000
+  },
+  {
+   "key": "q997968-17-story-rek0xq",
+   "firstQueuedAtMs": 1796343201000,
+   "playedAtMs": 1796343201000
+  },
+  {
+   "key": "q997968-18-story-12v58q4",
+   "firstQueuedAtMs": 1796343229000,
+   "playedAtMs": 1796343229000
+  },
+  {
+   "key": "q997968-19-story-1aun94x",
+   "firstQueuedAtMs": 1796343341000,
+   "playedAtMs": 1796343341000
+  },
+  {
+   "key": "q997968-20-story-153vvjp",
+   "firstQueuedAtMs": 1796343358000,
+   "playedAtMs": 1796343358000
+  },
+  {
+   "key": "q997968-21-story-ynntkq",
+   "firstQueuedAtMs": 1796343469000,
+   "playedAtMs": 1796343469000
+  },
+  {
+   "key": "q997968-23-story-1tvm6ga",
+   "firstQueuedAtMs": 1796343566000,
+   "playedAtMs": 1796343566000
+  },
+  {
+   "key": "q997968-24-story-vrkffq",
+   "firstQueuedAtMs": 1796343577000,
+   "playedAtMs": 1796343577000
+  },
+  {
+   "key": "q997968-25-story-opmmgl",
+   "firstQueuedAtMs": 1796343675000,
+   "playedAtMs": 1796343675000
+  },
+  {
+   "key": "q997968-26-story-4gtjbf",
+   "firstQueuedAtMs": 1796343723000,
+   "playedAtMs": 1796343723000
+  },
+  {
+   "key": "q997968-27-story-1g5tsmi",
+   "firstQueuedAtMs": 1796343738000,
+   "playedAtMs": 1796343738000
+  },
+  {
+   "key": "q997968-28-story-a451qi",
+   "firstQueuedAtMs": 1796343767000,
+   "playedAtMs": 1796343767000
+  },
+  {
+   "key": "q997968-29-story-1rqidln",
+   "firstQueuedAtMs": 1796343789000,
+   "playedAtMs": 1796343789000
+  },
+  {
+   "key": "q997968-30-story-5q67ry",
+   "firstQueuedAtMs": 1796343898000,
+   "playedAtMs": 1796343898000
+  },
+  {
+   "key": "q997968-31-story-1pocsdu",
+   "firstQueuedAtMs": 1796344009000,
+   "playedAtMs": 1796344009000
+  },
+  {
+   "key": "q997968-32-story-1w3645u",
+   "firstQueuedAtMs": 1796344035000,
+   "playedAtMs": 1796344035000
+  },
+  {
+   "key": "q997968-33-story-14gsquo",
+   "firstQueuedAtMs": 1796344054000,
+   "playedAtMs": 1796344054000
+  },
+  {
+   "key": "q997968-34-story-1tcg3a3",
+   "firstQueuedAtMs": 1796344066000,
+   "playedAtMs": 1796344066000
+  },
+  {
+   "key": "q997968-35-story-1jdy2mg",
+   "firstQueuedAtMs": 1796344084000,
+   "playedAtMs": 1796344084000
+  },
+  {
+   "key": "q997968-36-story-hnar53",
+   "firstQueuedAtMs": 1796344104000,
+   "playedAtMs": 1796344104000
+  },
+  {
+   "key": "q997968-37-story-1wm2gdd",
+   "firstQueuedAtMs": 1796344143000,
+   "playedAtMs": 1796344143000
   }
  ]
 }
