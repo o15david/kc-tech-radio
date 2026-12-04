@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T03:21:18.499Z",
- "lastSyncBucket": 997973,
- "lastSyncCarryInSeconds": 72.00000000000523,
+ "updatedAt": "2026-12-04T03:36:25.384Z",
+ "lastSyncBucket": 997974,
+ "lastSyncCarryInSeconds": 105.20000000000528,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -135884,6 +135884,286 @@
    "key": "q997973-39-story-8aa60l",
    "firstQueuedAtMs": 1796352984000,
    "playedAtMs": 1796352984000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/olathe-church-bread-world-host-food-box-distribution/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/camden-county-simplify-senior-tax-freeze-application/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/03/these-were-the-ten-most-expensive-homes-listed-last-month-in-leawood-303222/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/03/top-10-most-expensive-listings-in-prairie-village-november-2026-303220/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/missouri-state-university-football-player-detained-by-ice-reasons-still-unclear/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/03/bucyrus-home-with-four-bedrooms-on-nall-ave-listed-at-3-29-million-303218/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "74606731",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218296/chiefs-bills-inactives-te-noah-gray-and-dt-peter-woods-will-play",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/sponsored-place-aquarium-boardwalk-presents-christmas-under-sea/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.kshb.com/shows/scripps-news-reports/as-overdose-deaths-decline-black-families-confront-the-lasting-toll-of-the-opioid-crisis",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/jensen-huang-receives-bipartisan-lashing-senate-hearing/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas-city-public-schools-opens-first-new-build-elementary-school-in-30-years",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/trump-administration-seeks-to-fast-track-dc-construction-projects-before-democrats-take-control-of-congress",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/teen-accused-sexually-assaulting-children-while-playing-hide-and-seek-house/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/why-where-how-and-which-bears-attack-humans",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4462969",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/third-suspect-charged-in-overland-park-rolling-shooting-that-ended-in-prairie-village-car-fire",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/lsu-remain-sec-after-reaching-agreement-with-conference-leaders/",
+   "firstQueuedAtMs": 1796353200000,
+   "playedAtMs": 1796353200000
+  },
+  {
+   "key": "q997974-2-story-15mrr6m",
+   "firstQueuedAtMs": 1796353217000,
+   "playedAtMs": 1796353217000
+  },
+  {
+   "key": "q997974-3-story-4ovagh",
+   "firstQueuedAtMs": 1796353232000,
+   "playedAtMs": 1796353232000
+  },
+  {
+   "key": "q997974-4-story-1e4f6hx",
+   "firstQueuedAtMs": 1796353295000,
+   "playedAtMs": 1796353295000
+  },
+  {
+   "key": "q997974-5-story-1r36e76",
+   "firstQueuedAtMs": 1796353309000,
+   "playedAtMs": 1796353309000
+  },
+  {
+   "key": "q997974-6-story-1e27jlq",
+   "firstQueuedAtMs": 1796353326000,
+   "playedAtMs": 1796353326000
+  },
+  {
+   "key": "q997974-7-story-1v9lppz",
+   "firstQueuedAtMs": 1796353363000,
+   "playedAtMs": 1796353363000
+  },
+  {
+   "key": "q997974-8-story-9eg41o",
+   "firstQueuedAtMs": 1796353467000,
+   "playedAtMs": 1796353467000
+  },
+  {
+   "key": "q997974-9-story-1icea5q",
+   "firstQueuedAtMs": 1796353495000,
+   "playedAtMs": 1796353495000
+  },
+  {
+   "key": "q997974-10-story-102t495",
+   "firstQueuedAtMs": 1796353522000,
+   "playedAtMs": 1796353522000
+  },
+  {
+   "key": "q997974-11-story-9d3oe2",
+   "firstQueuedAtMs": 1796353622000,
+   "playedAtMs": 1796353622000
+  },
+  {
+   "key": "q997974-12-story-rjsst1",
+   "firstQueuedAtMs": 1796353744000,
+   "playedAtMs": 1796353744000
+  },
+  {
+   "key": "q997974-13-story-1g30ogb",
+   "firstQueuedAtMs": 1796353760000,
+   "playedAtMs": 1796353760000
+  },
+  {
+   "key": "q997974-14-story-1b0es0o",
+   "firstQueuedAtMs": 1796353778000,
+   "playedAtMs": 1796353778000
+  },
+  {
+   "key": "q997974-15-story-5o2rrw",
+   "firstQueuedAtMs": 1796353809000,
+   "playedAtMs": 1796353809000
+  },
+  {
+   "key": "q997974-16-story-1i9kz6j",
+   "firstQueuedAtMs": 1796353817000,
+   "playedAtMs": 1796353817000
+  },
+  {
+   "key": "q997974-17-story-10btxsi",
+   "firstQueuedAtMs": 1796353843000,
+   "playedAtMs": 1796353843000
+  },
+  {
+   "key": "q997974-18-story-1u3nxa0",
+   "firstQueuedAtMs": 1796353870000,
+   "playedAtMs": 1796353870000
+  },
+  {
+   "key": "q997974-19-story-1sqdjq7",
+   "firstQueuedAtMs": 1796353984000,
+   "playedAtMs": 1796353984000
+  },
+  {
+   "key": "q997974-20-story-44c33w",
+   "firstQueuedAtMs": 1796354009000,
+   "playedAtMs": 1796354009000
+  },
+  {
+   "key": "q997974-21-story-sxk27y",
+   "firstQueuedAtMs": 1796354033000,
+   "playedAtMs": 1796354033000
+  },
+  {
+   "key": "q997974-22-story-1fx5fwm",
+   "firstQueuedAtMs": 1796354132000,
+   "playedAtMs": 1796354132000
+  },
+  {
+   "key": "q997974-23-story-1atg62b",
+   "firstQueuedAtMs": 1796354154000,
+   "playedAtMs": 1796354154000
+  },
+  {
+   "key": "q997974-24-story-2mxuko",
+   "firstQueuedAtMs": 1796354161000,
+   "playedAtMs": 1796354161000
+  },
+  {
+   "key": "q997974-25-story-18rj2n6",
+   "firstQueuedAtMs": 1796354173000,
+   "playedAtMs": 1796354173000
+  },
+  {
+   "key": "q997974-26-story-1t2t0gh",
+   "firstQueuedAtMs": 1796354179000,
+   "playedAtMs": 1796354179000
+  },
+  {
+   "key": "q997974-27-story-7db2ne",
+   "firstQueuedAtMs": 1796354303000,
+   "playedAtMs": 1796354303000
+  },
+  {
+   "key": "q997974-28-story-1bkmspq",
+   "firstQueuedAtMs": 1796354340000,
+   "playedAtMs": 1796354340000
+  },
+  {
+   "key": "q997974-30-story-7wc841",
+   "firstQueuedAtMs": 1796354470000,
+   "playedAtMs": 1796354470000
+  },
+  {
+   "key": "q997974-31-story-1jnbdis",
+   "firstQueuedAtMs": 1796354595000,
+   "playedAtMs": 1796354595000
+  },
+  {
+   "key": "q997974-32-story-kcz0ym",
+   "firstQueuedAtMs": 1796354610000,
+   "playedAtMs": 1796354610000
+  },
+  {
+   "key": "q997974-33-story-z0dl4q",
+   "firstQueuedAtMs": 1796354615000,
+   "playedAtMs": 1796354615000
+  },
+  {
+   "key": "q997974-34-story-1ncn2c8",
+   "firstQueuedAtMs": 1796354629000,
+   "playedAtMs": 1796354629000
+  },
+  {
+   "key": "q997974-35-story-qyy7pn",
+   "firstQueuedAtMs": 1796354656000,
+   "playedAtMs": 1796354656000
+  },
+  {
+   "key": "q997974-36-story-nz5we2",
+   "firstQueuedAtMs": 1796354764000,
+   "playedAtMs": 1796354764000
+  },
+  {
+   "key": "q997974-37-story-1el6hpy",
+   "firstQueuedAtMs": 1796354787000,
+   "playedAtMs": 1796354787000
+  },
+  {
+   "key": "q997974-38-story-3f2c85",
+   "firstQueuedAtMs": 1796354883000,
+   "playedAtMs": 1796354883000
+  },
+  {
+   "key": "q997974-39-story-1k6ydlg",
+   "firstQueuedAtMs": 1796354899000,
+   "playedAtMs": 1796354899000
+  },
+  {
+   "key": "q997974-40-story-qbaiie",
+   "firstQueuedAtMs": 1796354927000,
+   "playedAtMs": 1796354927000
   }
  ]
 }
