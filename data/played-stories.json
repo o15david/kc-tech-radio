@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T20:21:12.173Z",
- "lastSyncBucket": 998007,
- "lastSyncCarryInSeconds": 27.800000000006776,
+ "updatedAt": "2026-12-04T20:36:15.415Z",
+ "lastSyncBucket": 998008,
+ "lastSyncCarryInSeconds": 88.00000000000682,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -147364,6 +147364,281 @@
    "key": "q998007-33-story-1vy9ngg",
    "firstQueuedAtMs": 1796414242000,
    "playedAtMs": 1796414242000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/one-year-later-veteran-reflects-on-viral-fame-1-7m-gift-to-help-him-retire",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/charitable-foundation-calls-investigation-into-christian-radio-network-k-love/",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/childcare-now-costs-nearly-40-more-than-rent-study-finds/",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/arizona-state-hockey-player-catastrophic-brain-injury-heat-stroke-work-rcna612828",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/us-economy-loses-6000-jobs-november/",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/russia-complains-to-uk-and-france-over-alleged-macron-burnham-transcript-branded-as-a-fake",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64353",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.kshb.com/life/travel/jonas-brothers-are-burnin-up-this-summer-with-first-ever-jonascon-at-sea",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "28075267-a189-46e8-a39b-4fcb50302a7f",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.kshb.com/business/company-news/blu-ray-discs-returning-to-best-buy-stores-as-physical-media-gains-interest",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/greenfield-high-schools-matt-teel-named-ky3-teacher-month/",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4463933",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.kshb.com/entertainment/robert-downey-jr-to-receive-star-on-hollywood-walk-of-fame",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "108564390",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://lobste.rs/s/emsxni",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653155/new-study-provides-hope-people-like-chris-hemsworth-me-who-may-have-genetic-predisposition-alzheimers",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "716035e8-2e5c-43fb-b77d-543f48f77976",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "WP-MKTW-0005384427",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "WP-MKTW-0005384483",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "WP-MKTW-0005383997",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "108564921",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "108563952",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "3e75e07e-5d23-4e0e-9256-d07a578f262b",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "108562802",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "108564776",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303252",
+   "firstQueuedAtMs": 1796414400000,
+   "playedAtMs": 1796414400000
+  },
+  {
+   "key": "q998008-2-story-1m4trfq",
+   "firstQueuedAtMs": 1796414412000,
+   "playedAtMs": 1796414412000
+  },
+  {
+   "key": "q998008-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796414482000,
+   "playedAtMs": 1796414482000
+  },
+  {
+   "key": "q998008-4-story-w9v9m9",
+   "firstQueuedAtMs": 1796414496000,
+   "playedAtMs": 1796414496000
+  },
+  {
+   "key": "q998008-5-story-7avrhq",
+   "firstQueuedAtMs": 1796414618000,
+   "playedAtMs": 1796414618000
+  },
+  {
+   "key": "q998008-6-story-1ycws3u",
+   "firstQueuedAtMs": 1796414643000,
+   "playedAtMs": 1796414643000
+  },
+  {
+   "key": "q998008-7-story-19g2aoq",
+   "firstQueuedAtMs": 1796414747000,
+   "playedAtMs": 1796414747000
+  },
+  {
+   "key": "q998008-8-story-16saxij",
+   "firstQueuedAtMs": 1796414785000,
+   "playedAtMs": 1796414785000
+  },
+  {
+   "key": "q998008-9-story-83o3dl",
+   "firstQueuedAtMs": 1796414805000,
+   "playedAtMs": 1796414805000
+  },
+  {
+   "key": "q998008-10-story-1ku5il9",
+   "firstQueuedAtMs": 1796414919000,
+   "playedAtMs": 1796414919000
+  },
+  {
+   "key": "q998008-11-story-aco8mg",
+   "firstQueuedAtMs": 1796415027000,
+   "playedAtMs": 1796415027000
+  },
+  {
+   "key": "q998008-12-story-1983693",
+   "firstQueuedAtMs": 1796415043000,
+   "playedAtMs": 1796415043000
+  },
+  {
+   "key": "q998008-13-story-lfd877",
+   "firstQueuedAtMs": 1796415162000,
+   "playedAtMs": 1796415162000
+  },
+  {
+   "key": "q998008-14-story-1timwrp",
+   "firstQueuedAtMs": 1796415193000,
+   "playedAtMs": 1796415193000
+  },
+  {
+   "key": "q998008-15-story-fo76a1",
+   "firstQueuedAtMs": 1796415299000,
+   "playedAtMs": 1796415299000
+  },
+  {
+   "key": "q998008-16-story-e32v2s",
+   "firstQueuedAtMs": 1796415414000,
+   "playedAtMs": 1796415414000
+  },
+  {
+   "key": "q998008-17-story-1m1chih",
+   "firstQueuedAtMs": 1796415442000,
+   "playedAtMs": 1796415442000
+  },
+  {
+   "key": "q998008-18-story-ryh1m5",
+   "firstQueuedAtMs": 1796415526000,
+   "playedAtMs": 1796415526000
+  },
+  {
+   "key": "q998008-20-story-1frh2ek",
+   "firstQueuedAtMs": 1796415650000,
+   "playedAtMs": 1796415650000
+  },
+  {
+   "key": "q998008-21-story-16u90ih",
+   "firstQueuedAtMs": 1796415766000,
+   "playedAtMs": 1796415766000
+  },
+  {
+   "key": "q998008-22-story-a20jrr",
+   "firstQueuedAtMs": 1796415781000,
+   "playedAtMs": 1796415781000
+  },
+  {
+   "key": "q998008-23-story-11ricm3",
+   "firstQueuedAtMs": 1796415815000,
+   "playedAtMs": 1796415815000
+  },
+  {
+   "key": "q998008-24-story-ppppdb",
+   "firstQueuedAtMs": 1796415837000,
+   "playedAtMs": 1796415837000
+  },
+  {
+   "key": "q998008-25-story-mvknfp",
+   "firstQueuedAtMs": 1796415932000,
+   "playedAtMs": 1796415932000
+  },
+  {
+   "key": "q998008-26-story-1chd6tr",
+   "firstQueuedAtMs": 1796416037000,
+   "playedAtMs": 1796416037000
+  },
+  {
+   "key": "q998008-27-story-zicxbd",
+   "firstQueuedAtMs": 1796416156000,
+   "playedAtMs": 1796416156000
   }
  ]
 }
