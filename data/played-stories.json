@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T18:51:13.221Z",
- "lastSyncBucket": 998004,
- "lastSyncCarryInSeconds": 16.20000000000664,
+ "updatedAt": "2026-12-04T19:06:09.309Z",
+ "lastSyncBucket": 998005,
+ "lastSyncCarryInSeconds": 3.400000000006685,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -146109,6 +146109,491 @@
    "key": "q998004-40-story-o6z19y",
    "firstQueuedAtMs": 1796408895000,
    "playedAtMs": 1796408895000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/making-mental-health-care-affordable/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/john-bolton-sentenced-six-months-classified-information",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218426/chiefs-week-12-snap-count-analysis-receivers-still-led-by-xavier-worthy",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/sponsored-place-visit-grand-village-this-holiday-season/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/supreme-court-rejects-appeal-for-religious-exemption-to-maine-school-vaccine-requirements",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/what-coffee-means-your-heart/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/ozarks-sports-zone-state-high-school-football-championships-kick-off-high-school-hoops-return/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/fur-ever-home-friends-lucky-13-rescue/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/ice-says-missouri-state-football-player-was-released-after-records-corrected/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.nbcnews.com/pop-culture/pop-culture-news/man-rushes-chris-hemsworth-australia-rcna612854",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/mountain-home-man-dies-when-suv-overturns-madison-county/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://abcnews.com/US/michigan-school-bus-driver-faces-drunk-driving-child/story?id=138667656",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/upgrade-your-window-coverings-with-blind-broker/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/one-stop-shop-holidays/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/questions-ask-before-you-fill-prescription/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/imperial-roofing-peace-mind-499/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/shawnee-mission-leaders-press-lawmakers-special-education-funding/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "12930738-a8a4-4149-b1c4-5cb5e90e5dad",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "108564705",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "108564733",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050553",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "54697fd2-2fb4-4389-a68b-87499901314e",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "WP-MKTW-0005383796",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "TPJA21KIP3IQ00",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "108564031",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "TPJ9ZRN3N09200",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/crime/bolton-gets-6-month-prison-sentence-for-retaining-national-defense-information",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "108564574",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "ECcY5pH2iKp4rVz8FA83Am",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "108564701",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "TPJ1U3KK3NYA00",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://lobste.rs/s/nbq8tf",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "TPJ8MAVTTCZQ00",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://ritmps.github.io/chumps/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://fortune.com/?p=4657601&showAdminBar=true",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/missouri-mans-death-reported-second-confirmed-us-death-linked-alpha-gal-syndrome/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/jack-reid-award-winning-magician/",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230654",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "74614779",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "TPJ4GUKK3NY800",
+   "firstQueuedAtMs": 1796409000000,
+   "playedAtMs": 1796409000000
+  },
+  {
+   "key": "q998005-2-story-83o3dl",
+   "firstQueuedAtMs": 1796409016000,
+   "playedAtMs": 1796409016000
+  },
+  {
+   "key": "q998005-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796409130000,
+   "playedAtMs": 1796409130000
+  },
+  {
+   "key": "q998005-4-story-1nsbpks",
+   "firstQueuedAtMs": 1796409144000,
+   "playedAtMs": 1796409144000
+  },
+  {
+   "key": "q998005-5-story-1p4rv3k",
+   "firstQueuedAtMs": 1796409167000,
+   "playedAtMs": 1796409167000
+  },
+  {
+   "key": "q998005-6-story-1yir3lg",
+   "firstQueuedAtMs": 1796409182000,
+   "playedAtMs": 1796409182000
+  },
+  {
+   "key": "q998005-7-story-hrwtzb",
+   "firstQueuedAtMs": 1796409215000,
+   "playedAtMs": 1796409215000
+  },
+  {
+   "key": "q998005-8-story-o602di",
+   "firstQueuedAtMs": 1796409237000,
+   "playedAtMs": 1796409237000
+  },
+  {
+   "key": "q998005-9-story-1x9nxvt",
+   "firstQueuedAtMs": 1796409249000,
+   "playedAtMs": 1796409249000
+  },
+  {
+   "key": "q998005-10-story-152fto8",
+   "firstQueuedAtMs": 1796409264000,
+   "playedAtMs": 1796409264000
+  },
+  {
+   "key": "q998005-11-story-1l5njjy",
+   "firstQueuedAtMs": 1796409366000,
+   "playedAtMs": 1796409366000
+  },
+  {
+   "key": "q998005-12-story-88mtg4",
+   "firstQueuedAtMs": 1796409381000,
+   "playedAtMs": 1796409381000
+  },
+  {
+   "key": "q998005-13-story-1gfktet",
+   "firstQueuedAtMs": 1796409395000,
+   "playedAtMs": 1796409395000
+  },
+  {
+   "key": "q998005-14-story-1ab2ypn",
+   "firstQueuedAtMs": 1796409406000,
+   "playedAtMs": 1796409406000
+  },
+  {
+   "key": "q998005-15-story-g30qg4",
+   "firstQueuedAtMs": 1796409510000,
+   "playedAtMs": 1796409510000
+  },
+  {
+   "key": "q998005-16-story-ltcad4",
+   "firstQueuedAtMs": 1796409524000,
+   "playedAtMs": 1796409524000
+  },
+  {
+   "key": "q998005-17-story-ifacqb",
+   "firstQueuedAtMs": 1796409644000,
+   "playedAtMs": 1796409644000
+  },
+  {
+   "key": "q998005-18-story-8a6339",
+   "firstQueuedAtMs": 1796409664000,
+   "playedAtMs": 1796409664000
+  },
+  {
+   "key": "q998005-19-story-doxxk3",
+   "firstQueuedAtMs": 1796409674000,
+   "playedAtMs": 1796409674000
+  },
+  {
+   "key": "q998005-20-story-tuvxh1",
+   "firstQueuedAtMs": 1796409792000,
+   "playedAtMs": 1796409792000
+  },
+  {
+   "key": "q998005-21-story-1x4vj4a",
+   "firstQueuedAtMs": 1796409890000,
+   "playedAtMs": 1796409890000
+  },
+  {
+   "key": "q998005-22-story-1luyr36",
+   "firstQueuedAtMs": 1796409903000,
+   "playedAtMs": 1796409903000
+  },
+  {
+   "key": "q998005-23-story-ignyea",
+   "firstQueuedAtMs": 1796409920000,
+   "playedAtMs": 1796409920000
+  },
+  {
+   "key": "q998005-24-story-ipraig",
+   "firstQueuedAtMs": 1796410039000,
+   "playedAtMs": 1796410039000
+  },
+  {
+   "key": "q998005-26-story-9gu9x3",
+   "firstQueuedAtMs": 1796410177000,
+   "playedAtMs": 1796410177000
+  },
+  {
+   "key": "q998005-27-story-18nons1",
+   "firstQueuedAtMs": 1796410193000,
+   "playedAtMs": 1796410193000
+  },
+  {
+   "key": "q998005-28-story-tqk8bs",
+   "firstQueuedAtMs": 1796410211000,
+   "playedAtMs": 1796410211000
+  },
+  {
+   "key": "q998005-29-story-68idvq",
+   "firstQueuedAtMs": 1796410216000,
+   "playedAtMs": 1796410216000
+  },
+  {
+   "key": "q998005-30-story-1wuimle",
+   "firstQueuedAtMs": 1796410221000,
+   "playedAtMs": 1796410221000
+  },
+  {
+   "key": "q998005-31-story-cw5ksm",
+   "firstQueuedAtMs": 1796410226000,
+   "playedAtMs": 1796410226000
+  },
+  {
+   "key": "q998005-32-story-1nxlkv8",
+   "firstQueuedAtMs": 1796410233000,
+   "playedAtMs": 1796410233000
+  },
+  {
+   "key": "q998005-33-story-19hw9wa",
+   "firstQueuedAtMs": 1796410258000,
+   "playedAtMs": 1796410258000
+  },
+  {
+   "key": "q998005-34-story-d4vjt9",
+   "firstQueuedAtMs": 1796410265000,
+   "playedAtMs": 1796410265000
+  },
+  {
+   "key": "q998005-35-story-1ytlmmd",
+   "firstQueuedAtMs": 1796410272000,
+   "playedAtMs": 1796410272000
+  },
+  {
+   "key": "q998005-36-story-1woo0j3",
+   "firstQueuedAtMs": 1796410289000,
+   "playedAtMs": 1796410289000
+  },
+  {
+   "key": "q998005-37-story-4dkv4t",
+   "firstQueuedAtMs": 1796410305000,
+   "playedAtMs": 1796410305000
+  },
+  {
+   "key": "q998005-38-story-123es81",
+   "firstQueuedAtMs": 1796410310000,
+   "playedAtMs": 1796410310000
+  },
+  {
+   "key": "q998005-39-story-5e2bun",
+   "firstQueuedAtMs": 1796410338000,
+   "playedAtMs": 1796410338000
+  },
+  {
+   "key": "q998005-40-story-11ddwyl",
+   "firstQueuedAtMs": 1796410344000,
+   "playedAtMs": 1796410344000
+  },
+  {
+   "key": "q998005-41-story-1dcqkmr",
+   "firstQueuedAtMs": 1796410361000,
+   "playedAtMs": 1796410361000
+  },
+  {
+   "key": "q998005-42-story-s1lwp6",
+   "firstQueuedAtMs": 1796410378000,
+   "playedAtMs": 1796410378000
+  },
+  {
+   "key": "q998005-43-story-cdb53v",
+   "firstQueuedAtMs": 1796410390000,
+   "playedAtMs": 1796410390000
+  },
+  {
+   "key": "q998005-44-story-1dxf6on",
+   "firstQueuedAtMs": 1796410401000,
+   "playedAtMs": 1796410401000
+  },
+  {
+   "key": "q998005-45-story-1akbkpq",
+   "firstQueuedAtMs": 1796410474000,
+   "playedAtMs": 1796410474000
+  },
+  {
+   "key": "q998005-46-story-11imwf9",
+   "firstQueuedAtMs": 1796410487000,
+   "playedAtMs": 1796410487000
+  },
+  {
+   "key": "q998005-47-story-1k5nzhq",
+   "firstQueuedAtMs": 1796410502000,
+   "playedAtMs": 1796410502000
+  },
+  {
+   "key": "q998005-48-story-4uzqh4",
+   "firstQueuedAtMs": 1796410614000,
+   "playedAtMs": 1796410614000
+  },
+  {
+   "key": "q998005-49-story-6d3kv2",
+   "firstQueuedAtMs": 1796410698000,
+   "playedAtMs": 1796410698000
+  },
+  {
+   "key": "q998005-50-story-7nn1k0",
+   "firstQueuedAtMs": 1796410718000,
+   "playedAtMs": 1796410718000
+  },
+  {
+   "key": "q998005-51-story-185jr4l",
+   "firstQueuedAtMs": 1796410752000,
+   "playedAtMs": 1796410752000
+  },
+  {
+   "key": "q998005-52-story-1eeith8",
+   "firstQueuedAtMs": 1796410769000,
+   "playedAtMs": 1796410769000
   }
  ]
 }
