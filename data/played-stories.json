@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T19:51:21.183Z",
- "lastSyncBucket": 998006,
- "lastSyncCarryInSeconds": 111.60000000000673,
+ "updatedAt": "2026-12-04T20:07:45.115Z",
+ "lastSyncBucket": 998007,
+ "lastSyncCarryInSeconds": 27.800000000006776,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -146919,6 +146919,451 @@
    "key": "q998006-35-story-111030r",
    "firstQueuedAtMs": 1796412581000,
    "playedAtMs": 1796412581000
+  },
+  {
+   "key": "https://www.krcu.org/news/2026-11-24/not-a-time-for-panic-governor-says-missouri-is-prepared-for-possible-lead-fallout-from-iowa-blast",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/chinas-most-discussed-film-of-the-year",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/this-is-gut-punch-father-accused-killing-his-fiance-their-5-children-house-fire/",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133782",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "TheNextWeb=e586ce533579235499f339e722269e23",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74605862",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138285",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715608181",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715606622",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74606903",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715605693",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "TheNextWeb=cffa0ac083b13584b6017a5aee5adab3",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715607764",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.kcau9.com/?p=3234552",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715533482",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715509241",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/cryptography-breakthroughs-pose-another-china-threat",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715605501",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715609330",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "TheNextWeb=61dff35d51bfa3df3f5bb8664c0ba634",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://wreg.com/?p=3222958",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715607581",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74615757",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715601715",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715608441",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74615494",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138241",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/south-africa-nuclear-ambition-puts-foreign-financing-in-focus",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715610225",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715599563",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/shanita-brackett-is-named-director-of-the-smithsonians-african-american-museum",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715605543",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715598779",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74614458",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715605241",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "TheNextWeb=1b66348c7d87bc04d1253bbcc97a255c",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/a-3-trillion-needle-could-pop-the-ai-bubble",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715608205",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/fed-stress-test-lawsuit-dismiss-trade-groups-bpi-aba/876451/",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74613286",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "TheNextWeb=2509f333bfb697234c06bf5b08be3827",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715601404",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715598044",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74614983",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138258",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715608724",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133744",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138230",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74615053",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.bankingdive.com/news/citi-promotes-277-to-managing-director/876448/",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "TheNextWeb=1f83f0c6146106aaac1acf42de4b86eb",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/military/supreme-court-denies-bid-to-halt-fort-hood-shooters-firing-squad-execution",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715596561",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715600982",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "74614837",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715596361",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/russia-accuses-the-uk-and-france-of-kaliningrad-takeover-plot",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "news715600861",
+   "firstQueuedAtMs": 1796412600000,
+   "playedAtMs": 1796412600000
+  },
+  {
+   "key": "q998007-2-story-83o3dl",
+   "firstQueuedAtMs": 1796412615000,
+   "playedAtMs": 1796412615000
+  },
+  {
+   "key": "q998007-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796412729000,
+   "playedAtMs": 1796412729000
+  },
+  {
+   "key": "q998007-4-story-6bf1tq",
+   "firstQueuedAtMs": 1796412743000,
+   "playedAtMs": 1796412743000
+  },
+  {
+   "key": "q998007-5-story-hs8zvj",
+   "firstQueuedAtMs": 1796412760000,
+   "playedAtMs": 1796412760000
+  },
+  {
+   "key": "q998007-6-story-lfd877",
+   "firstQueuedAtMs": 1796412779000,
+   "playedAtMs": 1796412779000
+  },
+  {
+   "key": "q998007-7-story-1s8bp3v",
+   "firstQueuedAtMs": 1796412810000,
+   "playedAtMs": 1796412810000
+  },
+  {
+   "key": "q998007-8-story-1ku5il9",
+   "firstQueuedAtMs": 1796412828000,
+   "playedAtMs": 1796412828000
+  },
+  {
+   "key": "q998007-9-story-1b0p1dl",
+   "firstQueuedAtMs": 1796412936000,
+   "playedAtMs": 1796412936000
+  },
+  {
+   "key": "q998007-10-story-15d3y5e",
+   "firstQueuedAtMs": 1796413037000,
+   "playedAtMs": 1796413037000
+  },
+  {
+   "key": "q998007-11-story-1983693",
+   "firstQueuedAtMs": 1796413054000,
+   "playedAtMs": 1796413054000
+  },
+  {
+   "key": "q998007-12-story-10435mt",
+   "firstQueuedAtMs": 1796413173000,
+   "playedAtMs": 1796413173000
+  },
+  {
+   "key": "q998007-13-story-10r4em7",
+   "firstQueuedAtMs": 1796413211000,
+   "playedAtMs": 1796413211000
+  },
+  {
+   "key": "q998007-14-story-1timwrp",
+   "firstQueuedAtMs": 1796413222000,
+   "playedAtMs": 1796413222000
+  },
+  {
+   "key": "q998007-15-story-13i13il",
+   "firstQueuedAtMs": 1796413328000,
+   "playedAtMs": 1796413328000
+  },
+  {
+   "key": "q998007-16-story-1m1chih",
+   "firstQueuedAtMs": 1796413344000,
+   "playedAtMs": 1796413344000
+  },
+  {
+   "key": "q998007-17-story-j86tsh",
+   "firstQueuedAtMs": 1796413428000,
+   "playedAtMs": 1796413428000
+  },
+  {
+   "key": "q998007-18-story-ryh1m5",
+   "firstQueuedAtMs": 1796413444000,
+   "playedAtMs": 1796413444000
+  },
+  {
+   "key": "q998007-19-story-18fnuvo",
+   "firstQueuedAtMs": 1796413553000,
+   "playedAtMs": 1796413553000
+  },
+  {
+   "key": "q998007-20-story-1frh2ek",
+   "firstQueuedAtMs": 1796413564000,
+   "playedAtMs": 1796413564000
+  },
+  {
+   "key": "q998007-21-story-vmpuwn",
+   "firstQueuedAtMs": 1796413680000,
+   "playedAtMs": 1796413680000
+  },
+  {
+   "key": "q998007-22-story-1aabz0r",
+   "firstQueuedAtMs": 1796413695000,
+   "playedAtMs": 1796413695000
+  },
+  {
+   "key": "q998007-23-story-ugmhwm",
+   "firstQueuedAtMs": 1796413706000,
+   "playedAtMs": 1796413706000
+  },
+  {
+   "key": "q998007-24-story-ppppdb",
+   "firstQueuedAtMs": 1796413732000,
+   "playedAtMs": 1796413732000
+  },
+  {
+   "key": "q998007-26-story-fo76a1",
+   "firstQueuedAtMs": 1796413839000,
+   "playedAtMs": 1796413839000
+  },
+  {
+   "key": "q998007-27-story-zicxbd",
+   "firstQueuedAtMs": 1796413954000,
+   "playedAtMs": 1796413954000
+  },
+  {
+   "key": "q998007-28-story-1tt0asm",
+   "firstQueuedAtMs": 1796414066000,
+   "playedAtMs": 1796414066000
+  },
+  {
+   "key": "q998007-29-story-582wk",
+   "firstQueuedAtMs": 1796414071000,
+   "playedAtMs": 1796414071000
+  },
+  {
+   "key": "q998007-30-story-adufdj",
+   "firstQueuedAtMs": 1796414090000,
+   "playedAtMs": 1796414090000
+  },
+  {
+   "key": "q998007-31-story-afdmhj",
+   "firstQueuedAtMs": 1796414104000,
+   "playedAtMs": 1796414104000
+  },
+  {
+   "key": "q998007-32-story-1nsbpks",
+   "firstQueuedAtMs": 1796414219000,
+   "playedAtMs": 1796414219000
+  },
+  {
+   "key": "q998007-33-story-1vy9ngg",
+   "firstQueuedAtMs": 1796414242000,
+   "playedAtMs": 1796414242000
   }
  ]
 }
