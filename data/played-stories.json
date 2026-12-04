@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T04:21:18.958Z",
- "lastSyncBucket": 997975,
- "lastSyncCarryInSeconds": 20.40000000000532,
+ "updatedAt": "2026-12-04T04:36:14.750Z",
+ "lastSyncBucket": 997976,
+ "lastSyncCarryInSeconds": 80.60000000000537,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -136564,6 +136564,441 @@
    "key": "q997975-45-story-19nppg8",
    "firstQueuedAtMs": 1796356683000,
    "playedAtMs": 1796356683000
+  },
+  {
+   "key": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/olathe-school-district-unveils-new-boundary-recommendations-6-schools-prepare-close/",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/kenneth-walkers-4th-quarter-td-run-strong-defense-send-chiefs-win-over-rams/",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "108564234",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387343",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/melissa-angell/jensen-huang-admits-nvidia-chips-were-smuggled-into-china-at-senate-hearing/91446586",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/bruce-eckfeldt/the-200000-cost-cutting-trick-that-backfired-during-a-30-million-deal/91446192",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/sneha-saigal/dont-waste-the-time-that-ai-saves-you-spend-3-hours-a-week-on-this-important-exercise/91445326",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/colleen-batchelder/new-data-finds-companies-are-rushing-back-to-entry-level-hiring-heres-how-to-win-the-class-of-2027/91446464",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/jerry-colonna/anthropic-built-a-system-to-keep-its-founders-in-check-should-you-do-the-same/91446052",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/liyana-illyas/flock-hit-8-billion-dollar-valuation-8-months-later-cutting-staff/91446112",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/alicia-teltz/taylor-swift-mass-misunderstanding-attention-economy-julia-roberts-hollywood-reporter-article/91446259",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/sadiya-kherani/amazon-is-cutting-1000-more-white-collar-jobs-its-biggest-tech-show-is-still-going-big/91445604",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/iza-montalvo/warren-buffett-never-said-this-viral-quote-so-why-does-everyone-keep-sharing-it/91445984",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387321",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/lucia-auerbach/warren-buffett-gave-same-christmas-gift-for-decades/91445981",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/alison-green/should-managers-participate-in-secret-santa/91435103",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/alicia-teltz/hbo-harry-potter-series-jk-rowling-separating-art-from-artist/91446252",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/netta-jenkins/warren-buffett-made-almost-all-his-money-after-65-most-companies-wouldve-pushed-him-out/91445912",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/ashley-couto/grow-email-list-startup-founders-demand-opt-in/91444136",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/dan-schawbel/burning-mans-ceo-is-stepping-down-after-13-years-she-wont-choose-her-successor/91445757",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/jason-aten/the-nsa-just-issued-an-urgent-warning-about-ai-the-biggest-tech-companies-agree/91446378",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.inc.com/phil-rosen/wall-street-hottest-stocks-tech-companies-nvidia-dow-sp-500/91445660",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "74606776",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387276",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218326",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387267",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387211",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387200",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=382560",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/16/2813",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/17/2812",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/1/2809",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34680",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/16/2811",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/17/2810",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/1/2805",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "https://www.kshb.com/world/israel-at-war/a-us-general-says-500-troops-could-deploy-to-gaza-within-60-days",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/16/2808",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "changelog.com/17/2807",
+   "firstQueuedAtMs": 1796356800000,
+   "playedAtMs": 1796356800000
+  },
+  {
+   "key": "q997976-2-story-1s8tuo",
+   "firstQueuedAtMs": 1796356816000,
+   "playedAtMs": 1796356816000
+  },
+  {
+   "key": "q997976-3-story-g1xfjo",
+   "firstQueuedAtMs": 1796356831000,
+   "playedAtMs": 1796356831000
+  },
+  {
+   "key": "q997976-4-story-19z0x49",
+   "firstQueuedAtMs": 1796356951000,
+   "playedAtMs": 1796356951000
+  },
+  {
+   "key": "q997976-5-story-72f1le",
+   "firstQueuedAtMs": 1796357080000,
+   "playedAtMs": 1796357080000
+  },
+  {
+   "key": "q997976-6-story-2mxuko",
+   "firstQueuedAtMs": 1796357107000,
+   "playedAtMs": 1796357107000
+  },
+  {
+   "key": "q997976-7-story-1bkmspq",
+   "firstQueuedAtMs": 1796357119000,
+   "playedAtMs": 1796357119000
+  },
+  {
+   "key": "q997976-8-story-1e7hvd",
+   "firstQueuedAtMs": 1796357234000,
+   "playedAtMs": 1796357234000
+  },
+  {
+   "key": "q997976-9-story-8zzqan",
+   "firstQueuedAtMs": 1796357258000,
+   "playedAtMs": 1796357258000
+  },
+  {
+   "key": "q997976-10-story-1buj8wq",
+   "firstQueuedAtMs": 1796357366000,
+   "playedAtMs": 1796357366000
+  },
+  {
+   "key": "q997976-11-story-zl8w69",
+   "firstQueuedAtMs": 1796357474000,
+   "playedAtMs": 1796357474000
+  },
+  {
+   "key": "q997976-12-story-17yot74",
+   "firstQueuedAtMs": 1796357580000,
+   "playedAtMs": 1796357580000
+  },
+  {
+   "key": "q997976-13-story-19cmtnz",
+   "firstQueuedAtMs": 1796357685000,
+   "playedAtMs": 1796357685000
+  },
+  {
+   "key": "q997976-14-story-cbonmd",
+   "firstQueuedAtMs": 1796357801000,
+   "playedAtMs": 1796357801000
+  },
+  {
+   "key": "q997976-15-story-14jlkyi",
+   "firstQueuedAtMs": 1796357915000,
+   "playedAtMs": 1796357915000
+  },
+  {
+   "key": "q997976-17-story-dpmo38",
+   "firstQueuedAtMs": 1796358041000,
+   "playedAtMs": 1796358041000
+  },
+  {
+   "key": "q997976-18-story-r2wgzr",
+   "firstQueuedAtMs": 1796358154000,
+   "playedAtMs": 1796358154000
+  },
+  {
+   "key": "q997976-19-story-tz0gb8",
+   "firstQueuedAtMs": 1796358270000,
+   "playedAtMs": 1796358270000
+  },
+  {
+   "key": "q997976-20-story-a4mzha",
+   "firstQueuedAtMs": 1796358287000,
+   "playedAtMs": 1796358287000
+  },
+  {
+   "key": "q997976-21-story-nvikyv",
+   "firstQueuedAtMs": 1796358308000,
+   "playedAtMs": 1796358308000
+  },
+  {
+   "key": "q997976-22-story-7ql0ts",
+   "firstQueuedAtMs": 1796358322000,
+   "playedAtMs": 1796358322000
+  },
+  {
+   "key": "q997976-23-story-firm01",
+   "firstQueuedAtMs": 1796358342000,
+   "playedAtMs": 1796358342000
+  },
+  {
+   "key": "q997976-24-story-psbxw9",
+   "firstQueuedAtMs": 1796358347000,
+   "playedAtMs": 1796358347000
+  },
+  {
+   "key": "q997976-25-story-1vag1ex",
+   "firstQueuedAtMs": 1796358352000,
+   "playedAtMs": 1796358352000
+  },
+  {
+   "key": "q997976-26-story-25ak95",
+   "firstQueuedAtMs": 1796358357000,
+   "playedAtMs": 1796358357000
+  },
+  {
+   "key": "q997976-27-story-1x3jb5s",
+   "firstQueuedAtMs": 1796358362000,
+   "playedAtMs": 1796358362000
+  },
+  {
+   "key": "q997976-28-story-moo2mu",
+   "firstQueuedAtMs": 1796358367000,
+   "playedAtMs": 1796358367000
+  },
+  {
+   "key": "q997976-29-story-xzkjjh",
+   "firstQueuedAtMs": 1796358382000,
+   "playedAtMs": 1796358382000
+  },
+  {
+   "key": "q997976-30-story-1pkhnk5",
+   "firstQueuedAtMs": 1796358387000,
+   "playedAtMs": 1796358387000
+  },
+  {
+   "key": "q997976-31-story-2wdyr2",
+   "firstQueuedAtMs": 1796358392000,
+   "playedAtMs": 1796358392000
+  },
+  {
+   "key": "q997976-32-story-etwvou",
+   "firstQueuedAtMs": 1796358397000,
+   "playedAtMs": 1796358397000
+  },
+  {
+   "key": "q997976-33-story-vf04u1",
+   "firstQueuedAtMs": 1796358402000,
+   "playedAtMs": 1796358402000
+  },
+  {
+   "key": "q997976-34-story-z02u6c",
+   "firstQueuedAtMs": 1796358407000,
+   "playedAtMs": 1796358407000
+  },
+  {
+   "key": "q997976-35-story-1rwsn1",
+   "firstQueuedAtMs": 1796358412000,
+   "playedAtMs": 1796358412000
+  },
+  {
+   "key": "q997976-36-story-11e7t98",
+   "firstQueuedAtMs": 1796358417000,
+   "playedAtMs": 1796358417000
+  },
+  {
+   "key": "q997976-37-story-14di5s3",
+   "firstQueuedAtMs": 1796358422000,
+   "playedAtMs": 1796358422000
+  },
+  {
+   "key": "q997976-38-story-eewvdl",
+   "firstQueuedAtMs": 1796358430000,
+   "playedAtMs": 1796358430000
+  },
+  {
+   "key": "q997976-39-story-1w28p08",
+   "firstQueuedAtMs": 1796358435000,
+   "playedAtMs": 1796358435000
+  },
+  {
+   "key": "q997976-40-story-l97hso",
+   "firstQueuedAtMs": 1796358446000,
+   "playedAtMs": 1796358446000
+  },
+  {
+   "key": "q997976-41-story-m8t60f",
+   "firstQueuedAtMs": 1796358465000,
+   "playedAtMs": 1796358465000
+  },
+  {
+   "key": "q997976-42-story-i924ou",
+   "firstQueuedAtMs": 1796358479000,
+   "playedAtMs": 1796358479000
+  },
+  {
+   "key": "q997976-43-story-1a7s2k1",
+   "firstQueuedAtMs": 1796358497000,
+   "playedAtMs": 1796358497000
+  },
+  {
+   "key": "q997976-44-story-2fwfyy",
+   "firstQueuedAtMs": 1796358506000,
+   "playedAtMs": 1796358506000
+  },
+  {
+   "key": "q997976-45-story-15qexn2",
+   "firstQueuedAtMs": 1796358519000,
+   "playedAtMs": 1796358519000
+  },
+  {
+   "key": "q997976-46-story-eoh95u",
+   "firstQueuedAtMs": 1796358537000,
+   "playedAtMs": 1796358537000
+  },
+  {
+   "key": "q997976-47-story-1vpgoj7",
+   "firstQueuedAtMs": 1796358557000,
+   "playedAtMs": 1796358557000
+  },
+  {
+   "key": "q997976-48-story-1s8x8hd",
+   "firstQueuedAtMs": 1796358568000,
+   "playedAtMs": 1796358568000
   }
  ]
 }
