@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T21:50:58.899Z",
- "lastSyncBucket": 998010,
- "lastSyncCarryInSeconds": 14.400000000006912,
+ "updatedAt": "2026-12-04T22:05:56.895Z",
+ "lastSyncBucket": 998011,
+ "lastSyncCarryInSeconds": 5.600000000006958,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -148364,6 +148364,331 @@
    "key": "q998010-32-story-1vrfaer",
    "firstQueuedAtMs": 1796419791000,
    "playedAtMs": 1796419791000
+  },
+  {
+   "key": "https://startlandnews.com/?p=723213",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://sahanjournal.com/?p=90096",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/trump-voices-support-nvidias-jensen-huang/",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "74616772",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "anVhNXCvVjXNfpMdw4MCKV",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "74601830",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/new-mexico-says-2-600-drums-of-radioactive-waste-at-us-lab-pose-significant-risk",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179900//",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://statescoop.com/?p=78607",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://electrek.co/?p=498720",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://reason.com/?p=8414262",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450204",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://insideevs.com/news/817848/tesla-carplay-screen-mirroring-feature/",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "TPJJH6RKV2U200",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://lobste.rs/s/uir4sf",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://lobste.rs/s/m0ralg",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086089",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://9to5google.com/?p=742319",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://spaceflightnow.com/?p=75079",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/world/small-plane-drops-leaflets-over-havana-calling-for-free-elections-in-cuba",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "74616102",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/gold-ring-could-help-identify-mummified-body-found-trapped-glacier/",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p35#a261204p35",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "WP-MKTW-0005383493",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "fk9PNjbne938bGkrYdSq8i",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://reason.com/?p=8414254",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218855",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "TPJJ1IKIP3IF00",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "TPJ6N1KGIFPZ00",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://9to5google.com/?p=742372",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "TPJB9QKGZAJE00",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/popular-radio-host-delilah-announces-death-her-daughter-she-loved-fiercely/",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "https://www.thefp.com/p/enough-with-the-millennial-austen-adaptations",
+   "firstQueuedAtMs": 1796419800000,
+   "playedAtMs": 1796419800000
+  },
+  {
+   "key": "q998011-2-story-3ecoem",
+   "firstQueuedAtMs": 1796419812000,
+   "playedAtMs": 1796419812000
+  },
+  {
+   "key": "q998011-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796419914000,
+   "playedAtMs": 1796419914000
+  },
+  {
+   "key": "q998011-4-story-1zabsp",
+   "firstQueuedAtMs": 1796419928000,
+   "playedAtMs": 1796419928000
+  },
+  {
+   "key": "q998011-5-story-f54hk",
+   "firstQueuedAtMs": 1796419951000,
+   "playedAtMs": 1796419951000
+  },
+  {
+   "key": "q998011-6-story-942s9s",
+   "firstQueuedAtMs": 1796419965000,
+   "playedAtMs": 1796419965000
+  },
+  {
+   "key": "q998011-7-story-18qrm2x",
+   "firstQueuedAtMs": 1796420091000,
+   "playedAtMs": 1796420091000
+  },
+  {
+   "key": "q998011-8-story-mwir05",
+   "firstQueuedAtMs": 1796420107000,
+   "playedAtMs": 1796420107000
+  },
+  {
+   "key": "q998011-9-story-1p0398p",
+   "firstQueuedAtMs": 1796420228000,
+   "playedAtMs": 1796420228000
+  },
+  {
+   "key": "q998011-10-story-b8ot19",
+   "firstQueuedAtMs": 1796420248000,
+   "playedAtMs": 1796420248000
+  },
+  {
+   "key": "q998011-11-story-hoavpj",
+   "firstQueuedAtMs": 1796420274000,
+   "playedAtMs": 1796420274000
+  },
+  {
+   "key": "q998011-12-story-eq31x7",
+   "firstQueuedAtMs": 1796420376000,
+   "playedAtMs": 1796420376000
+  },
+  {
+   "key": "q998011-13-story-i7x74f",
+   "firstQueuedAtMs": 1796420393000,
+   "playedAtMs": 1796420393000
+  },
+  {
+   "key": "q998011-14-story-14g59km",
+   "firstQueuedAtMs": 1796420494000,
+   "playedAtMs": 1796420494000
+  },
+  {
+   "key": "q998011-15-story-106pwma",
+   "firstQueuedAtMs": 1796420511000,
+   "playedAtMs": 1796420511000
+  },
+  {
+   "key": "q998011-16-story-xqf49",
+   "firstQueuedAtMs": 1796420634000,
+   "playedAtMs": 1796420634000
+  },
+  {
+   "key": "q998011-17-story-1wlaizw",
+   "firstQueuedAtMs": 1796420740000,
+   "playedAtMs": 1796420740000
+  },
+  {
+   "key": "q998011-18-story-14kqb3",
+   "firstQueuedAtMs": 1796420765000,
+   "playedAtMs": 1796420765000
+  },
+  {
+   "key": "q998011-19-story-1v44pym",
+   "firstQueuedAtMs": 1796420786000,
+   "playedAtMs": 1796420786000
+  },
+  {
+   "key": "q998011-20-story-169pmmh",
+   "firstQueuedAtMs": 1796420903000,
+   "playedAtMs": 1796420903000
+  },
+  {
+   "key": "q998011-21-story-1ku5il9",
+   "firstQueuedAtMs": 1796420931000,
+   "playedAtMs": 1796420931000
+  },
+  {
+   "key": "q998011-23-story-zcvwck",
+   "firstQueuedAtMs": 1796421054000,
+   "playedAtMs": 1796421054000
+  },
+  {
+   "key": "q998011-24-story-rvn6iy",
+   "firstQueuedAtMs": 1796421080000,
+   "playedAtMs": 1796421080000
+  },
+  {
+   "key": "q998011-25-story-1983693",
+   "firstQueuedAtMs": 1796421095000,
+   "playedAtMs": 1796421095000
+  },
+  {
+   "key": "q998011-26-story-17ya341",
+   "firstQueuedAtMs": 1796421214000,
+   "playedAtMs": 1796421214000
+  },
+  {
+   "key": "q998011-27-story-1timwrp",
+   "firstQueuedAtMs": 1796421229000,
+   "playedAtMs": 1796421229000
+  },
+  {
+   "key": "q998011-28-story-1blh5ud",
+   "firstQueuedAtMs": 1796421335000,
+   "playedAtMs": 1796421335000
+  },
+  {
+   "key": "q998011-29-story-1m1chih",
+   "firstQueuedAtMs": 1796421414000,
+   "playedAtMs": 1796421414000
+  },
+  {
+   "key": "q998011-30-story-j6w2lj",
+   "firstQueuedAtMs": 1796421498000,
+   "playedAtMs": 1796421498000
+  },
+  {
+   "key": "q998011-31-story-ryh1m5",
+   "firstQueuedAtMs": 1796421516000,
+   "playedAtMs": 1796421516000
   }
  ]
 }
