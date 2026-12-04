@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T12:13:45.714Z",
- "lastSyncBucket": 997991,
- "lastSyncCarryInSeconds": 75.60000000000605,
+ "updatedAt": "2026-12-04T13:21:24.257Z",
+ "lastSyncBucket": 997993,
+ "lastSyncCarryInSeconds": 84.00000000000614,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -142209,6 +142209,496 @@
    "key": "q997991-28-story-15wqg8m",
    "firstQueuedAtMs": 1796385442000,
    "playedAtMs": 1796385442000
+  },
+  {
+   "key": "https://sites.mst.edu/news/?p=58345",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.kosu.org/business/2026-12-04/how-confidence-hurts-you-in-sports-betting",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.kshb.com/health/us-faces-yearslong-effort-to-regain-measles-elimination-status-cdc-says",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://fortune.com/?p=4657029",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/arkansas-state-police-investigating-officer-involved-shooting-near-mountain-view/",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "WP-MKTW-0005383150",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653077/national-cookie-day-2026-list-freebies-deals-crumbl-more",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "74611452",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/dry-start-weekend-ahead-impactful-sunday-rain/",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "WP-MKTW-0005383162",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "108564423",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://thehill.com/?p=6256788",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/04/jon-prosser-year-long-delay-ios-26-leaks-case/",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340965",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689661",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34676",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/how-abu-dhabi-can-help-the-us-scale-up-ai",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://fortune.com/?p=4656978&showAdminBar=true",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://fortune.com/?p=4656747&showAdminBar=true",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "74609546",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/us-backed-dr-congo-refinery-project-seeks-state-fund-guarantee",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "74611255",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43647",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303217",
+   "firstQueuedAtMs": 1796385600000,
+   "playedAtMs": 1796385600000
+  },
+  {
+   "key": "q997992-2-story-1823eby",
+   "firstQueuedAtMs": 1796385612000,
+   "playedAtMs": 1796385612000
+  },
+  {
+   "key": "q997992-3-story-1pit9ne",
+   "firstQueuedAtMs": 1796385644000,
+   "playedAtMs": 1796385644000
+  },
+  {
+   "key": "q997992-4-story-aprfan",
+   "firstQueuedAtMs": 1796385658000,
+   "playedAtMs": 1796385658000
+  },
+  {
+   "key": "q997992-5-story-wc95dd",
+   "firstQueuedAtMs": 1796385734000,
+   "playedAtMs": 1796385734000
+  },
+  {
+   "key": "q997992-6-story-18xdjhd",
+   "firstQueuedAtMs": 1796385745000,
+   "playedAtMs": 1796385745000
+  },
+  {
+   "key": "q997992-7-story-1de4sp9",
+   "firstQueuedAtMs": 1796385854000,
+   "playedAtMs": 1796385854000
+  },
+  {
+   "key": "q997992-8-story-14b2lpf",
+   "firstQueuedAtMs": 1796385968000,
+   "playedAtMs": 1796385968000
+  },
+  {
+   "key": "q997992-9-story-1nxdrx4",
+   "firstQueuedAtMs": 1796385976000,
+   "playedAtMs": 1796385976000
+  },
+  {
+   "key": "q997992-10-story-vqct66",
+   "firstQueuedAtMs": 1796386076000,
+   "playedAtMs": 1796386076000
+  },
+  {
+   "key": "q997992-11-story-wv50rh",
+   "firstQueuedAtMs": 1796386089000,
+   "playedAtMs": 1796386089000
+  },
+  {
+   "key": "q997992-12-story-ld8olo",
+   "firstQueuedAtMs": 1796386145000,
+   "playedAtMs": 1796386145000
+  },
+  {
+   "key": "q997992-13-story-1r4meoq",
+   "firstQueuedAtMs": 1796386245000,
+   "playedAtMs": 1796386245000
+  },
+  {
+   "key": "q997992-14-story-5ijxtv",
+   "firstQueuedAtMs": 1796386259000,
+   "playedAtMs": 1796386259000
+  },
+  {
+   "key": "q997992-15-story-v6q3z7",
+   "firstQueuedAtMs": 1796386279000,
+   "playedAtMs": 1796386279000
+  },
+  {
+   "key": "q997992-16-story-1j4yme1",
+   "firstQueuedAtMs": 1796386349000,
+   "playedAtMs": 1796386349000
+  },
+  {
+   "key": "q997992-17-story-1pz2mqf",
+   "firstQueuedAtMs": 1796386374000,
+   "playedAtMs": 1796386374000
+  },
+  {
+   "key": "q997992-18-story-1afphg7",
+   "firstQueuedAtMs": 1796386486000,
+   "playedAtMs": 1796386486000
+  },
+  {
+   "key": "q997992-19-story-clr8ov",
+   "firstQueuedAtMs": 1796386498000,
+   "playedAtMs": 1796386498000
+  },
+  {
+   "key": "q997992-20-story-s9avv6",
+   "firstQueuedAtMs": 1796386526000,
+   "playedAtMs": 1796386526000
+  },
+  {
+   "key": "q997992-21-story-1348gx1",
+   "firstQueuedAtMs": 1796386549000,
+   "playedAtMs": 1796386549000
+  },
+  {
+   "key": "q997992-22-story-1n6w7sy",
+   "firstQueuedAtMs": 1796386560000,
+   "playedAtMs": 1796386560000
+  },
+  {
+   "key": "q997992-23-story-svli3k",
+   "firstQueuedAtMs": 1796386646000,
+   "playedAtMs": 1796386646000
+  },
+  {
+   "key": "q997992-24-story-1n8bkeo",
+   "firstQueuedAtMs": 1796386665000,
+   "playedAtMs": 1796386665000
+  },
+  {
+   "key": "q997992-25-story-ghtvtc",
+   "firstQueuedAtMs": 1796386678000,
+   "playedAtMs": 1796386678000
+  },
+  {
+   "key": "q997992-27-story-1d97ri9",
+   "firstQueuedAtMs": 1796386796000,
+   "playedAtMs": 1796386796000
+  },
+  {
+   "key": "q997992-28-story-1g6fnfx",
+   "firstQueuedAtMs": 1796386813000,
+   "playedAtMs": 1796386813000
+  },
+  {
+   "key": "q997992-29-story-1aivgrc",
+   "firstQueuedAtMs": 1796386931000,
+   "playedAtMs": 1796386931000
+  },
+  {
+   "key": "q997992-30-story-dvho4n",
+   "firstQueuedAtMs": 1796386944000,
+   "playedAtMs": 1796386944000
+  },
+  {
+   "key": "q997992-31-story-4fpz3y",
+   "firstQueuedAtMs": 1796387057000,
+   "playedAtMs": 1796387057000
+  },
+  {
+   "key": "q997992-32-story-1dglxwy",
+   "firstQueuedAtMs": 1796387169000,
+   "playedAtMs": 1796387169000
+  },
+  {
+   "key": "q997992-33-story-99zuu7",
+   "firstQueuedAtMs": 1796387180000,
+   "playedAtMs": 1796387180000
+  },
+  {
+   "key": "q997992-34-story-14m04pm",
+   "firstQueuedAtMs": 1796387287000,
+   "playedAtMs": 1796387287000
+  },
+  {
+   "key": "q997992-35-story-1v9p1wd",
+   "firstQueuedAtMs": 1796387297000,
+   "playedAtMs": 1796387297000
+  },
+  {
+   "key": "q997992-36-story-e8mia6",
+   "firstQueuedAtMs": 1796387314000,
+   "playedAtMs": 1796387314000
+  },
+  {
+   "key": "https://kansascitymag.com/?p=92217",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195095",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050113",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652304/the-irs-just-announced-new-details-about-a-3400-tax-break-coming-in-2027",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218353/5-things-we-learned-from-the-chiefs-choking-in-the-freezing-rain",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652477/why-gen-z-is-self-gifting-this-christmas",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://thehill.com/?p=6257376",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://nautil.us/?p=1287323",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/inc-leadership-forum/what-23-leaders-are-focusing-on-for-2027/91446637",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/shama-hyder/warren-buffett-had-a-strange-question-about-lovers-it-reveals-his-secret-to-better-decisions/91446553",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/carly-long/alessandra-ambrosio-fae-swimwear-collaboration-founder-lessons-authenticity-privacy/91446548",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/lucia-auerbach/major-alcohol-distributor-serving-10000-businesses-shutting-down/91446265",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/joy-gendusa/the-year-end-marketing-mistake-businesses-keep-making/91446083",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/ivan-lucin/why-ai-wont-fix-late-projects-in-2027/91446074",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322535",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/al-sefati/home-services-marketing-must-take-an-ai-first-approach/91446060",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/jenna-lee-scott/public-relations-is-back-and-other-lessons-from-inc-5000/91446044",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/matthew-meltzer/hire-where-the-talent-is-not-where-your-office-is/91445107",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/rebecca-hoeft/more-marketing-wont-fix-a-broken-revenue-engine/91445099",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/adi-klevit/your-revenue-is-growing-why-isnt-your-business-keeping-up/91445085",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/adam-slutskin/dont-just-trust-the-demo-request-a-proof-of-concept/91444543",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/dj-paoni/how-unearned-confidence-took-over-c-suite-decision-making/91444537",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.inc.com/nellie-akalp/the-year-end-compliance-task-too-many-business-owners-overlook/91444531",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "W4HWNZDMXa3GkjiJ6YrCak",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108390",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689666",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.lightreading.com/broadband/the-buildout-frontier-internet-signs-bead-award-in-indiana",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/what-buffett-knew-about-great-ceos",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316323",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://news.ycombinator.com/item?id=50760079",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "TPIPEZT9NJLZ00",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p10#a261204p10",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "news715582479",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "WP-MKTW-0005383238",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "TheNextWeb=890488a3692b54b307c39931b7ae724a",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "TPIU52KIP3J900",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88553",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "99e0ce2b-908d-4c3a-b345-a34d3c7f8444",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/artificial-intelligence/doordash-warns-customers-after-hackers-use-ai-tools-to-access-personal-data",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340373",
+   "firstQueuedAtMs": 1796387400000,
+   "playedAtMs": 1796387400000
   }
  ]
 }
