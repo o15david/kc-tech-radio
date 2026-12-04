@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T01:20:55.479Z",
- "lastSyncBucket": 997969,
- "lastSyncCarryInSeconds": 15.200000000005048,
+ "updatedAt": "2026-12-04T01:35:29.000Z",
+ "lastSyncBucket": 997970,
+ "lastSyncCarryInSeconds": 11.400000000005093,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -134209,6 +134209,401 @@
    "key": "q997969-37-story-17sigvv",
    "firstQueuedAtMs": 1796345934000,
    "playedAtMs": 1796345934000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/kansas-city-chiefs-race-into-so-fi-thursday-night-matchup-against-rams/",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-12-03/greene-countys-recorder-of-deeds-talks-about-assuming-new-statewide-role-next-year",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://abcnews.com/US/lindsay-clancys-lawyers-claim-holdout-juror-hijacked-deliberations/story?id=138651382",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4447524",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPDXBDT96OSL00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p65#a261203p65",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255858",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387401",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340857",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3199806",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://abcnews.com/Politics/trump-easily-change-mind-jensen-huang/story?id=138650085",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085818",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPHXHRKIP3IX00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "5bd4db0f-0af6-4940-b57c-f4ae973a61b8",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPHXA7T3BZLX00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.twz.com/?p=6612916",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/they-got-engaged-after-meeting-facebook-he-says-he-lost-52000-an-alleged-scam/",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "b42e1e58-a3bc-4362-99fd-26cc75afdd06",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "3b1516a6-82dc-45cf-ae6a-a511fa28f812",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPHHFLT96OSK00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4447418",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4447425",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255809",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.twz.com/?p=6613203",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "c3fe4449-17ac-4d1f-916a-2a44683e67af",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPHSE5T96OSG00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://demokratis.co.id/en/fuentes-expelled-chicago-restaurant",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.nasa.gov/blogs/quesst/2026/12/03/nasa-x-59-explainer-science-behind-x-59s-quiet-supersonic-shape/",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://thehill.com/?p=6258612",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "6ddd392a-c5f4-49f0-b6ba-a5cf792a9aa9",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPHOCNKIP3II00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/chiefs-kenneth-walker-iii-sends-message-with-game-day-look-ahead-rams-matchup/",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.nasa.gov/people/caleb-adams/",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "b1b8ff6f-f737-49f8-9d1b-b90821556bca",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-12-03/its-almost-time-for-the-annual-winter-reading-challenge-for-adults",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPFOXIKK3NYC00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "TPHNAWKK3NYA00",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/marshals-most-wanted-walnut-grove-mo-man-convicted-financial-crimes-violated-terms-his-probation-after-prison-release/",
+   "firstQueuedAtMs": 1796346000000,
+   "playedAtMs": 1796346000000
+  },
+  {
+   "key": "q997970-2-story-1puyb6l",
+   "firstQueuedAtMs": 1796346012000,
+   "playedAtMs": 1796346012000
+  },
+  {
+   "key": "q997970-3-story-b7neqp",
+   "firstQueuedAtMs": 1796346027000,
+   "playedAtMs": 1796346027000
+  },
+  {
+   "key": "q997970-4-story-1gd3fn9",
+   "firstQueuedAtMs": 1796346046000,
+   "playedAtMs": 1796346046000
+  },
+  {
+   "key": "q997970-5-story-1qptn7x",
+   "firstQueuedAtMs": 1796346065000,
+   "playedAtMs": 1796346065000
+  },
+  {
+   "key": "q997970-6-story-1cv5csb",
+   "firstQueuedAtMs": 1796346073000,
+   "playedAtMs": 1796346073000
+  },
+  {
+   "key": "q997970-7-story-1al6srr",
+   "firstQueuedAtMs": 1796346093000,
+   "playedAtMs": 1796346093000
+  },
+  {
+   "key": "q997970-8-story-1l17gtc",
+   "firstQueuedAtMs": 1796346112000,
+   "playedAtMs": 1796346112000
+  },
+  {
+   "key": "q997970-9-story-1k08qsv",
+   "firstQueuedAtMs": 1796346132000,
+   "playedAtMs": 1796346132000
+  },
+  {
+   "key": "q997970-10-story-1qafnid",
+   "firstQueuedAtMs": 1796346236000,
+   "playedAtMs": 1796346236000
+  },
+  {
+   "key": "q997970-11-story-vw7ce0",
+   "firstQueuedAtMs": 1796346335000,
+   "playedAtMs": 1796346335000
+  },
+  {
+   "key": "q997970-12-story-ltgcoz",
+   "firstQueuedAtMs": 1796346361000,
+   "playedAtMs": 1796346361000
+  },
+  {
+   "key": "q997970-13-story-1157oqx",
+   "firstQueuedAtMs": 1796346373000,
+   "playedAtMs": 1796346373000
+  },
+  {
+   "key": "q997970-14-story-1pocsdu",
+   "firstQueuedAtMs": 1796346397000,
+   "playedAtMs": 1796346397000
+  },
+  {
+   "key": "q997970-15-story-1p1kepo",
+   "firstQueuedAtMs": 1796346423000,
+   "playedAtMs": 1796346423000
+  },
+  {
+   "key": "q997970-16-story-mhfbe8",
+   "firstQueuedAtMs": 1796346456000,
+   "playedAtMs": 1796346456000
+  },
+  {
+   "key": "q997970-17-story-ds7g7j",
+   "firstQueuedAtMs": 1796346493000,
+   "playedAtMs": 1796346493000
+  },
+  {
+   "key": "q997970-18-story-1fx5fwm",
+   "firstQueuedAtMs": 1796346605000,
+   "playedAtMs": 1796346605000
+  },
+  {
+   "key": "q997970-19-story-s8643g",
+   "firstQueuedAtMs": 1796346627000,
+   "playedAtMs": 1796346627000
+  },
+  {
+   "key": "q997970-20-story-153vvjp",
+   "firstQueuedAtMs": 1796346651000,
+   "playedAtMs": 1796346651000
+  },
+  {
+   "key": "q997970-21-story-105hz00",
+   "firstQueuedAtMs": 1796346762000,
+   "playedAtMs": 1796346762000
+  },
+  {
+   "key": "q997970-22-story-rjsst1",
+   "firstQueuedAtMs": 1796346864000,
+   "playedAtMs": 1796346864000
+  },
+  {
+   "key": "q997970-23-story-1i5ti8v",
+   "firstQueuedAtMs": 1796346880000,
+   "playedAtMs": 1796346880000
+  },
+  {
+   "key": "q997970-24-story-1tvm6ga",
+   "firstQueuedAtMs": 1796346959000,
+   "playedAtMs": 1796346959000
+  },
+  {
+   "key": "q997970-25-story-vrkffq",
+   "firstQueuedAtMs": 1796346970000,
+   "playedAtMs": 1796346970000
+  },
+  {
+   "key": "q997970-26-story-44c33w",
+   "firstQueuedAtMs": 1796347068000,
+   "playedAtMs": 1796347068000
+  },
+  {
+   "key": "q997970-27-story-1g5tsmi",
+   "firstQueuedAtMs": 1796347092000,
+   "playedAtMs": 1796347092000
+  },
+  {
+   "key": "q997970-28-story-1w3645u",
+   "firstQueuedAtMs": 1796347121000,
+   "playedAtMs": 1796347121000
+  },
+  {
+   "key": "q997970-29-story-1ip91q0",
+   "firstQueuedAtMs": 1796347140000,
+   "playedAtMs": 1796347140000
+  },
+  {
+   "key": "q997970-31-story-11oc4w8",
+   "firstQueuedAtMs": 1796347235000,
+   "playedAtMs": 1796347235000
+  },
+  {
+   "key": "q997970-32-story-1603d8q",
+   "firstQueuedAtMs": 1796347347000,
+   "playedAtMs": 1796347347000
+  },
+  {
+   "key": "q997970-33-story-1jdy2mg",
+   "firstQueuedAtMs": 1796347370000,
+   "playedAtMs": 1796347370000
+  },
+  {
+   "key": "q997970-34-story-hnar53",
+   "firstQueuedAtMs": 1796347390000,
+   "playedAtMs": 1796347390000
+  },
+  {
+   "key": "q997970-35-story-1nitqk6",
+   "firstQueuedAtMs": 1796347429000,
+   "playedAtMs": 1796347429000
+  },
+  {
+   "key": "q997970-36-story-iul3sv",
+   "firstQueuedAtMs": 1796347453000,
+   "playedAtMs": 1796347453000
+  },
+  {
+   "key": "q997970-37-story-avw3wi",
+   "firstQueuedAtMs": 1796347554000,
+   "playedAtMs": 1796347554000
+  },
+  {
+   "key": "q997970-38-story-1p5n0k7",
+   "firstQueuedAtMs": 1796347582000,
+   "playedAtMs": 1796347582000
+  },
+  {
+   "key": "q997970-39-story-1v0q2vh",
+   "firstQueuedAtMs": 1796347657000,
+   "playedAtMs": 1796347657000
+  },
+  {
+   "key": "q997970-40-story-bssr4u",
+   "firstQueuedAtMs": 1796347690000,
+   "playedAtMs": 1796347690000
+  },
+  {
+   "key": "q997970-41-story-131zjcy",
+   "firstQueuedAtMs": 1796347722000,
+   "playedAtMs": 1796347722000
   }
  ]
 }
