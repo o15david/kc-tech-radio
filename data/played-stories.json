@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T11:31:05.193Z",
- "lastSyncBucket": 997990,
- "lastSyncCarryInSeconds": 59.400000000006,
+ "updatedAt": "2026-12-04T12:03:21.541Z",
+ "lastSyncBucket": 997991,
+ "lastSyncCarryInSeconds": 75.60000000000605,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -141929,6 +141929,286 @@
    "key": "q997990-39-story-78r5cz",
    "firstQueuedAtMs": 1796383731000,
    "playedAtMs": 1796383731000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322530",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://thebeaconnews.org/?p=36720",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/ozarks-life-teens-believe-music-is-magic-seniors/",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050110",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231560",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2602242-auto-draft/",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://yaleclimateconnections.org/?p=145154",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "108558636",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "108564377",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76162",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "74611075",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76160",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651687/who-decides-what-ai-health-care-is-for-technology-ai-healthcare",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4448092",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "TPIR84R24U8700",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/lawmakers-scrutinize-huang-on-nvidias-china-ties",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43574",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "5df1238e4a6a5900092a0c89",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://stratechery.com/?p=21537",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88545",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "bea9ff08-6f40-4bab-b47a-71a7f25726b5",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/partnership-between-marshfield-schools-missouri-department-conservation-feeds-mouths-minds/",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76138",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "WP-MKTW-0005383062",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "TPIQOYRKV2TK00",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652596/hanging-out-could-be-the-biggest-design-trend-in-2027",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://reason.com/?p=8411576",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "https://fortune.com/?p=4653780",
+   "firstQueuedAtMs": 1796383800000,
+   "playedAtMs": 1796383800000
+  },
+  {
+   "key": "q997991-2-story-ke0m5x",
+   "firstQueuedAtMs": 1796383812000,
+   "playedAtMs": 1796383812000
+  },
+  {
+   "key": "q997991-3-story-1018yln",
+   "firstQueuedAtMs": 1796383921000,
+   "playedAtMs": 1796383921000
+  },
+  {
+   "key": "q997991-4-story-ec1hz0",
+   "firstQueuedAtMs": 1796384037000,
+   "playedAtMs": 1796384037000
+  },
+  {
+   "key": "q997991-5-story-6v6bid",
+   "firstQueuedAtMs": 1796384059000,
+   "playedAtMs": 1796384059000
+  },
+  {
+   "key": "q997991-6-story-h88fip",
+   "firstQueuedAtMs": 1796384183000,
+   "playedAtMs": 1796384183000
+  },
+  {
+   "key": "q997991-7-story-lkvi24",
+   "firstQueuedAtMs": 1796384300000,
+   "playedAtMs": 1796384300000
+  },
+  {
+   "key": "q997991-8-story-1xhcuj3",
+   "firstQueuedAtMs": 1796384325000,
+   "playedAtMs": 1796384325000
+  },
+  {
+   "key": "q997991-9-story-1uryc3o",
+   "firstQueuedAtMs": 1796384443000,
+   "playedAtMs": 1796384443000
+  },
+  {
+   "key": "q997991-10-story-10o9lhl",
+   "firstQueuedAtMs": 1796384462000,
+   "playedAtMs": 1796384462000
+  },
+  {
+   "key": "q997991-11-story-h925k4",
+   "firstQueuedAtMs": 1796384479000,
+   "playedAtMs": 1796384479000
+  },
+  {
+   "key": "q997991-12-story-5uptwz",
+   "firstQueuedAtMs": 1796384493000,
+   "playedAtMs": 1796384493000
+  },
+  {
+   "key": "q997991-13-story-r8s1z7",
+   "firstQueuedAtMs": 1796384619000,
+   "playedAtMs": 1796384619000
+  },
+  {
+   "key": "q997991-14-story-1fjmd5o",
+   "firstQueuedAtMs": 1796384630000,
+   "playedAtMs": 1796384630000
+  },
+  {
+   "key": "q997991-15-story-wsgyco",
+   "firstQueuedAtMs": 1796384738000,
+   "playedAtMs": 1796384738000
+  },
+  {
+   "key": "q997991-16-story-1snwdx8",
+   "firstQueuedAtMs": 1796384746000,
+   "playedAtMs": 1796384746000
+  },
+  {
+   "key": "q997991-17-story-1msy2c7",
+   "firstQueuedAtMs": 1796384765000,
+   "playedAtMs": 1796384765000
+  },
+  {
+   "key": "q997991-18-story-7d2odt",
+   "firstQueuedAtMs": 1796384883000,
+   "playedAtMs": 1796384883000
+  },
+  {
+   "key": "q997991-19-story-1luu0fk",
+   "firstQueuedAtMs": 1796384896000,
+   "playedAtMs": 1796384896000
+  },
+  {
+   "key": "q997991-21-story-1kxx1z4",
+   "firstQueuedAtMs": 1796385016000,
+   "playedAtMs": 1796385016000
+  },
+  {
+   "key": "q997991-22-story-1x45aaq",
+   "firstQueuedAtMs": 1796385035000,
+   "playedAtMs": 1796385035000
+  },
+  {
+   "key": "q997991-23-story-d20u5d",
+   "firstQueuedAtMs": 1796385161000,
+   "playedAtMs": 1796385161000
+  },
+  {
+   "key": "q997991-24-story-1u12t01",
+   "firstQueuedAtMs": 1796385263000,
+   "playedAtMs": 1796385263000
+  },
+  {
+   "key": "q997991-25-story-30g64w",
+   "firstQueuedAtMs": 1796385298000,
+   "playedAtMs": 1796385298000
+  },
+  {
+   "key": "q997991-26-story-17noas2",
+   "firstQueuedAtMs": 1796385398000,
+   "playedAtMs": 1796385398000
+  },
+  {
+   "key": "q997991-27-story-p33yr6",
+   "firstQueuedAtMs": 1796385422000,
+   "playedAtMs": 1796385422000
+  },
+  {
+   "key": "q997991-28-story-15wqg8m",
+   "firstQueuedAtMs": 1796385442000,
+   "playedAtMs": 1796385442000
   }
  ]
 }
