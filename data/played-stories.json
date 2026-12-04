@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T21:21:23.623Z",
- "lastSyncBucket": 998009,
- "lastSyncCarryInSeconds": 0.20000000000686668,
+ "updatedAt": "2026-12-04T21:36:10.341Z",
+ "lastSyncBucket": 998010,
+ "lastSyncCarryInSeconds": 14.400000000006912,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -148019,6 +148019,351 @@
    "key": "q998009-40-story-11n9myf",
    "firstQueuedAtMs": 1796417907000,
    "playedAtMs": 1796417907000
+  },
+  {
+   "key": "https://startlandnews.com/?p=723202",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "b570885c-1f00-4c62-9386-0fe705bb5498",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://source.washu.edu/?p=736341",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://blockclubchicago.org/?p=1112215",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.kmuw.org/2026-12-04/wichita-river-festival-reveals-winning-poster-for-2027",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.kark.com/?p=3228608",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "98754ddf-73b9-4a12-8ad0-52f798578ad3",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "92cda344-0b1c-492d-9d1f-d69f748dcabd",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/springfield-firefighters-say-fire-safety-lessons-helped-family-escape/",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "74616313",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/tillis-trump-gao-nomination-a-tactical-nuclear-weapon",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "74616245",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/key-senate-chair-quiet-on-nvidia-controversy",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322625",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/house-gop-looks-to-extend-stock-trading-restrictions-to-the-president-and-supreme-court",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/trump-awards-posthumous-pardon-to-billie-holiday-for-federal-drug-conviction",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "74615208",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/trump-eyes-nvidia-drama-from-the-lens-of-the-ai-race",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/jackson-county/unique-to-division-ii-reflecting-on-final-ncaa-championships-festival-this-weekend-in-kansas-city",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "1898ee20-2c01-4fea-b23a-add6566b617e",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "108564546",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "108564886",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652981/akamais-ceo-on-how-ai-is-testing-the-foundations-of-internet-security",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/your-side-medicare-deadline-approaching-what-check-before-choosing-plan/",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/animals-and-insects/cincinnati-zoo-invites-fans-worldwide-to-celebration-of-life-for-fiona-the-hippo-how-to-watch",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "WP-MKTW-0005384458",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445803",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "e71c7918-ed74-4757-8ba1-985a0019f9f0",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "80a20cb7-ff53-4121-a93c-4f475ff97bae",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.inc.com/aaron-mok/jpmorganchase-says-following-this-1-smart-strategy-leads-to-47000-more-in-annual-revenue/91447146",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://lobste.rs/s/ynzpcm",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.inc.com/liyana-illyas/frozen-yogurt-revival-birdies-16-handles-scaling-strategy-expansion-risks/91440900",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "108564830",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387442",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195408",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432026",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "https://thebeaconnews.org/?p=36739",
+   "firstQueuedAtMs": 1796418000000,
+   "playedAtMs": 1796418000000
+  },
+  {
+   "key": "q998010-2-story-19g2aoq",
+   "firstQueuedAtMs": 1796418011000,
+   "playedAtMs": 1796418011000
+  },
+  {
+   "key": "q998010-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796418049000,
+   "playedAtMs": 1796418049000
+  },
+  {
+   "key": "q998010-4-story-1wlaizw",
+   "firstQueuedAtMs": 1796418063000,
+   "playedAtMs": 1796418063000
+  },
+  {
+   "key": "q998010-5-story-1wawq1d",
+   "firstQueuedAtMs": 1796418088000,
+   "playedAtMs": 1796418088000
+  },
+  {
+   "key": "q998010-6-story-16saxij",
+   "firstQueuedAtMs": 1796418098000,
+   "playedAtMs": 1796418098000
+  },
+  {
+   "key": "q998010-7-story-7xsb5y",
+   "firstQueuedAtMs": 1796418118000,
+   "playedAtMs": 1796418118000
+  },
+  {
+   "key": "q998010-8-story-hoavpj",
+   "firstQueuedAtMs": 1796418180000,
+   "playedAtMs": 1796418180000
+  },
+  {
+   "key": "q998010-9-story-1glprg1",
+   "firstQueuedAtMs": 1796418282000,
+   "playedAtMs": 1796418282000
+  },
+  {
+   "key": "q998010-10-story-169pmmh",
+   "firstQueuedAtMs": 1796418299000,
+   "playedAtMs": 1796418299000
+  },
+  {
+   "key": "q998010-11-story-i7x74f",
+   "firstQueuedAtMs": 1796418327000,
+   "playedAtMs": 1796418327000
+  },
+  {
+   "key": "q998010-12-story-1xlieu0",
+   "firstQueuedAtMs": 1796418428000,
+   "playedAtMs": 1796418428000
+  },
+  {
+   "key": "q998010-13-story-106pwma",
+   "firstQueuedAtMs": 1796418544000,
+   "playedAtMs": 1796418544000
+  },
+  {
+   "key": "q998010-14-story-rvn6iy",
+   "firstQueuedAtMs": 1796418667000,
+   "playedAtMs": 1796418667000
+  },
+  {
+   "key": "q998010-15-story-1kd35g4",
+   "firstQueuedAtMs": 1796418682000,
+   "playedAtMs": 1796418682000
+  },
+  {
+   "key": "q998010-16-story-1v44pym",
+   "firstQueuedAtMs": 1796418701000,
+   "playedAtMs": 1796418701000
+  },
+  {
+   "key": "q998010-17-story-17ya341",
+   "firstQueuedAtMs": 1796418818000,
+   "playedAtMs": 1796418818000
+  },
+  {
+   "key": "q998010-18-story-1ku5il9",
+   "firstQueuedAtMs": 1796418833000,
+   "playedAtMs": 1796418833000
+  },
+  {
+   "key": "q998010-19-story-1rmso02",
+   "firstQueuedAtMs": 1796418941000,
+   "playedAtMs": 1796418941000
+  },
+  {
+   "key": "q998010-20-story-1h48tbs",
+   "firstQueuedAtMs": 1796419064000,
+   "playedAtMs": 1796419064000
+  },
+  {
+   "key": "q998010-21-story-1983693",
+   "firstQueuedAtMs": 1796419081000,
+   "playedAtMs": 1796419081000
+  },
+  {
+   "key": "q998010-23-story-lfd877",
+   "firstQueuedAtMs": 1796419214000,
+   "playedAtMs": 1796419214000
+  },
+  {
+   "key": "q998010-24-story-1timwrp",
+   "firstQueuedAtMs": 1796419245000,
+   "playedAtMs": 1796419245000
+  },
+  {
+   "key": "q998010-25-story-1tift3i",
+   "firstQueuedAtMs": 1796419351000,
+   "playedAtMs": 1796419351000
+  },
+  {
+   "key": "q998010-26-story-1m1chih",
+   "firstQueuedAtMs": 1796419364000,
+   "playedAtMs": 1796419364000
+  },
+  {
+   "key": "q998010-27-story-ryh1m5",
+   "firstQueuedAtMs": 1796419448000,
+   "playedAtMs": 1796419448000
+  },
+  {
+   "key": "q998010-28-story-w2cimi",
+   "firstQueuedAtMs": 1796419557000,
+   "playedAtMs": 1796419557000
+  },
+  {
+   "key": "q998010-29-story-1frh2ek",
+   "firstQueuedAtMs": 1796419569000,
+   "playedAtMs": 1796419569000
+  },
+  {
+   "key": "q998010-30-story-1ubthkt",
+   "firstQueuedAtMs": 1796419685000,
+   "playedAtMs": 1796419685000
+  },
+  {
+   "key": "q998010-31-story-ppppdb",
+   "firstQueuedAtMs": 1796419696000,
+   "playedAtMs": 1796419696000
+  },
+  {
+   "key": "q998010-32-story-1vrfaer",
+   "firstQueuedAtMs": 1796419791000,
+   "playedAtMs": 1796419791000
   }
  ]
 }
