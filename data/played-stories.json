@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T22:21:42.143Z",
- "lastSyncBucket": 998011,
- "lastSyncCarryInSeconds": 5.600000000006958,
+ "updatedAt": "2026-12-04T22:35:50.073Z",
+ "lastSyncBucket": 998012,
+ "lastSyncCarryInSeconds": 53.800000000007,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -148689,6 +148689,331 @@
    "key": "q998011-31-story-ryh1m5",
    "firstQueuedAtMs": 1796421516000,
    "playedAtMs": 1796421516000
+  },
+  {
+   "key": "https://startlandnews.com/?p=723220",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/missouri-shoppers-could-save-at-checkout-under-a-new-proposal-to-end-the-states-grocery-sales-tax",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20326",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://thehill.com/?p=6260599/",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/forensic-science-student-obsessed-with-dexter-pleads-guilty-murdering-woman-meticulous-detail/",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "ec44e048-d7e3-4a20-bf94-e7526c3d1f40",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.kshb.com/entertainment/music/drakes-lawyer-argues-kendrick-lamars-not-like-us-crossed-a-line",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256839",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "dc84e12f-49e2-4f8f-aaad-a4ef8d68fc14",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218727",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200712",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "c567edb8-1ef7-4cf8-b33c-2001348d8b12",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "d348bc8c-3bb6-4098-b951-8087ae539ff9",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653164/i-dont-believe-single-word-you-say-nvidia-faces-only-more-scrutiny-after-ceos-congressional-testimony",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/missouri-state-mourns-passing-longtime-supporter-bill-turner/",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "74615606",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "TPJJH7KK3NYF00",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p39#a261204p39",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "108564257",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/authorities-are-trying-find-who-is-putting-spikes-roadways-after-dozens-vehicles-were-damaged/",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://abcnews.com/video/138677349/",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195550",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.inc.com/victoria-salves/palantir-holiday-party-nonprofit-employee-quit-security-guard-arrested/91447449",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "TPJKQZR24U8R00",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450258",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p37#a261204p37",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138349",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195549",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.twz.com/?p=6613561",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "74616806",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "TPJJYYKGZAJ200",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "aa018c9f-b7ec-4ffa-886b-d7d31a9591f9",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.schneier.com/?p=72977",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://www.inc.com/olivia-bria/braxton-berrios-uber-ad-alix-earle-bumble-campaign/91447442",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=323780",
+   "firstQueuedAtMs": 1796421600000,
+   "playedAtMs": 1796421600000
+  },
+  {
+   "key": "q998012-2-story-mwir05",
+   "firstQueuedAtMs": 1796421616000,
+   "playedAtMs": 1796421616000
+  },
+  {
+   "key": "q998012-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796421737000,
+   "playedAtMs": 1796421737000
+  },
+  {
+   "key": "q998012-4-story-16z7bw",
+   "firstQueuedAtMs": 1796421751000,
+   "playedAtMs": 1796421751000
+  },
+  {
+   "key": "q998012-5-story-1cj7fqn",
+   "firstQueuedAtMs": 1796421765000,
+   "playedAtMs": 1796421765000
+  },
+  {
+   "key": "q998012-6-story-rc5odu",
+   "firstQueuedAtMs": 1796421784000,
+   "playedAtMs": 1796421784000
+  },
+  {
+   "key": "q998012-7-story-1ram2bd",
+   "firstQueuedAtMs": 1796421885000,
+   "playedAtMs": 1796421885000
+  },
+  {
+   "key": "q998012-8-story-hoavpj",
+   "firstQueuedAtMs": 1796421900000,
+   "playedAtMs": 1796421900000
+  },
+  {
+   "key": "q998012-9-story-1krmpy7",
+   "firstQueuedAtMs": 1796422002000,
+   "playedAtMs": 1796422002000
+  },
+  {
+   "key": "q998012-10-story-i7x74f",
+   "firstQueuedAtMs": 1796422102000,
+   "playedAtMs": 1796422102000
+  },
+  {
+   "key": "q998012-11-story-1q6098w",
+   "firstQueuedAtMs": 1796422203000,
+   "playedAtMs": 1796422203000
+  },
+  {
+   "key": "q998012-12-story-106pwma",
+   "firstQueuedAtMs": 1796422221000,
+   "playedAtMs": 1796422221000
+  },
+  {
+   "key": "q998012-13-story-1ais53v",
+   "firstQueuedAtMs": 1796422344000,
+   "playedAtMs": 1796422344000
+  },
+  {
+   "key": "q998012-14-story-zqv3h3",
+   "firstQueuedAtMs": 1796422365000,
+   "playedAtMs": 1796422365000
+  },
+  {
+   "key": "q998012-15-story-1v44pym",
+   "firstQueuedAtMs": 1796422384000,
+   "playedAtMs": 1796422384000
+  },
+  {
+   "key": "q998012-16-story-2rs55b",
+   "firstQueuedAtMs": 1796422501000,
+   "playedAtMs": 1796422501000
+  },
+  {
+   "key": "q998012-17-story-p5n339",
+   "firstQueuedAtMs": 1796422507000,
+   "playedAtMs": 1796422507000
+  },
+  {
+   "key": "q998012-18-story-6hi30f",
+   "firstQueuedAtMs": 1796422624000,
+   "playedAtMs": 1796422624000
+  },
+  {
+   "key": "q998012-19-story-1ku5il9",
+   "firstQueuedAtMs": 1796422651000,
+   "playedAtMs": 1796422651000
+  },
+  {
+   "key": "q998012-21-story-1983693",
+   "firstQueuedAtMs": 1796422773000,
+   "playedAtMs": 1796422773000
+  },
+  {
+   "key": "q998012-22-story-1timwrp",
+   "firstQueuedAtMs": 1796422892000,
+   "playedAtMs": 1796422892000
+  },
+  {
+   "key": "q998012-23-story-kfj52y",
+   "firstQueuedAtMs": 1796422998000,
+   "playedAtMs": 1796422998000
+  },
+  {
+   "key": "q998012-24-story-1sr9h1r",
+   "firstQueuedAtMs": 1796423008000,
+   "playedAtMs": 1796423008000
+  },
+  {
+   "key": "q998012-25-story-1aip5vz",
+   "firstQueuedAtMs": 1796423029000,
+   "playedAtMs": 1796423029000
+  },
+  {
+   "key": "q998012-26-story-1qvjwnq",
+   "firstQueuedAtMs": 1796423146000,
+   "playedAtMs": 1796423146000
+  },
+  {
+   "key": "q998012-27-story-1m1chih",
+   "firstQueuedAtMs": 1796423206000,
+   "playedAtMs": 1796423206000
+  },
+  {
+   "key": "q998012-28-story-ryh1m5",
+   "firstQueuedAtMs": 1796423290000,
+   "playedAtMs": 1796423290000
   }
  ]
 }
