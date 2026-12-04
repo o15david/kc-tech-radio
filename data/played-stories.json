@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T05:21:20.216Z",
- "lastSyncBucket": 997977,
- "lastSyncCarryInSeconds": 33.80000000000541,
+ "updatedAt": "2026-12-04T05:37:45.624Z",
+ "lastSyncBucket": 997978,
+ "lastSyncCarryInSeconds": 92.00000000000546,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -137389,6 +137389,471 @@
    "key": "q997977-43-story-1773ukl",
    "firstQueuedAtMs": 1796360317000,
    "playedAtMs": 1796360317000
+  },
+  {
+   "key": "https://www.restaurantdive.com/news/cracker-barrels-guest-satisfaction-metrics-approach-all-time-highs/876258/",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "perf:69",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125270",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125251",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "perf:77",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125249",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125247",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://news.sky.com/story/jensen-huangs-capitol-hill-roasting-13619791",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125242",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://news.sky.com/story/number-of-billionaires-hits-record-high-as-their-collective-wealth-nears-20trn-report-says-13619789",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125239",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.qsrmagazine.com/?p=125232",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://globalvoices.org/?p=859859",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/walmart-john-furner-grocery-shopping-restaurant-delivery/876055/",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fquick%2F%3Ftrk=f282ec0e-eb1a-47e6-90f9-e90380cb06bf%26sc_channel=display%2Bads/2/010001a23c68a747-8c8f50d3-5935-4898-870f-6f0d294cce17-000000/4b1eLwdN394koT87BdUUxH2pccSCNbLjx82NCjWrf9E=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-4-live-gemini-4-live-translate%2F%3Futm_source=tldrai/1/010001a23c68a747-8c8f50d3-5935-4898-870f-6f0d294cce17-000000/4Ei9cSTrXIG6rDy2zoAgBWTqsoyqDBWf5W1W0UGDjOk=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fhatchery.build%2Fblog%2Fthe-bitter-lesson-for-agent-memory%3Futm_source=tldrai/1/010001a23c68a747-8c8f50d3-5935-4898-870f-6f0d294cce17-000000/msVlJ8VEqoKv-t6OmpqzkdTaOtpnjAlpQVoEjLKxMmk=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fquick%2F%3Ftrk=f282ec0e-eb1a-47e6-90f9-e90380cb06bf%26sc_channel=display%2Bads/6/010001a23c68a747-8c8f50d3-5935-4898-870f-6f0d294cce17-000000/ZWxc1iy7NI0_RcJMbovfb0YngxkjksIFLXOan52QHnA=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flinks.tldrnewsletter.com%2FiyEBFJ/1/010001a23c68a747-8c8f50d3-5935-4898-870f-6f0d294cce17-000000/K5FP2_E4AP_I2eKc_eoZ3V-hdRAPBkK7RbULj92J-RM=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.truckingdive.com/news/ata-offers-6-recommendation-roadmap-to-curb-eld-fraud/876186/",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59402",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://globalvoices.org/?p=857579",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2F%3Ftrk=37a4e558-91b3-4b57-b24c-71b852d1082e%26sc_channel=display%2Bads/2/010001a23bbe33a6-991f8597-d33f-4944-8729-3b341a71f494-000000/89kVbzFXEPd7dOHjx07tMUBrzyRKO4Y5QiYzVzV93L0=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.gamesindustry.biz%2Fxbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers%3Futm_source=tldrnewsletter/1/010001a23bbe33a6-991f8597-d33f-4944-8729-3b341a71f494-000000/rTqAXBLJ86mL0iuX5rSuqC6Fi0gUNDTngubJsCeygKI=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fnew.life.com%2Fstories-details%2Fmichael-levin-consciousness%3Futm_source=tldrnewsletter/1/010001a23bbe33a6-991f8597-d33f-4944-8729-3b341a71f494-000000/y1zADxbF1a_iRaXZyI7VuAN9fpzZsVkEHgw4qbOqWZM=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2F%3Ftrk=37a4e558-91b3-4b57-b24c-71b852d1082e%26sc_channel=display%2Bads/5/010001a23bbe33a6-991f8597-d33f-4944-8729-3b341a71f494-000000/eO27-EGmMbzIFUj3KKCbTOYWvHHlZ6ZlHSR4WusE9rU=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftldr.tech%2Fcommunity%2Ft%2Fdo-you-think-ai-will-leave-you-better-or-worse-off-financially-in-five%3Futm_source=tldrnewsletter%26utm_medium=newsletter%26utm_campaign=2026-12-03%26em-tldr=e669c25ab6b9dd836218803cb149a938217031237dcb4ced650eade5a37643ab/1/010001a23bbe33a6-991f8597-d33f-4944-8729-3b341a71f494-000000/AG8nO2G8_k1Oybf0HVBvtgAK85S5y6MJ4tClfL28Of0=452",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW-gSZ93QK8FW8phMZL5l8sB8W44_bnN5Y5mV2N6ybcWY2-ZW0W5BW0B06lZ3ktW96t2vR8xLQ9lW46xtcb8GpQMDN59MRJnZgmgzW254j4m8VV-lKW56Wrkf4RjDLsW4g3pcr1W-tVfW56rJGW2dTbCdW97mkmP5tq7HfW40tJDg4Bk3fDW12czMv3rdzRNVYj3vy2T-QcXW7KGL1x1z5LlNW1Rw13F24Mh8XW1mzJ7k3jWMnRW92NGGx3rxMkzW2TlzjC1c-1XrW92_MRb8MS-DTVyM4Dz1FTNwDdHY3CH04",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW-gSZ93QK8FW8phMZL5l8sB8W44_bnN5Y5mV2N6ybcXR2-ZW0W7lCdLW6lZ3kFW30CwlW4M1ChMMg-8Yp9PQTgW1jqRC62Tm0jDW2fMDTY88k2MzW8KSdlp658BC3W55h-ZW4MVT3GW59byzR2VcGyZN8cnp--SV1_fW3ryJkN122QvDW5zS8nN1bXWZtW3rDWQj20PPYRW7QJPyN94jH1GW4L_Kyn3bxqKBW78JW-y9dF7s4N81X5M1bJ5YMW5SHGQk8VlnywW5kTJs-4X-7CGW8Z6ps74N3bTbW1yWZs13LQtPbW4JgNG73s1W7sW2MwHb51wNRqkW4ZyfY724Lq4GW6SNtgR4Dk1V2W4KVq618RzV-Xf1Jwhrl04",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW-gSZ93QK8FW8phMZL5l8sB8W44_bnN5Y5mV2N6ybcXx2-ZW0W6N1vHY6lZ3q1VF2dNf13N-3vW9jfnct6l_7qYW5cLmLq68DXBZVWVFdz6pB-HyW4nSxCk42DkpRW8mn7QW3CTvp9W2YCyQF75qqt1W3q07bk45Hs9dW2Fkrpl5BHWm5W3f82Kd79Y9MWW6kV-zZ3RSfMrW28Mhhy8Ft5HzW13yZDc8GyL1XW35q7D36cwhQnW6GRXC_2ZNPY2N4gQ5Sp83tCXN948HwZszhhMW43C-4Y4NfcsdVn-PNB7jRXXXVfL0ZM8bZ3KbW5fLSfl7cb_34Vmq1gB2554M6f6kx7c204",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW-gSZ93QK8FW8phMZL5l8sB8W44_bnN5Y5mV2N6ybcY62-ZW0W7Y8-PT6lZ3nBVHMbwq579GwVW4Xq8F996v--CW2BL7R87d5bjLW3fv-bx8_plxdW8Tg62M6vyn-8W15LrM13S--_MW5mqT-93DH1qCW1j7rFs7SXw5nW6zVvS13tWPzdW7Nd_ch26q5MxW3dLmrG6nnxVYW9d5tfq2rkLtrTy2C85PmVmyW68kdn2564fjrW4Plw497kh6KvW98LGj-1khMHwW2XdmsH5h5LCBW4YfqHd70wM0YV8kbhQ8YlDMfW4gdDR36NSrTkW4_0XlV4kzVxfW7w26Vb859fmpN2SmzS3Vt6DRN3mPNgyb3ryZW21yrFr4kghGPN4wfYkd-fP4sf1_wWgn04",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW-gSZ93QK8FW8phMZL5l8sB8W44_bnN5Y5mV2N6ybcXR2-ZW0W7lCdLW6lZ3kNW1VY_P166D2MGW6qb4mN1DDz--W3B2kHN4DhR52W7slp0s4f6-XZW4BZRvy6hV5z1W7QRwR97BD2p2W27jgpl99GhSJN4MZwBG433KlW1CY9hq1c1PKGW2JLM0C94p41MW5b73X93SyGYsW1jYRLK97MNSxW3_wst_3DCx-yW90NzKG58Whx_W5GJDl08GHDtvW20M4H88BkgYvW7j_tFB7kQ5dJW5lYp_t1kljlHW4Z9bm-56Q544W1-FQ_q8GyT-dW5wz9R_3Wz0XdW1--KY42LwLmpW7wJmQw8GfHDVW18cd1C4y1v86f1bMkYj04",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW-gSZ93QK8FW8phMZL5l8sB8W44_bnN5Y5mV2N6ybcXx2-ZW0W6N1vHY6lZ3pnN4cL596dfcfxW6tlSQV4sNLVqVvQ3RN18M6XZVk-L0G22Ph_VW6csZdG7PW43pW2KN02Z8TjtXRW5d4_-L3-H0NyW3s51S68bBnkyW1RHxCK5TF4VxW2j4dFq1r4JPhW90B6_n5GQWCdW8BGlJW8K5dPgW6K0K628tTbfcW5RvZ9D6r6HvVVfK6nK6gfkKFW3jg7m_49Qg-gW2bbRfF3PMP2tW7hnvQX6cDfDyW8VYxc893KkWbW5xJmm139zNBsW7w6zFT7j7z5-Mgv4STg3HzSf9l8w_604",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW-gSZ93QK8FW8phMZL5l8sB8W44_bnN5Y5mV2N6ybcXx2-ZW0W6N1vHY6lZ3lpW1s6Hmg8yg13nW2SHjq68-y5KLW3KYTVz7B60n9W6q5cb5868WnCW3t_TQF8Kv56yW7r_6MT8BWJR4W4f2P7V3nhwcvW3HlNF77WJBrJW7qLXMn27s68WW34SrN411PgDyW6xRFPT5Fr5DXW9bDYm-7mlDPBV_Ll3r2K1cwmW7dfDTD688r3CW4LH_368Vrx5fW38FrdJ5L03DvW2cH92B6R0Lt6W7-tSvg5RDpL5W3vX4r755WG6sW6gzsvQ2--t55W2Jtpm75TtZPyVTS5_k4j64vWf2n3hCx04",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf_DKThdpaPaB9_aROy42m3-QkrpXFAupeHADtSyezHztzSRqfdI5KA69nA7xk0zTSXEmevCz9Jn_3XGqFo9_wa9heqdjYA7koSefo0645oHtZUTxAXvsPPxgCxH7dLfyFLAbtQXOZFDwIo-rvMekKmS-Aw747LCk14LXbNjhBO2nlfJFxNQlCWdma56pi_aeXwN3RU7EulBKzC_50ZPrFLk/4w9/WTXfHQf4RGqSXw6YYmVHNA/h24/h001.ZEZTO31HsLkbzzqPKRZUvQv1KPFLiqy3ESSrV_HakF4",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf0gyeM8tESkQ4qmvKtcxeZ9Sf8FWzyiEWE10HHsJrV5cblVac8sPVuUw3gneLIw3rtqW6_4IEyEyGCvBdTH6tfKtx4hRcRZzrew8RfHWk9lJX-ac-343IS3vXuORWpkPjXGtv9Fw9GBMdahQ1Ph_k7UtBffPCJ6-y3AhsD3jDJcVlmaOB2E-SsJccTJSBNvFrfYfvtKGoADJkw2EpjHcb54/4w9/WTXfHQf4RGqSXw6YYmVHNA/h29/h001.hSxc99E8CJVReP6CnoVveP6JNjGIq4PgcdCkUgTYST4",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://link.mail.beehiiv.com/ss/c/u001.Q334NVcZU4O6L6VKRz8ijB1TBWraWSjSa1EgItxTfJGLIvJAG36TdoN_RcL5Qcb4l-TTKJ7kJ40VnFns1HNbTrS7dbLgPHI8dLrwXl8iOfb2ljYNEeE0q2TWET6YxEhgc6wA30v1AH50GDP_JrWdpQEv2rmcOOF6E-zdKYNXm3K1BdOqkrdg94LQZvj-cCyInOEQvC9eGivS0yYtwI_Iry97QvSahDUAGRuDba1OTLg/4w9/WTXfHQf4RGqSXw6YYmVHNA/h36/h001.XdyU2wEfTmQ_SW-gFLPiggi4gBNX8JMevBEM9rebjEY",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xupywTByilB7vBf1gbeXMnd8Hof3Ca4zliYIk5t4pKnVtdKtfjcRsdlABoWM1f2xRqbFtEoijeNFSOo3EBbFrZB1XKqphW1kM9RnumyVI2_CuOmz8zLiYB5dWao-VuirZlms-6Wdbl7cE3LjWXCKHxYWtskb1RTLcfiKa7jJrB-3qlKmuFXnaM0ddKApBV4SHyO9rj_rmjdAxMN9uJTf1yr9TTlv4fWBkt9gpymJBYp88-sZiwYiK6Ym0or1m_edWZnlhKPbCS4w7CWDPG_zH7OifdCBEREoPJ0uNr8Rqj8UPCYT37FujlX4S9dsnz4qSU16p6xoO1ZqPrL69S-Cic4MlHyYgf7YemXuoIgXp5NJOfR-A4LDQ_JRBLWihdHwnCYqt8wd9n6t3cBIXCxe9aCrnkQJbgzBSEGeaz9rI-mJCwkdGyql6xDWb74y2UlBuaRKXHFeFHNh4d_t27SO3K6QOMIS8ZTCkgPcytt6IhAG4T6Wn-N6QTWOyW3Bvwo6eVA-phEKzEjuD09o2Xgm8jyyZ2-rXr6sGvC72Ue4R_QvCIYkGMOFb_SuwZNXXQyCu0UdvP3xy9Q9JguaQAZ8lgDtyidfIttqVtjhjPRBq_8SvTFATTqWR_aTCl2yAEULpcKGQpMAmAFjsAKz1fkqvQpsuyM7u-wliAZebRyaalUAH0gyRGAOylf70vxbuIvJgjUFXl11KXkIxUE_bPlQ8vbgJszvQq2Nrb9cAgBlkjvT6_cTIuFMyhbzjpZPYt-zolOKckWPaU_oHP98RBe3mU48hqLMEUSjplVn7ZidL9Uixv3FpxFCSQtBWi7InqLBPUHNeZSugNDKv6kSER0jCmOAQChb63Z3-VLvLuOiQuJLUswpdNOVmXSAMGq7l3uZBtneh1k6iRP2AclPCrKnwPQyCFPwU9hDLluTjcXNQ2BUEwl29U7pGrkqrzYiLgk1LFrwhP5c_Cjee_BXAiyRGnwv7V9GUcoKhuR5_t-i_teevtIxPipUT5OhKALZdVClalQ/4w9/WTXfHQf4RGqSXw6YYmVHNA/h42/h001.HoTsF5rZFk16a0l478nlINP63PMjhQ4QCmPJMp0krLw",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59305",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.grocerydive.com/news/bashas-shuttering-in-store-pharmacies-cvs-inflation-reduction-act/876064/",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://globalvoices.org/?p=861243",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.restaurantdive.com/news/couche-tard-to-open-several-more-getgo-inspired-cafes-in-fiscal-2027-ceo/876108/",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://www.hrdive.com/news/what-do-companies-need-from-new-hires-now/876029/",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf_DKThdpaPaB9_aROy42m3-QkrpXFAupeHADtSyezHztzSRqfdI5KA69nA7xk0zTSXEmevCz9Jn_3XGqFo9_wa9heqdjYA7koSefo0645oHtZUTxAXvsPPxgCxH7dLfyFCrvRu0d4kBGeshN-ItDK7sxOS61_XjV5ntowSHIObjcnb0LV5P8hwID1Yz8znpYFbIql0fEtZW1eAuIx9tzp-g/4w8/hHaD1gZYTCaH-xjiMuN1NQ/h30/h001.8dU8wJe430lunjjQayxJJc0Y9YnQdv4ouKiYvwHu8qc",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59299",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "https://agfundernews.com/?p=59336",
+   "firstQueuedAtMs": 1796360400000,
+   "playedAtMs": 1796360400000
+  },
+  {
+   "key": "q997978-2-story-10btxsi",
+   "firstQueuedAtMs": 1796360416000,
+   "playedAtMs": 1796360416000
+  },
+  {
+   "key": "q997978-3-story-1y4u41z",
+   "firstQueuedAtMs": 1796360443000,
+   "playedAtMs": 1796360443000
+  },
+  {
+   "key": "q997978-4-story-1dmxw79",
+   "firstQueuedAtMs": 1796360559000,
+   "playedAtMs": 1796360559000
+  },
+  {
+   "key": "q997978-5-story-1jnbdis",
+   "firstQueuedAtMs": 1796360646000,
+   "playedAtMs": 1796360646000
+  },
+  {
+   "key": "q997978-6-story-2mxuko",
+   "firstQueuedAtMs": 1796360661000,
+   "playedAtMs": 1796360661000
+  },
+  {
+   "key": "q997978-7-story-18rj2n6",
+   "firstQueuedAtMs": 1796360673000,
+   "playedAtMs": 1796360673000
+  },
+  {
+   "key": "q997978-8-story-k867kv",
+   "firstQueuedAtMs": 1796360679000,
+   "playedAtMs": 1796360679000
+  },
+  {
+   "key": "q997978-9-story-1bkmspq",
+   "firstQueuedAtMs": 1796360770000,
+   "playedAtMs": 1796360770000
+  },
+  {
+   "key": "q997978-10-story-nz5we2",
+   "firstQueuedAtMs": 1796360885000,
+   "playedAtMs": 1796360885000
+  },
+  {
+   "key": "q997978-11-story-kcz0ym",
+   "firstQueuedAtMs": 1796360908000,
+   "playedAtMs": 1796360908000
+  },
+  {
+   "key": "q997978-12-story-z0dl4q",
+   "firstQueuedAtMs": 1796360913000,
+   "playedAtMs": 1796360913000
+  },
+  {
+   "key": "q997978-13-story-sbxhrs",
+   "firstQueuedAtMs": 1796360927000,
+   "playedAtMs": 1796360927000
+  },
+  {
+   "key": "q997978-14-story-qyy7pn",
+   "firstQueuedAtMs": 1796360944000,
+   "playedAtMs": 1796360944000
+  },
+  {
+   "key": "q997978-15-story-1xavaz2",
+   "firstQueuedAtMs": 1796361052000,
+   "playedAtMs": 1796361052000
+  },
+  {
+   "key": "q997978-16-story-1e7hvd",
+   "firstQueuedAtMs": 1796361169000,
+   "playedAtMs": 1796361169000
+  },
+  {
+   "key": "q997978-17-story-1el6hpy",
+   "firstQueuedAtMs": 1796361193000,
+   "playedAtMs": 1796361193000
+  },
+  {
+   "key": "q997978-18-story-14gsquo",
+   "firstQueuedAtMs": 1796361289000,
+   "playedAtMs": 1796361289000
+  },
+  {
+   "key": "q997978-19-story-3f2c85",
+   "firstQueuedAtMs": 1796361301000,
+   "playedAtMs": 1796361301000
+  },
+  {
+   "key": "q997978-20-story-1jgkv06",
+   "firstQueuedAtMs": 1796361317000,
+   "playedAtMs": 1796361317000
+  },
+  {
+   "key": "q997978-21-story-12n9jc1",
+   "firstQueuedAtMs": 1796361333000,
+   "playedAtMs": 1796361333000
+  },
+  {
+   "key": "q997978-22-story-qbaiie",
+   "firstQueuedAtMs": 1796361345000,
+   "playedAtMs": 1796361345000
+  },
+  {
+   "key": "q997978-23-story-dgb1fh",
+   "firstQueuedAtMs": 1796361376000,
+   "playedAtMs": 1796361376000
+  },
+  {
+   "key": "q997978-24-story-9gskcj",
+   "firstQueuedAtMs": 1796361391000,
+   "playedAtMs": 1796361391000
+  },
+  {
+   "key": "q997978-25-story-wxq9f6",
+   "firstQueuedAtMs": 1796361407000,
+   "playedAtMs": 1796361407000
+  },
+  {
+   "key": "q997978-26-story-17qwwvj",
+   "firstQueuedAtMs": 1796361425000,
+   "playedAtMs": 1796361425000
+  },
+  {
+   "key": "q997978-27-story-1dvt7gm",
+   "firstQueuedAtMs": 1796361444000,
+   "playedAtMs": 1796361444000
+  },
+  {
+   "key": "q997978-28-story-upandf",
+   "firstQueuedAtMs": 1796361455000,
+   "playedAtMs": 1796361455000
+  },
+  {
+   "key": "q997978-30-story-bwfose",
+   "firstQueuedAtMs": 1796361584000,
+   "playedAtMs": 1796361584000
+  },
+  {
+   "key": "q997978-31-story-1fd78c5",
+   "firstQueuedAtMs": 1796361611000,
+   "playedAtMs": 1796361611000
+  },
+  {
+   "key": "q997978-32-story-1xri6f9",
+   "firstQueuedAtMs": 1796361626000,
+   "playedAtMs": 1796361626000
+  },
+  {
+   "key": "q997978-33-story-1fs8ah8",
+   "firstQueuedAtMs": 1796361646000,
+   "playedAtMs": 1796361646000
+  },
+  {
+   "key": "q997978-34-story-1jjmsjt",
+   "firstQueuedAtMs": 1796361661000,
+   "playedAtMs": 1796361661000
+  },
+  {
+   "key": "q997978-35-story-h3qm26",
+   "firstQueuedAtMs": 1796361679000,
+   "playedAtMs": 1796361679000
+  },
+  {
+   "key": "q997978-36-story-jicbn7",
+   "firstQueuedAtMs": 1796361691000,
+   "playedAtMs": 1796361691000
+  },
+  {
+   "key": "q997978-37-story-1nvbrfh",
+   "firstQueuedAtMs": 1796361706000,
+   "playedAtMs": 1796361706000
+  },
+  {
+   "key": "q997978-38-story-1e4f6hx",
+   "firstQueuedAtMs": 1796361727000,
+   "playedAtMs": 1796361727000
+  },
+  {
+   "key": "q997978-39-story-1t5m5il",
+   "firstQueuedAtMs": 1796361741000,
+   "playedAtMs": 1796361741000
+  },
+  {
+   "key": "q997978-40-story-iaqmp2",
+   "firstQueuedAtMs": 1796361761000,
+   "playedAtMs": 1796361761000
+  },
+  {
+   "key": "q997978-41-story-zjxl6z",
+   "firstQueuedAtMs": 1796361772000,
+   "playedAtMs": 1796361772000
+  },
+  {
+   "key": "q997978-42-story-4hfrae",
+   "firstQueuedAtMs": 1796361786000,
+   "playedAtMs": 1796361786000
+  },
+  {
+   "key": "q997978-43-story-v93foo",
+   "firstQueuedAtMs": 1796361802000,
+   "playedAtMs": 1796361802000
+  },
+  {
+   "key": "q997978-44-story-wl0vtf",
+   "firstQueuedAtMs": 1796361829000,
+   "playedAtMs": 1796361829000
+  },
+  {
+   "key": "q997978-45-story-kye38g",
+   "firstQueuedAtMs": 1796361852000,
+   "playedAtMs": 1796361852000
+  },
+  {
+   "key": "q997978-46-story-8zzqan",
+   "firstQueuedAtMs": 1796361952000,
+   "playedAtMs": 1796361952000
+  },
+  {
+   "key": "q997978-47-story-9eg41o",
+   "firstQueuedAtMs": 1796362060000,
+   "playedAtMs": 1796362060000
+  },
+  {
+   "key": "q997978-48-story-1buj8wq",
+   "firstQueuedAtMs": 1796362088000,
+   "playedAtMs": 1796362088000
   }
  ]
 }
