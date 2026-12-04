@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T05:50:46.368Z",
- "lastSyncBucket": 997978,
- "lastSyncCarryInSeconds": 92.00000000000546,
+ "updatedAt": "2026-12-04T06:05:48.875Z",
+ "lastSyncBucket": 997979,
+ "lastSyncCarryInSeconds": 39.2000000000055,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -137854,6 +137854,406 @@
    "key": "q997978-48-story-1buj8wq",
    "firstQueuedAtMs": 1796362088000,
    "playedAtMs": 1796362088000
+  },
+  {
+   "key": "https://badgerherald.com/?p=384800",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://kansascitymag.com/?p=92193",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.kmuw.org/podcast/the-range/2026-12-04/the-range-friday-december-04-2026",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.kmuw.org/podcast/art-works/2026-12-04/new-wam-exhibit-contrasts-past-artwork-with-new-acquisitions",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133712",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "3939d58c-811d-456a-a169-29f5f7d08e49",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "67462fb5b36fe19e4f620021",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "673baed7f6930ddfb4e8d266",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179816//",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218110",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133725",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "108564237",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p2#a261204p2",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "TPI676KK3NY800",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "TPHWNET96OSH00",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84170",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/?p=218363",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "000001a2-3c83-d32f-a7fb-fdf30f280000",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.ksn.com/sports/chiefs/ap-chiefs-turn-to-controversial-kicker-justin-tucker-against-the-rams-after-benching-harrison-butker/",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://thehill.com/?p=6258788",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "108560541",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=image-article&p=1531432",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=338002",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255965",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p1#a261204p1",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://science.nasa.gov/?p=1531732",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218107",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/democrats-netanyahu-israel-eisenkot-congress",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://sifted.eu/articles/ai-rollup-aries-us-acquisitions-cybersecurity-fundraise/",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://sifted.eu/articles/13-cybersecurity-startups-to-watch-according-to-vcs/",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://sifted.eu/articles/the-uk-growth-stage-market-mapped/",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "74607801",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76018",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255940",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/jackson-county/lees-summit-family-displays-unique-seasonal-decorations-for-the-chiefs",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255867",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387422",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340371",
+   "firstQueuedAtMs": 1796362200000,
+   "playedAtMs": 1796362200000
+  },
+  {
+   "key": "q997979-2-story-e8tndm",
+   "firstQueuedAtMs": 1796362212000,
+   "playedAtMs": 1796362212000
+  },
+  {
+   "key": "q997979-3-story-f1rwkd",
+   "firstQueuedAtMs": 1796362323000,
+   "playedAtMs": 1796362323000
+  },
+  {
+   "key": "q997979-4-story-1sqdjq7",
+   "firstQueuedAtMs": 1796362339000,
+   "playedAtMs": 1796362339000
+  },
+  {
+   "key": "q997979-5-story-1fq1peg",
+   "firstQueuedAtMs": 1796362365000,
+   "playedAtMs": 1796362365000
+  },
+  {
+   "key": "q997979-6-story-rixszw",
+   "firstQueuedAtMs": 1796362371000,
+   "playedAtMs": 1796362371000
+  },
+  {
+   "key": "q997979-7-story-1pi7vy5",
+   "firstQueuedAtMs": 1796362383000,
+   "playedAtMs": 1796362383000
+  },
+  {
+   "key": "q997979-8-story-1kmfloa",
+   "firstQueuedAtMs": 1796362395000,
+   "playedAtMs": 1796362395000
+  },
+  {
+   "key": "q997979-9-story-gy2gmw",
+   "firstQueuedAtMs": 1796362414000,
+   "playedAtMs": 1796362414000
+  },
+  {
+   "key": "q997979-10-story-hzftst",
+   "firstQueuedAtMs": 1796362529000,
+   "playedAtMs": 1796362529000
+  },
+  {
+   "key": "q997979-11-story-70o38s",
+   "firstQueuedAtMs": 1796362636000,
+   "playedAtMs": 1796362636000
+  },
+  {
+   "key": "q997979-12-story-1r36e76",
+   "firstQueuedAtMs": 1796362650000,
+   "playedAtMs": 1796362650000
+  },
+  {
+   "key": "q997979-13-story-1vxmdqn",
+   "firstQueuedAtMs": 1796362667000,
+   "playedAtMs": 1796362667000
+  },
+  {
+   "key": "q997979-14-story-172ln99",
+   "firstQueuedAtMs": 1796362682000,
+   "playedAtMs": 1796362682000
+  },
+  {
+   "key": "q997979-15-story-1b8ty81",
+   "firstQueuedAtMs": 1796362774000,
+   "playedAtMs": 1796362774000
+  },
+  {
+   "key": "q997979-16-story-cywdqx",
+   "firstQueuedAtMs": 1796362787000,
+   "playedAtMs": 1796362787000
+  },
+  {
+   "key": "q997979-17-story-1twiqfy",
+   "firstQueuedAtMs": 1796362803000,
+   "playedAtMs": 1796362803000
+  },
+  {
+   "key": "q997979-18-story-1bz21ou",
+   "firstQueuedAtMs": 1796362826000,
+   "playedAtMs": 1796362826000
+  },
+  {
+   "key": "q997979-19-story-7qffd2",
+   "firstQueuedAtMs": 1796362859000,
+   "playedAtMs": 1796362859000
+  },
+  {
+   "key": "q997979-20-story-18koqr8",
+   "firstQueuedAtMs": 1796362964000,
+   "playedAtMs": 1796362964000
+  },
+  {
+   "key": "q997979-21-story-rjsst1",
+   "firstQueuedAtMs": 1796363072000,
+   "playedAtMs": 1796363072000
+  },
+  {
+   "key": "q997979-22-story-1jsgsld",
+   "firstQueuedAtMs": 1796363088000,
+   "playedAtMs": 1796363088000
+  },
+  {
+   "key": "q997979-23-story-1va6j2h",
+   "firstQueuedAtMs": 1796363116000,
+   "playedAtMs": 1796363116000
+  },
+  {
+   "key": "q997979-24-story-1ihkgls",
+   "firstQueuedAtMs": 1796363121000,
+   "playedAtMs": 1796363121000
+  },
+  {
+   "key": "q997979-25-story-hfo41t",
+   "firstQueuedAtMs": 1796363126000,
+   "playedAtMs": 1796363126000
+  },
+  {
+   "key": "q997979-26-story-hwqicc",
+   "firstQueuedAtMs": 1796363131000,
+   "playedAtMs": 1796363131000
+  },
+  {
+   "key": "q997979-27-story-14ttf9b",
+   "firstQueuedAtMs": 1796363248000,
+   "playedAtMs": 1796363248000
+  },
+  {
+   "key": "q997979-28-story-1w0tyuf",
+   "firstQueuedAtMs": 1796363277000,
+   "playedAtMs": 1796363277000
+  },
+  {
+   "key": "q997979-29-story-57og28",
+   "firstQueuedAtMs": 1796363288000,
+   "playedAtMs": 1796363288000
+  },
+  {
+   "key": "q997979-30-story-1j40b03",
+   "firstQueuedAtMs": 1796363313000,
+   "playedAtMs": 1796363313000
+  },
+  {
+   "key": "q997979-31-story-99253y",
+   "firstQueuedAtMs": 1796363330000,
+   "playedAtMs": 1796363330000
+  },
+  {
+   "key": "q997979-33-story-14jlkyi",
+   "firstQueuedAtMs": 1796363375000,
+   "playedAtMs": 1796363375000
+  },
+  {
+   "key": "q997979-34-story-hlcbd3",
+   "firstQueuedAtMs": 1796363489000,
+   "playedAtMs": 1796363489000
+  },
+  {
+   "key": "q997979-35-story-nptw7l",
+   "firstQueuedAtMs": 1796363506000,
+   "playedAtMs": 1796363506000
+  },
+  {
+   "key": "q997979-36-story-44c33w",
+   "firstQueuedAtMs": 1796363572000,
+   "playedAtMs": 1796363572000
+  },
+  {
+   "key": "q997979-37-story-18g3rvs",
+   "firstQueuedAtMs": 1796363596000,
+   "playedAtMs": 1796363596000
+  },
+  {
+   "key": "q997979-38-story-sl6va0",
+   "firstQueuedAtMs": 1796363627000,
+   "playedAtMs": 1796363627000
+  },
+  {
+   "key": "q997979-39-story-1yaoyf6",
+   "firstQueuedAtMs": 1796363686000,
+   "playedAtMs": 1796363686000
+  },
+  {
+   "key": "q997979-40-story-f3nta1",
+   "firstQueuedAtMs": 1796363719000,
+   "playedAtMs": 1796363719000
+  },
+  {
+   "key": "q997979-41-story-16gsjmm",
+   "firstQueuedAtMs": 1796363833000,
+   "playedAtMs": 1796363833000
+  },
+  {
+   "key": "q997979-42-story-1vpgoj7",
+   "firstQueuedAtMs": 1796363867000,
+   "playedAtMs": 1796363867000
+  },
+  {
+   "key": "q997979-43-story-1jnbdis",
+   "firstQueuedAtMs": 1796363878000,
+   "playedAtMs": 1796363878000
+  },
+  {
+   "key": "q997979-44-story-1se9hwe",
+   "firstQueuedAtMs": 1796363893000,
+   "playedAtMs": 1796363893000
   }
  ]
 }
