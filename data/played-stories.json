@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T16:59:32.749Z",
- "lastSyncBucket": 998000,
- "lastSyncCarryInSeconds": 6.400000000006457,
+ "updatedAt": "2026-12-04T17:08:33.917Z",
+ "lastSyncBucket": 998001,
+ "lastSyncCarryInSeconds": 3.600000000006503,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -144659,6 +144659,371 @@
    "key": "https://fortune.com/?p=4657457",
    "firstQueuedAtMs": 1796400000000,
    "playedAtMs": 1796400000000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108816",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166221",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://thehill.com/?p=6254598",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "f0384476-de75-4d9c-b77b-88d782252dc1",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/second-federal-judge-blocks-trumps-proposed-arch",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "3b735992-1026-4858-a049-1dbe8868afc4",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4463695",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/former-90-day-fianc-cast-member-arrested-death-her-infant-child/",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.ksmu.org/podcast/arts-news/2026-12-04/arts-news-december-4-2026",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.thefp.com/p/ai-found-cracks-in-the-internets-security",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.stlpr.org/law-order/2026-12-04/st-louis-county-police-officer-charged-in-sex-for-protection-case",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "14cb4931-d5b6-4a7a-8803-57bcd4e73487",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://johnsoncountypost.com/?p=303230",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "62e08cdb-0b49-4748-a7e3-3e2ca7a26809",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91647335/burnout-isnt-your-fault-but-these-beliefs-are-probably-exacerbating-it",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "6adea48b-8bc3-45fd-9399-a16a455fd4ae",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "ce8adb35-76e1-4d9a-8db3-514d068c22ae",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122206",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91649864/united-states-space-academy-proposals",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/?p=122205",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.mycouriertribune.com/2026/12/02/uncategorized/h1-liberty-s-newest-park-addition-dedicated-saturday-h1/",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200279",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91650576/your-next-yogurt-could-come-in-square-packaging",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/watch-live-trump-defends-his-foreign-policy-legacy-at-reagan-national-defense-forum",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91651705/marissa-mayer-dazzle",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200259",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "d8e30b0e-34f8-4042-a8c5-b674a07459f3",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652451/housing-market-ai-data-center-boom-in-small-texas-metro-abilene",
+   "firstQueuedAtMs": 1796401800000,
+   "playedAtMs": 1796401800000
+  },
+  {
+   "key": "q998001-2-story-1rkf5sc",
+   "firstQueuedAtMs": 1796401816000,
+   "playedAtMs": 1796401816000
+  },
+  {
+   "key": "q998001-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796401859000,
+   "playedAtMs": 1796401859000
+  },
+  {
+   "key": "q998001-4-story-kmb32g",
+   "firstQueuedAtMs": 1796401873000,
+   "playedAtMs": 1796401873000
+  },
+  {
+   "key": "q998001-5-story-11e145u",
+   "firstQueuedAtMs": 1796401902000,
+   "playedAtMs": 1796401902000
+  },
+  {
+   "key": "q998001-6-story-1bzs762",
+   "firstQueuedAtMs": 1796401924000,
+   "playedAtMs": 1796401924000
+  },
+  {
+   "key": "q998001-7-story-nrrufv",
+   "firstQueuedAtMs": 1796401944000,
+   "playedAtMs": 1796401944000
+  },
+  {
+   "key": "q998001-8-story-b03m0e",
+   "firstQueuedAtMs": 1796401952000,
+   "playedAtMs": 1796401952000
+  },
+  {
+   "key": "q998001-9-story-ptlxnf",
+   "firstQueuedAtMs": 1796401967000,
+   "playedAtMs": 1796401967000
+  },
+  {
+   "key": "q998001-10-story-tjxmzn",
+   "firstQueuedAtMs": 1796401984000,
+   "playedAtMs": 1796401984000
+  },
+  {
+   "key": "q998001-11-story-7nttve",
+   "firstQueuedAtMs": 1796402014000,
+   "playedAtMs": 1796402014000
+  },
+  {
+   "key": "q998001-12-story-4bohsq",
+   "firstQueuedAtMs": 1796402128000,
+   "playedAtMs": 1796402128000
+  },
+  {
+   "key": "q998001-13-story-1dtuuwf",
+   "firstQueuedAtMs": 1796402151000,
+   "playedAtMs": 1796402151000
+  },
+  {
+   "key": "q998001-14-story-1l8m412",
+   "firstQueuedAtMs": 1796402262000,
+   "playedAtMs": 1796402262000
+  },
+  {
+   "key": "q998001-15-story-1c4jdga",
+   "firstQueuedAtMs": 1796402277000,
+   "playedAtMs": 1796402277000
+  },
+  {
+   "key": "q998001-16-story-1yx3vx2",
+   "firstQueuedAtMs": 1796402366000,
+   "playedAtMs": 1796402366000
+  },
+  {
+   "key": "q998001-17-story-m7qb7",
+   "firstQueuedAtMs": 1796402382000,
+   "playedAtMs": 1796402382000
+  },
+  {
+   "key": "q998001-18-story-gzndbd",
+   "firstQueuedAtMs": 1796402402000,
+   "playedAtMs": 1796402402000
+  },
+  {
+   "key": "q998001-19-story-9vvu7x",
+   "firstQueuedAtMs": 1796402418000,
+   "playedAtMs": 1796402418000
+  },
+  {
+   "key": "q998001-20-story-ce1mh9",
+   "firstQueuedAtMs": 1796402435000,
+   "playedAtMs": 1796402435000
+  },
+  {
+   "key": "q998001-21-story-1q1ozfs",
+   "firstQueuedAtMs": 1796402455000,
+   "playedAtMs": 1796402455000
+  },
+  {
+   "key": "q998001-22-story-rkakl0",
+   "firstQueuedAtMs": 1796402563000,
+   "playedAtMs": 1796402563000
+  },
+  {
+   "key": "q998001-23-story-mk5r2h",
+   "firstQueuedAtMs": 1796402585000,
+   "playedAtMs": 1796402585000
+  },
+  {
+   "key": "q998001-24-story-32d38p",
+   "firstQueuedAtMs": 1796402604000,
+   "playedAtMs": 1796402604000
+  },
+  {
+   "key": "q998001-25-story-wc95dd",
+   "firstQueuedAtMs": 1796402706000,
+   "playedAtMs": 1796402706000
+  },
+  {
+   "key": "q998001-26-story-13oenpe",
+   "firstQueuedAtMs": 1796402717000,
+   "playedAtMs": 1796402717000
+  },
+  {
+   "key": "q998001-27-story-kv7ij1",
+   "firstQueuedAtMs": 1796402821000,
+   "playedAtMs": 1796402821000
+  },
+  {
+   "key": "q998001-28-story-ya9240",
+   "firstQueuedAtMs": 1796402836000,
+   "playedAtMs": 1796402836000
+  },
+  {
+   "key": "q998001-29-story-jwtlxx",
+   "firstQueuedAtMs": 1796402859000,
+   "playedAtMs": 1796402859000
+  },
+  {
+   "key": "q998001-30-story-15mfpl3",
+   "firstQueuedAtMs": 1796402874000,
+   "playedAtMs": 1796402874000
+  },
+  {
+   "key": "q998001-31-story-ev5rzy",
+   "firstQueuedAtMs": 1796402890000,
+   "playedAtMs": 1796402890000
+  },
+  {
+   "key": "q998001-33-story-b8dce5",
+   "firstQueuedAtMs": 1796403027000,
+   "playedAtMs": 1796403027000
+  },
+  {
+   "key": "q998001-34-story-d785u4",
+   "firstQueuedAtMs": 1796403038000,
+   "playedAtMs": 1796403038000
+  },
+  {
+   "key": "q998001-35-story-vqct66",
+   "firstQueuedAtMs": 1796403150000,
+   "playedAtMs": 1796403150000
+  },
+  {
+   "key": "q998001-36-story-drba3n",
+   "firstQueuedAtMs": 1796403163000,
+   "playedAtMs": 1796403163000
+  },
+  {
+   "key": "q998001-37-story-1pm13sf",
+   "firstQueuedAtMs": 1796403178000,
+   "playedAtMs": 1796403178000
+  },
+  {
+   "key": "q998001-38-story-kqdj6t",
+   "firstQueuedAtMs": 1796403193000,
+   "playedAtMs": 1796403193000
+  },
+  {
+   "key": "q998001-39-story-14qk345",
+   "firstQueuedAtMs": 1796403220000,
+   "playedAtMs": 1796403220000
+  },
+  {
+   "key": "q998001-40-story-1r4meoq",
+   "firstQueuedAtMs": 1796403314000,
+   "playedAtMs": 1796403314000
+  },
+  {
+   "key": "q998001-41-story-1kjykh0",
+   "firstQueuedAtMs": 1796403328000,
+   "playedAtMs": 1796403328000
+  },
+  {
+   "key": "q998001-42-story-g30qg4",
+   "firstQueuedAtMs": 1796403341000,
+   "playedAtMs": 1796403341000
+  },
+  {
+   "key": "q998001-43-story-dr7d82",
+   "firstQueuedAtMs": 1796403355000,
+   "playedAtMs": 1796403355000
+  },
+  {
+   "key": "q998001-44-story-ifacqb",
+   "firstQueuedAtMs": 1796403477000,
+   "playedAtMs": 1796403477000
+  },
+  {
+   "key": "q998001-45-story-1348gx1",
+   "firstQueuedAtMs": 1796403497000,
+   "playedAtMs": 1796403497000
+  },
+  {
+   "key": "q998001-46-story-1w9c3wr",
+   "firstQueuedAtMs": 1796403508000,
+   "playedAtMs": 1796403508000
+  },
+  {
+   "key": "q998001-47-story-b1rn31",
+   "firstQueuedAtMs": 1796403523000,
+   "playedAtMs": 1796403523000
   }
  ]
 }
