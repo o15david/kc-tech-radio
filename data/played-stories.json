@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T01:50:59.121Z",
- "lastSyncBucket": 997970,
- "lastSyncCarryInSeconds": 11.400000000005093,
+ "updatedAt": "2026-12-04T02:05:51.528Z",
+ "lastSyncBucket": 997971,
+ "lastSyncCarryInSeconds": 58.60000000000514,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -134604,6 +134604,451 @@
    "key": "q997970-41-story-131zjcy",
    "firstQueuedAtMs": 1796347722000,
    "playedAtMs": 1796347722000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/kansas-city-mayor-proposes-removing-bus-stop-at-11th-and-grand-after-weekend-homicide",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "d53e0fb3-43d4-47d5-9bc5-dbc8a2282d2e",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://abcnews.com/Politics/wireStory/mississippi-lawmakers-approve-new-state-supreme-court-voting-138649279",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "108564235",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255746",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "108564259",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://spaceflightnow.com/?p=75072",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217986",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8414110",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085838",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://ctlogs.dev/",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715525383",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715534801",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217976",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715533302",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/politics-news/judge-blocks-washington-state-transgender-sports-law-rcna612739",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715532221",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715519972",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715540141",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715531382",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "74606442",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715539901",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3237343",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "74605974",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715531201",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715539421",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/incredibly-difficult-time-firefighter-dies-after-falling-overboard-royal-caribbean-cruise/",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715531081",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "6aaead77-c21c-4abb-8ebc-0f62d1d0b5ad",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "TPHRGOKGZAK000",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217849",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.earth.com/climate/extreme-heat-is-exposing-hidden-weak-spots-in-europes-power-grids/",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-03/donation-program-recycles-instruments-for-next-generation-of-kansas-musicians",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "TPCJ8FKK3NY800",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "TPHOGTKIUPS600",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218300/final-score-chiefs-fall-to-bills-on-thanksgiving-night",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "2514057b-9f2f-4824-ade0-9342a4d78e5e",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.feedstuffs.com/nutrition-and-health/when-efficiency-becomes-the-real-climate-strategy",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=116933",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4446968",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "000001a2-3e89-dd77-a5eb-ffedba140001",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "075ac8fe-84ed-4da2-bdb4-1f8652e76fc8",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.techmeme.com/261203/p61#a261203p61",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "news715536242",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552325&preview=true&preview_id=552325",
+   "firstQueuedAtMs": 1796347800000,
+   "playedAtMs": 1796347800000
+  },
+  {
+   "key": "q997971-2-story-46hx53",
+   "firstQueuedAtMs": 1796347814000,
+   "playedAtMs": 1796347814000
+  },
+  {
+   "key": "q997971-3-story-3hvzdc",
+   "firstQueuedAtMs": 1796347829000,
+   "playedAtMs": 1796347829000
+  },
+  {
+   "key": "q997971-4-story-364cmo",
+   "firstQueuedAtMs": 1796347844000,
+   "playedAtMs": 1796347844000
+  },
+  {
+   "key": "q997971-5-story-1qptn7x",
+   "firstQueuedAtMs": 1796347870000,
+   "playedAtMs": 1796347870000
+  },
+  {
+   "key": "q997971-6-story-egcbrt",
+   "firstQueuedAtMs": 1796347878000,
+   "playedAtMs": 1796347878000
+  },
+  {
+   "key": "q997971-7-story-1spcj1h",
+   "firstQueuedAtMs": 1796347896000,
+   "playedAtMs": 1796347896000
+  },
+  {
+   "key": "q997971-8-story-b7neqp",
+   "firstQueuedAtMs": 1796347990000,
+   "playedAtMs": 1796347990000
+  },
+  {
+   "key": "q997971-9-story-5wyckz",
+   "firstQueuedAtMs": 1796348009000,
+   "playedAtMs": 1796348009000
+  },
+  {
+   "key": "q997971-10-story-1k08qsv",
+   "firstQueuedAtMs": 1796348025000,
+   "playedAtMs": 1796348025000
+  },
+  {
+   "key": "q997971-11-story-11oc4w8",
+   "firstQueuedAtMs": 1796348129000,
+   "playedAtMs": 1796348129000
+  },
+  {
+   "key": "q997971-12-story-1pocsdu",
+   "firstQueuedAtMs": 1796348241000,
+   "playedAtMs": 1796348241000
+  },
+  {
+   "key": "q997971-13-story-bssr4u",
+   "firstQueuedAtMs": 1796348267000,
+   "playedAtMs": 1796348267000
+  },
+  {
+   "key": "q997971-14-story-p9w9k6",
+   "firstQueuedAtMs": 1796348299000,
+   "playedAtMs": 1796348299000
+  },
+  {
+   "key": "q997971-15-story-1icea5q",
+   "firstQueuedAtMs": 1796348314000,
+   "playedAtMs": 1796348314000
+  },
+  {
+   "key": "q997971-16-story-1w0tyuf",
+   "firstQueuedAtMs": 1796348341000,
+   "playedAtMs": 1796348341000
+  },
+  {
+   "key": "q997971-17-story-102t495",
+   "firstQueuedAtMs": 1796348352000,
+   "playedAtMs": 1796348352000
+  },
+  {
+   "key": "q997971-18-story-1a158w1",
+   "firstQueuedAtMs": 1796348452000,
+   "playedAtMs": 1796348452000
+  },
+  {
+   "key": "q997971-19-story-1b0es0o",
+   "firstQueuedAtMs": 1796348477000,
+   "playedAtMs": 1796348477000
+  },
+  {
+   "key": "q997971-20-story-14gsquo",
+   "firstQueuedAtMs": 1796348508000,
+   "playedAtMs": 1796348508000
+  },
+  {
+   "key": "q997971-21-story-14c19f2",
+   "firstQueuedAtMs": 1796348520000,
+   "playedAtMs": 1796348520000
+  },
+  {
+   "key": "q997971-22-story-15fxqjx",
+   "firstQueuedAtMs": 1796348536000,
+   "playedAtMs": 1796348536000
+  },
+  {
+   "key": "q997971-23-story-1t8weiy",
+   "firstQueuedAtMs": 1796348653000,
+   "playedAtMs": 1796348653000
+  },
+  {
+   "key": "q997971-24-story-1tcg3a3",
+   "firstQueuedAtMs": 1796348672000,
+   "playedAtMs": 1796348672000
+  },
+  {
+   "key": "q997971-25-story-z0yvdu",
+   "firstQueuedAtMs": 1796348690000,
+   "playedAtMs": 1796348690000
+  },
+  {
+   "key": "q997971-26-story-1hddyfz",
+   "firstQueuedAtMs": 1796348704000,
+   "playedAtMs": 1796348704000
+  },
+  {
+   "key": "q997971-27-story-31ms9r",
+   "firstQueuedAtMs": 1796348815000,
+   "playedAtMs": 1796348815000
+  },
+  {
+   "key": "q997971-28-story-135kwf3",
+   "firstQueuedAtMs": 1796348848000,
+   "playedAtMs": 1796348848000
+  },
+  {
+   "key": "q997971-29-story-1vachlb",
+   "firstQueuedAtMs": 1796348861000,
+   "playedAtMs": 1796348861000
+  },
+  {
+   "key": "q997971-31-story-1ohxvzd",
+   "firstQueuedAtMs": 1796348969000,
+   "playedAtMs": 1796348969000
+  },
+  {
+   "key": "q997971-32-story-5o2rrw",
+   "firstQueuedAtMs": 1796348983000,
+   "playedAtMs": 1796348983000
+  },
+  {
+   "key": "q997971-33-story-ry4eby",
+   "firstQueuedAtMs": 1796348991000,
+   "playedAtMs": 1796348991000
+  },
+  {
+   "key": "q997971-34-story-k7hewm",
+   "firstQueuedAtMs": 1796349094000,
+   "playedAtMs": 1796349094000
+  },
+  {
+   "key": "q997971-35-story-6co0zv",
+   "firstQueuedAtMs": 1796349114000,
+   "playedAtMs": 1796349114000
+  },
+  {
+   "key": "q997971-36-story-1i9kz6j",
+   "firstQueuedAtMs": 1796349131000,
+   "playedAtMs": 1796349131000
+  },
+  {
+   "key": "q997971-37-story-105hz00",
+   "firstQueuedAtMs": 1796349157000,
+   "playedAtMs": 1796349157000
+  },
+  {
+   "key": "q997971-38-story-10btxsi",
+   "firstQueuedAtMs": 1796349259000,
+   "playedAtMs": 1796349259000
+  },
+  {
+   "key": "q997971-39-story-1fx5fwm",
+   "firstQueuedAtMs": 1796349286000,
+   "playedAtMs": 1796349286000
+  },
+  {
+   "key": "q997971-40-story-17sigvv",
+   "firstQueuedAtMs": 1796349308000,
+   "playedAtMs": 1796349308000
+  },
+  {
+   "key": "q997971-41-story-72f1le",
+   "firstQueuedAtMs": 1796349386000,
+   "playedAtMs": 1796349386000
+  },
+  {
+   "key": "q997971-42-story-amyqjj",
+   "firstQueuedAtMs": 1796349413000,
+   "playedAtMs": 1796349413000
+  },
+  {
+   "key": "q997971-43-story-1g4r3bf",
+   "firstQueuedAtMs": 1796349425000,
+   "playedAtMs": 1796349425000
+  },
+  {
+   "key": "q997971-44-story-7wc841",
+   "firstQueuedAtMs": 1796349517000,
+   "playedAtMs": 1796349517000
   }
  ]
 }
