@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T02:24:55.494Z",
- "lastSyncBucket": 997971,
- "lastSyncCarryInSeconds": 58.60000000000514,
+ "updatedAt": "2026-12-04T02:36:19.474Z",
+ "lastSyncBucket": 997972,
+ "lastSyncCarryInSeconds": 93.80000000000518,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -135049,6 +135049,431 @@
    "key": "q997971-44-story-7wc841",
    "firstQueuedAtMs": 1796349517000,
    "playedAtMs": 1796349517000
+  },
+  {
+   "key": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "74606586",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://news.sky.com/story/british-charity-runner-in-critical-condition-after-traffic-accident-in-colombia-13619533",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195196",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/olathe-schools-release-proposed-elementary-middle-school-boundaries-after-school-closures/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "108563939",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194858",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194987",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "108563751",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194993",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4463216",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/johnson-county/olathe-public-schools-presents-new-boundary-recommendations-for-school-closures",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "108560946",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://bfl.ai/blog/flux-3-1",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://tailscale.com/blog/pqc-key-exchange",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194871",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://news.sky.com/story/fort-hood-shooter-nidal-hasan-set-to-be-executed-by-firing-squad-on-saturday-13619420",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "108563482",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "108563173",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "108561570",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43565",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=155207",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/lgbtq/washington-state-judge-halts-voter-approved-ban-on-transgender-girls-in-girls-school-sports",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194280",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3194281",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://playground.archlang.uk/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://annekadet.substack.com/p/locavore",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4463117",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/2-accused-prairie-village-shooting-convicted-separate-police-chase-missouri/",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64334",
+   "firstQueuedAtMs": 1796349600000,
+   "playedAtMs": 1796349600000
+  },
+  {
+   "key": "q997972-2-story-1v9lppz",
+   "firstQueuedAtMs": 1796349615000,
+   "playedAtMs": 1796349615000
+  },
+  {
+   "key": "q997972-3-story-1lkoqoz",
+   "firstQueuedAtMs": 1796349719000,
+   "playedAtMs": 1796349719000
+  },
+  {
+   "key": "q997972-4-story-rwvk49",
+   "firstQueuedAtMs": 1796349733000,
+   "playedAtMs": 1796349733000
+  },
+  {
+   "key": "q997972-5-story-pic4jk",
+   "firstQueuedAtMs": 1796349846000,
+   "playedAtMs": 1796349846000
+  },
+  {
+   "key": "q997972-6-story-1mi6z1v",
+   "firstQueuedAtMs": 1796349864000,
+   "playedAtMs": 1796349864000
+  },
+  {
+   "key": "q997972-7-story-dynm4h",
+   "firstQueuedAtMs": 1796349981000,
+   "playedAtMs": 1796349981000
+  },
+  {
+   "key": "q997972-8-story-bubq1f",
+   "firstQueuedAtMs": 1796350083000,
+   "playedAtMs": 1796350083000
+  },
+  {
+   "key": "q997972-9-story-1svz98e",
+   "firstQueuedAtMs": 1796350156000,
+   "playedAtMs": 1796350156000
+  },
+  {
+   "key": "q997972-10-story-1uywq3v",
+   "firstQueuedAtMs": 1796350182000,
+   "playedAtMs": 1796350182000
+  },
+  {
+   "key": "q997972-11-story-4qk4s9",
+   "firstQueuedAtMs": 1796350212000,
+   "playedAtMs": 1796350212000
+  },
+  {
+   "key": "q997972-12-story-gou9x7",
+   "firstQueuedAtMs": 1796350320000,
+   "playedAtMs": 1796350320000
+  },
+  {
+   "key": "q997972-13-story-9uotk8",
+   "firstQueuedAtMs": 1796350343000,
+   "playedAtMs": 1796350343000
+  },
+  {
+   "key": "q997972-14-story-1spcj1h",
+   "firstQueuedAtMs": 1796350446000,
+   "playedAtMs": 1796350446000
+  },
+  {
+   "key": "q997972-15-story-vw7ce0",
+   "firstQueuedAtMs": 1796350540000,
+   "playedAtMs": 1796350540000
+  },
+  {
+   "key": "q997972-16-story-9g14de",
+   "firstQueuedAtMs": 1796350566000,
+   "playedAtMs": 1796350566000
+  },
+  {
+   "key": "q997972-17-story-10tab5t",
+   "firstQueuedAtMs": 1796350592000,
+   "playedAtMs": 1796350592000
+  },
+  {
+   "key": "q997972-18-story-p9w9k6",
+   "firstQueuedAtMs": 1796350617000,
+   "playedAtMs": 1796350617000
+  },
+  {
+   "key": "q997972-19-story-1icea5q",
+   "firstQueuedAtMs": 1796350632000,
+   "playedAtMs": 1796350632000
+  },
+  {
+   "key": "q997972-20-story-102t495",
+   "firstQueuedAtMs": 1796350659000,
+   "playedAtMs": 1796350659000
+  },
+  {
+   "key": "q997972-22-story-1b0es0o",
+   "firstQueuedAtMs": 1796350775000,
+   "playedAtMs": 1796350775000
+  },
+  {
+   "key": "q997972-23-story-1sqdjq7",
+   "firstQueuedAtMs": 1796350806000,
+   "playedAtMs": 1796350806000
+  },
+  {
+   "key": "q997972-24-story-14c19f2",
+   "firstQueuedAtMs": 1796350831000,
+   "playedAtMs": 1796350831000
+  },
+  {
+   "key": "q997972-25-story-abfyk1",
+   "firstQueuedAtMs": 1796350847000,
+   "playedAtMs": 1796350847000
+  },
+  {
+   "key": "q997972-26-story-1t8weiy",
+   "firstQueuedAtMs": 1796350862000,
+   "playedAtMs": 1796350862000
+  },
+  {
+   "key": "q997972-27-story-z0yvdu",
+   "firstQueuedAtMs": 1796350881000,
+   "playedAtMs": 1796350881000
+  },
+  {
+   "key": "q997972-28-story-1hddyfz",
+   "firstQueuedAtMs": 1796350895000,
+   "playedAtMs": 1796350895000
+  },
+  {
+   "key": "q997972-29-story-105hz00",
+   "firstQueuedAtMs": 1796351006000,
+   "playedAtMs": 1796351006000
+  },
+  {
+   "key": "q997972-30-story-rjsst1",
+   "firstQueuedAtMs": 1796351108000,
+   "playedAtMs": 1796351108000
+  },
+  {
+   "key": "q997972-31-story-k7hewm",
+   "firstQueuedAtMs": 1796351124000,
+   "playedAtMs": 1796351124000
+  },
+  {
+   "key": "q997972-32-story-1vachlb",
+   "firstQueuedAtMs": 1796351144000,
+   "playedAtMs": 1796351144000
+  },
+  {
+   "key": "q997972-33-story-5o2rrw",
+   "firstQueuedAtMs": 1796351238000,
+   "playedAtMs": 1796351238000
+  },
+  {
+   "key": "q997972-34-story-ry4eby",
+   "firstQueuedAtMs": 1796351246000,
+   "playedAtMs": 1796351246000
   }
  ]
 }
