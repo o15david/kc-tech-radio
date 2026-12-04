@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T03:51:17.440Z",
- "lastSyncBucket": 997974,
- "lastSyncCarryInSeconds": 105.20000000000528,
+ "updatedAt": "2026-12-04T04:06:18.722Z",
+ "lastSyncBucket": 997975,
+ "lastSyncCarryInSeconds": 20.40000000000532,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -136164,6 +136164,406 @@
    "key": "q997974-40-story-qbaiie",
    "firstQueuedAtMs": 1796354927000,
    "playedAtMs": 1796354927000
+  },
+  {
+   "key": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/culture/survey-finds-americans-are-fed-up-with-main-character-behavior",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/willard-high-school-students-host-open-house-home-build-project/",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://blogs.nvidia.com/?p=100431",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/two-injured-one-dead-following-shooting-in-rural-leavenworth-county-KBI-says",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182403",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.technologyreview.com/?p=1150424",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.theguardian.com/australia-news/2026/dec/04/australia-heatwave-temperatures-nsw-queensland-nt-wa-act-fire-danger",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/task-force-proposes-changes-to-make-job-based-health-insurance-more-affordable",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182330",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencenews.org/?p=3182254",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/03/former-elementary-school-principal-accused-stuffing-paper-towels-kids-mouths-returns-court/",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+   "firstQueuedAtMs": 1796355000000,
+   "playedAtMs": 1796355000000
+  },
+  {
+   "key": "q997975-2-story-17yot74",
+   "firstQueuedAtMs": 1796355014000,
+   "playedAtMs": 1796355014000
+  },
+  {
+   "key": "q997975-3-story-1k6ydlg",
+   "firstQueuedAtMs": 1796355119000,
+   "playedAtMs": 1796355119000
+  },
+  {
+   "key": "q997975-4-story-429mkw",
+   "firstQueuedAtMs": 1796355147000,
+   "playedAtMs": 1796355147000
+  },
+  {
+   "key": "q997975-5-story-1cbnp5o",
+   "firstQueuedAtMs": 1796355166000,
+   "playedAtMs": 1796355166000
+  },
+  {
+   "key": "q997975-6-story-ajpk8v",
+   "firstQueuedAtMs": 1796355180000,
+   "playedAtMs": 1796355180000
+  },
+  {
+   "key": "q997975-7-story-1yu8sbz",
+   "firstQueuedAtMs": 1796355197000,
+   "playedAtMs": 1796355197000
+  },
+  {
+   "key": "q997975-8-story-7idjo1",
+   "firstQueuedAtMs": 1796355214000,
+   "playedAtMs": 1796355214000
+  },
+  {
+   "key": "q997975-9-story-19cmtnz",
+   "firstQueuedAtMs": 1796355323000,
+   "playedAtMs": 1796355323000
+  },
+  {
+   "key": "q997975-10-story-1mbr7wj",
+   "firstQueuedAtMs": 1796355439000,
+   "playedAtMs": 1796355439000
+  },
+  {
+   "key": "q997975-11-story-bey8wf",
+   "firstQueuedAtMs": 1796355554000,
+   "playedAtMs": 1796355554000
+  },
+  {
+   "key": "q997975-12-story-cbonmd",
+   "firstQueuedAtMs": 1796355566000,
+   "playedAtMs": 1796355566000
+  },
+  {
+   "key": "q997975-13-story-xfhwe6",
+   "firstQueuedAtMs": 1796355680000,
+   "playedAtMs": 1796355680000
+  },
+  {
+   "key": "q997975-14-story-1arxrsb",
+   "firstQueuedAtMs": 1796355699000,
+   "playedAtMs": 1796355699000
+  },
+  {
+   "key": "q997975-15-story-wlfqsu",
+   "firstQueuedAtMs": 1796355797000,
+   "playedAtMs": 1796355797000
+  },
+  {
+   "key": "q997975-16-story-dpmo38",
+   "firstQueuedAtMs": 1796355808000,
+   "playedAtMs": 1796355808000
+  },
+  {
+   "key": "q997975-17-story-iul3sv",
+   "firstQueuedAtMs": 1796355921000,
+   "playedAtMs": 1796355921000
+  },
+  {
+   "key": "q997975-18-story-1jsa60g",
+   "firstQueuedAtMs": 1796356022000,
+   "playedAtMs": 1796356022000
+  },
+  {
+   "key": "q997975-19-story-1jyzloz",
+   "firstQueuedAtMs": 1796356045000,
+   "playedAtMs": 1796356045000
+  },
+  {
+   "key": "q997975-20-story-tz0gb8",
+   "firstQueuedAtMs": 1796356063000,
+   "playedAtMs": 1796356063000
+  },
+  {
+   "key": "q997975-21-story-a4mzha",
+   "firstQueuedAtMs": 1796356080000,
+   "playedAtMs": 1796356080000
+  },
+  {
+   "key": "q997975-22-story-y2mkyx",
+   "firstQueuedAtMs": 1796356101000,
+   "playedAtMs": 1796356101000
+  },
+  {
+   "key": "q997975-23-story-nvikyv",
+   "firstQueuedAtMs": 1796356120000,
+   "playedAtMs": 1796356120000
+  },
+  {
+   "key": "q997975-24-story-1jcun6b",
+   "firstQueuedAtMs": 1796356134000,
+   "playedAtMs": 1796356134000
+  },
+  {
+   "key": "q997975-26-story-7ql0ts",
+   "firstQueuedAtMs": 1796356160000,
+   "playedAtMs": 1796356160000
+  },
+  {
+   "key": "q997975-27-story-hyr8hn",
+   "firstQueuedAtMs": 1796356180000,
+   "playedAtMs": 1796356180000
+  },
+  {
+   "key": "q997975-28-story-firm01",
+   "firstQueuedAtMs": 1796356191000,
+   "playedAtMs": 1796356191000
+  },
+  {
+   "key": "q997975-29-story-psbxw9",
+   "firstQueuedAtMs": 1796356196000,
+   "playedAtMs": 1796356196000
+  },
+  {
+   "key": "q997975-30-story-1vag1ex",
+   "firstQueuedAtMs": 1796356201000,
+   "playedAtMs": 1796356201000
+  },
+  {
+   "key": "q997975-31-story-25ak95",
+   "firstQueuedAtMs": 1796356206000,
+   "playedAtMs": 1796356206000
+  },
+  {
+   "key": "q997975-32-story-1x3jb5s",
+   "firstQueuedAtMs": 1796356211000,
+   "playedAtMs": 1796356211000
+  },
+  {
+   "key": "q997975-33-story-eez6l4",
+   "firstQueuedAtMs": 1796356216000,
+   "playedAtMs": 1796356216000
+  },
+  {
+   "key": "q997975-34-story-1u8nvs6",
+   "firstQueuedAtMs": 1796356249000,
+   "playedAtMs": 1796356249000
+  },
+  {
+   "key": "q997975-35-story-1rrbzlr",
+   "firstQueuedAtMs": 1796356362000,
+   "playedAtMs": 1796356362000
+  },
+  {
+   "key": "q997975-36-story-ynntkq",
+   "firstQueuedAtMs": 1796356477000,
+   "playedAtMs": 1796356477000
+  },
+  {
+   "key": "q997975-37-story-moo2mu",
+   "firstQueuedAtMs": 1796356557000,
+   "playedAtMs": 1796356557000
+  },
+  {
+   "key": "q997975-38-story-1n2xi0j",
+   "firstQueuedAtMs": 1796356572000,
+   "playedAtMs": 1796356572000
+  },
+  {
+   "key": "q997975-39-story-1wg3n1y",
+   "firstQueuedAtMs": 1796356587000,
+   "playedAtMs": 1796356587000
+  },
+  {
+   "key": "q997975-40-story-7izwx5",
+   "firstQueuedAtMs": 1796356610000,
+   "playedAtMs": 1796356610000
+  },
+  {
+   "key": "q997975-41-story-ogxsl0",
+   "firstQueuedAtMs": 1796356617000,
+   "playedAtMs": 1796356617000
+  },
+  {
+   "key": "q997975-42-story-1vel2rb",
+   "firstQueuedAtMs": 1796356634000,
+   "playedAtMs": 1796356634000
+  },
+  {
+   "key": "q997975-43-story-og2eam",
+   "firstQueuedAtMs": 1796356654000,
+   "playedAtMs": 1796356654000
+  },
+  {
+   "key": "q997975-44-story-btw2yw",
+   "firstQueuedAtMs": 1796356665000,
+   "playedAtMs": 1796356665000
+  },
+  {
+   "key": "q997975-45-story-19nppg8",
+   "firstQueuedAtMs": 1796356683000,
+   "playedAtMs": 1796356683000
   }
  ]
 }
