@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T02:51:24.600Z",
- "lastSyncBucket": 997972,
- "lastSyncCarryInSeconds": 93.80000000000518,
+ "updatedAt": "2026-12-04T03:06:17.468Z",
+ "lastSyncBucket": 997973,
+ "lastSyncCarryInSeconds": 72.00000000000523,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -135474,6 +135474,416 @@
    "key": "q997972-34-story-ry4eby",
    "firstQueuedAtMs": 1796351246000,
    "playedAtMs": 1796351246000
+  },
+  {
+   "key": "WP-MKTW-0005382821",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166292",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6b117c18a0e3fb143548f07a",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84167",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.schneier.com/?p=73093",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.schneier.com/?p=73049",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6b103a22006fa3e96fe12a9e",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6b114d3c04aa8330ddc93055",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "671f0007dc407fd8b5892976",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6ae8daf27b2baecfc51d1daf",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6b0730f9713cb80deadc3995",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6b102747828036a5aca13644",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84142",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6b0057a5d4ac2802053427d6",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6b04e1d7307e146147157330",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "6afb9290fd130834113fb1f9",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.schneier.com/?p=73069",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166259",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.schneier.com/?p=73022",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "74606642",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "74606615",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/harrison-butker-listed-inactive-against-rams-after-series-bad-games/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "https://deepmind.google/blog/our-approach-to-bioresilience/",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "changelog.com/17/2815",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "changelog.com/1/2814",
+   "firstQueuedAtMs": 1796351400000,
+   "playedAtMs": 1796351400000
+  },
+  {
+   "key": "q997973-2-story-1tqe9ew",
+   "firstQueuedAtMs": 1796351414000,
+   "playedAtMs": 1796351414000
+  },
+  {
+   "key": "q997973-3-story-1ip91q0",
+   "firstQueuedAtMs": 1796351429000,
+   "playedAtMs": 1796351429000
+  },
+  {
+   "key": "q997973-4-story-r2wgzr",
+   "firstQueuedAtMs": 1796351509000,
+   "playedAtMs": 1796351509000
+  },
+  {
+   "key": "q997973-5-story-1wm2gdd",
+   "firstQueuedAtMs": 1796351625000,
+   "playedAtMs": 1796351625000
+  },
+  {
+   "key": "q997973-6-story-1uywq3v",
+   "firstQueuedAtMs": 1796351653000,
+   "playedAtMs": 1796351653000
+  },
+  {
+   "key": "q997973-7-story-1nnomyd",
+   "firstQueuedAtMs": 1796351683000,
+   "playedAtMs": 1796351683000
+  },
+  {
+   "key": "q997973-8-story-1s8tuo",
+   "firstQueuedAtMs": 1796351701000,
+   "playedAtMs": 1796351701000
+  },
+  {
+   "key": "q997973-9-story-102t495",
+   "firstQueuedAtMs": 1796351716000,
+   "playedAtMs": 1796351716000
+  },
+  {
+   "key": "q997973-10-story-1t8weiy",
+   "firstQueuedAtMs": 1796351816000,
+   "playedAtMs": 1796351816000
+  },
+  {
+   "key": "q997973-11-story-z0yvdu",
+   "firstQueuedAtMs": 1796351835000,
+   "playedAtMs": 1796351835000
+  },
+  {
+   "key": "q997973-12-story-5o2rrw",
+   "firstQueuedAtMs": 1796351849000,
+   "playedAtMs": 1796351849000
+  },
+  {
+   "key": "q997973-13-story-1yr6k6t",
+   "firstQueuedAtMs": 1796351857000,
+   "playedAtMs": 1796351857000
+  },
+  {
+   "key": "q997973-14-story-72f1le",
+   "firstQueuedAtMs": 1796351872000,
+   "playedAtMs": 1796351872000
+  },
+  {
+   "key": "q997973-15-story-mai75s",
+   "firstQueuedAtMs": 1796351899000,
+   "playedAtMs": 1796351899000
+  },
+  {
+   "key": "q997973-16-story-1mbr7wj",
+   "firstQueuedAtMs": 1796351910000,
+   "playedAtMs": 1796351910000
+  },
+  {
+   "key": "q997973-17-story-1t5sqgb",
+   "firstQueuedAtMs": 1796352025000,
+   "playedAtMs": 1796352025000
+  },
+  {
+   "key": "q997973-18-story-1i5wuj8",
+   "firstQueuedAtMs": 1796352147000,
+   "playedAtMs": 1796352147000
+  },
+  {
+   "key": "q997973-19-story-sxk27y",
+   "firstQueuedAtMs": 1796352180000,
+   "playedAtMs": 1796352180000
+  },
+  {
+   "key": "q997973-20-story-1atg62b",
+   "firstQueuedAtMs": 1796352279000,
+   "playedAtMs": 1796352279000
+  },
+  {
+   "key": "q997973-21-story-dwvtk6",
+   "firstQueuedAtMs": 1796352286000,
+   "playedAtMs": 1796352286000
+  },
+  {
+   "key": "q997973-22-story-2mxuko",
+   "firstQueuedAtMs": 1796352409000,
+   "playedAtMs": 1796352409000
+  },
+  {
+   "key": "q997973-23-story-12952ja",
+   "firstQueuedAtMs": 1796352421000,
+   "playedAtMs": 1796352421000
+  },
+  {
+   "key": "q997973-24-story-iul3sv",
+   "firstQueuedAtMs": 1796352435000,
+   "playedAtMs": 1796352435000
+  },
+  {
+   "key": "q997973-25-story-18rj2n6",
+   "firstQueuedAtMs": 1796352536000,
+   "playedAtMs": 1796352536000
+  },
+  {
+   "key": "q997973-26-story-1bkmspq",
+   "firstQueuedAtMs": 1796352542000,
+   "playedAtMs": 1796352542000
+  },
+  {
+   "key": "q997973-28-story-19z0x49",
+   "firstQueuedAtMs": 1796352669000,
+   "playedAtMs": 1796352669000
+  },
+  {
+   "key": "q997973-29-story-kcz0ym",
+   "firstQueuedAtMs": 1796352798000,
+   "playedAtMs": 1796352798000
+  },
+  {
+   "key": "q997973-30-story-1ncn2c8",
+   "firstQueuedAtMs": 1796352803000,
+   "playedAtMs": 1796352803000
+  },
+  {
+   "key": "q997973-31-story-sbxhrs",
+   "firstQueuedAtMs": 1796352830000,
+   "playedAtMs": 1796352830000
+  },
+  {
+   "key": "q997973-32-story-sj93fe",
+   "firstQueuedAtMs": 1796352847000,
+   "playedAtMs": 1796352847000
+  },
+  {
+   "key": "q997973-33-story-1e7hvd",
+   "firstQueuedAtMs": 1796352882000,
+   "playedAtMs": 1796352882000
+  },
+  {
+   "key": "q997973-34-story-1jgkv06",
+   "firstQueuedAtMs": 1796352906000,
+   "playedAtMs": 1796352906000
+  },
+  {
+   "key": "q997973-35-story-1pt4c1o",
+   "firstQueuedAtMs": 1796352922000,
+   "playedAtMs": 1796352922000
+  },
+  {
+   "key": "q997973-36-story-1fd78c5",
+   "firstQueuedAtMs": 1796352934000,
+   "playedAtMs": 1796352934000
+  },
+  {
+   "key": "q997973-37-story-1fs8ah8",
+   "firstQueuedAtMs": 1796352949000,
+   "playedAtMs": 1796352949000
+  },
+  {
+   "key": "q997973-38-story-1t5m5il",
+   "firstQueuedAtMs": 1796352964000,
+   "playedAtMs": 1796352964000
+  },
+  {
+   "key": "q997973-39-story-8aa60l",
+   "firstQueuedAtMs": 1796352984000,
+   "playedAtMs": 1796352984000
   }
  ]
 }
