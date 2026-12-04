@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T08:21:02.962Z",
- "lastSyncBucket": 997983,
- "lastSyncCarryInSeconds": 60.000000000005684,
+ "updatedAt": "2026-12-04T08:35:54.703Z",
+ "lastSyncBucket": 997984,
+ "lastSyncCarryInSeconds": 42.20000000000573,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -139614,6 +139614,331 @@
    "key": "q997983-37-story-bubq1f",
    "firstQueuedAtMs": 1796371061000,
    "playedAtMs": 1796371061000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76134",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129181",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.stlpr.org/education/2026-12-03/parkway-schools-food-pantry-needs-help-restocking-after-winter-storm-destroyed-supplies",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/politics-news/huang-hot-seat-politics-desk-rcna612731",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129180",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76146",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129182",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.examiner.net/2026/12/03/uncategorized/h1-probation-in-fatal-independence-shooting-h1/",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.infoq.com/presentations/engineering-career-compounding-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "TheNextWeb=c8ce74f4fea685478ff24250b066c532",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76145",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129185",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/yemens-ambassador-to-u-s-discusses-regions-widening-war-and-civilian-crisis",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129184",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84173",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129174",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "news715576330",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "19e4bc87-0580-4a51-9469-963d4782267d",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.thepitchkc.com/?p=961404",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "WP-MKTW-0005375151",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.earth.com/science/tiny-see-through-fish-becomes-the-first-adult-vertebrate-with-every-cell-type-mapped/",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "4f675a04-357f-4892-b6f0-28d61f24407c",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "TPIH4AN3N09000",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255522",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://fortune.com/?p=4656980&showAdminBar=true",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "813fe5b0-df1f-49c6-9f85-b05cc6ea0a0e",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255488",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://semiengineering.com/?p=24284977",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255365",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689658",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314486",
+   "firstQueuedAtMs": 1796371200000,
+   "playedAtMs": 1796371200000
+  },
+  {
+   "key": "q997984-2-story-jkruav",
+   "firstQueuedAtMs": 1796371212000,
+   "playedAtMs": 1796371212000
+  },
+  {
+   "key": "q997984-3-story-1owe1is",
+   "firstQueuedAtMs": 1796371234000,
+   "playedAtMs": 1796371234000
+  },
+  {
+   "key": "q997984-4-story-1p5n0k7",
+   "firstQueuedAtMs": 1796371352000,
+   "playedAtMs": 1796371352000
+  },
+  {
+   "key": "q997984-5-story-n903z1",
+   "firstQueuedAtMs": 1796371427000,
+   "playedAtMs": 1796371427000
+  },
+  {
+   "key": "q997984-6-story-i209u8",
+   "firstQueuedAtMs": 1796371450000,
+   "playedAtMs": 1796371450000
+  },
+  {
+   "key": "q997984-7-story-2we1si",
+   "firstQueuedAtMs": 1796371565000,
+   "playedAtMs": 1796371565000
+  },
+  {
+   "key": "q997984-8-story-3e0i3b",
+   "firstQueuedAtMs": 1796371678000,
+   "playedAtMs": 1796371678000
+  },
+  {
+   "key": "q997984-9-story-1i5wuj8",
+   "firstQueuedAtMs": 1796371791000,
+   "playedAtMs": 1796371791000
+  },
+  {
+   "key": "q997984-10-story-1t5nepc",
+   "firstQueuedAtMs": 1796371824000,
+   "playedAtMs": 1796371824000
+  },
+  {
+   "key": "q997984-11-story-1e27jlq",
+   "firstQueuedAtMs": 1796371829000,
+   "playedAtMs": 1796371829000
+  },
+  {
+   "key": "q997984-12-story-vsxa5w",
+   "firstQueuedAtMs": 1796371866000,
+   "playedAtMs": 1796371866000
+  },
+  {
+   "key": "q997984-13-story-1m3x9kb",
+   "firstQueuedAtMs": 1796371985000,
+   "playedAtMs": 1796371985000
+  },
+  {
+   "key": "q997984-14-story-aopbev",
+   "firstQueuedAtMs": 1796371991000,
+   "playedAtMs": 1796371991000
+  },
+  {
+   "key": "q997984-15-story-1ab896x",
+   "firstQueuedAtMs": 1796371998000,
+   "playedAtMs": 1796371998000
+  },
+  {
+   "key": "q997984-16-story-hsf51f",
+   "firstQueuedAtMs": 1796372005000,
+   "playedAtMs": 1796372005000
+  },
+  {
+   "key": "q997984-17-story-1v9lppz",
+   "firstQueuedAtMs": 1796372021000,
+   "playedAtMs": 1796372021000
+  },
+  {
+   "key": "q997984-18-story-b909v4",
+   "firstQueuedAtMs": 1796372125000,
+   "playedAtMs": 1796372125000
+  },
+  {
+   "key": "q997984-19-story-dynm4h",
+   "firstQueuedAtMs": 1796372138000,
+   "playedAtMs": 1796372138000
+  },
+  {
+   "key": "q997984-20-story-17iq087",
+   "firstQueuedAtMs": 1796372240000,
+   "playedAtMs": 1796372240000
+  },
+  {
+   "key": "q997984-21-story-1w7htfy",
+   "firstQueuedAtMs": 1796372259000,
+   "playedAtMs": 1796372259000
+  },
+  {
+   "key": "q997984-22-story-bubq1f",
+   "firstQueuedAtMs": 1796372281000,
+   "playedAtMs": 1796372281000
+  },
+  {
+   "key": "q997984-24-story-1yiiik9",
+   "firstQueuedAtMs": 1796372370000,
+   "playedAtMs": 1796372370000
+  },
+  {
+   "key": "q997984-25-story-l61t6z",
+   "firstQueuedAtMs": 1796372381000,
+   "playedAtMs": 1796372381000
+  },
+  {
+   "key": "q997984-26-story-1uywq3v",
+   "firstQueuedAtMs": 1796372396000,
+   "playedAtMs": 1796372396000
+  },
+  {
+   "key": "q997984-27-story-16mbt1i",
+   "firstQueuedAtMs": 1796372426000,
+   "playedAtMs": 1796372426000
+  },
+  {
+   "key": "q997984-28-story-4qk4s9",
+   "firstQueuedAtMs": 1796372440000,
+   "playedAtMs": 1796372440000
+  },
+  {
+   "key": "q997984-29-story-2wzmx2",
+   "firstQueuedAtMs": 1796372548000,
+   "playedAtMs": 1796372548000
+  },
+  {
+   "key": "q997984-30-story-1tjrzwa",
+   "firstQueuedAtMs": 1796372671000,
+   "playedAtMs": 1796372671000
+  },
+  {
+   "key": "q997984-31-story-gou9x7",
+   "firstQueuedAtMs": 1796372684000,
+   "playedAtMs": 1796372684000
+  },
+  {
+   "key": "q997984-32-story-tgoviz",
+   "firstQueuedAtMs": 1796372707000,
+   "playedAtMs": 1796372707000
+  },
+  {
+   "key": "q997984-33-story-1n3sqyi",
+   "firstQueuedAtMs": 1796372718000,
+   "playedAtMs": 1796372718000
+  },
+  {
+   "key": "q997984-34-story-1txsvnb",
+   "firstQueuedAtMs": 1796372737000,
+   "playedAtMs": 1796372737000
+  },
+  {
+   "key": "q997984-35-story-1ifl3t2",
+   "firstQueuedAtMs": 1796372852000,
+   "playedAtMs": 1796372852000
   }
  ]
 }
