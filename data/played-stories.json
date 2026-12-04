@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T04:51:21.802Z",
- "lastSyncBucket": 997976,
- "lastSyncCarryInSeconds": 80.60000000000537,
+ "updatedAt": "2026-12-04T05:06:49.226Z",
+ "lastSyncBucket": 997977,
+ "lastSyncCarryInSeconds": 33.80000000000541,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -136999,6 +136999,396 @@
    "key": "q997976-48-story-1s8x8hd",
    "firstQueuedAtMs": 1796358568000,
    "playedAtMs": 1796358568000
+  },
+  {
+   "key": "108564295",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.rockmnation.com/166084/study-hall-mizzou-97-arkansas-pine-bluff-61",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796358559",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "108564262",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/xeu5xp",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/bvav1e",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/o2hrj6",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/9evvol",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/0niwef",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/wdc2vi",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/vqonc4",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/mvjmqo",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://lobste.rs/s/ysw16u",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration/",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/1/2806",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796350691",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/16/2804",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/17/2803",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/17/2801",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796351775",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.kshb.com/sports/football/chiefs/5-takeaways-chiefs-defense-dominates-rams-in-victories-return-for-kenneth-walker-iii",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/16/2802",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/1/2794",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796353562",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/16/2800",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/17/2799",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/1/2793",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796340108",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/16/2798",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "74607567",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/17/2797",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796341938",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/1/2792",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218278/afc-playoff-picture-chiefs-loss-is-a-setback-in-afc-west-race",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166163",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "changelog.com/16/2796",
+   "firstQueuedAtMs": 1796358600000,
+   "playedAtMs": 1796358600000
+  },
+  {
+   "key": "q997977-2-story-kcz0ym",
+   "firstQueuedAtMs": 1796358612000,
+   "playedAtMs": 1796358612000
+  },
+  {
+   "key": "q997977-3-story-1vpgoj7",
+   "firstQueuedAtMs": 1796358617000,
+   "playedAtMs": 1796358617000
+  },
+  {
+   "key": "q997977-4-story-r2wgzr",
+   "firstQueuedAtMs": 1796358628000,
+   "playedAtMs": 1796358628000
+  },
+  {
+   "key": "q997977-5-story-nz5we2",
+   "firstQueuedAtMs": 1796358744000,
+   "playedAtMs": 1796358744000
+  },
+  {
+   "key": "q997977-6-story-z0dl4q",
+   "firstQueuedAtMs": 1796358767000,
+   "playedAtMs": 1796358767000
+  },
+  {
+   "key": "q997977-7-story-sbxhrs",
+   "firstQueuedAtMs": 1796358781000,
+   "playedAtMs": 1796358781000
+  },
+  {
+   "key": "q997977-8-story-eo9f47",
+   "firstQueuedAtMs": 1796358798000,
+   "playedAtMs": 1796358798000
+  },
+  {
+   "key": "q997977-9-story-a7p77",
+   "firstQueuedAtMs": 1796358816000,
+   "playedAtMs": 1796358816000
+  },
+  {
+   "key": "q997977-10-story-1e7hvd",
+   "firstQueuedAtMs": 1796358838000,
+   "playedAtMs": 1796358838000
+  },
+  {
+   "key": "q997977-11-story-17hlpyh",
+   "firstQueuedAtMs": 1796358862000,
+   "playedAtMs": 1796358862000
+  },
+  {
+   "key": "q997977-12-story-1rzqalf",
+   "firstQueuedAtMs": 1796358877000,
+   "playedAtMs": 1796358877000
+  },
+  {
+   "key": "q997977-13-story-3f2c85",
+   "firstQueuedAtMs": 1796358990000,
+   "playedAtMs": 1796358990000
+  },
+  {
+   "key": "q997977-14-story-12n9jc1",
+   "firstQueuedAtMs": 1796359006000,
+   "playedAtMs": 1796359006000
+  },
+  {
+   "key": "q997977-15-story-1wjf2vq",
+   "firstQueuedAtMs": 1796359018000,
+   "playedAtMs": 1796359018000
+  },
+  {
+   "key": "q997977-16-story-qbaiie",
+   "firstQueuedAtMs": 1796359031000,
+   "playedAtMs": 1796359031000
+  },
+  {
+   "key": "q997977-17-story-9gskcj",
+   "firstQueuedAtMs": 1796359062000,
+   "playedAtMs": 1796359062000
+  },
+  {
+   "key": "q997977-18-story-yw7qar",
+   "firstQueuedAtMs": 1796359078000,
+   "playedAtMs": 1796359078000
+  },
+  {
+   "key": "q997977-19-story-1jjmsjt",
+   "firstQueuedAtMs": 1796359091000,
+   "playedAtMs": 1796359091000
+  },
+  {
+   "key": "q997977-20-story-jicbn7",
+   "firstQueuedAtMs": 1796359109000,
+   "playedAtMs": 1796359109000
+  },
+  {
+   "key": "q997977-21-story-1t5m5il",
+   "firstQueuedAtMs": 1796359124000,
+   "playedAtMs": 1796359124000
+  },
+  {
+   "key": "q997977-22-story-n16vp5",
+   "firstQueuedAtMs": 1796359144000,
+   "playedAtMs": 1796359144000
+  },
+  {
+   "key": "q997977-23-story-wl0vtf",
+   "firstQueuedAtMs": 1796359154000,
+   "playedAtMs": 1796359154000
+  },
+  {
+   "key": "q997977-24-story-8zzqan",
+   "firstQueuedAtMs": 1796359177000,
+   "playedAtMs": 1796359177000
+  },
+  {
+   "key": "q997977-25-story-1buj8wq",
+   "firstQueuedAtMs": 1796359285000,
+   "playedAtMs": 1796359285000
+  },
+  {
+   "key": "q997977-26-story-1y4u41z",
+   "firstQueuedAtMs": 1796359393000,
+   "playedAtMs": 1796359393000
+  },
+  {
+   "key": "q997977-27-story-17yot74",
+   "firstQueuedAtMs": 1796359509000,
+   "playedAtMs": 1796359509000
+  },
+  {
+   "key": "q997977-28-story-v93foo",
+   "firstQueuedAtMs": 1796359614000,
+   "playedAtMs": 1796359614000
+  },
+  {
+   "key": "q997977-29-story-1yu8sbz",
+   "firstQueuedAtMs": 1796359641000,
+   "playedAtMs": 1796359641000
+  },
+  {
+   "key": "q997977-30-story-62qw0b",
+   "firstQueuedAtMs": 1796359658000,
+   "playedAtMs": 1796359658000
+  },
+  {
+   "key": "q997977-31-story-19cmtnz",
+   "firstQueuedAtMs": 1796359663000,
+   "playedAtMs": 1796359663000
+  },
+  {
+   "key": "q997977-33-story-c6l0n3",
+   "firstQueuedAtMs": 1796359791000,
+   "playedAtMs": 1796359791000
+  },
+  {
+   "key": "q997977-34-story-mxuu10",
+   "firstQueuedAtMs": 1796359819000,
+   "playedAtMs": 1796359819000
+  },
+  {
+   "key": "q997977-35-story-11ewtl8",
+   "firstQueuedAtMs": 1796359824000,
+   "playedAtMs": 1796359824000
+  },
+  {
+   "key": "q997977-36-story-1grvo04",
+   "firstQueuedAtMs": 1796359934000,
+   "playedAtMs": 1796359934000
+  },
+  {
+   "key": "q997977-37-story-nq269o",
+   "firstQueuedAtMs": 1796359939000,
+   "playedAtMs": 1796359939000
+  },
+  {
+   "key": "q997977-38-story-cbonmd",
+   "firstQueuedAtMs": 1796359960000,
+   "playedAtMs": 1796359960000
+  },
+  {
+   "key": "q997977-39-story-1xavaz2",
+   "firstQueuedAtMs": 1796360074000,
+   "playedAtMs": 1796360074000
+  },
+  {
+   "key": "q997977-40-story-p7i6c2",
+   "firstQueuedAtMs": 1796360191000,
+   "playedAtMs": 1796360191000
+  },
+  {
+   "key": "q997977-41-story-wlfqsu",
+   "firstQueuedAtMs": 1796360206000,
+   "playedAtMs": 1796360206000
+  },
+  {
+   "key": "q997977-42-story-15vubri",
+   "firstQueuedAtMs": 1796360217000,
+   "playedAtMs": 1796360217000
+  },
+  {
+   "key": "q997977-43-story-1773ukl",
+   "firstQueuedAtMs": 1796360317000,
+   "playedAtMs": 1796360317000
   }
  ]
 }
