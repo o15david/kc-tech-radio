@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T10:45:07.098Z",
- "lastSyncBucket": 997988,
- "lastSyncCarryInSeconds": 11.000000000005912,
+ "updatedAt": "2026-12-04T11:03:22.439Z",
+ "lastSyncBucket": 997989,
+ "lastSyncCarryInSeconds": 68.20000000000596,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -141294,6 +141294,326 @@
    "key": "q997988-41-story-dynm4h",
    "firstQueuedAtMs": 1796380042000,
    "playedAtMs": 1796380042000
+  },
+  {
+   "key": "e8fdeb3f-2bc1-4290-b146-029244eb55c1",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3199967",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "3nkhD3iaiScyAzkVmtyroW",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "c9e03147-711c-44f8-891c-77044a2b3f01",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129611",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231476",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "108564375",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84176",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216858",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845261",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216782",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216635",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.computerworld.com/article/4251611/advanced-android-17-tips.html",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://missouriindependent.com/?post_type=republished&p=33919",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://fortune.com/?p=4657069&showAdminBar=true",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340921",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "c6381cb6-6250-4e31-9098-a1f8d2f57489",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://fortune.com/?p=4656207",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=338463",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p6#a261204p6",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76149",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "000001a2-3eb9-db59-a3a6-3ebbf75f0000",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340942",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3216423",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76148",
+   "firstQueuedAtMs": 1796380200000,
+   "playedAtMs": 1796380200000
+  },
+  {
+   "key": "q997989-2-story-1fjmd5o",
+   "firstQueuedAtMs": 1796380212000,
+   "playedAtMs": 1796380212000
+  },
+  {
+   "key": "q997989-3-story-x7nxqt",
+   "firstQueuedAtMs": 1796380320000,
+   "playedAtMs": 1796380320000
+  },
+  {
+   "key": "q997989-4-story-1nq1rm5",
+   "firstQueuedAtMs": 1796380339000,
+   "playedAtMs": 1796380339000
+  },
+  {
+   "key": "q997989-5-story-1x45aaq",
+   "firstQueuedAtMs": 1796380350000,
+   "playedAtMs": 1796380350000
+  },
+  {
+   "key": "q997989-6-story-1s1waie",
+   "firstQueuedAtMs": 1796380476000,
+   "playedAtMs": 1796380476000
+  },
+  {
+   "key": "q997989-7-story-czcczf",
+   "firstQueuedAtMs": 1796380494000,
+   "playedAtMs": 1796380494000
+  },
+  {
+   "key": "q997989-8-story-d2pnhw",
+   "firstQueuedAtMs": 1796380509000,
+   "playedAtMs": 1796380509000
+  },
+  {
+   "key": "q997989-9-story-17noas2",
+   "firstQueuedAtMs": 1796380520000,
+   "playedAtMs": 1796380520000
+  },
+  {
+   "key": "q997989-10-story-p33yr6",
+   "firstQueuedAtMs": 1796380544000,
+   "playedAtMs": 1796380544000
+  },
+  {
+   "key": "q997989-11-story-15wqg8m",
+   "firstQueuedAtMs": 1796380564000,
+   "playedAtMs": 1796380564000
+  },
+  {
+   "key": "q997989-12-story-12gws9x",
+   "firstQueuedAtMs": 1796380675000,
+   "playedAtMs": 1796380675000
+  },
+  {
+   "key": "q997989-13-story-ih4uhn",
+   "firstQueuedAtMs": 1796380693000,
+   "playedAtMs": 1796380693000
+  },
+  {
+   "key": "q997989-14-story-7unyz9",
+   "firstQueuedAtMs": 1796380701000,
+   "playedAtMs": 1796380701000
+  },
+  {
+   "key": "q997989-15-story-2gg9ah",
+   "firstQueuedAtMs": 1796380809000,
+   "playedAtMs": 1796380809000
+  },
+  {
+   "key": "q997989-16-story-1jv6sqc",
+   "firstQueuedAtMs": 1796380909000,
+   "playedAtMs": 1796380909000
+  },
+  {
+   "key": "q997989-17-story-jnw4o6",
+   "firstQueuedAtMs": 1796380921000,
+   "playedAtMs": 1796380921000
+  },
+  {
+   "key": "q997989-18-story-dy01by",
+   "firstQueuedAtMs": 1796380937000,
+   "playedAtMs": 1796380937000
+  },
+  {
+   "key": "q997989-19-story-21xbph",
+   "firstQueuedAtMs": 1796380953000,
+   "playedAtMs": 1796380953000
+  },
+  {
+   "key": "q997989-20-story-10694lf",
+   "firstQueuedAtMs": 1796380970000,
+   "playedAtMs": 1796380970000
+  },
+  {
+   "key": "q997989-21-story-84xpam",
+   "firstQueuedAtMs": 1796380989000,
+   "playedAtMs": 1796380989000
+  },
+  {
+   "key": "q997989-22-story-8slmsy",
+   "firstQueuedAtMs": 1796381102000,
+   "playedAtMs": 1796381102000
+  },
+  {
+   "key": "q997989-23-story-19yefxf",
+   "firstQueuedAtMs": 1796381119000,
+   "playedAtMs": 1796381119000
+  },
+  {
+   "key": "q997989-24-story-1kmxzuh",
+   "firstQueuedAtMs": 1796381155000,
+   "playedAtMs": 1796381155000
+  },
+  {
+   "key": "q997989-25-story-17fixei",
+   "firstQueuedAtMs": 1796381215000,
+   "playedAtMs": 1796381215000
+  },
+  {
+   "key": "q997989-26-story-1lmeqpu",
+   "firstQueuedAtMs": 1796381238000,
+   "playedAtMs": 1796381238000
+  },
+  {
+   "key": "q997989-27-story-1tfnwtj",
+   "firstQueuedAtMs": 1796381343000,
+   "playedAtMs": 1796381343000
+  },
+  {
+   "key": "q997989-29-story-16cgte5",
+   "firstQueuedAtMs": 1796381444000,
+   "playedAtMs": 1796381444000
+  },
+  {
+   "key": "q997989-30-story-u60gs3",
+   "firstQueuedAtMs": 1796381455000,
+   "playedAtMs": 1796381455000
+  },
+  {
+   "key": "q997989-31-story-eh2aub",
+   "firstQueuedAtMs": 1796381553000,
+   "playedAtMs": 1796381553000
+  },
+  {
+   "key": "q997989-32-story-1dj1fss",
+   "firstQueuedAtMs": 1796381569000,
+   "playedAtMs": 1796381569000
+  },
+  {
+   "key": "q997989-33-story-1izh5p1",
+   "firstQueuedAtMs": 1796381581000,
+   "playedAtMs": 1796381581000
+  },
+  {
+   "key": "q997989-34-story-d6nrmk",
+   "firstQueuedAtMs": 1796381684000,
+   "playedAtMs": 1796381684000
+  },
+  {
+   "key": "q997989-35-story-jnvqr",
+   "firstQueuedAtMs": 1796381792000,
+   "playedAtMs": 1796381792000
+  },
+  {
+   "key": "q997989-36-story-om5o5w",
+   "firstQueuedAtMs": 1796381807000,
+   "playedAtMs": 1796381807000
+  },
+  {
+   "key": "q997989-37-story-2we1si",
+   "firstQueuedAtMs": 1796381830000,
+   "playedAtMs": 1796381830000
+  },
+  {
+   "key": "q997989-38-story-fa08yq",
+   "firstQueuedAtMs": 1796381943000,
+   "playedAtMs": 1796381943000
+  },
+  {
+   "key": "q997989-39-story-14orujh",
+   "firstQueuedAtMs": 1796381962000,
+   "playedAtMs": 1796381962000
   }
  ]
 }
