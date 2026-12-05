@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T15:08:11.943Z",
- "lastSyncBucket": 998045,
- "lastSyncCarryInSeconds": 81.40000000000146,
+ "updatedAt": "2026-12-05T15:31:53.384Z",
+ "lastSyncBucket": 998046,
+ "lastSyncCarryInSeconds": 106.6000000000015,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -158039,6 +158039,386 @@
    "key": "q998045-35-story-2lejdq",
    "firstQueuedAtMs": 1796482697000,
    "playedAtMs": 1796482697000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166345",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689628",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "74619820",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689688",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "74619607",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "74619312",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.kshb.com/sports/fan-protests-throw-manchester-united-into-chaos-as-premier-league-match-delayed",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://thehill.com/?p=6261238",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "74619789",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "74619738",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://thehill.com/?p=6261242",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108848",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/news/how-to-protect-your-personal-digital-information-amid-ai-warnings-online-outages/",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845521",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64355",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p9#a261205p9",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.govexec.com/management/2026/12/huds-expedited-takeover-former-nsf-hq-unclear-cost-savings-gao-says/417553/",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "108565204",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195387",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "TheNextWeb=ffb45e91041258fc97b6e11d4450f66c",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.engadget.com/2331640/siri-on-screen-awareness-tool-unexpected-use/",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://electrek.co/?p=498865",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "9gD8neUEPgePQuWYi7aH8Y",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129240",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129237",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129206",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341586",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://abcnews.com/US/ice-loosened-training-standards-thousands-officers-internal-watchdog/story?id=138631497",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129213",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129211",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341514",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.examiner.net/?p=129214",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/nvidia-ceos-testimony-raises-new-timeline-questions-about-chip-diversion",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797932",
+   "firstQueuedAtMs": 1796482800000,
+   "playedAtMs": 1796482800000
+  },
+  {
+   "key": "q998046-2-story-1ur07g5",
+   "firstQueuedAtMs": 1796482816000,
+   "playedAtMs": 1796482816000
+  },
+  {
+   "key": "q998046-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796482931000,
+   "playedAtMs": 1796482931000
+  },
+  {
+   "key": "q998046-4-story-itkws8",
+   "firstQueuedAtMs": 1796482945000,
+   "playedAtMs": 1796482945000
+  },
+  {
+   "key": "q998046-5-story-jnq3wr",
+   "firstQueuedAtMs": 1796482961000,
+   "playedAtMs": 1796482961000
+  },
+  {
+   "key": "q998046-6-story-1pznl5e",
+   "firstQueuedAtMs": 1796482976000,
+   "playedAtMs": 1796482976000
+  },
+  {
+   "key": "q998046-7-story-qx171y",
+   "firstQueuedAtMs": 1796483113000,
+   "playedAtMs": 1796483113000
+  },
+  {
+   "key": "q998046-8-story-18lflx2",
+   "firstQueuedAtMs": 1796483135000,
+   "playedAtMs": 1796483135000
+  },
+  {
+   "key": "q998046-9-story-miwtmn",
+   "firstQueuedAtMs": 1796483240000,
+   "playedAtMs": 1796483240000
+  },
+  {
+   "key": "q998046-10-story-f5ydkj",
+   "firstQueuedAtMs": 1796483262000,
+   "playedAtMs": 1796483262000
+  },
+  {
+   "key": "q998046-11-story-i6v5r4",
+   "firstQueuedAtMs": 1796483377000,
+   "playedAtMs": 1796483377000
+  },
+  {
+   "key": "q998046-12-story-1xh4hol",
+   "firstQueuedAtMs": 1796483392000,
+   "playedAtMs": 1796483392000
+  },
+  {
+   "key": "q998046-13-story-wmara1",
+   "firstQueuedAtMs": 1796483409000,
+   "playedAtMs": 1796483409000
+  },
+  {
+   "key": "q998046-14-story-p2265y",
+   "firstQueuedAtMs": 1796483537000,
+   "playedAtMs": 1796483537000
+  },
+  {
+   "key": "q998046-15-story-yy9bf",
+   "firstQueuedAtMs": 1796483558000,
+   "playedAtMs": 1796483558000
+  },
+  {
+   "key": "q998046-16-story-t85p9l",
+   "firstQueuedAtMs": 1796483563000,
+   "playedAtMs": 1796483563000
+  },
+  {
+   "key": "q998046-17-story-ih4uhn",
+   "firstQueuedAtMs": 1796483683000,
+   "playedAtMs": 1796483683000
+  },
+  {
+   "key": "q998046-18-story-oarcjz",
+   "firstQueuedAtMs": 1796483691000,
+   "playedAtMs": 1796483691000
+  },
+  {
+   "key": "q998046-19-story-b3pfga",
+   "firstQueuedAtMs": 1796483709000,
+   "playedAtMs": 1796483709000
+  },
+  {
+   "key": "q998046-20-story-1jv6sqc",
+   "firstQueuedAtMs": 1796483814000,
+   "playedAtMs": 1796483814000
+  },
+  {
+   "key": "q998046-21-story-11vpzl7",
+   "firstQueuedAtMs": 1796483826000,
+   "playedAtMs": 1796483826000
+  },
+  {
+   "key": "q998046-22-story-1osx8kd",
+   "firstQueuedAtMs": 1796483841000,
+   "playedAtMs": 1796483841000
+  },
+  {
+   "key": "q998046-24-story-s4rvl8",
+   "firstQueuedAtMs": 1796483981000,
+   "playedAtMs": 1796483981000
+  },
+  {
+   "key": "q998046-25-story-q38k5j",
+   "firstQueuedAtMs": 1796484004000,
+   "playedAtMs": 1796484004000
+  },
+  {
+   "key": "q998046-26-story-8syusr",
+   "firstQueuedAtMs": 1796484023000,
+   "playedAtMs": 1796484023000
+  },
+  {
+   "key": "q998046-27-story-1jfl35w",
+   "firstQueuedAtMs": 1796484043000,
+   "playedAtMs": 1796484043000
+  },
+  {
+   "key": "q998046-28-story-8haqh5",
+   "firstQueuedAtMs": 1796484061000,
+   "playedAtMs": 1796484061000
+  },
+  {
+   "key": "q998046-29-story-16b11e1",
+   "firstQueuedAtMs": 1796484173000,
+   "playedAtMs": 1796484173000
+  },
+  {
+   "key": "q998046-30-story-1wi1jeh",
+   "firstQueuedAtMs": 1796484190000,
+   "playedAtMs": 1796484190000
+  },
+  {
+   "key": "q998046-31-story-1k3ty4t",
+   "firstQueuedAtMs": 1796484218000,
+   "playedAtMs": 1796484218000
+  },
+  {
+   "key": "q998046-32-story-57xjl8",
+   "firstQueuedAtMs": 1796484228000,
+   "playedAtMs": 1796484228000
+  },
+  {
+   "key": "q998046-33-story-1rttnx1",
+   "firstQueuedAtMs": 1796484245000,
+   "playedAtMs": 1796484245000
+  },
+  {
+   "key": "q998046-34-story-18u8web",
+   "firstQueuedAtMs": 1796484264000,
+   "playedAtMs": 1796484264000
+  },
+  {
+   "key": "q998046-35-story-dpyvqg",
+   "firstQueuedAtMs": 1796484279000,
+   "playedAtMs": 1796484279000
+  },
+  {
+   "key": "q998046-36-story-yfl61",
+   "firstQueuedAtMs": 1796484351000,
+   "playedAtMs": 1796484351000
+  },
+  {
+   "key": "q998046-37-story-163aes8",
+   "firstQueuedAtMs": 1796484450000,
+   "playedAtMs": 1796484450000
+  },
+  {
+   "key": "q998046-38-story-yz3zpt",
+   "firstQueuedAtMs": 1796484469000,
+   "playedAtMs": 1796484469000
+  },
+  {
+   "key": "q998046-39-story-1cqwall",
+   "firstQueuedAtMs": 1796484487000,
+   "playedAtMs": 1796484487000
+  },
+  {
+   "key": "q998046-40-story-fcbabt",
+   "firstQueuedAtMs": 1796484493000,
+   "playedAtMs": 1796484493000
+  },
+  {
+   "key": "q998046-41-story-d7hu0d",
+   "firstQueuedAtMs": 1796484512000,
+   "playedAtMs": 1796484512000
+  },
+  {
+   "key": "q998046-42-story-pqq83v",
+   "firstQueuedAtMs": 1796484517000,
+   "playedAtMs": 1796484517000
   }
  ]
 }
