@@ -1,7 +1,103 @@
 {
-  "generatedAt": "2026-12-04T12:43:24.383Z",
+  "generatedAt": "2026-12-05T00:43:23.460Z",
   "source": "kc-tech-radio newsletter processor",
   "items": [
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fproducts%2Fergo%2F%3Ftrk=e3fe3e52-8692-448a-9f4a-e6092b87908a%26sc_channel=display%2Bads/2/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/fQtcCs_XnwrhZxeGnzK9WGfTW_WhqxO2pWflf1wWh-Q=452",
+      "title": "TLDR AI 2026-12-04",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fproducts%2Fergo%2F%3Ftrk=e3fe3e52-8692-448a-9f4a-e6092b87908a%26sc_channel=display%2Bads/2/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/fQtcCs_XnwrhZxeGnzK9WGfTW_WhqxO2pWflf1wWh-Q=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796396145000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fhuggingface.co%2Fblog%2Fqwen4%3Futm_source=tldrai/1/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/_LblyHD0FLOx38s_5tzAiaaeE5oq56ucnPvrZlxMywQ=452",
+      "title": "Headlines & Launches",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fhuggingface.co%2Fblog%2Fqwen4%3Futm_source=tldrai/1/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/_LblyHD0FLOx38s_5tzAiaaeE5oq56ucnPvrZlxMywQ=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796396145000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftransformer-circuits.pub%2F2026%2Fpriorities-update%2Findex.html%3Futm_source=tldrai/1/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/tJsj6asuUW8G3V_Jc-Z3pdZniU2vlatnQzZufUZdt1Y=452",
+      "title": "Deep Dives & Analysis",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftransformer-circuits.pub%2F2026%2Fpriorities-update%2Findex.html%3Futm_source=tldrai/1/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/tJsj6asuUW8G3V_Jc-Z3pdZniU2vlatnQzZufUZdt1Y=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796396145000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fproducts%2Fergo%2F%3Ftrk=e3fe3e52-8692-448a-9f4a-e6092b87908a%26sc_channel=display%2Bads/6/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/uySH0GSnR97b6ipfc8lXvjrZUVxmuCoQBfOynmqMJQ4=452",
+      "title": "Engineering & Research",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fproducts%2Fergo%2F%3Ftrk=e3fe3e52-8692-448a-9f4a-e6092b87908a%26sc_channel=display%2Bads/6/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/uySH0GSnR97b6ipfc8lXvjrZUVxmuCoQBfOynmqMJQ4=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796396145000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fdeepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756%3Fst=TREZ5G%26reflink=desktopwebshare_permalink%26utm_source=tldrai/1/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/jflawyIVveRdkgnP6DG1_NT-q68LyAK1r1kLSZ3KTO0=452",
+      "title": "Miscellaneous",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.wsj.com%2Ftech%2Fai%2Fdeepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756%3Fst=TREZ5G%26reflink=desktopwebshare_permalink%26utm_source=tldrai/1/010001a2418ddb3f-f4ef288c-533c-4748-a994-c067017570d5-000000/jflawyIVveRdkgnP6DG1_NT-q68LyAK1r1kLSZ3KTO0=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796396145000
+    },
+    {
+      "id": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3p6W7kBR-y42Zj-KW4p02Fc4XjFp_W8MXxFg6vx529W6wfNWH71BvJnW75-7gQ8Rw2bsW5mBNC33CfZ-xN4tmRG9KZY9bW64hzs54HkxvhW67xmHM80_5lJM8VpvB6K36FW3SDQ7-6KpT1mW6RBZ_j7gfvXCW1C2qby3Nyf9xW4zFhYx2bFMZWW1wllkQ3Q9rc3W6lXbQT8dx2MtW37zLG08JbgxZW7M7V1s33D_zYW45BVTn5PL7-XW7byb0H3BD_bNW4qXtQC82B0qgW57KKq78rGms-f76Z-ZK04",
+      "title": "A MESSAGE FROM DEEPLEARNING.AI",
+      "link": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3p6W7kBR-y42Zj-KW4p02Fc4XjFp_W8MXxFg6vx529W6wfNWH71BvJnW75-7gQ8Rw2bsW5mBNC33CfZ-xN4tmRG9KZY9bW64hzs54HkxvhW67xmHM80_5lJM8VpvB6K36FW3SDQ7-6KpT1mW6RBZ_j7gfvXCW1C2qby3Nyf9xW4zFhYx2bFMZWW1wllkQ3Q9rc3W6lXbQT8dx2MtW37zLG08JbgxZW7M7V1s33D_zYW45BVTn5PL7-XW7byb0H3BD_bNW4qXtQC82B0qgW57KKq78rGms-f76Z-ZK04",
+      "summary": "Build an agent by wrapping an LLM with a harness. In “Agent Harness Engineering,” taught by Andrew Ng and Rohit Prsad, you’ll use a coding agent to build a file organizer, add guardrails that keep API keys away from the LLM, and give it memory of your preferences. Enroll for free",
+      "source": "The Batch",
+      "publishedAt": 1796393036000
+    },
+    {
+      "id": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yrs3qgz0W7Y8-PT6lZ3pBW4Kvv-66z9MgVN3nSLzHRfjwNW7R-Q7H62L6dNW3Q96h032dMfyW26TBMx8qVMHNW32mNP18qvX7sW7C1nH717kWRRW2th7S77dZNf5N7_rXmjVNkdxW4XJN647-pMPxW3brx0S1cjDyZW4P4CTZ8Vkr6yVVFddw6J7KjqW1MQl5K1KtrhyW845GfC4g3h30N7RXShHmd7N1W7g8Vy55Pm7BwW1bVVJs55Fq4yW6wMYqn1qZ-SFW7p3X4_3j0D05W1y_Fsv2SkQgTW1PFc822Nc6hVW98qy_z6BcDn9W34jJw65GKcc6W9jfx762nd0pHW4gyngG631YLMf8Fp62H04",
+      "title": "Astra Returns After Safety Concerns",
+      "link": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yrs3qgz0W7Y8-PT6lZ3pBW4Kvv-66z9MgVN3nSLzHRfjwNW7R-Q7H62L6dNW3Q96h032dMfyW26TBMx8qVMHNW32mNP18qvX7sW7C1nH717kWRRW2th7S77dZNf5N7_rXmjVNkdxW4XJN647-pMPxW3brx0S1cjDyZW4P4CTZ8Vkr6yVVFddw6J7KjqW1MQl5K1KtrhyW845GfC4g3h30N7RXShHmd7N1W7g8Vy55Pm7BwW1bVVJs55Fq4yW6wMYqn1qZ-SFW7p3X4_3j0D05W1y_Fsv2SkQgTW1PFc822Nc6hVW98qy_z6BcDn9W34jJw65GKcc6W9jfx762nd0pHW4gyngG631YLMf8Fp62H04",
+      "summary": "",
+      "source": "The Batch",
+      "publishedAt": 1796393036000
+    },
+    {
+      "id": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3nVW21pW0b6h3rWzW8bbVJz5M8j-kW8fD-V07LQlS7N8CxW2tDN7VvVPsfgF6FXZ55W8Z1Hxr2S0hw9W5f5DNW3FLmzjW2bn7S744pqggN467xMYPgT58W64VlyW2HXdVHW8ljqZd6Lwc2fN91xF6yCjPT0N3fKY2rGmy83W2Ydppg7LHBFgW5x0gJR8JpH0XW3sp4L098tW0VW12c07N1b29zBW859JPZ8Gc6MJW5b-Z8y7vFRYbW1TQ52R3ywR1zW4yV8C92kc0_BW6Jzyn33SLvxlf2tnTq-04",
+      "title": "Mathematical Hurdle Falls to Claude",
+      "link": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3nVW21pW0b6h3rWzW8bbVJz5M8j-kW8fD-V07LQlS7N8CxW2tDN7VvVPsfgF6FXZ55W8Z1Hxr2S0hw9W5f5DNW3FLmzjW2bn7S744pqggN467xMYPgT58W64VlyW2HXdVHW8ljqZd6Lwc2fN91xF6yCjPT0N3fKY2rGmy83W2Ydppg7LHBFgW5x0gJR8JpH0XW3sp4L098tW0VW12c07N1b29zBW859JPZ8Gc6MJW5b-Z8y7vFRYbW1TQ52R3ywR1zW4yV8C92kc0_BW6Jzyn33SLvxlf2tnTq-04",
+      "summary": "",
+      "source": "The Batch",
+      "publishedAt": 1796393036000
+    },
+    {
+      "id": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqz9cftvW69v02T6lZ3p1W2Mf61b80VKprW7-396c3Gj6pdW4p4shM7h--HdVVtlcF1vZxbqW3MwWNr3DC0mxW6C--bx49TgWTW7kvgxm792pW1W6cyfgv91Z-sTN15bHbCrn33MW5Cdpbv7W0WbGW5Q-qfK8KdlgfW8WH2-D1vRvq2W3-lFhb6pMltvVSlz1f5pmB7yW3cGSgp3CkMdgW8pnFVh2YJQy2W977d5L6krQldW8dmq_34Nk74DW8xhNC013-qbBTW0z46Sbnt_N8yrdgZ_Lx8CW4kWMzP4nShmDV1dV-R8nBSXzW708qKS7VhCWMW1bCdDJ3zs8r7W2Sd0C56n-dpFW1XBMTt1j1XrHW2KmqPy14_cr-VKYCkL2cTrYqW1S5rhN2Yzf_7W9k37NF70s5C1VY538Z1xz569W38Cytq2j2vNdW8dRNCw4Mr9_JW5SPSR03np42WW88TwG079p2m1W86cGqv3bGG1PW8wM-DS5Fq6DWW8zNvPf2nvf6gW32RlKk67K0q-N4MJ4hz7v8mnW5Pvwn156jQd6N8xPhVVfNypdN3965xcSGmPFW6KGJgn3ZDdyKW6ZSV_696YXJ8W2wGZVn30TNcPW5GbqXm46Fy9QW8nDVzk4GqnjjW3xn7cD4KtWKJW8DylyH2JW7wjW2tb9912MfwwXVP7F2z4MSC4xW836l6C3XK0X8W3LBPV62w11wPW5gy8GM4svqKkW31jM4164pMz8W5PMWj035Vw2VW3fKyyd2JWzh8W2-kWdr8tf6DLW4r6pBJ5fdT3nW2FJ_sq8m5CyvW1_n9QJ7bZ-BwW69DykK7FZvf-W3JMd9k2rcs5FW1bXLmr9fd0BFVZfLhq5SWzT_W6pv_VX34KJZGdprp1z04",
+      "title": "Learn More About AI With Data Points!",
+      "link": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqz9cftvW69v02T6lZ3p1W2Mf61b80VKprW7-396c3Gj6pdW4p4shM7h--HdVVtlcF1vZxbqW3MwWNr3DC0mxW6C--bx49TgWTW7kvgxm792pW1W6cyfgv91Z-sTN15bHbCrn33MW5Cdpbv7W0WbGW5Q-qfK8KdlgfW8WH2-D1vRvq2W3-lFhb6pMltvVSlz1f5pmB7yW3cGSgp3CkMdgW8pnFVh2YJQy2W977d5L6krQldW8dmq_34Nk74DW8xhNC013-qbBTW0z46Sbnt_N8yrdgZ_Lx8CW4kWMzP4nShmDV1dV-R8nBSXzW708qKS7VhCWMW1bCdDJ3zs8r7W2Sd0C56n-dpFW1XBMTt1j1XrHW2KmqPy14_cr-VKYCkL2cTrYqW1S5rhN2Yzf_7W9k37NF70s5C1VY538Z1xz569W38Cytq2j2vNdW8dRNCw4Mr9_JW5SPSR03np42WW88TwG079p2m1W86cGqv3bGG1PW8wM-DS5Fq6DWW8zNvPf2nvf6gW32RlKk67K0q-N4MJ4hz7v8mnW5Pvwn156jQd6N8xPhVVfNypdN3965xcSGmPFW6KGJgn3ZDdyKW6ZSV_696YXJ8W2wGZVn30TNcPW5GbqXm46Fy9QW8nDVzk4GqnjjW3xn7cD4KtWKJW8DylyH2JW7wjW2tb9912MfwwXVP7F2z4MSC4xW836l6C3XK0X8W3LBPV62w11wPW5gy8GM4svqKkW31jM4164pMz8W5PMWj035Vw2VW3fKyyd2JWzh8W2-kWdr8tf6DLW4r6pBJ5fdT3nW2FJ_sq8m5CyvW1_n9QJ7bZ-BwW69DykK7FZvf-W3JMd9k2rcs5FW1bXLmr9fd0BFVZfLhq5SWzT_W6pv_VX34KJZGdprp1z04",
+      "summary": "",
+      "source": "The Batch",
+      "publishedAt": 1796393036000
+    },
+    {
+      "id": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3m4W4ZMPkd5QvG6-W5TNThs7HHx90W2W0Pvb91M_CwW4pw9Jw6HV2fzW8CBqb93FBVw8W1Pv1NX2YYqzKW8GD1Tk87BptmW7JM56g4BpnZ6VR7zTz4VrRvGW654kL25NDT3GW71qRdv8hhRwKVgt9511sfhYrW4bLX5l3SRzH6W6N-2yc7sHGb6W98QXxQ28t8TlW7GM2gx1jZplQW8fZnyN7HxBffW7px0m93GdlJYW77cQ544_MSFZW4lDxYb690sxSW3Glh353GtZVLV8lqyM5l18ykdYcYb-04",
+      "title": "Major Flaw in Java Found Using Codex",
+      "link": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3m4W4ZMPkd5QvG6-W5TNThs7HHx90W2W0Pvb91M_CwW4pw9Jw6HV2fzW8CBqb93FBVw8W1Pv1NX2YYqzKW8GD1Tk87BptmW7JM56g4BpnZ6VR7zTz4VrRvGW654kL25NDT3GW71qRdv8hhRwKVgt9511sfhYrW4bLX5l3SRzH6W6N-2yc7sHGb6W98QXxQ28t8TlW7GM2gx1jZplQW8fZnyN7HxBffW7px0m93GdlJYW77cQ544_MSFZW4lDxYb690sxSW3Glh353GtZVLV8lqyM5l18ykdYcYb-04",
+      "summary": "",
+      "source": "The Batch",
+      "publishedAt": 1796393036000
+    },
+    {
+      "id": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3mqN8X-wq1ZFbwhW56-bVn6Hh5bCW1Tcvtf3p8dknW3RCmxX1RzYFjW3NnYnx1MCc0pW5Q3Fpp9fYlyQW2MZdBK5d-jPGV9ftlP6VQdlCVvyx_-2f5zbqW8B3Y8F8RCHdJW32VvBf1KH3p1McpWHZg_0lRW4FRCMw3LpvhcW7Mpm3B1D9gn7W1BVCQH8-k00VW2ftvDB8bQBGDW52tyXF1vYRD0W8dxz028PPKtDW73drX33wkrslW8bHd956msr-HW8kqpRT5vNbjmVdFRHC2svdGDf1JmrSg04",
+      "title": "Measuring Real Behavior in AI Videos",
+      "link": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3mqN8X-wq1ZFbwhW56-bVn6Hh5bCW1Tcvtf3p8dknW3RCmxX1RzYFjW3NnYnx1MCc0pW5Q3Fpp9fYlyQW2MZdBK5d-jPGV9ftlP6VQdlCVvyx_-2f5zbqW8B3Y8F8RCHdJW32VvBf1KH3p1McpWHZg_0lRW4FRCMw3LpvhcW7Mpm3B1D9gn7W1BVCQH8-k00VW2ftvDB8bQBGDW52tyXF1vYRD0W8dxz028PPKtDW73drX33wkrslW8bHd956msr-HW8kqpRT5vNbjmVdFRHC2svdGDf1JmrSg04",
+      "summary": "",
+      "source": "The Batch",
+      "publishedAt": 1796393036000
+    },
+    {
+      "id": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3q3N5yhsDcjqCCKVV_0R74FfHPYW18H4YR5N6hDRW7S2cYF3y1nVrW9l9YK24WlVW6W1mN1kl1Bd5fHW5cCWzR72P-9hW2NvbmN2zQGcJW6THq0m3cl35nW5jYGZp5_K9b2W3PW4h45qwd3nW8Dt-mC8bsYn2N24tZb6b_tMPW7cfcKz7DWVthVVX3xG1ZXV4JW3_9Nq76qw2QYW45Yngw6dpWgKVsF87h1b28MzN7dhCVtXKBTBW3b1dh14299LMW7xKL0f9dt3KWW5JlVfc90DL76f5BzwqW04",
+      "title": "Work With Andrew Ng",
+      "link": "https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VW_KDw2JStsHN6ChXyl-jhcwW3Jh9SL5Y7KzQN1h3yqT3qgz0W6N1vHY6lZ3q3N5yhsDcjqCCKVV_0R74FfHPYW18H4YR5N6hDRW7S2cYF3y1nVrW9l9YK24WlVW6W1mN1kl1Bd5fHW5cCWzR72P-9hW2NvbmN2zQGcJW6THq0m3cl35nW5jYGZp5_K9b2W3PW4h45qwd3nW8Dt-mC8bsYn2N24tZb6b_tMPW7cfcKz7DWVthVVX3xG1ZXV4JW3_9Nq76qw2QYW45Yngw6dpWgKVsF87h1b28MzN7dhCVtXKBTBW3b1dh14299LMW7xKL0f9dt3KWW5JlVfc90DL76f5BzwqW04",
+      "summary": "",
+      "source": "The Batch",
+      "publishedAt": 1796393036000
+    },
     {
       "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2F%3Ftrk=86473fd7-61a5-4674-b4c5-fe8c60d4941f%26sc_channel=display%2Bads/2/010001a240df9974-ac5a2bb3-298c-4d6f-a73f-7e4fff1e040f-000000/Su8kcXAsZ0CRNGGl1GIU_3z3IxEOJWCXAq4iN7XlPDg=452",
       "title": "TLDR 2026-12-04",
@@ -305,102 +401,6 @@
       "summary": "Garmin co-founder Min H. Kao sees a just-announced donation to Kansas State University Salina as an investment in the future of not just the aviation industry, but the Kansas community where he helped build a global company with 100 offices in 37 countries around the globe.",
       "source": "Startland News",
       "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOobJyGfBW5RMn9TXYBJTXl6_tlLjNcMW3FYft3Debaw551iEjUKZI-ThfYrfR2_nXrCgz7DyRaSG-pJymbJPYsulopEuVUKFqcr0RN71aNaLSuOIcfkvewD7H6_TnTjCbhaSwL4e9lPm-qCls2HJtzk=&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "title": "Kansas railroad company expands autonomous railcar deal with MTC IDEA Fund winner",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOobJyGfBW5RMn9TXYBJTXl6_tlLjNcMW3FYft3Debaw551iEjUKZI-ThfYrfR2_nXrCgz7DyRaSG-pJymbJPYsulopEuVUKFqcr0RN71aNaLSuOIcfkvewD7H6_TnTjCbhaSwL4e9lPm-qCls2HJtzk=&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "summary": "Missouri-backed TugVolt technology is headed into Texas thanks to a regional railroad company’s push to expand deployment of Intramotev’s autonomous freight railcars deeper within its network.",
-      "source": "Startland News",
-      "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOobJyGfBW5RMtDLlGmKCvyNBXkOenMJQ44tLmvXChtdb0yO9MhyHjkc0ly2vtegxYThJSday0315khvCSERMYtJ6vq322-1CkgQVs8jSdouWdlBZjoo7JmyTo5Vgn5EVlrwz4k9kcD4b5EHbNT9EjX8VB6mR_-IEncMplEimFzYH&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "title": "Startup tech that connects first responders to patient info via QR code earns backing from emergency nurses group",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOobJyGfBW5RMtDLlGmKCvyNBXkOenMJQ44tLmvXChtdb0yO9MhyHjkc0ly2vtegxYThJSday0315khvCSERMYtJ6vq322-1CkgQVs8jSdouWdlBZjoo7JmyTo5Vgn5EVlrwz4k9kcD4b5EHbNT9EjX8VB6mR_-IEncMplEimFzYH&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "summary": "One of the Top 5 finalists in the recent AltCap Your Biz pitch competition is getting a boost from a leading advocate for emergency nurses: an industry endorsement for RESCUE ID’s secure, QR code-based delivery system for quickly accessing medical details on-scene during an…",
-      "source": "Startland News",
-      "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOobJyGfBW5RM15YHY6cE9tOYU17kTqYnXkdxAlAXxawdxmdoD3ZyICn_18Kc_oMw-iJvviEkdtxxvmqm1Oj48sBfLWp4QFf7VWv9iKZmiCpUk1a6751lrdF0yUorSstewk5ElzA8SmzuI4C7gsnzJgTm3mkMBDP9Gz1U9RoLf33T&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "title": "Annoyance Economy: Business model built to prey on your lack of patience meets its match with AI agents",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOobJyGfBW5RM15YHY6cE9tOYU17kTqYnXkdxAlAXxawdxmdoD3ZyICn_18Kc_oMw-iJvviEkdtxxvmqm1Oj48sBfLWp4QFf7VWv9iKZmiCpUk1a6751lrdF0yUorSstewk5ElzA8SmzuI4C7gsnzJgTm3mkMBDP9Gz1U9RoLf33T&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "summary": "Friction doesn’t have to stop you to work, writes Ryan Wright. It only has to make leaving a little more expensive than staying, often enough and for enough people. An AI that gets through the maze more efficiently is still going through the maze — but faster.",
-      "source": "Startland News",
-      "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOj6LbE20WGxhNFggePxrxfEooYk0f3OdDjIxIbdw_iZbAcHHf6PQ4pAdsZx_bVaHSc2lBGSj7JgGV4yUaN39X7HoAsEl7eM0O11wGPjlsNn18IZ4U8oE6q-VN4y2gW-lp4hBnlZIQIaLaxUYsH5ulyM=&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "title": "‘It’s more than a dollar to us’: Soul food served by family (with a heaping side of faith)",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOj6LbE20WGxhNFggePxrxfEooYk0f3OdDjIxIbdw_iZbAcHHf6PQ4pAdsZx_bVaHSc2lBGSj7JgGV4yUaN39X7HoAsEl7eM0O11wGPjlsNn18IZ4U8oE6q-VN4y2gW-lp4hBnlZIQIaLaxUYsH5ulyM=&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "summary": "",
-      "source": "Startland News",
-      "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOj6LbE20WGxhlhgA8n4rpDH6vrHqoMaR4Ooh-AScCkfRwaL8wbtMzSywCmDOdUCYuAXEV8TLjAcZ5k-C56JGpPqygOPN5FzfCIC7WyrOoj6iyng72MsIiIdt5iMWJsL24rOOa_h9JOZsyMAeiYtjVhmp82vZF349RB1RjOdz_l-W&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "title": "One more match: Museum to preserve KC fashion designer’s World Cup tapestries",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOj6LbE20WGxhlhgA8n4rpDH6vrHqoMaR4Ooh-AScCkfRwaL8wbtMzSywCmDOdUCYuAXEV8TLjAcZ5k-C56JGpPqygOPN5FzfCIC7WyrOoj6iyng72MsIiIdt5iMWJsL24rOOa_h9JOZsyMAeiYtjVhmp82vZF349RB1RjOdz_l-W&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "summary": "",
-      "source": "Startland News",
-      "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOhYb7wCIW6IGgtW3x4zmWHT6LsJtNAZDdVYKXpUnZKQY-lQI5dOiQqNMHFEYulrw93d5xjdNGffMaAwmHAV8gB87flj9Gk5m5jM_gN0EF3MWv_diDnUXEQvjdd6FHH8USeQxJ8iKJ2YBRdSOaPpX4_Y=&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "title": "SewKC Baby! Champion maker rallies family, team of sewists to win Current collab (with no added time)",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOhYb7wCIW6IGgtW3x4zmWHT6LsJtNAZDdVYKXpUnZKQY-lQI5dOiQqNMHFEYulrw93d5xjdNGffMaAwmHAV8gB87flj9Gk5m5jM_gN0EF3MWv_diDnUXEQvjdd6FHH8USeQxJ8iKJ2YBRdSOaPpX4_Y=&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "summary": "",
-      "source": "Startland News",
-      "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOhYb7wCIW6IGM01ewIOEeovXPh46gU1wYOzS6wPI11BCVw8RNAmvnd7m1NT2UblR7sg7pP7FeIweBZVH-uBvsH0hOTzAonLG3HDkUGLkV1xtqGO1JuWN8XkTPBzizfUfP3fF75wc2XyOnbkRYNywE0-wq1EKSTgmsg==&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "title": "Village mourns early startup leaders who helped shape KC’s definition of entrepreneur",
-      "link": "https://tf8z58tab.cc.rs6.net/tn.jsp?f=0011H3D0_bIlScaes3GNeDL9VUWx8pxs0YeLf7WjLgG-GQ-TDx71GmLOhYb7wCIW6IGM01ewIOEeovXPh46gU1wYOzS6wPI11BCVw8RNAmvnd7m1NT2UblR7sg7pP7FeIweBZVH-uBvsH0hOTzAonLG3HDkUGLkV1xtqGO1JuWN8XkTPBzizfUfP3fF75wc2XyOnbkRYNywE0-wq1EKSTgmsg==&c=hntJeYOtRyEUYuDp3eDUWjjm-CabKxjyDc65w60CPX-I0JjCpuHZYw==&ch=UJ8Qrike7WR0voETJgiqF8yi6kPhx-DumgrJuwLfwOdXIW5eyjxZwA==",
-      "summary": "",
-      "source": "Startland News",
-      "publishedAt": 1796224659000
-    },
-    {
-      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fsagemaker%2Fai%2F%3Ftrk=20725020-3043-49e5-ac36-7b4f9da3e947%26sc_channel=display%2Bads/2/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/uyMVSQuPRVxkERZ2wr9GWuP0t98lpjxXwuAUdyEs7FE=452",
-      "title": "TLDR AI 2026-12-02",
-      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fsagemaker%2Fai%2F%3Ftrk=20725020-3043-49e5-ac36-7b4f9da3e947%26sc_channel=display%2Bads/2/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/uyMVSQuPRVxkERZ2wr9GWuP0t98lpjxXwuAUdyEs7FE=452",
-      "summary": "",
-      "source": "TLDR Tech",
-      "publishedAt": 1796223576000
-    },
-    {
-      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.aboutamazon.com%2Famazon-ergo%3Futm_source=tldrai/1/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/GbA0dzcO_H5ACFpkvdXYCpPjh1dMOlq90vjrjrGADcY=452",
-      "title": "Headlines & Launches",
-      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.aboutamazon.com%2Famazon-ergo%3Futm_source=tldrai/1/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/GbA0dzcO_H5ACFpkvdXYCpPjh1dMOlq90vjrjrGADcY=452",
-      "summary": "",
-      "source": "TLDR Tech",
-      "publishedAt": 1796223576000
-    },
-    {
-      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flinks.tldrnewsletter.com%2FVAWana/1/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/jBPQ7OPWq8GN_f5a0F5gnvHzjKfwd3MixXHGGF98zCo=452",
-      "title": "Deep Dives & Analysis",
-      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flinks.tldrnewsletter.com%2FVAWana/1/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/jBPQ7OPWq8GN_f5a0F5gnvHzjKfwd3MixXHGGF98zCo=452",
-      "summary": "",
-      "source": "TLDR Tech",
-      "publishedAt": 1796223576000
-    },
-    {
-      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fsagemaker%2Fai%2F%3Ftrk=20725020-3043-49e5-ac36-7b4f9da3e947%26sc_channel=display%2Bads/5/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/0MhdH4zdZ3mQKjAK7wvuISyzS2CbeQ5Da-YiGX32zxE=452",
-      "title": "Engineering & Research",
-      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Faws.amazon.com%2Fsagemaker%2Fai%2F%3Ftrk=20725020-3043-49e5-ac36-7b4f9da3e947%26sc_channel=display%2Bads/5/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/0MhdH4zdZ3mQKjAK7wvuISyzS2CbeQ5Da-YiGX32zxE=452",
-      "summary": "",
-      "source": "TLDR Tech",
-      "publishedAt": 1796223576000
-    },
-    {
-      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.aboutamazon.com%2Fnews%2Faws%2Faws-trainium3sr-ai-inference-chip%3Futm_source=tldrai/1/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/-Aiq9f5EISgc86KJpEb8FzOy-O8cn1Dv8XuSGlbL0mI=452",
-      "title": "Miscellaneous",
-      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.aboutamazon.com%2Fnews%2Faws%2Faws-trainium3sr-ai-inference-chip%3Futm_source=tldrai/1/010001a23744aa2e-e6e4bb0c-4577-4615-9472-0db694cba5f0-000000/-Aiq9f5EISgc86KJpEb8FzOy-O8cn1Dv8XuSGlbL0mI=452",
-      "summary": "",
-      "source": "TLDR Tech",
-      "publishedAt": 1796223576000
     }
   ]
 }
