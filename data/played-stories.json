@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T13:56:12.569Z",
- "lastSyncBucket": 998042,
- "lastSyncCarryInSeconds": 12.800000000001319,
+ "updatedAt": "2026-12-05T14:06:46.103Z",
+ "lastSyncBucket": 998043,
+ "lastSyncCarryInSeconds": 63.000000000001364,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -157104,6 +157104,336 @@
    "key": "q998042-40-story-vxzsh8",
    "firstQueuedAtMs": 1796477337000,
    "playedAtMs": 1796477337000
+  },
+  {
+   "key": "108563676",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.stlmag.com/?p=322707",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "27722f6a-d905-4577-bb76-da32295294c6",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/kansas-city-police-search-missing-teen/",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "74619603",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689653",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.engadget.com/2336574/samsung-galaxy-s25-possible-us-import-ban-camera-feature/",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "pC49kBNXcReQ8yfXkdzcCh",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/05/border-wall-texas-massacre-site-latinos-lynching",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://grist.org/?p=761739",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314686",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.inc.com/kimanzi-constable/berkshire-hathaway-planned-for-life-after-buffett-nvidia-faces-a-different-challenge/91447094",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.inc.com/robert-gillespie/canva-ai-assistants-mid-workflow-sales-channel/91445014",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=167637//",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6753326",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "bf6b6ba2-1309-4e89-9616-f91c69e84f4f",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://thehill.com/?p=6259408",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/forensic-science-student-obsessed-with-dexter-pleads-guilty-murdering-woman-meticulous-detail/",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "TPKS04R24U8A00",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "108565194",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.earth.com/environment/what-keeps-birds-coming-back-to-crowded-city-blocks/",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341260",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387502",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.engadget.com/2335533/how-to-access-redesigned-chatgpt-app/",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.jalopnik.com/2330994/cheaper-alternatives-to-expensive-classics/",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43713",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "TPKQJ2KGIFQ800",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "WP-MKTW-0005384677",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://www.engadget.com/2333887/ftc-investigation-walmart-united-surveillance-pricing/",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://fortune.com/?p=4657303",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "https://fortune.com/?p=4657422&showAdminBar=true",
+   "firstQueuedAtMs": 1796477400000,
+   "playedAtMs": 1796477400000
+  },
+  {
+   "key": "q998043-2-story-1ur07g5",
+   "firstQueuedAtMs": 1796477412000,
+   "playedAtMs": 1796477412000
+  },
+  {
+   "key": "q998043-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796477527000,
+   "playedAtMs": 1796477527000
+  },
+  {
+   "key": "q998043-4-story-10ht6dm",
+   "firstQueuedAtMs": 1796477541000,
+   "playedAtMs": 1796477541000
+  },
+  {
+   "key": "q998043-5-story-1qinyiy",
+   "firstQueuedAtMs": 1796477555000,
+   "playedAtMs": 1796477555000
+  },
+  {
+   "key": "q998043-6-story-3n3bfl",
+   "firstQueuedAtMs": 1796477573000,
+   "playedAtMs": 1796477573000
+  },
+  {
+   "key": "q998043-7-story-f5ydkj",
+   "firstQueuedAtMs": 1796477592000,
+   "playedAtMs": 1796477592000
+  },
+  {
+   "key": "q998043-8-story-1wph3sx",
+   "firstQueuedAtMs": 1796477707000,
+   "playedAtMs": 1796477707000
+  },
+  {
+   "key": "q998043-9-story-1eapeaw",
+   "firstQueuedAtMs": 1796477734000,
+   "playedAtMs": 1796477734000
+  },
+  {
+   "key": "q998043-10-story-wmara1",
+   "firstQueuedAtMs": 1796477761000,
+   "playedAtMs": 1796477761000
+  },
+  {
+   "key": "q998043-11-story-t85p9l",
+   "firstQueuedAtMs": 1796477889000,
+   "playedAtMs": 1796477889000
+  },
+  {
+   "key": "q998043-12-story-mc2ldu",
+   "firstQueuedAtMs": 1796478009000,
+   "playedAtMs": 1796478009000
+  },
+  {
+   "key": "q998043-13-story-b3pfga",
+   "firstQueuedAtMs": 1796478119000,
+   "playedAtMs": 1796478119000
+  },
+  {
+   "key": "q998043-14-story-htbm1k",
+   "firstQueuedAtMs": 1796478224000,
+   "playedAtMs": 1796478224000
+  },
+  {
+   "key": "q998043-15-story-1osx8kd",
+   "firstQueuedAtMs": 1796478252000,
+   "playedAtMs": 1796478252000
+  },
+  {
+   "key": "q998043-16-story-1kzjjky",
+   "firstQueuedAtMs": 1796478378000,
+   "playedAtMs": 1796478378000
+  },
+  {
+   "key": "q998043-17-story-1jl1hj0",
+   "firstQueuedAtMs": 1796478500000,
+   "playedAtMs": 1796478500000
+  },
+  {
+   "key": "q998043-19-story-1cx8ujv",
+   "firstQueuedAtMs": 1796478618000,
+   "playedAtMs": 1796478618000
+  },
+  {
+   "key": "q998043-20-story-6qwsss",
+   "firstQueuedAtMs": 1796478633000,
+   "playedAtMs": 1796478633000
+  },
+  {
+   "key": "q998043-21-story-aee3b9",
+   "firstQueuedAtMs": 1796478667000,
+   "playedAtMs": 1796478667000
+  },
+  {
+   "key": "q998043-22-story-1bkxv3b",
+   "firstQueuedAtMs": 1796478698000,
+   "playedAtMs": 1796478698000
+  },
+  {
+   "key": "q998043-23-story-smwnmh",
+   "firstQueuedAtMs": 1796478714000,
+   "playedAtMs": 1796478714000
+  },
+  {
+   "key": "q998043-24-story-ku6p1z",
+   "firstQueuedAtMs": 1796478721000,
+   "playedAtMs": 1796478721000
+  },
+  {
+   "key": "q998043-25-story-1saask5",
+   "firstQueuedAtMs": 1796478726000,
+   "playedAtMs": 1796478726000
+  },
+  {
+   "key": "q998043-26-story-rsr9d5",
+   "firstQueuedAtMs": 1796478837000,
+   "playedAtMs": 1796478837000
+  },
+  {
+   "key": "q998043-27-story-3dsm2s",
+   "firstQueuedAtMs": 1796478848000,
+   "playedAtMs": 1796478848000
+  },
+  {
+   "key": "q998043-28-story-1dbutz2",
+   "firstQueuedAtMs": 1796478861000,
+   "playedAtMs": 1796478861000
+  },
+  {
+   "key": "q998043-29-story-10l961l",
+   "firstQueuedAtMs": 1796478867000,
+   "playedAtMs": 1796478867000
+  },
+  {
+   "key": "q998043-30-story-f058s3",
+   "firstQueuedAtMs": 1796478881000,
+   "playedAtMs": 1796478881000
+  },
+  {
+   "key": "q998043-31-story-1xwi8b9",
+   "firstQueuedAtMs": 1796478994000,
+   "playedAtMs": 1796478994000
+  },
+  {
+   "key": "q998043-32-story-r8s1z7",
+   "firstQueuedAtMs": 1796479015000,
+   "playedAtMs": 1796479015000
+  },
+  {
+   "key": "q998043-33-story-1rxoljj",
+   "firstQueuedAtMs": 1796479026000,
+   "playedAtMs": 1796479026000
+  },
+  {
+   "key": "q998043-34-story-itkws8",
+   "firstQueuedAtMs": 1796479048000,
+   "playedAtMs": 1796479048000
+  },
+  {
+   "key": "q998043-35-story-1a27wqc",
+   "firstQueuedAtMs": 1796479064000,
+   "playedAtMs": 1796479064000
+  },
+  {
+   "key": "q998043-36-story-m7ze7l",
+   "firstQueuedAtMs": 1796479069000,
+   "playedAtMs": 1796479069000
+  },
+  {
+   "key": "q998043-37-story-qx171y",
+   "firstQueuedAtMs": 1796479170000,
+   "playedAtMs": 1796479170000
   }
  ]
 }
