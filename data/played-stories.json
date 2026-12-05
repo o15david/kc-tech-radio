@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T05:27:27.549Z",
- "lastSyncBucket": 998025,
- "lastSyncCarryInSeconds": 37.400000000000546,
+ "updatedAt": "2026-12-05T06:01:05.519Z",
+ "lastSyncBucket": 998027,
+ "lastSyncCarryInSeconds": 13.800000000000637,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -152119,6 +152119,306 @@
    "key": "https://hackaday.com/?p=1432302",
    "firstQueuedAtMs": 1796445000000,
    "playedAtMs": 1796445000000
+  },
+  {
+   "key": "74618265",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166359",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121628",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://bspicesim.com/",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102748",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102751",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.nextgov.com/ideas/2026/12/federal-ai-needs-audit/417576/",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.feedstuffs.com/swine/npb-selects-11-swine-health-research-projects-for-funding",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.therobotreport.com/?p=590383",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121625",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.jalopnik.com/2335727/spacious-all-weather-commuter-car-wcsyb/",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165314",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/economy-closer-to-1920s-than-we-should-be-comfortable-with-economist-warns",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6753838",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88602",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121622",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "3d30fbd2-29c4-438a-86ed-4365d577d8b9",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://electrek.co/?p=498673",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=798052",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "44fb6191-6b75-40ad-a729-eaf3d0da747f",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/economy/nvidia-misses-sec-deadline-for-quarterly-report-as-it-investigates-ceo-jensen-huangs-affairs",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1075262",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20284",
+   "firstQueuedAtMs": 1796446800000,
+   "playedAtMs": 1796446800000
+  },
+  {
+   "key": "6b3a57c8-e1c8-4b1c-9a2f-376103a69043",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133760",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121619",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "926edd82-ac44-451e-8b1c-862ea770888b",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76183",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133767",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/gold-ring-could-help-identify-mummified-body-found-trapped-glacier/",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://eos.org/?p=253273",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://thedispatch.com/?p=133796",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316381",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.constructiondive.com/news/jacobs-chief-operating-officer-mark-fallon/876460/",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/news-wrap-john-bolton-sentenced-to-6-months-for-mishandling-classified-information",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.zmescience.com/?p=316362",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://9to5toys.com/2026/12/04/todays-highlight-google-play-deals-58/",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "74618167",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552815",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/04/what-600000-or-less-gets-you-in-johnson-county-homes-listed-in-november-303318/",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195389",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845399",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/4/november/",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165298",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/health/flu-cases-surge-across-the-u-s-fueled-by-holiday-gatherings-and-shopping",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.inc.com/kit-eaton/elon-musk-says-80-percent-of-teslas-future-revenue-hinges-on-this-1-risky-bet/91447240",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.inc.com/amaya-nichole/mackenzie-scott-26-billion-dollars-giving-1-key-area-could-continue-december-2026/91446747",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "88897f0b-f2ca-4f81-adbb-985c2e5c6480",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://news.crunchbase.com/?p=94488",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/04/what-can-you-get-for-1-million-or-less-in-johnson-county-heres-what-listed-in-november-303316/",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1077763",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "14670afc-ce39-4141-88d1-166efa406c6f",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102715",
+   "firstQueuedAtMs": 1796448600000,
+   "playedAtMs": 1796448600000
   }
  ]
 }
