@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T00:06:25.416Z",
- "lastSyncBucket": 998015,
- "lastSyncCarryInSeconds": 94.40000000000009,
+ "updatedAt": "2026-12-05T01:06:29.779Z",
+ "lastSyncBucket": 998017,
+ "lastSyncCarryInSeconds": 8.800000000000182,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -149674,6 +149674,481 @@
    "key": "https://www.kshb.com/world/middle-east/the-women-who-protest-irans-regime-are-facing-a-harsh-crackdown",
    "firstQueuedAtMs": 1796427000000,
    "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/missouri-pre-filed-bill-would-require-free-meals-all-public-school-students/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715610767",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387461",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195443",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387459",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://insideclimatenews.org/?p=117033",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://news.mongabay.com/?post_type=short-article&p=338110",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387446",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715613341",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/technology/nvidia-quarterly-deadline.html",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "WP-MKTW-0005385167",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://lobste.rs/s/vie7rg",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715613221",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715592061",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "WP-MKTW-0005385360",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050757",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715612621",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://lobste.rs/s/cujf0y",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "WP-MKTW-0005384027",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138352",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715610627",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/blue-springs-family-asks-public-help-finding-their-late-mothers-sweatshirt/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050784",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "dec476a9-534d-40f0-876c-00ad0c7ca0b8",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050779",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/ozarks-outdoors-keeping-your-pets-safe-temperatures-drop-outside/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://9to5google.com/?p=742437",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "108565060",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138351",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/deaf-hard-of-hearing-children-visit-signing-santa-springfield/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.highereddive.com/news/education-department-rescinds-118-guidance-documents/876505/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715612441",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.sci.news/?p=113031",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://9to5google.com/?p=742426",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "aabb0a44-efed-45c9-a988-3cd7b83030fe",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715612022",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715612924",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715611270",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715601807",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050754",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://martincitytelegraph.com/?p=82311",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "news715611601",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/lion-king-cast-visits-lions-springfields-dickerson-park-zoo/",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/110-house-members-and-19-senators-will-not-return-to-their-seats-in-congress-next-term",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "74615622",
+   "firstQueuedAtMs": 1796428800000,
+   "playedAtMs": 1796428800000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64361",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "50704be1-715f-412b-8150-c6a2023ee21b",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://9to5google.com/?p=742458",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.inc.com/liyana-illyas/xbox-cut-hundreds-jobs-activision-betting-4-year-old-startup-revive-halo/91447232",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/rockhurst-falls-short-against-jackson-class-6-football-championship/",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387464",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715610601",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.inc.com/olivia-bria/wendys-new-merch-store-holiday-drop-customer-backlash/91447445",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6137977",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://lobste.rs/s/3uef4o",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715610424",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715610489",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138325",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715610482",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715609621",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "zdXHRJV6e2LsxtQPhfzK3i",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/iran-war/f-16-goes-down-over-strait-of-hormuz-drone-boat-helps-rescue-the-pilot",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://nautil.us/?p=1287371",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://offlaneai.com/",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715610458",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715601985",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://artificialanalysis.ai/models/minimax-m4",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "108563692",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715609219",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "21ab6ae9-7ec9-498b-94d0-e8ac17608a1c",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715609501",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715608583",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "news715609261",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "sjRYnkmEi6si2uNKQDMQiF",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/olathe-parents-react-proposed-boundary-plan-6-schools-prepare-close/",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "9a98f59c-7733-4f84-b7c9-34a64167d914",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://nautil.us/?p=1287357",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://kansasreflector.com/?p=64359",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.inc.com/bruce-crumley/gen-z-wants-more-from-employers-but-its-not-better-health-insurance-or-a-bigger-401k/91447073",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.inc.com/tobi-opeyemi-amure/credit-score-lenders-numbers-small-business-cash-flow/91447099",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1556287",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://github.com/needlestack/lest-c64",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://www.healthcaredive.com/news/most-seniors-dont-know-about-medicares-glp-1-pilot/876469/",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91834",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "nn_rno_nvidia_investigating_former_senior_level_executive_261204",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
+  },
+  {
+   "key": "https://nautil.us/?p=1287361",
+   "firstQueuedAtMs": 1796430600000,
+   "playedAtMs": 1796430600000
   }
  ]
 }
