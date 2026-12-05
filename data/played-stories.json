@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T03:06:04.472Z",
- "lastSyncBucket": 998021,
- "lastSyncCarryInSeconds": 9.600000000000364,
+ "updatedAt": "2026-12-05T04:27:31.049Z",
+ "lastSyncBucket": 998023,
+ "lastSyncCarryInSeconds": 18.000000000000455,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -151439,6 +151439,421 @@
    "key": "q998021-40-story-sw89y7",
    "firstQueuedAtMs": 1796439562000,
    "playedAtMs": 1796439562000
+  },
+  {
+   "key": "news715598261",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "TPJS2ZKK3NYF00",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "WP-MKTW-0005385549",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341414",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432403",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653379/silicon-valley-loves-corporate-merch-palantir-openai-perplexity",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653443/bill-gates-warns-ai-could-enable-a-large-scale-bioterrorism-attack",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/trump-administration/president-san-bernardino-national-forest-john-wayne-airport-santiago-p-rcna612928",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "news715598352",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://andonlabs.com/evals/mmm-bench",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "news715609842",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91647063/building-your-personal-brand-matters-more-than-ever-heres-how-to-do-it-the-smart-way",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.nextgov.com/artificial-intelligence/2026/12/patent-and-trademark-office-eyes-ai-publication-process/417585/",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://fortune.com/?p=4657989",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "nn_jki_cuba_flyover_261204",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314810",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "f05544d8-2699-43c1-b83e-64b4b8363600",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086083",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845237",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653168/theres-no-baseball-mlb-owners-players-still-getting-fans-caught-middle",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "b0377a66-ee14-4f1e-bbae-1711519022c7",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450077",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "v9e3f3ojxxTnx5qNekpD4b",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.jalopnik.com/2333000/china-tests-satellite-that-can-shoot-down-enemy-satellite/",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://www.jalopnik.com/2336815/california-first-state-change-name-on-drivers-license-online/",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=436080",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+   "firstQueuedAtMs": 1796439600000,
+   "playedAtMs": 1796439600000
+  },
+  {
+   "key": "q998022-2-story-z2atry",
+   "firstQueuedAtMs": 1796439614000,
+   "playedAtMs": 1796439614000
+  },
+  {
+   "key": "q998022-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796439629000,
+   "playedAtMs": 1796439629000
+  },
+  {
+   "key": "q998022-4-story-znbplf",
+   "firstQueuedAtMs": 1796439643000,
+   "playedAtMs": 1796439643000
+  },
+  {
+   "key": "q998022-5-story-1brrpl6",
+   "firstQueuedAtMs": 1796439657000,
+   "playedAtMs": 1796439657000
+  },
+  {
+   "key": "q998022-6-story-lt5z5m",
+   "firstQueuedAtMs": 1796439680000,
+   "playedAtMs": 1796439680000
+  },
+  {
+   "key": "q998022-7-story-15towzk",
+   "firstQueuedAtMs": 1796439776000,
+   "playedAtMs": 1796439776000
+  },
+  {
+   "key": "q998022-8-story-1xhnz4",
+   "firstQueuedAtMs": 1796439897000,
+   "playedAtMs": 1796439897000
+  },
+  {
+   "key": "q998022-9-story-1yp60tj",
+   "firstQueuedAtMs": 1796439913000,
+   "playedAtMs": 1796439913000
+  },
+  {
+   "key": "q998022-10-story-lewgua",
+   "firstQueuedAtMs": 1796440013000,
+   "playedAtMs": 1796440013000
+  },
+  {
+   "key": "q998022-11-story-mwir05",
+   "firstQueuedAtMs": 1796440034000,
+   "playedAtMs": 1796440034000
+  },
+  {
+   "key": "q998022-12-story-ptgp85",
+   "firstQueuedAtMs": 1796440152000,
+   "playedAtMs": 1796440152000
+  },
+  {
+   "key": "q998022-13-story-1pmer8j",
+   "firstQueuedAtMs": 1796440177000,
+   "playedAtMs": 1796440177000
+  },
+  {
+   "key": "q998022-14-story-hoavpj",
+   "firstQueuedAtMs": 1796440190000,
+   "playedAtMs": 1796440190000
+  },
+  {
+   "key": "q998022-15-story-jsnoez",
+   "firstQueuedAtMs": 1796440292000,
+   "playedAtMs": 1796440292000
+  },
+  {
+   "key": "q998022-16-story-1t08coz",
+   "firstQueuedAtMs": 1796440315000,
+   "playedAtMs": 1796440315000
+  },
+  {
+   "key": "q998022-17-story-1b3e7o2",
+   "firstQueuedAtMs": 1796440334000,
+   "playedAtMs": 1796440334000
+  },
+  {
+   "key": "q998022-18-story-1m1chih",
+   "firstQueuedAtMs": 1796440444000,
+   "playedAtMs": 1796440444000
+  },
+  {
+   "key": "q998022-19-story-facp1u",
+   "firstQueuedAtMs": 1796440528000,
+   "playedAtMs": 1796440528000
+  },
+  {
+   "key": "q998022-20-story-1qensuw",
+   "firstQueuedAtMs": 1796440542000,
+   "playedAtMs": 1796440542000
+  },
+  {
+   "key": "q998022-21-story-e3ceod",
+   "firstQueuedAtMs": 1796440557000,
+   "playedAtMs": 1796440557000
+  },
+  {
+   "key": "q998022-22-story-s46qcg",
+   "firstQueuedAtMs": 1796440673000,
+   "playedAtMs": 1796440673000
+  },
+  {
+   "key": "q998022-23-story-1knm7bj",
+   "firstQueuedAtMs": 1796440690000,
+   "playedAtMs": 1796440690000
+  },
+  {
+   "key": "q998022-25-story-bkt2cv",
+   "firstQueuedAtMs": 1796440811000,
+   "playedAtMs": 1796440811000
+  },
+  {
+   "key": "q998022-26-story-aakqk0",
+   "firstQueuedAtMs": 1796440916000,
+   "playedAtMs": 1796440916000
+  },
+  {
+   "key": "q998022-27-story-rlz696",
+   "firstQueuedAtMs": 1796440940000,
+   "playedAtMs": 1796440940000
+  },
+  {
+   "key": "q998022-28-story-1ualcz7",
+   "firstQueuedAtMs": 1796440956000,
+   "playedAtMs": 1796440956000
+  },
+  {
+   "key": "q998022-29-story-1x7gom7",
+   "firstQueuedAtMs": 1796441075000,
+   "playedAtMs": 1796441075000
+  },
+  {
+   "key": "q998022-30-story-1frh2ek",
+   "firstQueuedAtMs": 1796441195000,
+   "playedAtMs": 1796441195000
+  },
+  {
+   "key": "q998022-31-story-o7j3oe",
+   "firstQueuedAtMs": 1796441311000,
+   "playedAtMs": 1796441311000
+  },
+  {
+   "key": "q998022-32-story-1se748f",
+   "firstQueuedAtMs": 1796441334000,
+   "playedAtMs": 1796441334000
+  },
+  {
+   "key": "q998022-33-story-1exi0fq",
+   "firstQueuedAtMs": 1796441368000,
+   "playedAtMs": 1796441368000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/05/missouri-halts-new-imagination-library-sign-ups-after-state-funding-cut/",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552735&preview=true&preview_id=552735",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "58f78f99-ab5b-4ceb-a5a1-4bae6c2acbb5",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086024",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://fortune.com/?p=4657776",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://thehill.com/?p=6260984",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "eUYJJzry4D76hwzFjdsWYV",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://fortune.com/?p=4657835",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "TPJD6JT96OSG00",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552800&preview=true&preview_id=552800",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450121",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "53edc858-3a34-4e13-91da-a0741397e1d5",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://electrek.co/?p=498723",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314777",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "XRF3Jx7yeUDBi8FyrwnuEW",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/05/missouri-state-students-protest-against-ice-following-detention-football-player/",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "c3985215-c3a8-4f1a-a5e9-689240d807c1",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322534",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "bb4f1e28-5005-4284-b616-e7e480b11739",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102746",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121641",
+   "firstQueuedAtMs": 1796441400000,
+   "playedAtMs": 1796441400000
   }
  ]
 }
