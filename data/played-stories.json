@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T02:20:53.094Z",
- "lastSyncBucket": 998019,
- "lastSyncCarryInSeconds": 15.200000000000273,
+ "updatedAt": "2026-12-05T02:35:43.954Z",
+ "lastSyncBucket": 998020,
+ "lastSyncCarryInSeconds": 30.40000000000032,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -150714,6 +150714,341 @@
    "key": "https://www.airandspaceforces.com/?p=283860",
    "firstQueuedAtMs": 1796434200000,
    "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129753",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3239017",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "4d11d20c-77b1-4aab-87b9-dff0a887b850",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218924",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "cd16dacd-dcc4-4af4-8e20-105d588129e9",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://thehill.com/?p=6260933",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://lobste.rs/s/1xfdnt",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387475",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653388/is-jensen-gate-the-beginning-of-trumps-watergate",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "b2e40f74-38b1-4c4d-8ad8-c6496e1173f3",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p47#a261204p47",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200904",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653337/mark-cuban-speaks-out-amid-crypto-cryptocurrency-bitcoin-btc-price-crash-i-was-wrong",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "74618010",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "6dd3648b-1437-47cc-a2ed-f8278d0efe07",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://vincue.com/?p=29191",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653403/job-hopping-used-to-be-the-best-way-to-get-a-raise-now-workers-are-trying-this-instead",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/first-alert-weather-sun-returns-today-with-severe-storms-possible-saturday-night/",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "7578aec0-861f-48c1-b7dc-3b02f086d3ab",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "TPJOCVT96OSQ00",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://fortune.com/?p=4658211&showAdminBar=true",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "e005769a-edaf-40e7-a468-992c66715df0",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653221/bill-gates-wants-congress-to-give-employers-a-reason-to-keep-hiring-people",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://electrek.co/?p=498805",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653296/new-covid-variant-pj-is-spreading-ahead-of-the-holidays-heres-where-infections-are-rising",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "48182b47-0be3-448e-b87c-691a379806f9",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653173/trumps-contentious-arch-now-faces-not-one-but-two-blocks-from-federal-judges",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/05/springfield-group-collects-signatures-recall-mayor-after-flock-camera-review-vote/",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341483",
+   "firstQueuedAtMs": 1796436000000,
+   "playedAtMs": 1796436000000
+  },
+  {
+   "key": "q998020-2-story-16hxrkk",
+   "firstQueuedAtMs": 1796436014000,
+   "playedAtMs": 1796436014000
+  },
+  {
+   "key": "q998020-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796436029000,
+   "playedAtMs": 1796436029000
+  },
+  {
+   "key": "q998020-4-story-1p06iao",
+   "firstQueuedAtMs": 1796436043000,
+   "playedAtMs": 1796436043000
+  },
+  {
+   "key": "q998020-5-story-9e8t33",
+   "firstQueuedAtMs": 1796436131000,
+   "playedAtMs": 1796436131000
+  },
+  {
+   "key": "q998020-6-story-p0cg6u",
+   "firstQueuedAtMs": 1796436148000,
+   "playedAtMs": 1796436148000
+  },
+  {
+   "key": "q998020-7-story-rc5odu",
+   "firstQueuedAtMs": 1796436184000,
+   "playedAtMs": 1796436184000
+  },
+  {
+   "key": "q998020-8-story-15nk95l",
+   "firstQueuedAtMs": 1796436285000,
+   "playedAtMs": 1796436285000
+  },
+  {
+   "key": "q998020-9-story-korglb",
+   "firstQueuedAtMs": 1796436290000,
+   "playedAtMs": 1796436290000
+  },
+  {
+   "key": "q998020-10-story-150ivjb",
+   "firstQueuedAtMs": 1796436315000,
+   "playedAtMs": 1796436315000
+  },
+  {
+   "key": "q998020-11-story-mfs39g",
+   "firstQueuedAtMs": 1796436334000,
+   "playedAtMs": 1796436334000
+  },
+  {
+   "key": "q998020-12-story-1whydwi",
+   "firstQueuedAtMs": 1796436441000,
+   "playedAtMs": 1796436441000
+  },
+  {
+   "key": "q998020-13-story-iwstz7",
+   "firstQueuedAtMs": 1796436465000,
+   "playedAtMs": 1796436465000
+  },
+  {
+   "key": "q998020-14-story-i6mv1e",
+   "firstQueuedAtMs": 1796436486000,
+   "playedAtMs": 1796436486000
+  },
+  {
+   "key": "q998020-15-story-1yc0rtc",
+   "firstQueuedAtMs": 1796436579000,
+   "playedAtMs": 1796436579000
+  },
+  {
+   "key": "q998020-16-story-lsauz4",
+   "firstQueuedAtMs": 1796436599000,
+   "playedAtMs": 1796436599000
+  },
+  {
+   "key": "q998020-17-story-1hdafb2",
+   "firstQueuedAtMs": 1796436721000,
+   "playedAtMs": 1796436721000
+  },
+  {
+   "key": "q998020-18-story-w16f9",
+   "firstQueuedAtMs": 1796436750000,
+   "playedAtMs": 1796436750000
+  },
+  {
+   "key": "q998020-19-story-9q2dks",
+   "firstQueuedAtMs": 1796436771000,
+   "playedAtMs": 1796436771000
+  },
+  {
+   "key": "q998020-20-story-1yl6r2t",
+   "firstQueuedAtMs": 1796436885000,
+   "playedAtMs": 1796436885000
+  },
+  {
+   "key": "q998020-21-story-befztx",
+   "firstQueuedAtMs": 1796436999000,
+   "playedAtMs": 1796436999000
+  },
+  {
+   "key": "q998020-22-story-cbgdn3",
+   "firstQueuedAtMs": 1796437021000,
+   "playedAtMs": 1796437021000
+  },
+  {
+   "key": "q998020-23-story-dj83i",
+   "firstQueuedAtMs": 1796437056000,
+   "playedAtMs": 1796437056000
+  },
+  {
+   "key": "q998020-24-story-1t08coz",
+   "firstQueuedAtMs": 1796437107000,
+   "playedAtMs": 1796437107000
+  },
+  {
+   "key": "q998020-25-story-19ptxve",
+   "firstQueuedAtMs": 1796437126000,
+   "playedAtMs": 1796437126000
+  },
+  {
+   "key": "q998020-27-story-o2c0un",
+   "firstQueuedAtMs": 1796437161000,
+   "playedAtMs": 1796437161000
+  },
+  {
+   "key": "q998020-28-story-1lnuobc",
+   "firstQueuedAtMs": 1796437286000,
+   "playedAtMs": 1796437286000
+  },
+  {
+   "key": "q998020-29-story-uihn1l",
+   "firstQueuedAtMs": 1796437310000,
+   "playedAtMs": 1796437310000
+  },
+  {
+   "key": "q998020-30-story-1qensuw",
+   "firstQueuedAtMs": 1796437380000,
+   "playedAtMs": 1796437380000
+  },
+  {
+   "key": "q998020-31-story-sw89y7",
+   "firstQueuedAtMs": 1796437395000,
+   "playedAtMs": 1796437395000
+  },
+  {
+   "key": "q998020-32-story-1brrpl6",
+   "firstQueuedAtMs": 1796437438000,
+   "playedAtMs": 1796437438000
+  },
+  {
+   "key": "q998020-33-story-1vvijzn",
+   "firstQueuedAtMs": 1796437461000,
+   "playedAtMs": 1796437461000
+  },
+  {
+   "key": "q998020-34-story-i3ufnn",
+   "firstQueuedAtMs": 1796437478000,
+   "playedAtMs": 1796437478000
+  },
+  {
+   "key": "q998020-35-story-bkt2cv",
+   "firstQueuedAtMs": 1796437538000,
+   "playedAtMs": 1796437538000
+  },
+  {
+   "key": "q998020-36-story-ptgp85",
+   "firstQueuedAtMs": 1796437643000,
+   "playedAtMs": 1796437643000
+  },
+  {
+   "key": "q998020-37-story-16kmaw8",
+   "firstQueuedAtMs": 1796437668000,
+   "playedAtMs": 1796437668000
+  },
+  {
+   "key": "q998020-38-story-aakqk0",
+   "firstQueuedAtMs": 1796437681000,
+   "playedAtMs": 1796437681000
+  },
+  {
+   "key": "q998020-39-story-1ualcz7",
+   "firstQueuedAtMs": 1796437705000,
+   "playedAtMs": 1796437705000
   }
  ]
 }
