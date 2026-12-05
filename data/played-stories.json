@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T08:08:00.156Z",
- "lastSyncBucket": 998031,
- "lastSyncCarryInSeconds": 39.60000000000082,
+ "updatedAt": "2026-12-05T09:07:33.831Z",
+ "lastSyncBucket": 998033,
+ "lastSyncCarryInSeconds": 9.00000000000091,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -153419,6 +153419,511 @@
    "key": "q998031-41-story-1v4u5kl",
    "firstQueuedAtMs": 1796457545000,
    "playedAtMs": 1796457545000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256433",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://thehill.com/?p=6260520",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.ksn.com/sports/chiefs/ap-chiefs-win-over-the-rams-tightens-the-nfc-playoff-race-for-the-7th-playoff-spot/",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3255991",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-03/state-imposes-strong-water-restrictions-in-southwest-kansas",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.stlpr.org/government-politics-issues/2026-12-03/missouri-state-football-player-detained-by-ice",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.nbcnews.com/health/health-news/measles-cdc-alert-pregnancy-deaths-cases-us-rcna612826",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689685",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76177",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.nbcnews.com/world/lebanon/hezbollah-supporters-block-beirut-roads-tension-rises-weapons-case-rcna612889",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://lobste.rs/s/k9tob0",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "TPI224T96OSJ00",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p7#a261205p7",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://fortune.com/?p=4658040&showAdminBar=true",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://fortune.com/?p=4653846",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.thefp.com/p/ancient-wisdom-floyd-abrams-first-amendment-free-speech-trump",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://microsoft.github.io/FreeHand/",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322330",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217337",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "D6aYh5GzobuJdQU7LguxEB",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.jalopnik.com/2334304/1979-pontiac-trans-am-93000-miiles-w72-400-v8-4-speed-last-true-muscle-car/",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43663",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://kansasreflector.com/?post_type=republished&p=64280",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1555722",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://thehill.com/?p=6260419",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.twz.com/?p=6613428",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6752305",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://thehill.com/?p=6260339",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/04/ai-20-inch-ipads-with-stephen-robles-on-the-appleinsider-podcast?utm_source=rss",
+   "firstQueuedAtMs": 1796457600000,
+   "playedAtMs": 1796457600000
+  },
+  {
+   "key": "q998032-2-story-3wgkp2",
+   "firstQueuedAtMs": 1796457611000,
+   "playedAtMs": 1796457611000
+  },
+  {
+   "key": "q998032-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796457729000,
+   "playedAtMs": 1796457729000
+  },
+  {
+   "key": "q998032-4-story-p00ewj",
+   "firstQueuedAtMs": 1796457743000,
+   "playedAtMs": 1796457743000
+  },
+  {
+   "key": "q998032-5-story-1pbto43",
+   "firstQueuedAtMs": 1796457754000,
+   "playedAtMs": 1796457754000
+  },
+  {
+   "key": "q998032-6-story-1oqsco9",
+   "firstQueuedAtMs": 1796457782000,
+   "playedAtMs": 1796457782000
+  },
+  {
+   "key": "q998032-7-story-13f7kbc",
+   "firstQueuedAtMs": 1796457796000,
+   "playedAtMs": 1796457796000
+  },
+  {
+   "key": "q998032-8-story-15ngrh7",
+   "firstQueuedAtMs": 1796457829000,
+   "playedAtMs": 1796457829000
+  },
+  {
+   "key": "q998032-9-story-cjrv0n",
+   "firstQueuedAtMs": 1796457909000,
+   "playedAtMs": 1796457909000
+  },
+  {
+   "key": "q998032-10-story-kfokrm",
+   "firstQueuedAtMs": 1796457927000,
+   "playedAtMs": 1796457927000
+  },
+  {
+   "key": "q998032-11-story-4qtft7",
+   "firstQueuedAtMs": 1796458027000,
+   "playedAtMs": 1796458027000
+  },
+  {
+   "key": "q998032-12-story-x8e2sp",
+   "firstQueuedAtMs": 1796458035000,
+   "playedAtMs": 1796458035000
+  },
+  {
+   "key": "q998032-13-story-ctnn62",
+   "firstQueuedAtMs": 1796458150000,
+   "playedAtMs": 1796458150000
+  },
+  {
+   "key": "q998032-14-story-xn107k",
+   "firstQueuedAtMs": 1796458256000,
+   "playedAtMs": 1796458256000
+  },
+  {
+   "key": "q998032-15-story-ul3dkg",
+   "firstQueuedAtMs": 1796458272000,
+   "playedAtMs": 1796458272000
+  },
+  {
+   "key": "q998032-16-story-nujccw",
+   "firstQueuedAtMs": 1796458286000,
+   "playedAtMs": 1796458286000
+  },
+  {
+   "key": "q998032-17-story-1sosfit",
+   "firstQueuedAtMs": 1796458408000,
+   "playedAtMs": 1796458408000
+  },
+  {
+   "key": "q998032-18-story-tm5dbv",
+   "firstQueuedAtMs": 1796458422000,
+   "playedAtMs": 1796458422000
+  },
+  {
+   "key": "q998032-19-story-1f8gi9h",
+   "firstQueuedAtMs": 1796458472000,
+   "playedAtMs": 1796458472000
+  },
+  {
+   "key": "q998032-20-story-1n96pfq",
+   "firstQueuedAtMs": 1796458539000,
+   "playedAtMs": 1796458539000
+  },
+  {
+   "key": "q998032-21-story-b8ot19",
+   "firstQueuedAtMs": 1796458644000,
+   "playedAtMs": 1796458644000
+  },
+  {
+   "key": "q998032-22-story-1w3fhg5",
+   "firstQueuedAtMs": 1796458670000,
+   "playedAtMs": 1796458670000
+  },
+  {
+   "key": "q998032-23-story-10dqrab",
+   "firstQueuedAtMs": 1796458722000,
+   "playedAtMs": 1796458722000
+  },
+  {
+   "key": "q998032-25-story-189bb91",
+   "firstQueuedAtMs": 1796458765000,
+   "playedAtMs": 1796458765000
+  },
+  {
+   "key": "q998032-26-story-ex5pfc",
+   "firstQueuedAtMs": 1796458781000,
+   "playedAtMs": 1796458781000
+  },
+  {
+   "key": "q998032-27-story-10904j7",
+   "firstQueuedAtMs": 1796458899000,
+   "playedAtMs": 1796458899000
+  },
+  {
+   "key": "q998032-28-story-14kqb3",
+   "firstQueuedAtMs": 1796458918000,
+   "playedAtMs": 1796458918000
+  },
+  {
+   "key": "q998032-29-story-16hi14i",
+   "firstQueuedAtMs": 1796458939000,
+   "playedAtMs": 1796458939000
+  },
+  {
+   "key": "q998032-30-story-boxp3l",
+   "firstQueuedAtMs": 1796458974000,
+   "playedAtMs": 1796458974000
+  },
+  {
+   "key": "q998032-31-story-1kx1yj5",
+   "firstQueuedAtMs": 1796459002000,
+   "playedAtMs": 1796459002000
+  },
+  {
+   "key": "q998032-32-story-9benqc",
+   "firstQueuedAtMs": 1796459017000,
+   "playedAtMs": 1796459017000
+  },
+  {
+   "key": "q998032-33-story-s3luyk",
+   "firstQueuedAtMs": 1796459090000,
+   "playedAtMs": 1796459090000
+  },
+  {
+   "key": "q998032-34-story-blxta5",
+   "firstQueuedAtMs": 1796459107000,
+   "playedAtMs": 1796459107000
+  },
+  {
+   "key": "q998032-35-story-1rkf5sc",
+   "firstQueuedAtMs": 1796459136000,
+   "playedAtMs": 1796459136000
+  },
+  {
+   "key": "q998032-36-story-urtbam",
+   "firstQueuedAtMs": 1796459179000,
+   "playedAtMs": 1796459179000
+  },
+  {
+   "key": "q998032-37-story-10j3ed0",
+   "firstQueuedAtMs": 1796459289000,
+   "playedAtMs": 1796459289000
+  },
+  {
+   "key": "q998032-38-story-nrrufv",
+   "firstQueuedAtMs": 1796459307000,
+   "playedAtMs": 1796459307000
+  },
+  {
+   "key": "q998032-39-story-p3q1wb",
+   "firstQueuedAtMs": 1796459315000,
+   "playedAtMs": 1796459315000
+  },
+  {
+   "key": "q998032-40-story-zcvwck",
+   "firstQueuedAtMs": 1796459343000,
+   "playedAtMs": 1796459343000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33901",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689670",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.thefp.com/p/two-drinks-with-jeffrey-neiman",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "byXbkgukQnXztw42Q4TY6n",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=229900",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76176",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://thehill.com/?p=6260367",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.astronomy.com/?p=179837//",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://scienceblog.com/?p=606198",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "TPKCQ3T9NJLS00",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://abcnews.com/US/2nd-judge-blocks-trumps-planned-triumphal-arch-arlington/story?id=138659033",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341359",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://one.sightlinemg.com/defensenews/?p=88587",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33894",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314707",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://abcnews.com/video/138672706/",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://electrek.co/?p=498659",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43626",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.inc.com/sarah-bregel/how-warren-buffetts-first-big-bet-helped-shape-an-iconic-maryland-brand/91446634",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.earth.com/animals/how-a-tiny-water-flea-became-a-big-problem-in-lake-michigan/",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://thehill.com/?p=6259937",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://nautil.us/?p=1287351",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "1479292",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://9to5google.com/?p=742283",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://thehill.com/?p=6260138",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375/",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://news.mongabay.com/?p=337780",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/04/bh-slashes-lg-ultrafine-6k-monitor-to-129999-with-coupon?utm_source=rss",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "108564531",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://www.purdue.edu/newsroom/?p=25633",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
+  },
+  {
+   "key": "https://news.berkeley.edu/?p=143183",
+   "firstQueuedAtMs": 1796459400000,
+   "playedAtMs": 1796459400000
   }
  ]
 }
