@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T14:57:52.188Z",
- "lastSyncBucket": 998044,
- "lastSyncCarryInSeconds": 93.20000000000141,
+ "updatedAt": "2026-12-05T15:08:11.943Z",
+ "lastSyncBucket": 998045,
+ "lastSyncCarryInSeconds": 81.40000000000146,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -157709,6 +157709,336 @@
    "key": "q998044-28-story-1x1ltmv",
    "firstQueuedAtMs": 1796480935000,
    "playedAtMs": 1796480935000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166228",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://thehill.com/?p=6258667",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://arktimes.com/?p=778042",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "000001a2-4301-dd77-a5eb-c365491c0000",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/elon-musk-slams-lewis-hamilton-rcna612959",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/crime/luigi-mangione-says-hes-not-a-hero-as-attorneys-seek-25-year-prison-sentence",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://thehill.com/?p=6261194",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "d39ed046-03cb-4f5f-aabb-a45ee5c430c4",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "000001a2-3f49-d32f-a7fb-fff94cd30000",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/white-house-warily-eyes-nvidia-drama",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1049436",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/how-constructive-paranoia-turned-a-biotech-bust-into-a-137-billion-leader",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.engadget.com/2331637/tsa-digital-id-android-setup/",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "74619349",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652436/wearable-health-metrics-worth-tracking",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/03/2026/rubio-tells-european-diplomats-russia-not-serious-about-ending-war-wsj",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://dailymemphian.com/article/69186",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653336/nasdaq-nyse-stock-trading-hours-extended-to-23-hours-a-day-what-to-know",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://wreg.com/?p=3223640",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "DLhveRQ7Vb7AxiPSEQjxKn",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8414053",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://urbanmilwaukee.com/?p=1247148",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://nautil.us/?p=1287381",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://urbanmilwaukee.com/?p=1248035",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=230599",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6753466",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.govexec.com/oversight/2026/12/ice-recruit-retook-test-32-times-passing-under-loosened-training-rules-watchdog-finds-new-report/417555/",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340169",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://www.illinoistimes.com/?p=79464",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387495",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387518",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "zufBHgpuahAqg2FmhHGo6M",
+   "firstQueuedAtMs": 1796481000000,
+   "playedAtMs": 1796481000000
+  },
+  {
+   "key": "q998045-2-story-1ur07g5",
+   "firstQueuedAtMs": 1796481015000,
+   "playedAtMs": 1796481015000
+  },
+  {
+   "key": "q998045-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796481130000,
+   "playedAtMs": 1796481130000
+  },
+  {
+   "key": "q998045-4-story-187mes7",
+   "firstQueuedAtMs": 1796481144000,
+   "playedAtMs": 1796481144000
+  },
+  {
+   "key": "q998045-5-story-pmvwz9",
+   "firstQueuedAtMs": 1796481268000,
+   "playedAtMs": 1796481268000
+  },
+  {
+   "key": "q998045-6-story-icy781",
+   "firstQueuedAtMs": 1796481291000,
+   "playedAtMs": 1796481291000
+  },
+  {
+   "key": "q998045-7-story-mt1r4y",
+   "firstQueuedAtMs": 1796481407000,
+   "playedAtMs": 1796481407000
+  },
+  {
+   "key": "q998045-8-story-18lflx2",
+   "firstQueuedAtMs": 1796481422000,
+   "playedAtMs": 1796481422000
+  },
+  {
+   "key": "q998045-9-story-f5ydkj",
+   "firstQueuedAtMs": 1796481527000,
+   "playedAtMs": 1796481527000
+  },
+  {
+   "key": "q998045-10-story-to8cc1",
+   "firstQueuedAtMs": 1796481642000,
+   "playedAtMs": 1796481642000
+  },
+  {
+   "key": "q998045-11-story-wmara1",
+   "firstQueuedAtMs": 1796481663000,
+   "playedAtMs": 1796481663000
+  },
+  {
+   "key": "q998045-12-story-nny38z",
+   "firstQueuedAtMs": 1796481791000,
+   "playedAtMs": 1796481791000
+  },
+  {
+   "key": "q998045-13-story-t85p9l",
+   "firstQueuedAtMs": 1796481811000,
+   "playedAtMs": 1796481811000
+  },
+  {
+   "key": "q998045-14-story-1xvbn5m",
+   "firstQueuedAtMs": 1796481931000,
+   "playedAtMs": 1796481931000
+  },
+  {
+   "key": "q998045-15-story-sjaiwg",
+   "firstQueuedAtMs": 1796481939000,
+   "playedAtMs": 1796481939000
+  },
+  {
+   "key": "q998045-16-story-yy9bf",
+   "firstQueuedAtMs": 1796481952000,
+   "playedAtMs": 1796481952000
+  },
+  {
+   "key": "q998045-17-story-wp7pt0",
+   "firstQueuedAtMs": 1796481957000,
+   "playedAtMs": 1796481957000
+  },
+  {
+   "key": "q998045-18-story-ih4uhn",
+   "firstQueuedAtMs": 1796481983000,
+   "playedAtMs": 1796481983000
+  },
+  {
+   "key": "q998045-19-story-b3pfga",
+   "firstQueuedAtMs": 1796481991000,
+   "playedAtMs": 1796481991000
+  },
+  {
+   "key": "q998045-20-story-1xlu0ka",
+   "firstQueuedAtMs": 1796482096000,
+   "playedAtMs": 1796482096000
+  },
+  {
+   "key": "q998045-21-story-1jv6sqc",
+   "firstQueuedAtMs": 1796482121000,
+   "playedAtMs": 1796482121000
+  },
+  {
+   "key": "q998045-22-story-1x1ut6c",
+   "firstQueuedAtMs": 1796482133000,
+   "playedAtMs": 1796482133000
+  },
+  {
+   "key": "q998045-24-story-1osx8kd",
+   "firstQueuedAtMs": 1796482170000,
+   "playedAtMs": 1796482170000
+  },
+  {
+   "key": "q998045-25-story-1w7w03f",
+   "firstQueuedAtMs": 1796482296000,
+   "playedAtMs": 1796482296000
+  },
+  {
+   "key": "q998045-26-story-1a4ss1r",
+   "firstQueuedAtMs": 1796482323000,
+   "playedAtMs": 1796482323000
+  },
+  {
+   "key": "q998045-27-story-1kzjjky",
+   "firstQueuedAtMs": 1796482337000,
+   "playedAtMs": 1796482337000
+  },
+  {
+   "key": "q998045-28-story-q38k5j",
+   "firstQueuedAtMs": 1796482459000,
+   "playedAtMs": 1796482459000
+  },
+  {
+   "key": "q998045-29-story-pfczh1",
+   "firstQueuedAtMs": 1796482478000,
+   "playedAtMs": 1796482478000
+  },
+  {
+   "key": "q998045-30-story-1a0caf",
+   "firstQueuedAtMs": 1796482511000,
+   "playedAtMs": 1796482511000
+  },
+  {
+   "key": "q998045-31-story-1ec3stg",
+   "firstQueuedAtMs": 1796482532000,
+   "playedAtMs": 1796482532000
+  },
+  {
+   "key": "q998045-32-story-1jl1hj0",
+   "firstQueuedAtMs": 1796482560000,
+   "playedAtMs": 1796482560000
+  },
+  {
+   "key": "q998045-33-story-103ae5",
+   "firstQueuedAtMs": 1796482661000,
+   "playedAtMs": 1796482661000
+  },
+  {
+   "key": "q998045-34-story-mzberp",
+   "firstQueuedAtMs": 1796482670000,
+   "playedAtMs": 1796482670000
+  },
+  {
+   "key": "q998045-35-story-2lejdq",
+   "firstQueuedAtMs": 1796482697000,
+   "playedAtMs": 1796482697000
   }
  ]
 }
