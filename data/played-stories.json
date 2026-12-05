@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T02:50:32.792Z",
- "lastSyncBucket": 998020,
- "lastSyncCarryInSeconds": 30.40000000000032,
+ "updatedAt": "2026-12-05T03:06:04.472Z",
+ "lastSyncBucket": 998021,
+ "lastSyncCarryInSeconds": 9.600000000000364,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -151049,6 +151049,396 @@
    "key": "q998020-39-story-1ualcz7",
    "firstQueuedAtMs": 1796437705000,
    "playedAtMs": 1796437705000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231783",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218908",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "urn:latent-space:post:post_08a9d012-7e9c-4eae-aa3e-5804ad99c77d",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341390",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3257153",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.nbcnews.com/world/china/fire-breaks-chinese-traffic-tunnel-killing-22-rcna612932",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p49#a261204p49",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3257141",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341301",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3257125",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p48#a261204p48",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.eetimes.com/?p=101805437",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.earth.com/environment/the-ozone-hole-grew-to-more-than-twice-the-size-of-the-u-s-this-year-yet-its-still-healing/",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-security-clearance-nvidia.html",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256919",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/sponsored-place-wendys-coffee-break/",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086108",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552403&preview=true&preview_id=552403",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "c5adf7eb-9790-426e-8956-81dee23b8d25",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/sponsored-place-outdoor-home-shares-delicious-recipe-cranberry-brie-bread/",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086097",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450378",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129725",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.earth.com/lifestyle/acadia-cadillac-mountain-park-loop-road-closes-cars-december-1-snowmobiles/",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://thehill.com/?p=6260900",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256947",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "TPJL52T96OSI00",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.twz.com/?p=6613708",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256822",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple?utm_source=rss",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://electrek.co/?p=498770",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256687",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p38#a261204p38",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "260fffc4-e52d-40d3-b09f-823889ec7f8a",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p36#a261204p36",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256798",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "74618056",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "TPJI9YR24U8F00",
+   "firstQueuedAtMs": 1796437800000,
+   "playedAtMs": 1796437800000
+  },
+  {
+   "key": "q998021-2-story-mwir05",
+   "firstQueuedAtMs": 1796437812000,
+   "playedAtMs": 1796437812000
+  },
+  {
+   "key": "q998021-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796437930000,
+   "playedAtMs": 1796437930000
+  },
+  {
+   "key": "q998021-4-story-ratkj",
+   "firstQueuedAtMs": 1796437944000,
+   "playedAtMs": 1796437944000
+  },
+  {
+   "key": "q998021-5-story-iwstz7",
+   "firstQueuedAtMs": 1796437954000,
+   "playedAtMs": 1796437954000
+  },
+  {
+   "key": "q998021-6-story-ovbtf0",
+   "firstQueuedAtMs": 1796437975000,
+   "playedAtMs": 1796437975000
+  },
+  {
+   "key": "q998021-7-story-1xhnz4",
+   "firstQueuedAtMs": 1796437993000,
+   "playedAtMs": 1796437993000
+  },
+  {
+   "key": "q998021-8-story-iy6th5",
+   "firstQueuedAtMs": 1796438009000,
+   "playedAtMs": 1796438009000
+  },
+  {
+   "key": "q998021-9-story-1yjouqu",
+   "firstQueuedAtMs": 1796438132000,
+   "playedAtMs": 1796438132000
+  },
+  {
+   "key": "q998021-10-story-1vv990p",
+   "firstQueuedAtMs": 1796438165000,
+   "playedAtMs": 1796438165000
+  },
+  {
+   "key": "q998021-11-story-2fbl8c",
+   "firstQueuedAtMs": 1796438259000,
+   "playedAtMs": 1796438259000
+  },
+  {
+   "key": "q998021-12-story-hoavpj",
+   "firstQueuedAtMs": 1796438275000,
+   "playedAtMs": 1796438275000
+  },
+  {
+   "key": "q998021-13-story-13hmxy2",
+   "firstQueuedAtMs": 1796438377000,
+   "playedAtMs": 1796438377000
+  },
+  {
+   "key": "q998021-14-story-w16f9",
+   "firstQueuedAtMs": 1796438399000,
+   "playedAtMs": 1796438399000
+  },
+  {
+   "key": "q998021-15-story-1bq1q1s",
+   "firstQueuedAtMs": 1796438420000,
+   "playedAtMs": 1796438420000
+  },
+  {
+   "key": "q998021-16-story-1yc0rtc",
+   "firstQueuedAtMs": 1796438449000,
+   "playedAtMs": 1796438449000
+  },
+  {
+   "key": "q998021-17-story-2eqgmq",
+   "firstQueuedAtMs": 1796438469000,
+   "playedAtMs": 1796438469000
+  },
+  {
+   "key": "q998021-18-story-lsauz4",
+   "firstQueuedAtMs": 1796438488000,
+   "playedAtMs": 1796438488000
+  },
+  {
+   "key": "q998021-19-story-sg0xnr",
+   "firstQueuedAtMs": 1796438610000,
+   "playedAtMs": 1796438610000
+  },
+  {
+   "key": "q998021-20-story-lewgua",
+   "firstQueuedAtMs": 1796438709000,
+   "playedAtMs": 1796438709000
+  },
+  {
+   "key": "q998021-21-story-19ptxve",
+   "firstQueuedAtMs": 1796438730000,
+   "playedAtMs": 1796438730000
+  },
+  {
+   "key": "q998021-22-story-1hdafb2",
+   "firstQueuedAtMs": 1796438753000,
+   "playedAtMs": 1796438753000
+  },
+  {
+   "key": "q998021-23-story-9q2dks",
+   "firstQueuedAtMs": 1796438782000,
+   "playedAtMs": 1796438782000
+  },
+  {
+   "key": "q998021-24-story-1pmer8j",
+   "firstQueuedAtMs": 1796438896000,
+   "playedAtMs": 1796438896000
+  },
+  {
+   "key": "q998021-25-story-befztx",
+   "firstQueuedAtMs": 1796438909000,
+   "playedAtMs": 1796438909000
+  },
+  {
+   "key": "q998021-26-story-cbgdn3",
+   "firstQueuedAtMs": 1796438931000,
+   "playedAtMs": 1796438931000
+  },
+  {
+   "key": "q998021-28-story-jsnoez",
+   "firstQueuedAtMs": 1796438983000,
+   "playedAtMs": 1796438983000
+  },
+  {
+   "key": "q998021-29-story-dj83i",
+   "firstQueuedAtMs": 1796439006000,
+   "playedAtMs": 1796439006000
+  },
+  {
+   "key": "q998021-30-story-1t08coz",
+   "firstQueuedAtMs": 1796439057000,
+   "playedAtMs": 1796439057000
+  },
+  {
+   "key": "q998021-31-story-1m1chih",
+   "firstQueuedAtMs": 1796439076000,
+   "playedAtMs": 1796439076000
+  },
+  {
+   "key": "q998021-32-story-1brrpl6",
+   "firstQueuedAtMs": 1796439160000,
+   "playedAtMs": 1796439160000
+  },
+  {
+   "key": "q998021-33-story-facp1u",
+   "firstQueuedAtMs": 1796439183000,
+   "playedAtMs": 1796439183000
+  },
+  {
+   "key": "q998021-34-story-o2c0un",
+   "firstQueuedAtMs": 1796439197000,
+   "playedAtMs": 1796439197000
+  },
+  {
+   "key": "q998021-35-story-1knm7bj",
+   "firstQueuedAtMs": 1796439322000,
+   "playedAtMs": 1796439322000
+  },
+  {
+   "key": "q998021-36-story-1lnuobc",
+   "firstQueuedAtMs": 1796439428000,
+   "playedAtMs": 1796439428000
+  },
+  {
+   "key": "q998021-37-story-uihn1l",
+   "firstQueuedAtMs": 1796439452000,
+   "playedAtMs": 1796439452000
+  },
+  {
+   "key": "q998021-38-story-ptgp85",
+   "firstQueuedAtMs": 1796439522000,
+   "playedAtMs": 1796439522000
+  },
+  {
+   "key": "q998021-39-story-1qensuw",
+   "firstQueuedAtMs": 1796439547000,
+   "playedAtMs": 1796439547000
+  },
+  {
+   "key": "q998021-40-story-sw89y7",
+   "firstQueuedAtMs": 1796439562000,
+   "playedAtMs": 1796439562000
   }
  ]
 }
