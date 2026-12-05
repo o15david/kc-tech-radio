@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T14:06:46.103Z",
- "lastSyncBucket": 998043,
- "lastSyncCarryInSeconds": 63.000000000001364,
+ "updatedAt": "2026-12-05T14:31:28.844Z",
+ "lastSyncBucket": 998044,
+ "lastSyncCarryInSeconds": 93.20000000000141,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -157434,6 +157434,281 @@
    "key": "q998043-37-story-qx171y",
    "firstQueuedAtMs": 1796479170000,
    "playedAtMs": 1796479170000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/04/gender-affirming-care-debate-comes-down-who-can-sue-see-why/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "8da49bfa-e42b-4740-b1f3-a75a83f1e5df",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/remains-found-2024-identified-man-who-vanished-while-moving-out-apartment/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.earth.com/animals/kansas-4h-boy-tylosaurus-fossil-jewell-county-state-marine-fossil/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://thehill.com/?p=6261187",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "74619666",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.royalsreview.com/?p=108810",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://thehill.com/?p=6260956",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://thehill.com/?p=6258013",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/military/us-military-set-for-first-execution-in-65-years-as-fort-hood-gunman-faces-firing-squad",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "74619606",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.semafor.com/article/12/04/2026/chinese-tech-firms-pivot-to-domestic-chips-as-us-curbs-exports",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.kosu.org/u-s-news/2026-12-05/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689652",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689650",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.engadget.com/2331633/tool-know-of-local-police-uses-flock-cameras/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341116",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689646",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=339996",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.engadget.com/2331628/thermal-pads-vs-paste-comparison/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/05/macos-private-folders-tells-you-how-much-you-risk-if-you-grant-access-to-ai-apps?utm_source=rss",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.earth.com/animals/scientists-began-counting-every-insect-species-in-california-and-they-are-nowhere-near-done-as-the-count-surpasses-60000/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43724",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://urbanmilwaukee.com/?p=1244046",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "108561565",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "https://spectrum.ieee.org/robot-sounds",
+   "firstQueuedAtMs": 1796479200000,
+   "playedAtMs": 1796479200000
+  },
+  {
+   "key": "q998044-2-story-1ur07g5",
+   "firstQueuedAtMs": 1796479212000,
+   "playedAtMs": 1796479212000
+  },
+  {
+   "key": "q998044-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796479327000,
+   "playedAtMs": 1796479327000
+  },
+  {
+   "key": "q998044-4-story-6p3otj",
+   "firstQueuedAtMs": 1796479341000,
+   "playedAtMs": 1796479341000
+  },
+  {
+   "key": "q998044-5-story-htbm1k",
+   "firstQueuedAtMs": 1796479374000,
+   "playedAtMs": 1796479374000
+  },
+  {
+   "key": "q998044-6-story-18lflx2",
+   "firstQueuedAtMs": 1796479402000,
+   "playedAtMs": 1796479402000
+  },
+  {
+   "key": "q998044-7-story-103ae5",
+   "firstQueuedAtMs": 1796479507000,
+   "playedAtMs": 1796479507000
+  },
+  {
+   "key": "q998044-8-story-f5ydkj",
+   "firstQueuedAtMs": 1796479516000,
+   "playedAtMs": 1796479516000
+  },
+  {
+   "key": "q998044-9-story-nuplyx",
+   "firstQueuedAtMs": 1796479631000,
+   "playedAtMs": 1796479631000
+  },
+  {
+   "key": "q998044-10-story-wmara1",
+   "firstQueuedAtMs": 1796479660000,
+   "playedAtMs": 1796479660000
+  },
+  {
+   "key": "q998044-11-story-wsgyco",
+   "firstQueuedAtMs": 1796479788000,
+   "playedAtMs": 1796479788000
+  },
+  {
+   "key": "q998044-12-story-1u12t01",
+   "firstQueuedAtMs": 1796479796000,
+   "playedAtMs": 1796479796000
+  },
+  {
+   "key": "q998044-13-story-1hjsg0i",
+   "firstQueuedAtMs": 1796479831000,
+   "playedAtMs": 1796479831000
+  },
+  {
+   "key": "q998044-14-story-t85p9l",
+   "firstQueuedAtMs": 1796479938000,
+   "playedAtMs": 1796479938000
+  },
+  {
+   "key": "q998044-15-story-b3pfga",
+   "firstQueuedAtMs": 1796480058000,
+   "playedAtMs": 1796480058000
+  },
+  {
+   "key": "q998044-16-story-1osx8kd",
+   "firstQueuedAtMs": 1796480163000,
+   "playedAtMs": 1796480163000
+  },
+  {
+   "key": "q998044-17-story-1kzjjky",
+   "firstQueuedAtMs": 1796480289000,
+   "playedAtMs": 1796480289000
+  },
+  {
+   "key": "q998044-19-story-yy9bf",
+   "firstQueuedAtMs": 1796480426000,
+   "playedAtMs": 1796480426000
+  },
+  {
+   "key": "q998044-20-story-1jl1hj0",
+   "firstQueuedAtMs": 1796480431000,
+   "playedAtMs": 1796480431000
+  },
+  {
+   "key": "q998044-21-story-ih4uhn",
+   "firstQueuedAtMs": 1796480532000,
+   "playedAtMs": 1796480532000
+  },
+  {
+   "key": "q998044-22-story-19vfx3u",
+   "firstQueuedAtMs": 1796480540000,
+   "playedAtMs": 1796480540000
+  },
+  {
+   "key": "q998044-23-story-1jv6sqc",
+   "firstQueuedAtMs": 1796480577000,
+   "playedAtMs": 1796480577000
+  },
+  {
+   "key": "q998044-24-story-qnlh9f",
+   "firstQueuedAtMs": 1796480589000,
+   "playedAtMs": 1796480589000
+  },
+  {
+   "key": "q998044-25-story-1uy7f7z",
+   "firstQueuedAtMs": 1796480700000,
+   "playedAtMs": 1796480700000
+  },
+  {
+   "key": "q998044-26-story-1bx00qt",
+   "firstQueuedAtMs": 1796480814000,
+   "playedAtMs": 1796480814000
+  },
+  {
+   "key": "q998044-27-story-q38k5j",
+   "firstQueuedAtMs": 1796480916000,
+   "playedAtMs": 1796480916000
+  },
+  {
+   "key": "q998044-28-story-1x1ltmv",
+   "firstQueuedAtMs": 1796480935000,
+   "playedAtMs": 1796480935000
   }
  ]
 }
