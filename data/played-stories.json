@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T15:52:46.298Z",
- "lastSyncBucket": 998046,
- "lastSyncCarryInSeconds": 106.6000000000015,
+ "updatedAt": "2026-12-05T16:06:19.113Z",
+ "lastSyncBucket": 998047,
+ "lastSyncCarryInSeconds": 98.80000000000155,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -158419,6 +158419,421 @@
    "key": "q998046-42-story-pqq83v",
    "firstQueuedAtMs": 1796484517000,
    "playedAtMs": 1796484517000
+  },
+  {
+   "key": "https://michiganadvance.com/?p=116515",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "266ce49f-34d2-4aba-80a1-1da2a86cecc7",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.arrowheadpride.com/218455/in-week-12s-reacts-poll-most-chiefs-fans-predict-a-win-in-buffalo",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.engadget.com/2331655/why-important-regularly-clean-pc/",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91640652/nerds-gummy-clusters-explosive-growth-candy-ferrara-willy-wonka-nestle-super-bowl",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "74619882",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://michiganadvance.com/?p=116482",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.fastcompany.com/91644897/how-to-find-apple-iphone-duo-christmas-verizon-att-t-mobile-best-buy-walmart-ebay",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/trump-signs-order-naming-california-national-forest-after-john-wayne",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050844",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.bbc.co.uk/news/articles/cm894q94xy08o#1",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://lobste.rs/s/wqbkt0",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.engadget.com/2331648/glass-cleaner-on-solar-panels/",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43708",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "news715351440",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.butterfly.so/pond",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "108564822",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.engadget.com/2331635/what-is-power-surge-on-usb-port/",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "108549246",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://lobste.rs/s/zr7ndo",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "108564640",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.catpassword.com",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "108565184",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464657",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "108563437",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://github.com/openai/mcpfs",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://github.com/microtun/microtun-boot",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.vulncheck.com/blog/openemr-under-siege",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464619",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://github.com/jiaminres/drop-the-ffn",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.marktechpost.com/?p=84179",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464641",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "6b11c2b677e571891c6993cc",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o#0",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "108564451",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://www.nasa.gov/?p=1069907",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "https://bridgemi.com/?p=84662",
+   "firstQueuedAtMs": 1796484600000,
+   "playedAtMs": 1796484600000
+  },
+  {
+   "key": "q998047-2-story-1ur07g5",
+   "firstQueuedAtMs": 1796484615000,
+   "playedAtMs": 1796484615000
+  },
+  {
+   "key": "q998047-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796484730000,
+   "playedAtMs": 1796484730000
+  },
+  {
+   "key": "q998047-4-story-91jdkj",
+   "firstQueuedAtMs": 1796484744000,
+   "playedAtMs": 1796484744000
+  },
+  {
+   "key": "q998047-5-story-35emke",
+   "firstQueuedAtMs": 1796484757000,
+   "playedAtMs": 1796484757000
+  },
+  {
+   "key": "q998047-6-story-nny38z",
+   "firstQueuedAtMs": 1796484771000,
+   "playedAtMs": 1796484771000
+  },
+  {
+   "key": "q998047-7-story-tcyxfk",
+   "firstQueuedAtMs": 1796484791000,
+   "playedAtMs": 1796484791000
+  },
+  {
+   "key": "q998047-8-story-plvb3s",
+   "firstQueuedAtMs": 1796484805000,
+   "playedAtMs": 1796484805000
+  },
+  {
+   "key": "q998047-9-story-18lflx2",
+   "firstQueuedAtMs": 1796484819000,
+   "playedAtMs": 1796484819000
+  },
+  {
+   "key": "q998047-10-story-1mmth5e",
+   "firstQueuedAtMs": 1796484924000,
+   "playedAtMs": 1796484924000
+  },
+  {
+   "key": "q998047-11-story-xlhj49",
+   "firstQueuedAtMs": 1796484936000,
+   "playedAtMs": 1796484936000
+  },
+  {
+   "key": "q998047-12-story-1s84oho",
+   "firstQueuedAtMs": 1796484944000,
+   "playedAtMs": 1796484944000
+  },
+  {
+   "key": "q998047-13-story-cwosub",
+   "firstQueuedAtMs": 1796484962000,
+   "playedAtMs": 1796484962000
+  },
+  {
+   "key": "q998047-14-story-f5ydkj",
+   "firstQueuedAtMs": 1796484983000,
+   "playedAtMs": 1796484983000
+  },
+  {
+   "key": "q998047-15-story-wmara1",
+   "firstQueuedAtMs": 1796485098000,
+   "playedAtMs": 1796485098000
+  },
+  {
+   "key": "q998047-16-story-1xt8sgj",
+   "firstQueuedAtMs": 1796485226000,
+   "playedAtMs": 1796485226000
+  },
+  {
+   "key": "q998047-17-story-1vtnv54",
+   "firstQueuedAtMs": 1796485243000,
+   "playedAtMs": 1796485243000
+  },
+  {
+   "key": "q998047-18-story-12iotkx",
+   "firstQueuedAtMs": 1796485257000,
+   "playedAtMs": 1796485257000
+  },
+  {
+   "key": "q998047-19-story-t85p9l",
+   "firstQueuedAtMs": 1796485276000,
+   "playedAtMs": 1796485276000
+  },
+  {
+   "key": "q998047-20-story-20yvw5",
+   "firstQueuedAtMs": 1796485396000,
+   "playedAtMs": 1796485396000
+  },
+  {
+   "key": "q998047-21-story-b3pfga",
+   "firstQueuedAtMs": 1796485403000,
+   "playedAtMs": 1796485403000
+  },
+  {
+   "key": "q998047-22-story-xg7ebs",
+   "firstQueuedAtMs": 1796485508000,
+   "playedAtMs": 1796485508000
+  },
+  {
+   "key": "q998047-23-story-1osx8kd",
+   "firstQueuedAtMs": 1796485523000,
+   "playedAtMs": 1796485523000
+  },
+  {
+   "key": "q998047-24-story-19aqtgv",
+   "firstQueuedAtMs": 1796485649000,
+   "playedAtMs": 1796485649000
+  },
+  {
+   "key": "q998047-25-story-dx3asq",
+   "firstQueuedAtMs": 1796485668000,
+   "playedAtMs": 1796485668000
+  },
+  {
+   "key": "q998047-26-story-84rnro",
+   "firstQueuedAtMs": 1796485680000,
+   "playedAtMs": 1796485680000
+  },
+  {
+   "key": "q998047-27-story-6ibxjz",
+   "firstQueuedAtMs": 1796485716000,
+   "playedAtMs": 1796485716000
+  },
+  {
+   "key": "q998047-28-story-157qhsw",
+   "firstQueuedAtMs": 1796485728000,
+   "playedAtMs": 1796485728000
+  },
+  {
+   "key": "q998047-30-story-194zf9e",
+   "firstQueuedAtMs": 1796485848000,
+   "playedAtMs": 1796485848000
+  },
+  {
+   "key": "q998047-31-story-7z2572",
+   "firstQueuedAtMs": 1796485866000,
+   "playedAtMs": 1796485866000
+  },
+  {
+   "key": "q998047-32-story-1hiwwjx",
+   "firstQueuedAtMs": 1796485971000,
+   "playedAtMs": 1796485971000
+  },
+  {
+   "key": "q998047-33-story-10ll5dp",
+   "firstQueuedAtMs": 1796485982000,
+   "playedAtMs": 1796485982000
+  },
+  {
+   "key": "q998047-34-story-axacnj",
+   "firstQueuedAtMs": 1796485994000,
+   "playedAtMs": 1796485994000
+  },
+  {
+   "key": "q998047-35-story-s6q9pj",
+   "firstQueuedAtMs": 1796486014000,
+   "playedAtMs": 1796486014000
+  },
+  {
+   "key": "q998047-36-story-1cmvtr8",
+   "firstQueuedAtMs": 1796486133000,
+   "playedAtMs": 1796486133000
+  },
+  {
+   "key": "q998047-37-story-gnbxh1",
+   "firstQueuedAtMs": 1796486168000,
+   "playedAtMs": 1796486168000
+  },
+  {
+   "key": "q998047-38-story-9supgf",
+   "firstQueuedAtMs": 1796486272000,
+   "playedAtMs": 1796486272000
+  },
+  {
+   "key": "q998047-39-story-1l0csdt",
+   "firstQueuedAtMs": 1796486287000,
+   "playedAtMs": 1796486287000
   }
  ]
 }
