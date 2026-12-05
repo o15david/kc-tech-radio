@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T12:03:14.550Z",
- "lastSyncBucket": 998039,
- "lastSyncCarryInSeconds": 23.200000000001182,
+ "updatedAt": "2026-12-05T13:21:40.872Z",
+ "lastSyncBucket": 998041,
+ "lastSyncCarryInSeconds": 57.60000000000127,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -156184,6 +156184,526 @@
    "key": "q998039-45-story-1hddyfz",
    "firstQueuedAtMs": 1796471802000,
    "playedAtMs": 1796471802000
+  },
+  {
+   "key": "64ee5c41-59fe-4515-9b37-03547937438c",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.rockchalktalk.com/?p=34683",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8306685",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://reason.com/?p=8414114",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://missouriindependent.com/?p=33962",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689676",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.engadget.com/2336240/engadget-review-recap-motorola-signature-27-snap-specs-and-more/",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://fortune.com/?p=4655625",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "F8EHKyZMrF5gQfb7hLdmy3",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "108565195",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164681",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/shelly-moore-capito-trump-wind-windmills",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.earth.com/animals/as-climate-change-pushes-snow-leopards-toward-farms-community-support-helps-them-coexist-with-humans/",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p8#a261205p8",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2331017/every-car-brand-offering-station-wagons-us-buyers-for-now/",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432458",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "108562750",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.inc.com/chris-morris/6-startup-ideas-that-bring-in-revenue-month-after-month/91447164",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.inc.com/connor-jewiss/jaguar-needs-new-buyers-for-its-130500-ev-is-its-controversial-rebrand-on-track-to-pay-off/91444676",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.inc.com/moses-jeanfrancois/online-shopping-supposed-to-kill-physical-stores-retail-vacancies-tell-different-story/91442824",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.reddit.com/r/thinkpad/s/NPoyFragud",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165350",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/friedrich-merz-ashamed-antisemitism-germany",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43689",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "news715671431",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "6b11c310664440d08399c395",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43523",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2334420/countries-where-diesel-prices-are-over-10-dollars-per-gallon/",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43684",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "6b11c58359157ccad82716be",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "ywCY86BrCxH52sqSKeS2XN",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341478",
+   "firstQueuedAtMs": 1796472000000,
+   "playedAtMs": 1796472000000
+  },
+  {
+   "key": "q998040-2-story-1ur07g5",
+   "firstQueuedAtMs": 1796472016000,
+   "playedAtMs": 1796472016000
+  },
+  {
+   "key": "q998040-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796472131000,
+   "playedAtMs": 1796472131000
+  },
+  {
+   "key": "q998040-4-story-ekoxle",
+   "firstQueuedAtMs": 1796472145000,
+   "playedAtMs": 1796472145000
+  },
+  {
+   "key": "q998040-5-story-ukv4z3",
+   "firstQueuedAtMs": 1796472244000,
+   "playedAtMs": 1796472244000
+  },
+  {
+   "key": "q998040-6-story-wmara1",
+   "firstQueuedAtMs": 1796472264000,
+   "playedAtMs": 1796472264000
+  },
+  {
+   "key": "q998040-7-story-1ey3z9a",
+   "firstQueuedAtMs": 1796472392000,
+   "playedAtMs": 1796472392000
+  },
+  {
+   "key": "q998040-8-story-t85p9l",
+   "firstQueuedAtMs": 1796472405000,
+   "playedAtMs": 1796472405000
+  },
+  {
+   "key": "q998040-9-story-b3pfga",
+   "firstQueuedAtMs": 1796472525000,
+   "playedAtMs": 1796472525000
+  },
+  {
+   "key": "q998040-10-story-7plr3p",
+   "firstQueuedAtMs": 1796472630000,
+   "playedAtMs": 1796472630000
+  },
+  {
+   "key": "q998040-11-story-1osx8kd",
+   "firstQueuedAtMs": 1796472650000,
+   "playedAtMs": 1796472650000
+  },
+  {
+   "key": "q998040-12-story-1kzjjky",
+   "firstQueuedAtMs": 1796472776000,
+   "playedAtMs": 1796472776000
+  },
+  {
+   "key": "q998040-13-story-18611p9",
+   "firstQueuedAtMs": 1796472898000,
+   "playedAtMs": 1796472898000
+  },
+  {
+   "key": "q998040-14-story-1wuvxfb",
+   "firstQueuedAtMs": 1796472911000,
+   "playedAtMs": 1796472911000
+  },
+  {
+   "key": "q998040-15-story-1jl1hj0",
+   "firstQueuedAtMs": 1796472924000,
+   "playedAtMs": 1796472924000
+  },
+  {
+   "key": "q998040-16-story-1wgm2u6",
+   "firstQueuedAtMs": 1796473025000,
+   "playedAtMs": 1796473025000
+  },
+  {
+   "key": "q998040-17-story-kakcee",
+   "firstQueuedAtMs": 1796473044000,
+   "playedAtMs": 1796473044000
+  },
+  {
+   "key": "q998040-18-story-ugu82n",
+   "firstQueuedAtMs": 1796473082000,
+   "playedAtMs": 1796473082000
+  },
+  {
+   "key": "q998040-20-story-1a4ss1r",
+   "firstQueuedAtMs": 1796473220000,
+   "playedAtMs": 1796473220000
+  },
+  {
+   "key": "q998040-21-story-okph28",
+   "firstQueuedAtMs": 1796473234000,
+   "playedAtMs": 1796473234000
+  },
+  {
+   "key": "q998040-22-story-1ldlu4g",
+   "firstQueuedAtMs": 1796473245000,
+   "playedAtMs": 1796473245000
+  },
+  {
+   "key": "q998040-23-story-hlcs5n",
+   "firstQueuedAtMs": 1796473280000,
+   "playedAtMs": 1796473280000
+  },
+  {
+   "key": "q998040-24-story-uuez1c",
+   "firstQueuedAtMs": 1796473339000,
+   "playedAtMs": 1796473339000
+  },
+  {
+   "key": "q998040-25-story-10c2bwt",
+   "firstQueuedAtMs": 1796473353000,
+   "playedAtMs": 1796473353000
+  },
+  {
+   "key": "q998040-26-story-1sjdh9p",
+   "firstQueuedAtMs": 1796473368000,
+   "playedAtMs": 1796473368000
+  },
+  {
+   "key": "q998040-27-story-18u8wra",
+   "firstQueuedAtMs": 1796473381000,
+   "playedAtMs": 1796473381000
+  },
+  {
+   "key": "q998040-28-story-1u6foph",
+   "firstQueuedAtMs": 1796473400000,
+   "playedAtMs": 1796473400000
+  },
+  {
+   "key": "q998040-29-story-9tdq3m",
+   "firstQueuedAtMs": 1796473508000,
+   "playedAtMs": 1796473508000
+  },
+  {
+   "key": "q998040-30-story-12v21xg",
+   "firstQueuedAtMs": 1796473523000,
+   "playedAtMs": 1796473523000
+  },
+  {
+   "key": "q998040-31-story-fgzziz",
+   "firstQueuedAtMs": 1796473563000,
+   "playedAtMs": 1796473563000
+  },
+  {
+   "key": "q998040-32-story-1v6s84n",
+   "firstQueuedAtMs": 1796473581000,
+   "playedAtMs": 1796473581000
+  },
+  {
+   "key": "q998040-33-story-5m491v",
+   "firstQueuedAtMs": 1796473692000,
+   "playedAtMs": 1796473692000
+  },
+  {
+   "key": "q998040-34-story-1t1dghl",
+   "firstQueuedAtMs": 1796473704000,
+   "playedAtMs": 1796473704000
+  },
+  {
+   "key": "q998040-35-story-1eidhka",
+   "firstQueuedAtMs": 1796473743000,
+   "playedAtMs": 1796473743000
+  },
+  {
+   "key": "q998040-36-story-g0dghd",
+   "firstQueuedAtMs": 1796473776000,
+   "playedAtMs": 1796473776000
+  },
+  {
+   "key": "https://www.kshb.com/politics/the-president/trump-taps-mike-waltz-who-mistakenly-added-journalist-to-signal-chat-as-press-secretary",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "74619414",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689680",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689671",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:39-689408",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://reason.com/?p=8413793",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.hppr.org/hppr-news/2026-12-05/texas-supreme-court-dismisses-lawsuit-against-allen-premium-outlets-owners-over-mass-shooting",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050453",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050578",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://thehill.com/?p=6260000/",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "6b12c774717f7b716797df93",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "WP-MKTW-0005384926",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "JT3UuLKx5veUjYUgb8aCyH",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://nautil.us/?p=1287374",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=232011",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://thehill.com/?p=6259845/",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.inc.com/amaya-nichole/kroger-closing-stores-next-year-see-updated-list-2027/91446749",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.nationalhogfarmer.com/market-news/this-week-in-agribusiness-dec-5-2026",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "D2rXdAKSYQJXXLLphGU5DG",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.thedrive.com/?p=6753906",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://thehill.com/?p=6259760",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/05/margos-got-money-troubles-leads-apple-tv-nominations-for-critics-choice-awards?utm_source=rss",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086025",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=340918",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://fortune.com/?p=4657738&showAdminBar=true",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164689",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://abcnews.com/video/138668607/",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "EuoWdALVDYK6WjkN5rvuHD",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://thehill.com/?p=6258278",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
+  },
+  {
+   "key": "https://www.lpm.org/news/2026-12-05/paul-mccartney-looks-back-these-little-memories-i-do-love-them",
+   "firstQueuedAtMs": 1796473800000,
+   "playedAtMs": 1796473800000
   }
  ]
 }
