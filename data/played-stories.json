@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T11:20:31.116Z",
- "lastSyncBucket": 998037,
- "lastSyncCarryInSeconds": 11.800000000001091,
+ "updatedAt": "2026-12-05T11:45:48.612Z",
+ "lastSyncBucket": 998038,
+ "lastSyncCarryInSeconds": 103.00000000000114,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -155344,6 +155344,521 @@
    "key": "https://appleinsider.com/articles/26/12/04/quicktime-paved-the-way-for-todays-video-streaming-35-years-ago?utm_source=rss",
    "firstQueuedAtMs": 1796466600000,
    "playedAtMs": 1796466600000
+  },
+  {
+   "key": "7a94aba8-3dba-4265-a336-be0ec0069858",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52377",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://fortune.com/?p=4657660&showAdminBar=true",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133496",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://www.kosu.org/news/2026-12-05/for-some-patients-psychedelic-treatment-brings-new-troubles",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://www.thefp.com/p/enough-with-the-millennial-austen-adaptations-plus",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://kffhealthnews.org/?p=2316236&preview=true&preview_id=2316236",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52363",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://reason.com/?p=8411309",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52348",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://thehill.com/?p=6260723",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://thehill.com/?p=6260595",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52344",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "6b115e16934b4726c7bfcc83",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52338",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "54b93049-40a6-4408-b3ba-0e7ada8b1fa2",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://www.fastcompany.com/91642391/free-sleep-app",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "5pUjc6a4wsrNoyWwBjnUtb",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/warren-buffett-news-quiz-rcna612628",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341554",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52327",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "news715613571",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "6b13106c0af924a8a729f809",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://fortune.com/?p=4656862&showAdminBar=true",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://fortune.com/?p=4657370",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "f67e139f-4a4b-4ef1-85a0-7c8fa7279c20",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52329",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://fortune.com/?p=4657991",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "https://abcnews.com/video/138678863/",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "mTK9HHEuv6gdEXxtS8gA4R",
+   "firstQueuedAtMs": 1796468400000,
+   "playedAtMs": 1796468400000
+  },
+  {
+   "key": "q998038-2-story-3gj830",
+   "firstQueuedAtMs": 1796468416000,
+   "playedAtMs": 1796468416000
+  },
+  {
+   "key": "q998038-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796468446000,
+   "playedAtMs": 1796468446000
+  },
+  {
+   "key": "q998038-4-story-1x7zfwf",
+   "firstQueuedAtMs": 1796468460000,
+   "playedAtMs": 1796468460000
+  },
+  {
+   "key": "q998038-5-story-16qs4w3",
+   "firstQueuedAtMs": 1796468566000,
+   "playedAtMs": 1796468566000
+  },
+  {
+   "key": "q998038-6-story-svli3k",
+   "firstQueuedAtMs": 1796468583000,
+   "playedAtMs": 1796468583000
+  },
+  {
+   "key": "q998038-7-story-10c4pi4",
+   "firstQueuedAtMs": 1796468602000,
+   "playedAtMs": 1796468602000
+  },
+  {
+   "key": "q998038-8-story-1ysoxxm",
+   "firstQueuedAtMs": 1796468618000,
+   "playedAtMs": 1796468618000
+  },
+  {
+   "key": "q998038-9-story-1uryc3o",
+   "firstQueuedAtMs": 1796468630000,
+   "playedAtMs": 1796468630000
+  },
+  {
+   "key": "q998038-10-story-1snwdx8",
+   "firstQueuedAtMs": 1796468649000,
+   "playedAtMs": 1796468649000
+  },
+  {
+   "key": "q998038-11-story-7d2odt",
+   "firstQueuedAtMs": 1796468668000,
+   "playedAtMs": 1796468668000
+  },
+  {
+   "key": "q998038-12-story-p33yr6",
+   "firstQueuedAtMs": 1796468681000,
+   "playedAtMs": 1796468681000
+  },
+  {
+   "key": "q998038-13-story-iripd2",
+   "firstQueuedAtMs": 1796468701000,
+   "playedAtMs": 1796468701000
+  },
+  {
+   "key": "q998038-14-story-puzu6p",
+   "firstQueuedAtMs": 1796468724000,
+   "playedAtMs": 1796468724000
+  },
+  {
+   "key": "q998038-15-story-409500",
+   "firstQueuedAtMs": 1796468729000,
+   "playedAtMs": 1796468729000
+  },
+  {
+   "key": "q998038-16-story-jnvqr",
+   "firstQueuedAtMs": 1796468747000,
+   "playedAtMs": 1796468747000
+  },
+  {
+   "key": "q998038-17-story-1t5nepc",
+   "firstQueuedAtMs": 1796468762000,
+   "playedAtMs": 1796468762000
+  },
+  {
+   "key": "q998038-18-story-gou9x7",
+   "firstQueuedAtMs": 1796468767000,
+   "playedAtMs": 1796468767000
+  },
+  {
+   "key": "q998038-19-story-tkn31",
+   "firstQueuedAtMs": 1796468790000,
+   "playedAtMs": 1796468790000
+  },
+  {
+   "key": "q998038-20-story-13y3js2",
+   "firstQueuedAtMs": 1796468809000,
+   "playedAtMs": 1796468809000
+  },
+  {
+   "key": "q998038-21-story-ognst0",
+   "firstQueuedAtMs": 1796468814000,
+   "playedAtMs": 1796468814000
+  },
+  {
+   "key": "q998038-22-story-10bnxmy",
+   "firstQueuedAtMs": 1796468819000,
+   "playedAtMs": 1796468819000
+  },
+  {
+   "key": "q998038-23-story-1pjkxwu",
+   "firstQueuedAtMs": 1796468824000,
+   "playedAtMs": 1796468824000
+  },
+  {
+   "key": "q998038-24-story-e5sj6s",
+   "firstQueuedAtMs": 1796468829000,
+   "playedAtMs": 1796468829000
+  },
+  {
+   "key": "q998038-25-story-1pqxir0",
+   "firstQueuedAtMs": 1796468834000,
+   "playedAtMs": 1796468834000
+  },
+  {
+   "key": "q998038-26-story-thtm5k",
+   "firstQueuedAtMs": 1796468841000,
+   "playedAtMs": 1796468841000
+  },
+  {
+   "key": "q998038-27-story-1yyzhhw",
+   "firstQueuedAtMs": 1796468848000,
+   "playedAtMs": 1796468848000
+  },
+  {
+   "key": "q998038-28-story-jm2eem",
+   "firstQueuedAtMs": 1796468854000,
+   "playedAtMs": 1796468854000
+  },
+  {
+   "key": "q998038-29-story-1s8tuo",
+   "firstQueuedAtMs": 1796468859000,
+   "playedAtMs": 1796468859000
+  },
+  {
+   "key": "q998038-30-story-102t495",
+   "firstQueuedAtMs": 1796468874000,
+   "playedAtMs": 1796468874000
+  },
+  {
+   "key": "q998038-31-story-z0yvdu",
+   "firstQueuedAtMs": 1796468974000,
+   "playedAtMs": 1796468974000
+  },
+  {
+   "key": "q998038-32-story-1fwv0mi",
+   "firstQueuedAtMs": 1796468988000,
+   "playedAtMs": 1796468988000
+  },
+  {
+   "key": "q998038-33-story-ru17m8",
+   "firstQueuedAtMs": 1796469014000,
+   "playedAtMs": 1796469014000
+  },
+  {
+   "key": "q998038-34-story-1kd0qpv",
+   "firstQueuedAtMs": 1796469072000,
+   "playedAtMs": 1796469072000
+  },
+  {
+   "key": "q998038-35-story-sxk27y",
+   "firstQueuedAtMs": 1796469090000,
+   "playedAtMs": 1796469090000
+  },
+  {
+   "key": "q998038-36-story-akqqvd",
+   "firstQueuedAtMs": 1796469190000,
+   "playedAtMs": 1796469190000
+  },
+  {
+   "key": "q998038-37-story-z0dl4q",
+   "firstQueuedAtMs": 1796469209000,
+   "playedAtMs": 1796469209000
+  },
+  {
+   "key": "q998038-38-story-si1gik",
+   "firstQueuedAtMs": 1796469223000,
+   "playedAtMs": 1796469223000
+  },
+  {
+   "key": "q998038-39-story-17hlpyh",
+   "firstQueuedAtMs": 1796469228000,
+   "playedAtMs": 1796469228000
+  },
+  {
+   "key": "q998038-40-story-3f2c85",
+   "firstQueuedAtMs": 1796469243000,
+   "playedAtMs": 1796469243000
+  },
+  {
+   "key": "q998038-41-story-75c4bj",
+   "firstQueuedAtMs": 1796469259000,
+   "playedAtMs": 1796469259000
+  },
+  {
+   "key": "q998038-42-story-1jgkv06",
+   "firstQueuedAtMs": 1796469273000,
+   "playedAtMs": 1796469273000
+  },
+  {
+   "key": "q998038-43-story-14f20y8",
+   "firstQueuedAtMs": 1796469289000,
+   "playedAtMs": 1796469289000
+  },
+  {
+   "key": "q998038-44-story-8cusy8",
+   "firstQueuedAtMs": 1796469315000,
+   "playedAtMs": 1796469315000
+  },
+  {
+   "key": "q998038-45-story-12n9jc1",
+   "firstQueuedAtMs": 1796469432000,
+   "playedAtMs": 1796469432000
+  },
+  {
+   "key": "q998038-46-story-1wjf2vq",
+   "firstQueuedAtMs": 1796469444000,
+   "playedAtMs": 1796469444000
+  },
+  {
+   "key": "q998038-47-story-9gskcj",
+   "firstQueuedAtMs": 1796469457000,
+   "playedAtMs": 1796469457000
+  },
+  {
+   "key": "q998038-48-story-yw7qar",
+   "firstQueuedAtMs": 1796469473000,
+   "playedAtMs": 1796469473000
+  },
+  {
+   "key": "q998038-49-story-1fd78c5",
+   "firstQueuedAtMs": 1796469486000,
+   "playedAtMs": 1796469486000
+  },
+  {
+   "key": "q998038-50-story-a039du",
+   "firstQueuedAtMs": 1796469501000,
+   "playedAtMs": 1796469501000
+  },
+  {
+   "key": "q998038-51-story-1fs8ah8",
+   "firstQueuedAtMs": 1796469531000,
+   "playedAtMs": 1796469531000
+  },
+  {
+   "key": "q998038-52-story-3uwgvt",
+   "firstQueuedAtMs": 1796469546000,
+   "playedAtMs": 1796469546000
+  },
+  {
+   "key": "q998038-54-story-h7xkym",
+   "firstQueuedAtMs": 1796469682000,
+   "playedAtMs": 1796469682000
+  },
+  {
+   "key": "q998038-55-story-1t5m5il",
+   "firstQueuedAtMs": 1796469698000,
+   "playedAtMs": 1796469698000
+  },
+  {
+   "key": "q998038-56-story-zjxl6z",
+   "firstQueuedAtMs": 1796469718000,
+   "playedAtMs": 1796469718000
+  },
+  {
+   "key": "q998038-57-story-4hfrae",
+   "firstQueuedAtMs": 1796469732000,
+   "playedAtMs": 1796469732000
+  },
+  {
+   "key": "q998038-58-story-1777idv",
+   "firstQueuedAtMs": 1796469748000,
+   "playedAtMs": 1796469748000
+  },
+  {
+   "key": "q998038-59-story-jav2b8",
+   "firstQueuedAtMs": 1796469774000,
+   "playedAtMs": 1796469774000
+  },
+  {
+   "key": "q998038-60-story-4gyu2",
+   "firstQueuedAtMs": 1796469797000,
+   "playedAtMs": 1796469797000
+  },
+  {
+   "key": "q998038-61-story-c6l0n3",
+   "firstQueuedAtMs": 1796469813000,
+   "playedAtMs": 1796469813000
+  },
+  {
+   "key": "q998038-62-story-56vtd5",
+   "firstQueuedAtMs": 1796469841000,
+   "playedAtMs": 1796469841000
+  },
+  {
+   "key": "q998038-63-story-12k6qpm",
+   "firstQueuedAtMs": 1796469946000,
+   "playedAtMs": 1796469946000
+  },
+  {
+   "key": "q998038-64-story-tz0gb8",
+   "firstQueuedAtMs": 1796469997000,
+   "playedAtMs": 1796469997000
+  },
+  {
+   "key": "q998038-65-story-13mrsnp",
+   "firstQueuedAtMs": 1796470014000,
+   "playedAtMs": 1796470014000
+  },
+  {
+   "key": "q998038-66-story-a4mzha",
+   "firstQueuedAtMs": 1796470027000,
+   "playedAtMs": 1796470027000
+  },
+  {
+   "key": "q998038-67-story-1pkr0ay",
+   "firstQueuedAtMs": 1796470048000,
+   "playedAtMs": 1796470048000
+  },
+  {
+   "key": "q998038-68-story-pjz6gk",
+   "firstQueuedAtMs": 1796470093000,
+   "playedAtMs": 1796470093000
+  },
+  {
+   "key": "q998038-69-story-175ujfb",
+   "firstQueuedAtMs": 1796470110000,
+   "playedAtMs": 1796470110000
+  },
+  {
+   "key": "q998038-70-story-1fz8ohy",
+   "firstQueuedAtMs": 1796470122000,
+   "playedAtMs": 1796470122000
+  },
+  {
+   "key": "q998038-71-story-1vf1b11",
+   "firstQueuedAtMs": 1796470143000,
+   "playedAtMs": 1796470143000
+  },
+  {
+   "key": "q998038-72-story-11bm6gk",
+   "firstQueuedAtMs": 1796470157000,
+   "playedAtMs": 1796470157000
+  },
+  {
+   "key": "q998038-73-story-ekdjf4",
+   "firstQueuedAtMs": 1796470170000,
+   "playedAtMs": 1796470170000
+  },
+  {
+   "key": "q998038-74-story-hdk1xx",
+   "firstQueuedAtMs": 1796470186000,
+   "playedAtMs": 1796470186000
   }
  ]
 }
