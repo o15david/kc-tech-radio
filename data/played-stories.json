@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T06:01:05.519Z",
- "lastSyncBucket": 998027,
- "lastSyncCarryInSeconds": 13.800000000000637,
+ "updatedAt": "2026-12-05T07:30:03.245Z",
+ "lastSyncBucket": 998030,
+ "lastSyncCarryInSeconds": 47.40000000000077,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -152419,6 +152419,621 @@
    "key": "https://breakingdefense.com/?p=102715",
    "firstQueuedAtMs": 1796448600000,
    "playedAtMs": 1796448600000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/why-the-u-s-wants-to-keep-advanced-ai-chips-out-of-chinas-hands",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3257286",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3257268",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3257239",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.earth.com/animals/opossums-do-not-eat-thousands-of-ticks-myth-illinois-stomach-study/",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.rockmnation.com/?p=166352",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p2#a261205p2",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://johnsoncountypost.com/2026/12/04/these-were-the-most-expensive-homes-listed-last-month-in-de-soto-303312/",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p1#a261205p1",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432422",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "108561690",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "108562261",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.triplebit.org/blog/pqc-2026-caddy/",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=322480",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-the-reaction-to-huangs-capitol-hill-testimony",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.nextgov.com/cybersecurity/2026/12/fbi-cyber-chief-wants-companies-prepare-now-quantum-resistant-encryption/417575/",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314728",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/hallmark-stars-rehearse-saturday-events-hallmark-christmas-experience-kansas-city/",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://themaneater.com/?p=138273",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.inc.com/annabel-burba/skims-new-advent-calendar-takes-aim-at-backlash/91447183",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://retractionwatch.com/?p=136886",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445791",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/ava-duvernay-explores-the-history-and-meaning-of-the-14th-amendment-in-new-film",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445794",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "https://electrek.co/?p=498631",
+   "firstQueuedAtMs": 1796450400000,
+   "playedAtMs": 1796450400000
+  },
+  {
+   "key": "q998028-2-story-hivk3q",
+   "firstQueuedAtMs": 1796450414000,
+   "playedAtMs": 1796450414000
+  },
+  {
+   "key": "q998028-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796450429000,
+   "playedAtMs": 1796450429000
+  },
+  {
+   "key": "q998028-4-story-ee7wdo",
+   "firstQueuedAtMs": 1796450443000,
+   "playedAtMs": 1796450443000
+  },
+  {
+   "key": "q998028-5-story-163yy5",
+   "firstQueuedAtMs": 1796450464000,
+   "playedAtMs": 1796450464000
+  },
+  {
+   "key": "q998028-6-story-1ggu86r",
+   "firstQueuedAtMs": 1796450495000,
+   "playedAtMs": 1796450495000
+  },
+  {
+   "key": "q998028-7-story-1te9q2p",
+   "firstQueuedAtMs": 1796450592000,
+   "playedAtMs": 1796450592000
+  },
+  {
+   "key": "q998028-8-story-1hat19o",
+   "firstQueuedAtMs": 1796450711000,
+   "playedAtMs": 1796450711000
+  },
+  {
+   "key": "q998028-9-story-1nx6l6e",
+   "firstQueuedAtMs": 1796450799000,
+   "playedAtMs": 1796450799000
+  },
+  {
+   "key": "q998028-10-story-1srqk4f",
+   "firstQueuedAtMs": 1796450897000,
+   "playedAtMs": 1796450897000
+  },
+  {
+   "key": "q998028-11-story-ltcad4",
+   "firstQueuedAtMs": 1796450913000,
+   "playedAtMs": 1796450913000
+  },
+  {
+   "key": "q998028-12-story-1o0d5iq",
+   "firstQueuedAtMs": 1796451033000,
+   "playedAtMs": 1796451033000
+  },
+  {
+   "key": "q998028-13-story-19p48r1",
+   "firstQueuedAtMs": 1796451141000,
+   "playedAtMs": 1796451141000
+  },
+  {
+   "key": "q998028-14-story-iy6th5",
+   "firstQueuedAtMs": 1796451167000,
+   "playedAtMs": 1796451167000
+  },
+  {
+   "key": "q998028-15-story-doxxk3",
+   "firstQueuedAtMs": 1796451290000,
+   "playedAtMs": 1796451290000
+  },
+  {
+   "key": "q998028-16-story-1hus8nm",
+   "firstQueuedAtMs": 1796451408000,
+   "playedAtMs": 1796451408000
+  },
+  {
+   "key": "q998028-17-story-1luyr36",
+   "firstQueuedAtMs": 1796451500000,
+   "playedAtMs": 1796451500000
+  },
+  {
+   "key": "q998028-18-story-1bm68z5",
+   "firstQueuedAtMs": 1796451517000,
+   "playedAtMs": 1796451517000
+  },
+  {
+   "key": "q998028-20-story-1ixh1eq",
+   "firstQueuedAtMs": 1796451632000,
+   "playedAtMs": 1796451632000
+  },
+  {
+   "key": "q998028-21-story-1p0398p",
+   "firstQueuedAtMs": 1796451663000,
+   "playedAtMs": 1796451663000
+  },
+  {
+   "key": "q998028-22-story-ignyea",
+   "firstQueuedAtMs": 1796451683000,
+   "playedAtMs": 1796451683000
+  },
+  {
+   "key": "q998028-23-story-hxq6lg",
+   "firstQueuedAtMs": 1796451802000,
+   "playedAtMs": 1796451802000
+  },
+  {
+   "key": "q998028-24-story-rvn6iy",
+   "firstQueuedAtMs": 1796451828000,
+   "playedAtMs": 1796451828000
+  },
+  {
+   "key": "q998028-25-story-d37ti8",
+   "firstQueuedAtMs": 1796451843000,
+   "playedAtMs": 1796451843000
+  },
+  {
+   "key": "q998028-26-story-1ksn276",
+   "firstQueuedAtMs": 1796451862000,
+   "playedAtMs": 1796451862000
+  },
+  {
+   "key": "q998028-27-story-sg0xnr",
+   "firstQueuedAtMs": 1796451963000,
+   "playedAtMs": 1796451963000
+  },
+  {
+   "key": "q998028-28-story-1blh5ud",
+   "firstQueuedAtMs": 1796452062000,
+   "playedAtMs": 1796452062000
+  },
+  {
+   "key": "q998028-29-story-tu6iwq",
+   "firstQueuedAtMs": 1796452141000,
+   "playedAtMs": 1796452141000
+  },
+  {
+   "key": "c32b6ad4-631b-43f8-875a-8b488c3c28f8",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "7787ba60-3322-4e58-94b9-ff4bd0ad3967",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/couple-arrested-after-neighbors-call-deputies-about-child-locked-out-freezing-weather/",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.thefp.com/p/warren-buffett-knew-who-to-trust",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76180",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "45c6688b-78f0-4b6d-b741-b08d1f764e2f",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p4#a261205p4",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256792",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p3#a261205p3",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/show/hoon-lee-and-amna-nawaz-discuss-representation-in-hollywood-on-settle-in",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.defenseone.com/threats/2026/12/fbi-cyber-chief-quantum-resistant-encryption/417579/",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.earth.com/animals/what-extinct-mammals-can-tell-us-about-the-risks-of-animal-migration/",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200574",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464313",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "urn:latent-space:post:pod_ep_01a2423f-00a7-7042-b956-6713ad184f55",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "9cd5590d-0e43-4606-a3f1-2c6776f5f089",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://vincue.com/?p=29189",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://themaneater.com/?p=138254",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.earth.com/climate/washington-2026-water-year-second-warmest-24-gauges-record-low-flows/",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.satellitetoday.com/?p=445796",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://thehill.com/?p=6260696",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=170233",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165297",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "vUDbJSyCL78LpMb2mRKhV5",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133812",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.govexec.com/workforce/2026/12/trump-could-get-power-remove-arbitrators-handling-federal-worker-grievances/417583/",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "https://www.nasa.gov/stmd-flight-opportunities/transitions-of-flight-tested-technologies/flight-tested-technologies-support-moon/",
+   "firstQueuedAtMs": 1796452200000,
+   "playedAtMs": 1796452200000
+  },
+  {
+   "key": "bef6f944-5fdc-4315-8e3d-72de134ae10b",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://abcnews.com/US/wireStory/top-rubio-aide-latest-senior-official-leave-us-138678059",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3257066",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://lobste.rs/s/xeds0u",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p5#a261205p5",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.theregister.com/a/5314721",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200561",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://source.washu.edu/?p=736659",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://abcnews.com/Politics/wireStory/former-homeland-security-secretary-kristi-noems-divorce-husband-138678859",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256714",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200502",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.popsci.com/?p=798004",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=newsletter&p=133787",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ksmu.org/show/making-democracy-work/2026-12-04/heres-how-springfields-26-registered-neighborhoods-partner-with-city-government",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://stratechery.com/?p=21527",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://thehill.com/?p=6260614",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "84f46b3d-10dc-4283-8a60-d0f9bb8cf3f8",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.route-fifty.com/artificial-intelligence/2026/12/after-first-true-ai-election-critical-2027-lies-ahead-tech/417569/",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.inc.com/marcel-schwantes/57-of-workers-are-languishing-new-research-points-to-3-things-their-managers-arent-doing/91446754",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://the-decoder.com/?p=43674",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "60e8c639-e6be-49e0-a52f-2c670cca86e4",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.theverge.com/?p=1050460",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.govexec.com/pay-benefits/2026/12/thousands-uniformed-health-professionals-military-leave-benefits/417581/",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ksn.com/hill-politics/john-bolton-sentenced-to-6-months-in-prison-in-classified-documents-case/",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.jalopnik.com/2336298/2027-honda-accord-hybrid-gets-cheaper-base-lx-trim/",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://fedscoop.com/?p=92768",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://blesswrong.com",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432299&preview=true&preview_id=1432299",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://lawrencekstimes.com/?p=129683",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.govexec.com/management/2026/12/usda-asks-court-clarify-stay-employee-relocations-judge-denied-broader-challenge/417580/",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165288",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://cyberscoop.com/?p=91825",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "14273875-1f46-4207-b6e2-b52d7057f52b",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689687",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "1479256",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://eos.org/?p=253267",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218546",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "108564738",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+   "firstQueuedAtMs": 1796454000000,
+   "playedAtMs": 1796454000000
   }
  ]
 }
