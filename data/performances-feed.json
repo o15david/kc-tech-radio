@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:58:14.772Z",
+  "generatedAt": "2026-12-05T12:58:33.189Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
@@ -73,54 +73,6 @@
       "timeText": "Multiple showtimes",
       "preview": "Kansas-bred comic from Last Comic Standing, known for 'Ugly and Angry' and 'A Man From Kansas.' Dry, self-deprecating takes on getting older and Midwest life.",
       "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
-    },
-    {
-      "id": 107,
-      "title": "Free First Friday Comedy",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Improv, sketch & stand-up",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "timeText": "7:00 PM",
-      "preview": "Free sampler of improv, sketch and stand-up for First Friday in the Crossroads. A low-risk way to try The Bird for the first time.",
-      "url": "https://thebirdkc.com/category/shows/"
-    },
-    {
-      "id": 120,
-      "title": "Gary Owen",
-      "venue": "The Midland Theatre",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "timeText": "8:00 PM",
-      "preview": "Longtime crowd favorite from BET's ComicView and Think Like a Man, on the No Hard Feelings Tour: storytelling sets on family, marriage and race.",
-      "url": "https://www.ticketcover.com/kansas-city-mo/the-midland-theatre-mo/"
-    },
-    {
-      "id": 123,
-      "title": "Robby Hoffman",
-      "venue": "The Truman",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "timeText": "7:00 PM",
-      "preview": "Emmy-winning writer for Workin' Moms and Hacks with brutally honest, deadpan stand-up on identity and family. A cult favorite worth discovering live.",
-      "url": "https://kc.events/venue/the-truman-kansas-city/"
-    },
-    {
-      "id": 108,
-      "title": "The Secret Show",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-04",
-      "timeText": "9:30 PM",
-      "preview": "The lineup stays secret until showtime: expect surprise drop-ins and comics testing brand-new material late on a Friday.",
-      "url": "https://thebirdkc.com/category/shows/"
     },
     {
       "id": 121,
