@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-04T22:51:19.606Z",
- "lastSyncBucket": 998012,
- "lastSyncCarryInSeconds": 53.800000000007,
+ "updatedAt": "2026-12-05T00:06:25.416Z",
+ "lastSyncBucket": 998015,
+ "lastSyncCarryInSeconds": 94.40000000000009,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -149014,6 +149014,666 @@
    "key": "q998012-28-story-ryh1m5",
    "firstQueuedAtMs": 1796423290000,
    "playedAtMs": 1796423290000
+  },
+  {
+   "key": "q998013-2-story-18qrm2x",
+   "firstQueuedAtMs": 1796423412000,
+   "playedAtMs": 1796423412000
+  },
+  {
+   "key": "q998013-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796423428000,
+   "playedAtMs": 1796423428000
+  },
+  {
+   "key": "q998013-4-story-3yv89m",
+   "firstQueuedAtMs": 1796423442000,
+   "playedAtMs": 1796423442000
+  },
+  {
+   "key": "q998013-5-story-17ubuqd",
+   "firstQueuedAtMs": 1796423456000,
+   "playedAtMs": 1796423456000
+  },
+  {
+   "key": "q998013-6-story-uihn1l",
+   "firstQueuedAtMs": 1796423474000,
+   "playedAtMs": 1796423474000
+  },
+  {
+   "key": "q998013-7-story-vf1gb8",
+   "firstQueuedAtMs": 1796423544000,
+   "playedAtMs": 1796423544000
+  },
+  {
+   "key": "q998013-8-story-sw89y7",
+   "firstQueuedAtMs": 1796423562000,
+   "playedAtMs": 1796423562000
+  },
+  {
+   "key": "q998013-9-story-tkb76g",
+   "firstQueuedAtMs": 1796423605000,
+   "playedAtMs": 1796423605000
+  },
+  {
+   "key": "q998013-10-story-h4lrww",
+   "firstQueuedAtMs": 1796423721000,
+   "playedAtMs": 1796423721000
+  },
+  {
+   "key": "q998013-11-story-1vvijzn",
+   "firstQueuedAtMs": 1796423787000,
+   "playedAtMs": 1796423787000
+  },
+  {
+   "key": "q998013-12-story-o80547",
+   "firstQueuedAtMs": 1796423804000,
+   "playedAtMs": 1796423804000
+  },
+  {
+   "key": "q998013-13-story-16ckbwq",
+   "firstQueuedAtMs": 1796423831000,
+   "playedAtMs": 1796423831000
+  },
+  {
+   "key": "q998013-14-story-7yxg9y",
+   "firstQueuedAtMs": 1796423864000,
+   "playedAtMs": 1796423864000
+  },
+  {
+   "key": "q998013-15-story-1s4t84v",
+   "firstQueuedAtMs": 1796423898000,
+   "playedAtMs": 1796423898000
+  },
+  {
+   "key": "q998013-16-story-e3ceod",
+   "firstQueuedAtMs": 1796423911000,
+   "playedAtMs": 1796423911000
+  },
+  {
+   "key": "q998013-17-story-rc5odu",
+   "firstQueuedAtMs": 1796424027000,
+   "playedAtMs": 1796424027000
+  },
+  {
+   "key": "q998013-18-story-i3ufnn",
+   "firstQueuedAtMs": 1796424128000,
+   "playedAtMs": 1796424128000
+  },
+  {
+   "key": "q998013-19-story-1sesttu",
+   "firstQueuedAtMs": 1796424188000,
+   "playedAtMs": 1796424188000
+  },
+  {
+   "key": "q998013-20-story-bkt2cv",
+   "firstQueuedAtMs": 1796424199000,
+   "playedAtMs": 1796424199000
+  },
+  {
+   "key": "q998013-21-story-aakqk0",
+   "firstQueuedAtMs": 1796424304000,
+   "playedAtMs": 1796424304000
+  },
+  {
+   "key": "q998013-22-story-1ualcz7",
+   "firstQueuedAtMs": 1796424328000,
+   "playedAtMs": 1796424328000
+  },
+  {
+   "key": "q998013-23-story-zqv3h3",
+   "firstQueuedAtMs": 1796424447000,
+   "playedAtMs": 1796424447000
+  },
+  {
+   "key": "q998013-24-story-atg8e1",
+   "firstQueuedAtMs": 1796424466000,
+   "playedAtMs": 1796424466000
+  },
+  {
+   "key": "q998013-25-story-qunqcs",
+   "firstQueuedAtMs": 1796424484000,
+   "playedAtMs": 1796424484000
+  },
+  {
+   "key": "q998013-26-story-1se748f",
+   "firstQueuedAtMs": 1796424500000,
+   "playedAtMs": 1796424500000
+  },
+  {
+   "key": "q998013-27-story-p5n339",
+   "firstQueuedAtMs": 1796424534000,
+   "playedAtMs": 1796424534000
+  },
+  {
+   "key": "q998013-29-story-1elppll",
+   "firstQueuedAtMs": 1796424666000,
+   "playedAtMs": 1796424666000
+  },
+  {
+   "key": "q998013-30-story-1q6098w",
+   "firstQueuedAtMs": 1796424672000,
+   "playedAtMs": 1796424672000
+  },
+  {
+   "key": "q998013-31-story-1exi0fq",
+   "firstQueuedAtMs": 1796424690000,
+   "playedAtMs": 1796424690000
+  },
+  {
+   "key": "q998013-32-story-6mpru",
+   "firstQueuedAtMs": 1796424798000,
+   "playedAtMs": 1796424798000
+  },
+  {
+   "key": "q998013-33-story-ee7wdo",
+   "firstQueuedAtMs": 1796424803000,
+   "playedAtMs": 1796424803000
+  },
+  {
+   "key": "q998013-34-story-j0tav2",
+   "firstQueuedAtMs": 1796424824000,
+   "playedAtMs": 1796424824000
+  },
+  {
+   "key": "q998013-35-story-1pgk7j4",
+   "firstQueuedAtMs": 1796424832000,
+   "playedAtMs": 1796424832000
+  },
+  {
+   "key": "q998013-36-story-1xygom3",
+   "firstQueuedAtMs": 1796424845000,
+   "playedAtMs": 1796424845000
+  },
+  {
+   "key": "q998013-37-story-16lz5nm",
+   "firstQueuedAtMs": 1796424864000,
+   "playedAtMs": 1796424864000
+  },
+  {
+   "key": "q998013-38-story-1lct888",
+   "firstQueuedAtMs": 1796424900000,
+   "playedAtMs": 1796424900000
+  },
+  {
+   "key": "q998013-39-story-2rs55b",
+   "firstQueuedAtMs": 1796425013000,
+   "playedAtMs": 1796425013000
+  },
+  {
+   "key": "q998013-40-story-1cl6c1o",
+   "firstQueuedAtMs": 1796425019000,
+   "playedAtMs": 1796425019000
+  },
+  {
+   "key": "q998013-41-story-6hi30f",
+   "firstQueuedAtMs": 1796425030000,
+   "playedAtMs": 1796425030000
+  },
+  {
+   "key": "q998013-42-story-1c5t2xs",
+   "firstQueuedAtMs": 1796425057000,
+   "playedAtMs": 1796425057000
+  },
+  {
+   "key": "q998013-43-story-1f7mp5i",
+   "firstQueuedAtMs": 1796425117000,
+   "playedAtMs": 1796425117000
+  },
+  {
+   "key": "q998013-44-story-1aip5vz",
+   "firstQueuedAtMs": 1796425128000,
+   "playedAtMs": 1796425128000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261201010141.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130075024.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130075029.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.schneier.com/?p=73052",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "changelog.com/1/2841",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "changelog.com/17/2795",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "74614932",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/kansas-city/kansas-city-housing-gateway-program-houses-25-people-closes-3-encampments",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "74617255",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kshb.com/us-news/interactive-flu-is-spreading-across-the-us-heres-what-the-cdc-is-seeing",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "74617269",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464257",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kshb.com/politics/immigration/san-antonio-police-say-an-ice-officer-shot-someone-on-friday",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas-city-kansas-police-officer-faces-felony-charge-from-march-2026-incident",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "74616877",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/artificial-intelligence/trump-defends-jensen-huang-at-groundbreaking-for-a-new-chip-plant-in-arizona",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/platte-county-homeowners-voted-tax-relief-now-theyre-paying-their-bills-without-it/",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/emergency-closed-i-35-causes-traffic-gridlock-around-downtown-kansas-city/",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "74616196",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/missouri-bill-would-bar-minors-ai-companion-chatbots/",
+   "firstQueuedAtMs": 1796425200000,
+   "playedAtMs": 1796425200000
+  },
+  {
+   "key": "q998014-2-story-1pei3bi",
+   "firstQueuedAtMs": 1796425217000,
+   "playedAtMs": 1796425217000
+  },
+  {
+   "key": "q998014-3-story-6hm4w7",
+   "firstQueuedAtMs": 1796425329000,
+   "playedAtMs": 1796425329000
+  },
+  {
+   "key": "q998014-4-story-18etbc",
+   "firstQueuedAtMs": 1796425429000,
+   "playedAtMs": 1796425429000
+  },
+  {
+   "key": "q998014-5-story-13ikaxt",
+   "firstQueuedAtMs": 1796425531000,
+   "playedAtMs": 1796425531000
+  },
+  {
+   "key": "q998014-6-story-13ingfs",
+   "firstQueuedAtMs": 1796425551000,
+   "playedAtMs": 1796425551000
+  },
+  {
+   "key": "q998014-7-story-1437sfc",
+   "firstQueuedAtMs": 1796425647000,
+   "playedAtMs": 1796425647000
+  },
+  {
+   "key": "q998014-8-story-oirfd",
+   "firstQueuedAtMs": 1796425757000,
+   "playedAtMs": 1796425757000
+  },
+  {
+   "key": "q998014-9-story-76q9bg",
+   "firstQueuedAtMs": 1796425864000,
+   "playedAtMs": 1796425864000
+  },
+  {
+   "key": "q998014-10-story-18m8nrf",
+   "firstQueuedAtMs": 1796425957000,
+   "playedAtMs": 1796425957000
+  },
+  {
+   "key": "q998014-11-story-6mr1xi",
+   "firstQueuedAtMs": 1796426067000,
+   "playedAtMs": 1796426067000
+  },
+  {
+   "key": "q998014-12-story-6wni4i",
+   "firstQueuedAtMs": 1796426165000,
+   "playedAtMs": 1796426165000
+  },
+  {
+   "key": "q998014-13-story-bcqlpz",
+   "firstQueuedAtMs": 1796426278000,
+   "playedAtMs": 1796426278000
+  },
+  {
+   "key": "q998014-14-story-3l4a3z",
+   "firstQueuedAtMs": 1796426300000,
+   "playedAtMs": 1796426300000
+  },
+  {
+   "key": "q998014-16-story-15l4gqa",
+   "firstQueuedAtMs": 1796426420000,
+   "playedAtMs": 1796426420000
+  },
+  {
+   "key": "q998014-17-story-3kmb0c",
+   "firstQueuedAtMs": 1796426525000,
+   "playedAtMs": 1796426525000
+  },
+  {
+   "key": "q998014-18-story-178mnlp",
+   "firstQueuedAtMs": 1796426623000,
+   "playedAtMs": 1796426623000
+  },
+  {
+   "key": "q998014-19-story-6ml350",
+   "firstQueuedAtMs": 1796426724000,
+   "playedAtMs": 1796426724000
+  },
+  {
+   "key": "q998014-20-story-16ytcwo",
+   "firstQueuedAtMs": 1796426830000,
+   "playedAtMs": 1796426830000
+  },
+  {
+   "key": "q998014-21-story-146r0z0",
+   "firstQueuedAtMs": 1796426943000,
+   "playedAtMs": 1796426943000
+  },
+  {
+   "key": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/neighbors-describe-gunfire-standoff-leavenworth-rv-park-where-woman-was-killed/",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "74617593",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/man-admits-killing-wife-setting-fire-home-with-their-child-inside-amid-divorce/",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.theguardian.com/us-news/2026/dec/04/trump-jensen-huang-tech-ceos",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "74616534",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/kansas-city-kansas-police-officer-charged-domestic-violence-case/",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kshb.com/health/flu-season-ramps-up-as-30-states-report-high-or-very-high-activity",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796419613",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796427540",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/crash-closes-northbound-i-35-at-sw-corner-of-downtown-kansas-city-loop",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.theguardian.com/money/2026/dec/04/chancellor-unlocks-12bn-miners-pension-pot-after-decades-of-campaigning",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/miami-county/spring-hills-only-local-hardware-store-to-close-in-mid-january",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/tonganoxie-woman-pleads-guilty-multiple-counts-animal-cruelty-officials-say/",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.theguardian.com/us-news/2026/dec/04/ice-shooting-texas",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/gender-affirming-care-debate-comes-down-who-can-sue-see-why/",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/businesses-kc-organizations-urge-families-to-properly-recycle-holiday-lights",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796419833",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "74614101",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464151",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464183",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/leavenworth-man-pleads-guilty-battery-after-hitting-juvenile-victim-officials-said/",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796417076",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "74616626",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/04/kc-current-announces-roster-updates-after-first-nwsl-championship-win/",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796414962",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796409900",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.aljazeera.com/?t=1796418325",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
+  },
+  {
+   "key": "https://www.kshb.com/world/middle-east/the-women-who-protest-irans-regime-are-facing-a-harsh-crackdown",
+   "firstQueuedAtMs": 1796427000000,
+   "playedAtMs": 1796427000000
   }
  ]
 }
