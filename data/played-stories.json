@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T07:50:56.219Z",
- "lastSyncBucket": 998030,
- "lastSyncCarryInSeconds": 47.40000000000077,
+ "updatedAt": "2026-12-05T08:08:00.156Z",
+ "lastSyncBucket": 998031,
+ "lastSyncCarryInSeconds": 39.60000000000082,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -153034,6 +153034,391 @@
    "key": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
    "firstQueuedAtMs": 1796454000000,
    "playedAtMs": 1796454000000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256514",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://reason.com/?post_type=volokh-post&p=8414117",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://thedispatch.com/?post_type=podcast&p=133825",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256528",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "tag:theatlantic.com,2026:50-689684",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76170",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.stlmag.com/uncategorized/25-things-every-st-louis-kid-must-do/",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://lobste.rs/s/9brqxl",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.techmeme.com/261205/p6#a261205p6",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.nbcnews.com/business/corporations/nvidia-10q-jensen-huang-ajay-puri-rcna612878",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76174",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "TPK1XPKK3NY800",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off/",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.pbs.org/newshour/politics/fact-checking-jensen-huangs-senate-testimony-against-his-past-comments",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://news.berkeley.edu/?p=143272",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.inc.com/elisa-miller-out/holiday-gift-guide-startups-founders-stocking-stuffers/91447080",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.manufacturingdive.com/news/bls-manufacturing-employment-situation-november-jolts-october-2026/876348/",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.inc.com/brian-contreras/jensen-huang-nvidia-singapore-revenue-23-billion-megaspeed-china-chips/91447141",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.techdirt.com/?p=552840&preview=true&preview_id=552840",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://source.washu.edu/?p=736326",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://fortune.com/?p=4657563",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://thehill.com/?p=6260191",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/04/where-and-how-apple-has-already-implemented-post-quantum-encryption?utm_source=rss",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "108564575",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.nasa.gov/?post_type=image-article&p=1069965",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413/",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/04/the-macrumors-show-new-red-products/",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218490",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "d97c853b-5506-4080-9314-2e0be6b74545",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.statnews.com/?p=1556029",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256513",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=164577",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.ksn.com/?p=3256441",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.nbcnews.com/politics/politics-news/republicans-seek-rare-distance-trump-jensen-huang-politics-desk-rcna612894",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "https://www.popsci.com/?p=797925",
+   "firstQueuedAtMs": 1796455800000,
+   "playedAtMs": 1796455800000
+  },
+  {
+   "key": "q998031-2-story-3wgkp2",
+   "firstQueuedAtMs": 1796455812000,
+   "playedAtMs": 1796455812000
+  },
+  {
+   "key": "q998031-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796455930000,
+   "playedAtMs": 1796455930000
+  },
+  {
+   "key": "q998031-4-story-547ev",
+   "firstQueuedAtMs": 1796455944000,
+   "playedAtMs": 1796455944000
+  },
+  {
+   "key": "q998031-5-story-1sesttu",
+   "firstQueuedAtMs": 1796455956000,
+   "playedAtMs": 1796455956000
+  },
+  {
+   "key": "q998031-6-story-vrj8e0",
+   "firstQueuedAtMs": 1796455967000,
+   "playedAtMs": 1796455967000
+  },
+  {
+   "key": "q998031-7-story-1tgyl1s",
+   "firstQueuedAtMs": 1796455983000,
+   "playedAtMs": 1796455983000
+  },
+  {
+   "key": "q998031-8-story-1805gf2",
+   "firstQueuedAtMs": 1796456012000,
+   "playedAtMs": 1796456012000
+  },
+  {
+   "key": "q998031-9-story-q2vme9",
+   "firstQueuedAtMs": 1796456030000,
+   "playedAtMs": 1796456030000
+  },
+  {
+   "key": "q998031-10-story-11is4s6",
+   "firstQueuedAtMs": 1796456128000,
+   "playedAtMs": 1796456128000
+  },
+  {
+   "key": "q998031-11-story-n5m41n",
+   "firstQueuedAtMs": 1796456254000,
+   "playedAtMs": 1796456254000
+  },
+  {
+   "key": "q998031-12-story-b1rn31",
+   "firstQueuedAtMs": 1796456275000,
+   "playedAtMs": 1796456275000
+  },
+  {
+   "key": "q998031-13-story-1q6098w",
+   "firstQueuedAtMs": 1796456369000,
+   "playedAtMs": 1796456369000
+  },
+  {
+   "key": "q998031-14-story-1vxedyi",
+   "firstQueuedAtMs": 1796456387000,
+   "playedAtMs": 1796456387000
+  },
+  {
+   "key": "q998031-15-story-16s1q53",
+   "firstQueuedAtMs": 1796456410000,
+   "playedAtMs": 1796456410000
+  },
+  {
+   "key": "q998031-16-story-11ddwyl",
+   "firstQueuedAtMs": 1796456421000,
+   "playedAtMs": 1796456421000
+  },
+  {
+   "key": "q998031-17-story-mnf4hx",
+   "firstQueuedAtMs": 1796456438000,
+   "playedAtMs": 1796456438000
+  },
+  {
+   "key": "q998031-18-story-d6kmq",
+   "firstQueuedAtMs": 1796456455000,
+   "playedAtMs": 1796456455000
+  },
+  {
+   "key": "q998031-19-story-8jcufh",
+   "firstQueuedAtMs": 1796456522000,
+   "playedAtMs": 1796456522000
+  },
+  {
+   "key": "q998031-20-story-cdb53v",
+   "firstQueuedAtMs": 1796456561000,
+   "playedAtMs": 1796456561000
+  },
+  {
+   "key": "q998031-21-story-1u3889",
+   "firstQueuedAtMs": 1796456572000,
+   "playedAtMs": 1796456572000
+  },
+  {
+   "key": "q998031-22-story-6hi30f",
+   "firstQueuedAtMs": 1796456689000,
+   "playedAtMs": 1796456689000
+  },
+  {
+   "key": "q998031-23-story-1dxf6on",
+   "firstQueuedAtMs": 1796456716000,
+   "playedAtMs": 1796456716000
+  },
+  {
+   "key": "q998031-24-story-1uhhnoc",
+   "firstQueuedAtMs": 1796456789000,
+   "playedAtMs": 1796456789000
+  },
+  {
+   "key": "q998031-25-story-djs55h",
+   "firstQueuedAtMs": 1796456807000,
+   "playedAtMs": 1796456807000
+  },
+  {
+   "key": "q998031-26-story-1amoqux",
+   "firstQueuedAtMs": 1796456841000,
+   "playedAtMs": 1796456841000
+  },
+  {
+   "key": "q998031-27-story-11imwf9",
+   "firstQueuedAtMs": 1796456887000,
+   "playedAtMs": 1796456887000
+  },
+  {
+   "key": "q998031-28-story-1k5nzhq",
+   "firstQueuedAtMs": 1796456902000,
+   "playedAtMs": 1796456902000
+  },
+  {
+   "key": "q998031-30-story-fjafz6",
+   "firstQueuedAtMs": 1796457030000,
+   "playedAtMs": 1796457030000
+  },
+  {
+   "key": "q998031-31-story-7nn1k0",
+   "firstQueuedAtMs": 1796457044000,
+   "playedAtMs": 1796457044000
+  },
+  {
+   "key": "q998031-32-story-1eeith8",
+   "firstQueuedAtMs": 1796457078000,
+   "playedAtMs": 1796457078000
+  },
+  {
+   "key": "q998031-33-story-w06bhk",
+   "firstQueuedAtMs": 1796457099000,
+   "playedAtMs": 1796457099000
+  },
+  {
+   "key": "q998031-34-story-1yicfup",
+   "firstQueuedAtMs": 1796457111000,
+   "playedAtMs": 1796457111000
+  },
+  {
+   "key": "q998031-35-story-1yc9gb2",
+   "firstQueuedAtMs": 1796457220000,
+   "playedAtMs": 1796457220000
+  },
+  {
+   "key": "q998031-36-story-1sr9h1r",
+   "firstQueuedAtMs": 1796457235000,
+   "playedAtMs": 1796457235000
+  },
+  {
+   "key": "q998031-37-story-knsm9b",
+   "firstQueuedAtMs": 1796457256000,
+   "playedAtMs": 1796457256000
+  },
+  {
+   "key": "q998031-38-story-nc43zf",
+   "firstQueuedAtMs": 1796457276000,
+   "playedAtMs": 1796457276000
+  },
+  {
+   "key": "q998031-39-story-pjhn6u",
+   "firstQueuedAtMs": 1796457395000,
+   "playedAtMs": 1796457395000
+  },
+  {
+   "key": "q998031-40-story-1s56qxy",
+   "firstQueuedAtMs": 1796457417000,
+   "playedAtMs": 1796457417000
+  },
+  {
+   "key": "q998031-41-story-1v4u5kl",
+   "firstQueuedAtMs": 1796457545000,
+   "playedAtMs": 1796457545000
   }
  ]
 }
