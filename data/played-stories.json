@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T01:24:54.431Z",
- "lastSyncBucket": 998017,
- "lastSyncCarryInSeconds": 8.800000000000182,
+ "updatedAt": "2026-12-05T02:02:53.449Z",
+ "lastSyncBucket": 998019,
+ "lastSyncCarryInSeconds": 15.200000000000273,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -150149,6 +150149,571 @@
    "key": "https://nautil.us/?p=1287361",
    "firstQueuedAtMs": 1796430600000,
    "playedAtMs": 1796430600000
+  },
+  {
+   "key": "74617028",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://dailymemphian.com/article/69193",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3219007",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "74617893",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/kansas/johnson-county/mission-advances-funding-agreement-with-developer-who-could-revive-long-stalled-mission-gateway-site",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387227",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218921",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://techcrunch.com/?p=3195652",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086125",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://federalnewsnetwork.com/?p=6138525",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://breakingdefense.com/?p=102809",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1086122",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3238894",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.claymath.org/news/millennium-prize-problems-update/",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450595",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450582",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://abcnews.com/US/san-antonio-ice-shooting-man-critical-condition-after/story?id=138679554",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "tag:daringfireball.net,2026:/linked//6.43799",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3238589",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://kcsoccerjournal.com/?p=8886",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218938",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://echo.ls/dots-cwc/",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450564",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "74617785",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://appleinsider.com/articles/26/12/05/apples-m5-ipad-pro-13-inch-plunges-to-1084-better-than-black-friday-pricing?utm_source=rss",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/us/ericka-lomick-texas-house-felony-conviction.html",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "TPJQCMVTTCZO00",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.kshb.com/shows/catch-me-up/catch-me-up-jensen-huang-faces-a-grilling-on-capitol-hill",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p43#a261204p43",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.nasa.gov/ames/earth-science/nex/data-products/",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218914",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.earth.com/climate/what-keeps-climate-smart-farming-from-catching-on/",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.nbcnews.com/news/us-news/skeletal-remains-linked-1990-california-murder-suspect-americas-wanted-rcna612923",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://themaneater.com/?p=138282",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450502",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464127",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.nasa.gov/ames/earth-science/nex/projects/",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "https://www.kshb.com/science-and-tech/animals-and-insects/man-and-his-81-year-old-mother-fatally-mauled-by-3-large-dogs-at-virginia-home-authorities-say",
+   "firstQueuedAtMs": 1796432400000,
+   "playedAtMs": 1796432400000
+  },
+  {
+   "key": "q998018-2-story-16hxrkk",
+   "firstQueuedAtMs": 1796432415000,
+   "playedAtMs": 1796432415000
+  },
+  {
+   "key": "q998018-3-story-1qwcgil",
+   "firstQueuedAtMs": 1796432430000,
+   "playedAtMs": 1796432430000
+  },
+  {
+   "key": "q998018-4-story-1xhnz4",
+   "firstQueuedAtMs": 1796432444000,
+   "playedAtMs": 1796432444000
+  },
+  {
+   "key": "q998018-5-story-eqgexh",
+   "firstQueuedAtMs": 1796432460000,
+   "playedAtMs": 1796432460000
+  },
+  {
+   "key": "q998018-6-story-1rlxnry",
+   "firstQueuedAtMs": 1796432474000,
+   "playedAtMs": 1796432474000
+  },
+  {
+   "key": "q998018-7-story-1fen48e",
+   "firstQueuedAtMs": 1796432491000,
+   "playedAtMs": 1796432491000
+  },
+  {
+   "key": "q998018-8-story-1qw2wiu",
+   "firstQueuedAtMs": 1796432602000,
+   "playedAtMs": 1796432602000
+  },
+  {
+   "key": "q998018-9-story-16kmaw8",
+   "firstQueuedAtMs": 1796432676000,
+   "playedAtMs": 1796432676000
+  },
+  {
+   "key": "q998018-10-story-gkp5t0",
+   "firstQueuedAtMs": 1796432689000,
+   "playedAtMs": 1796432689000
+  },
+  {
+   "key": "q998018-11-story-eq1y4f",
+   "firstQueuedAtMs": 1796432729000,
+   "playedAtMs": 1796432729000
+  },
+  {
+   "key": "q998018-12-story-2fbl8c",
+   "firstQueuedAtMs": 1796432743000,
+   "playedAtMs": 1796432743000
+  },
+  {
+   "key": "q998018-13-story-diqdoc",
+   "firstQueuedAtMs": 1796432759000,
+   "playedAtMs": 1796432759000
+  },
+  {
+   "key": "q998018-14-story-9axbuc",
+   "firstQueuedAtMs": 1796432796000,
+   "playedAtMs": 1796432796000
+  },
+  {
+   "key": "q998018-15-story-13hmxy2",
+   "firstQueuedAtMs": 1796432910000,
+   "playedAtMs": 1796432910000
+  },
+  {
+   "key": "q998018-16-story-61rkot",
+   "firstQueuedAtMs": 1796432932000,
+   "playedAtMs": 1796432932000
+  },
+  {
+   "key": "q998018-17-story-rc5odu",
+   "firstQueuedAtMs": 1796432947000,
+   "playedAtMs": 1796432947000
+  },
+  {
+   "key": "q998018-18-story-zxskxy",
+   "firstQueuedAtMs": 1796433048000,
+   "playedAtMs": 1796433048000
+  },
+  {
+   "key": "q998018-19-story-1bebmwg",
+   "firstQueuedAtMs": 1796433054000,
+   "playedAtMs": 1796433054000
+  },
+  {
+   "key": "q998018-20-story-7shyih",
+   "firstQueuedAtMs": 1796433092000,
+   "playedAtMs": 1796433092000
+  },
+  {
+   "key": "q998018-21-story-5e05e9",
+   "firstQueuedAtMs": 1796433117000,
+   "playedAtMs": 1796433117000
+  },
+  {
+   "key": "q998018-22-story-1s9m0g6",
+   "firstQueuedAtMs": 1796433145000,
+   "playedAtMs": 1796433145000
+  },
+  {
+   "key": "q998018-23-story-2eqgmq",
+   "firstQueuedAtMs": 1796433176000,
+   "playedAtMs": 1796433176000
+  },
+  {
+   "key": "q998018-24-story-1tceosy",
+   "firstQueuedAtMs": 1796433195000,
+   "playedAtMs": 1796433195000
+  },
+  {
+   "key": "q998018-25-story-lewgua",
+   "firstQueuedAtMs": 1796433312000,
+   "playedAtMs": 1796433312000
+  },
+  {
+   "key": "q998018-26-story-pdciwk",
+   "firstQueuedAtMs": 1796433333000,
+   "playedAtMs": 1796433333000
+  },
+  {
+   "key": "q998018-27-story-dzt1by",
+   "firstQueuedAtMs": 1796433361000,
+   "playedAtMs": 1796433361000
+  },
+  {
+   "key": "q998018-28-story-ztm99w",
+   "firstQueuedAtMs": 1796433452000,
+   "playedAtMs": 1796433452000
+  },
+  {
+   "key": "q998018-29-story-1pmer8j",
+   "firstQueuedAtMs": 1796433471000,
+   "playedAtMs": 1796433471000
+  },
+  {
+   "key": "q998018-30-story-35zv1v",
+   "firstQueuedAtMs": 1796433484000,
+   "playedAtMs": 1796433484000
+  },
+  {
+   "key": "q998018-32-story-pqoesr",
+   "firstQueuedAtMs": 1796433620000,
+   "playedAtMs": 1796433620000
+  },
+  {
+   "key": "q998018-33-story-jsnoez",
+   "firstQueuedAtMs": 1796433739000,
+   "playedAtMs": 1796433739000
+  },
+  {
+   "key": "q998018-34-story-hzbgdg",
+   "firstQueuedAtMs": 1796433762000,
+   "playedAtMs": 1796433762000
+  },
+  {
+   "key": "q998018-35-story-kw6v7x",
+   "firstQueuedAtMs": 1796433795000,
+   "playedAtMs": 1796433795000
+  },
+  {
+   "key": "q998018-36-story-ekwwf0",
+   "firstQueuedAtMs": 1796433882000,
+   "playedAtMs": 1796433882000
+  },
+  {
+   "key": "q998018-37-story-fuu6ga",
+   "firstQueuedAtMs": 1796433901000,
+   "playedAtMs": 1796433901000
+  },
+  {
+   "key": "q998018-38-story-odffs1",
+   "firstQueuedAtMs": 1796433923000,
+   "playedAtMs": 1796433923000
+  },
+  {
+   "key": "q998018-39-story-1vt8wd9",
+   "firstQueuedAtMs": 1796434013000,
+   "playedAtMs": 1796434013000
+  },
+  {
+   "key": "q998018-40-story-jukh78",
+   "firstQueuedAtMs": 1796434029000,
+   "playedAtMs": 1796434029000
+  },
+  {
+   "key": "q998018-41-story-942s9s",
+   "firstQueuedAtMs": 1796434127000,
+   "playedAtMs": 1796434127000
+  },
+  {
+   "key": "https://www.sciencealert.com/?p=231895",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218963",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387469",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "74617000",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p46#a261204p46",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://tinybrowser.ericc.ch/",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341202",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200718",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/man-charged-with-1st-degree-murder-in-nov-28-deadly-shooting-in-downtown-kansas-city-missouri",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p45#a261204p45",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3238805",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432382",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://sunflowerstatejournal.com/?p=52381",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/us/politics/john-wayne-airport-trump-administration.html",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341489",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p41#a261204p41",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.axios.com/2026/12/05/china-reportedly-fired-satellite-weapon-space",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.therobotreport.com/?p=590418",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-12-04/neighborhood-projects-to-begin-monday-funded-by-the-spring-forward-sgf-1-2-cent-sales-tax",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.techmeme.com/261204/p40#a261204p40",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.pymnts.com/?p=4450471",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.earth.com/science/why-ai-generated-faces-can-look-more-real-than-actual-photos/",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.ozarksfirst.com/?p=3200660",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3217684",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=mission&p=1532503",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.ksmu.org/news/2026-12-04/missouri-workers-group-has-big-ballot-plans-now-that-lawmakers-cant-overturn-voters-easily",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=mission&p=1532472",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://science.nasa.gov/?post_type=gallery&p=1522295",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "TPJN2QRKV2UA00",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
+  },
+  {
+   "key": "https://www.airandspaceforces.com/?p=283860",
+   "firstQueuedAtMs": 1796434200000,
+   "playedAtMs": 1796434200000
   }
  ]
 }
