@@ -1,9 +1,9 @@
 {
  "version": 1,
  "epochMs": 1795327200000,
- "updatedAt": "2026-12-05T04:27:31.049Z",
- "lastSyncBucket": 998023,
- "lastSyncCarryInSeconds": 18.000000000000455,
+ "updatedAt": "2026-12-05T05:27:27.549Z",
+ "lastSyncBucket": 998025,
+ "lastSyncCarryInSeconds": 37.400000000000546,
  "entries": [
   {
    "key": "https://www.kshb.com/life/faith-and-religion/religion-spirituality-linked-to-greater-life-satisfaction-among-older-adults",
@@ -151854,6 +151854,271 @@
    "key": "https://dosmundos.com/?p=121641",
    "firstQueuedAtMs": 1796441400000,
    "playedAtMs": 1796441400000
+  },
+  {
+   "key": "https://abcnews.com/Politics/transcript-nvidia-ceo-jensen-huangs-closed-door-testimony/story?id=138681086",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "74618361",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://fox4kc.com/?p=4464448",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "43016a83-575a-45be-a565-9b645a0faeec",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "7d35d775-d3b8-4264-849b-3dff4b899a60",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/how-much-do-you-know-about-hanukkah-overland-park-rabbi-shares-lesser-known-history-first-night-eight-day-festival/",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://interestingengineering.com/?p=341434",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "944df633-3ab3-4dd1-9820-69123b8c92ec",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.fourstateshomepage.com/?p=3239045",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://cleantechnica.com/?p=387482",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://thehill.com/?p=6260886",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653104/extreme-wealth-hits-a-new-milestone-during-the-cost-of-living-crisis-as-global-billionaires-keep-growing-their-ranks",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "60898fac-d26a-41b9-af63-64ba162173aa",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.kshb.com/news/local-news/missouri/jackson-county/diverging-diamond-roundabout-interchange-causing-confusion-for-lees-summit-drivers",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://thenewstack.io/?p=22845528",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.ky3.com/2026/12/05/missouri-man-dies-alpha-gal-syndrome-springfield-doctor-says-increased-awareness-leading-more-diagnoses/",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://fortune.com/?p=4657673&showAdminBar=true",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://thehill.com/?p=6260847",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.popsci.com/?p=798109",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "TPJDVHRKV2TW00",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.nasa.gov/blogs/spacestation/2026/12/04/stem-and-muscle-cell-observations-on-station-advancing-human-health/",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.kctv5.com/2026/12/05/kck-nonprofits-2nd-tiny-home-village-houseless-set-open-spring-2029/",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "TPJ65WKK3NYD00",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.thefp.com/p/orwell-in-the-courtroom",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "TPJD45KGIFQC00",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "urn:latent-space:post:post_ae1681b5-5593-48c6-85e5-87ac9e2a20c8",
+   "firstQueuedAtMs": 1796443200000,
+   "playedAtMs": 1796443200000
+  },
+  {
+   "key": "https://www.ksnt.com/?p=3218802",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "now_topstory_bch_huang_testimony_261204",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "74618448",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121638",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://www.pv-magazine.com/?p=76032",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "66f84f19-6c81-482d-bd4a-1ffc13e8151f",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "news715613795",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://dailygalaxy.com/?p=165354",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "ad9a53c2-03b9-40ca-abd1-4d1c87717455",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://thehill.com/?p=6260781",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "1479430",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91653117/chip-stocks-down-today-nvidia-scandal-openai-report-drag-shares",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "9dbba87f-d34d-4b5e-b8bf-9c5cef0e6b42",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121635",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://news.utexas.edu/?p=170266",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "6dfce09c-e211-43b1-9483-0f0b016f2b70",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://kstatecollegian.com/?p=20331",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://news.northeastern.edu/?post_type=newspost&p=323484",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://9to5mac.com/?p=1085991",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://news.harvard.edu/gazette/?p=436064",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "065a0062-4f46-46d2-8718-4c1543b239f4",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://dosmundos.com/?p=121632",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://www.fastcompany.com/91652528/duolingo-ai-push-made-app-worse-tanked-stock-lawsuit-says",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
+  },
+  {
+   "key": "https://hackaday.com/?p=1432302",
+   "firstQueuedAtMs": 1796445000000,
+   "playedAtMs": 1796445000000
   }
  ]
 }
