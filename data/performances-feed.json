@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:58:33.189Z",
+  "generatedAt": "2026-12-07T12:59:11.356Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
@@ -49,54 +49,6 @@
       "timeText": "Evenings 7:30 PM · Matinees 1:30 and 2:00 PM",
       "preview": "Andrew Lloyd Webber's gothic blockbuster: a masked composer haunts the Paris Opera and falls for young singer Christine. The new touring production with the famous chandelier and 'The Music of the Night.'",
       "url": "http://am.ticketmaster.com/atguildkc/2627seasonem?spReportId=MjU2MDE1Mjk3NAS2"
-    },
-    {
-      "id": 95,
-      "title": "Ron Funches",
-      "venue": "The Comedy Club of Kansas City",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-03",
-      "endDate": "2026-12-05",
-      "timeText": "Thu 7:00 PM · Fri & Sat 6:00 & 8:30 PM",
-      "preview": "The gentle giant of comedy, voice of Cooper in Trolls and a Bob's Burgers regular, with a soft delivery and joyful, weird takes on fatherhood, gaming and kindness. Lovably offbeat.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
-    },
-    {
-      "id": 85,
-      "title": "Chris Porter",
-      "venue": "Funny Bone Kansas City",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-06",
-      "timeText": "Multiple showtimes",
-      "preview": "Kansas-bred comic from Last Comic Standing, known for 'Ugly and Angry' and 'A Man From Kansas.' Dry, self-deprecating takes on getting older and Midwest life.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
-    },
-    {
-      "id": 121,
-      "title": "Ari Matti",
-      "venue": "The Midland Theatre",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "timeText": "7:00 PM",
-      "preview": "Estonian comic who tours the world in English with sharp, dark observational sets and a huge online following for crowd work.",
-      "url": "https://www.ticketcover.com/kansas-city-mo/the-midland-theatre-mo/"
-    },
-    {
-      "id": 115,
-      "title": "Dusty Slay",
-      "venue": "Uptown Theater",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "timeText": "7:00 & 9:30 PM",
-      "preview": "Nashville comic in the trucker hat known for 'We're having a good time' and dry stories about trailer parks, odd jobs and small-town life, as seen on Netflix and The Tonight Show.",
-      "url": "https://www.ticketmaster.com/uptown-theater-tickets-kansas-city/venue/341181"
     },
     {
       "id": 64,
