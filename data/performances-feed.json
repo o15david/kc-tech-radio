@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T12:59:11.356Z",
+  "generatedAt": "2026-12-08T12:57:46.348Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
-      "id": 71,
+      "id": 132,
       "title": "The Pigeon Gets a Big Time Holiday Extravaganza!",
       "venue": "The Coterie Theatre",
       "category": "theatre",
@@ -12,10 +12,10 @@
       "endDate": "2026-12-31",
       "timeText": "Matinees and evenings, times vary by date",
       "preview": "Mo Willems' Pigeon tries to run the holidays single-handedly and learns he cannot do it alone. Silly songs and big laughs for young kids and their grown-ups.",
-      "url": "https://gotickets.com/venues/the-coterie-theatre"
+      "url": "https://thecoterie.org/social-story-current-production/"
     },
     {
-      "id": 81,
+      "id": 144,
       "title": "Always... Patsy Cline",
       "venue": "New Theatre & Restaurant",
       "category": "theatre",
@@ -23,11 +23,11 @@
       "startDate": "2026-11-19",
       "endDate": "2027-01-31",
       "timeText": "Dinner theatre: evening and matinee seatings",
-      "preview": "Dinner-theatre favorite: superfan Louise tells how she met Patsy Cline, woven through 27 songs including 'Crazy,' 'I Fall to Pieces' and 'Walkin' After Midnight,' all over dinner.",
-      "url": "http://www.newtheatre.com/"
+      "preview": "Dinner-theatre favorite: superfan Louise tells how she met Patsy Cline, woven through songs including 'Crazy,' 'I Fall to Pieces' and 'Walkin' After Midnight,' all over dinner.",
+      "url": "https://www.newtheatre.com/"
     },
     {
-      "id": 68,
+      "id": 129,
       "title": "A Christmas Carol",
       "venue": "KC Rep",
       "category": "theatre",
@@ -39,7 +39,7 @@
       "url": "https://kcrep.org/2026-27-season/"
     },
     {
-      "id": 75,
+      "id": 136,
       "title": "The Phantom of the Opera",
       "venue": "Kansas City Music Hall",
       "category": "theatre",
@@ -51,7 +51,19 @@
       "url": "http://am.ticketmaster.com/atguildkc/2627seasonem?spReportId=MjU2MDE1Mjk3NAS2"
     },
     {
-      "id": 64,
+      "id": 148,
+      "title": "Alaire Thomas",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-09",
+      "timeText": "7:00 PM",
+      "preview": "A one-night stand-up headlining set at the Zona Rosa Funny Bone.",
+      "url": "https://www.findtick.com/funny-bone-comedy-club-kansas-city-tickets"
+    },
+    {
+      "id": 125,
       "title": "Anti-Hero: Revenge of the Swifties",
       "venue": "Unicorn Theatre",
       "category": "theatre",
@@ -63,19 +75,19 @@
       "url": "https://unicorntheatre.org/now-playing/"
     },
     {
-      "id": 86,
+      "id": 149,
       "title": "Nate Jackson",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
       "kind": "Stand-up",
       "startDate": "2026-12-10",
       "endDate": "2026-12-13",
-      "timeText": "Multiple showtimes",
+      "timeText": "Thu 6:30 PM; Fri 7:00 & 9:45 PM; Sat 7:00 & 9:45 PM; Sun 6:00 PM",
       "preview": "Big, crowd-working headliner seen on Netflix and Wild 'N Out, on his Big Dog tour. Playful roasts and audience interaction are a big part of the show.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://kc.funnybone.com/events/category/series/nate-jackson-big-dog-comedy-tour/kansas-city-funny-bone/"
     },
     {
-      "id": 96,
+      "id": 170,
       "title": "Nicole Burch",
       "venue": "The Comedy Club of Kansas City",
       "category": "comedy",
@@ -84,10 +96,10 @@
       "endDate": "2026-12-10",
       "timeText": "7:00 PM",
       "preview": "Storyteller comic known for brutally funny tales about dating disasters and single-mom life. A one-night set.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
+      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
-      "id": 109,
+      "id": 189,
       "title": "Connor Ratliff presents The Acting Class",
       "venue": "The Bird Comedy Theater",
       "category": "comedy",
@@ -99,19 +111,19 @@
       "url": "https://thebirdkc.com/category/shows/"
     },
     {
-      "id": 97,
+      "id": 171,
       "title": "Jessica Kirson",
       "venue": "The Comedy Club of Kansas City",
       "category": "comedy",
       "kind": "Stand-up",
       "startDate": "2026-12-11",
       "endDate": "2026-12-12",
-      "timeText": "6:00 & 8:30 PM",
+      "timeText": "Fri 6:00 & 8:30 PM; Sat 6:00 & 8:30 PM",
       "preview": "Powerhouse crowd-worker famous for characters, voices and rapid-fire energy. A very interactive show, expect her to talk to the front rows.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
+      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
-      "id": 110,
+      "id": 190,
       "title": "The Big Gay Holiday Extravaganza!",
       "venue": "The Bird Comedy Theater",
       "category": "comedy",
@@ -123,7 +135,7 @@
       "url": "https://thebirdkc.com/category/shows/"
     },
     {
-      "id": 122,
+      "id": 201,
       "title": "Rene Vaca",
       "venue": "The Midland Theatre",
       "category": "comedy",
@@ -132,10 +144,10 @@
       "endDate": "2026-12-15",
       "timeText": "7:00 PM",
       "preview": "Fast-rising Latino headliner with high-energy sets on family and culture, joined by Texas rapper That Mexican OT for a comedy and music night.",
-      "url": "https://www.ticketcover.com/kansas-city-mo/the-midland-theatre-mo/"
+      "url": "https://www.axs.com/venues/124780"
     },
     {
-      "id": 87,
+      "id": 150,
       "title": "Rob Anderson",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
@@ -144,10 +156,22 @@
       "endDate": "2026-12-16",
       "timeText": "7:00 PM",
       "preview": "Work-in-progress hour from the singer-comedian behind the viral 'Gay Science' songs. Musical comedy and pop-culture bits he is testing live.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://www.findtick.com/funny-bone-comedy-club-kansas-city-tickets"
     },
     {
-      "id": 88,
+      "id": 172,
+      "title": "Dustin Slentz",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-17",
+      "timeText": "7:00 PM",
+      "preview": "A one-night stand-up headlining set at The Comedy Club of Kansas City, taken directly from the venue's events page.",
+      "url": "https://www.thecomedyclubkc.com/events"
+    },
+    {
+      "id": 151,
       "title": "Mel Mitchell",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
@@ -156,10 +180,10 @@
       "endDate": "2026-12-17",
       "timeText": "7:00 PM",
       "preview": "Rising stand-up with sharp, personal sets on dating, family and millennial life. A one-night club set.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://www.findtick.com/funny-bone-comedy-club-kansas-city-tickets"
     },
     {
-      "id": 98,
+      "id": 173,
       "title": "David Koechner",
       "venue": "The Comedy Club of Kansas City",
       "category": "comedy",
@@ -168,22 +192,22 @@
       "endDate": "2026-12-20",
       "timeText": "Fri 7:00 & 9:30 PM · Sat 6:00 & 8:30 PM · Sun 6:00 PM",
       "preview": "You know him as Todd Packer on The Office and Champ Kind in Anchorman. A Kansas City area native doing character-driven stand-up close to home.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
+      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
-      "id": 89,
+      "id": 152,
       "title": "Marcus D. Wiley",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
       "kind": "Stand-up",
       "startDate": "2026-12-18",
       "endDate": "2026-12-19",
-      "timeText": "Multiple showtimes",
+      "timeText": "Fri 7:00 & 9:45 PM; Sat 6:30 & 9:15 PM",
       "preview": "Clean, church-friendly headliner and radio host known for character bits like Bishop Secular. Big storytelling without going blue.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://kc.funnybone.com/events/category/series/marcus-d-wiley/kansas-city-funny-bone/"
     },
     {
-      "id": 111,
+      "id": 191,
       "title": "The Anarchy Fun Time Show",
       "venue": "The Bird Comedy Theater",
       "category": "comedy",
@@ -195,7 +219,7 @@
       "url": "https://thebirdkc.com/category/shows/"
     },
     {
-      "id": 112,
+      "id": 192,
       "title": "The Improv Show",
       "venue": "The Bird Comedy Theater",
       "category": "comedy",
@@ -207,7 +231,7 @@
       "url": "https://thebirdkc.com/category/shows/"
     },
     {
-      "id": 116,
+      "id": 195,
       "title": "Bingo Loco",
       "venue": "Uptown Theater",
       "category": "comedy",
@@ -216,10 +240,10 @@
       "endDate": "2026-12-19",
       "timeText": "7:30 PM",
       "preview": "Not quiet bingo: a rave-style bingo party with DJs, confetti, dance-offs and prizes. Loud, participatory and very silly.",
-      "url": "https://www.ticketmaster.com/uptown-theater-tickets-kansas-city/venue/341181"
+      "url": "https://www.ticketmaster.com/uptown-theater-tickets-kansas-city/venue/49686"
     },
     {
-      "id": 113,
+      "id": 193,
       "title": "The Bird Musical Comedy Show",
       "venue": "The Bird Comedy Theater",
       "category": "comedy",
@@ -231,7 +255,7 @@
       "url": "https://thebirdkc.com/category/shows/"
     },
     {
-      "id": 90,
+      "id": 153,
       "title": "Liz Blanc",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
@@ -240,22 +264,46 @@
       "endDate": "2026-12-20",
       "timeText": "6:00 PM",
       "preview": "Quick-witted club comic with sets on work, relationships and getting older. An early Sunday show.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://www.findtick.com/funny-bone-comedy-club-kansas-city-tickets"
     },
     {
-      "id": 91,
+      "id": 154,
       "title": "Alfred Kainga",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
       "kind": "Stand-up",
       "startDate": "2026-12-26",
       "endDate": "2026-12-27",
-      "timeText": "Multiple showtimes",
+      "timeText": "Sat 6:30 & 9:15 PM; Sun 6:00 PM",
       "preview": "Zimbabwe-born, Texas-based comic with high-energy stories about immigrating to the US, family and culture clash.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://kc.funnybone.com/events/category/series/alfred-kainga/kansas-city-funny-bone/"
     },
     {
-      "id": 92,
+      "id": 174,
+      "title": "Rumble Mouth",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2026-12-26",
+      "endDate": "2026-12-26",
+      "timeText": "8:30 PM",
+      "preview": "A one-night comedy bill titled Rumble Mouth at The Comedy Club of Kansas City, per the venue's events page.",
+      "url": "https://www.thecomedyclubkc.com/events"
+    },
+    {
+      "id": 155,
+      "title": "Red Grant",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-27",
+      "timeText": "9:15 PM",
+      "preview": "A one-night late stand-up headlining set at the Zona Rosa Funny Bone.",
+      "url": "https://www.findtick.com/funny-bone-comedy-club-kansas-city-tickets"
+    },
+    {
+      "id": 156,
       "title": "Damon Williams",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
@@ -264,10 +312,34 @@
       "endDate": "2026-12-31",
       "timeText": "7:00 PM",
       "preview": "Chicago veteran of ComicView and The Tom Joyner Morning Show with smooth, observational sets on family and everyday life, headlining New Year's Eve.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://www.findtick.com/funny-bone-comedy-club-kansas-city-tickets"
     },
     {
-      "id": 114,
+      "id": 157,
+      "title": "Finesse Mitchell",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-02",
+      "timeText": "Thu 7:00 PM; Fri 7:00 PM; Sat 6:30 & 9:15 PM",
+      "preview": "A New Year's weekend stand-up run at the Zona Rosa Funny Bone, per Bandsintown's club listing.",
+      "url": "https://www.bandsintown.com/?came_from=263&latitude=39.68529&longitude=-93.92688&utm_medium=web&utm_source=venue_page&utm_campaign=city&page=2"
+    },
+    {
+      "id": 175,
+      "title": "J Chris Newberg",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-02",
+      "timeText": "Dec 31 6:00 & 9:15 PM; Jan 1 7:00 PM; Jan 2 6:00 & 8:30 PM",
+      "preview": "Comedian J. Chris Newberg rings in the New Year with the Matt Otto Trio, combining stand-up and live jazz, then continues with stand-up shows Jan 1-2.",
+      "url": "https://www.thecomedyclubkc.com/events"
+    },
+    {
+      "id": 194,
       "title": "New Year's Eve at The Bird",
       "venue": "The Bird Comedy Theater",
       "category": "comedy",
@@ -279,7 +351,7 @@
       "url": "https://thebirdkc.com/category/shows/"
     },
     {
-      "id": 79,
+      "id": 141,
       "title": "The Bodyguard",
       "venue": "Kauffman Center",
       "category": "theatre",
@@ -291,31 +363,67 @@
       "url": "http://am.ticketmaster.com/atguildkc/2627seasonem?spReportId=MjU2MDE1Mjk3NAS2"
     },
     {
-      "id": 99,
+      "id": 176,
+      "title": "Mike Baldwin",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-01-07",
+      "endDate": "2027-01-07",
+      "timeText": "7:00 PM",
+      "preview": "A one-night stand-up headlining set at The Comedy Club of Kansas City, per the venue's events page.",
+      "url": "https://www.thecomedyclubkc.com/events"
+    },
+    {
+      "id": 177,
       "title": "Emma Willmann",
       "venue": "The Comedy Club of Kansas City",
       "category": "comedy",
       "kind": "Stand-up",
       "startDate": "2027-01-08",
       "endDate": "2027-01-09",
-      "timeText": "",
+      "timeText": "Fri 6:00 & 8:30 PM; Sat 6:00 & 8:30 PM",
       "preview": "Netflix and Crazy Ex-Girlfriend comic with fast, confessional sets on small-town roots, dating and ADHD.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
+      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
-      "id": 100,
+      "id": 178,
       "title": "Shapel Lacey",
       "venue": "The Comedy Club of Kansas City",
       "category": "comedy",
       "kind": "Stand-up",
       "startDate": "2027-01-14",
       "endDate": "2027-01-16",
-      "timeText": "",
+      "timeText": "Thu 7:00 PM",
       "preview": "Former competitive cheerleader turned comic with physical, high-energy stories about identity, family and growing up in Arizona.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
+      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
-      "id": 93,
+      "id": 158,
+      "title": "Zarna Garg",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-01-14",
+      "endDate": "2027-01-16",
+      "timeText": "Thu 7:00 PM; Fri 7:00 PM; Sat 6:30 & 9:15 PM",
+      "preview": "Born in India and based in New York, Garg swapped a legal career for comedy and is known for warm, honest storytelling and viral family sketches.",
+      "url": "https://disciplesofcomedy.com/club-kansas-city-funny-bone-comedy-club-and-restaurant.html"
+    },
+    {
+      "id": 202,
+      "title": "Justin Willman",
+      "venue": "The Midland Theatre",
+      "category": "comedy",
+      "kind": "Comedy magic",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "timeText": "7:00 PM",
+      "preview": "Justin Willman performs a highly polished, comical magic act combining sharp wit and clever tricks, per kansas-city-theater.com. Comedy mixed with magic rather than straight stand-up.",
+      "url": "https://www.axs.com/venues/124780"
+    },
+    {
+      "id": 159,
       "title": "Marlon Wayans",
       "venue": "Funny Bone Kansas City",
       "category": "comedy",
@@ -324,10 +432,10 @@
       "endDate": "2027-01-24",
       "timeText": "Multiple showtimes",
       "preview": "Wayans family star of White Chicks, Scary Movie and In Living Color doing straight stand-up: wild impressions, family stories and celebrity riffs.",
-      "url": "https://www.octopusslover8.com/funny-bone-kansas-city"
+      "url": "https://www.kansas-city-theater.com/venues/funny-bone-comedy-club"
     },
     {
-      "id": 101,
+      "id": 179,
       "title": "Todd Barry",
       "venue": "The Comedy Club of Kansas City",
       "category": "comedy",
@@ -336,34 +444,46 @@
       "endDate": "2027-01-23",
       "timeText": "",
       "preview": "Master of deadpan: very dry, very quiet, devastatingly funny one-liners delivered at low volume. A cult favorite for 30 years.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
+      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
-      "id": 124,
+      "id": 203,
+      "title": "Iliza Shlesinger",
+      "venue": "The Midland Theatre",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "timeText": "7:00 PM",
+      "preview": "The only female winner of NBC's Last Comic Standing, known for high-energy observational routines and specials including Warpaint and Netflix's Freezing Hot.",
+      "url": "https://www.axs.com/venues/124780"
+    },
+    {
+      "id": 210,
       "title": "Marc Maron",
       "venue": "The Truman",
       "category": "comedy",
       "kind": "Stand-up",
       "startDate": "2027-01-23",
       "endDate": "2027-01-23",
-      "timeText": "7:00 PM",
+      "timeText": "7:00 PM and 9:30 PM",
       "preview": "The WTF podcast legend and GLOW actor with a confessional, neurotic hour on aging, cats, grief and trying to be a person. Smart, raw stand-up.",
-      "url": "https://kc.events/venue/the-truman-kansas-city/"
+      "url": "https://www.tickets.com/venues/the-truman/4817"
     },
     {
-      "id": 76,
+      "id": 137,
       "title": "Six The Musical",
       "venue": "Kansas City Music Hall",
       "category": "theatre",
       "kind": "Musical · Broadway tour",
       "startDate": "2027-01-26",
       "endDate": "2027-01-31",
-      "timeText": "",
+      "timeText": "Tue-Fri 7:30 PM · Sat 2:00 & 7:30 PM · Sun 1:00 & 6:30 PM",
       "preview": "Henry VIII's six wives reclaim their stories as a pop concert, each singing her case for who had it worst. About 80 minutes with no intermission, all big pop numbers.",
       "url": "http://am.ticketmaster.com/atguildkc/2627seasonem?spReportId=MjU2MDE1Mjk3NAS2"
     },
     {
-      "id": 72,
+      "id": 133,
       "title": "Jacked! A Beanstalk Remix",
       "venue": "The Coterie Theatre",
       "category": "theatre",
@@ -372,22 +492,58 @@
       "endDate": "2027-02-14",
       "timeText": "",
       "preview": "Jack and the Beanstalk remixed with hip-hop and beatboxing and a modern lesson about greed and community. Best for ages 10 and up who like fairy tales with a beat.",
-      "url": "https://gotickets.com/venues/the-coterie-theatre"
+      "url": "https://kcstudio.org/theater-the-2026-2027-season/"
     },
     {
-      "id": 102,
+      "id": 160,
+      "title": "Noel Miller",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-01-27",
+      "endDate": "2027-01-27",
+      "timeText": "7:00 PM",
+      "preview": "Touring comedian, musician and podcaster, host of The TMG Show podcast, extending his 'Noel Miller Live' stand-up tour, per the venue.",
+      "url": "https://kc.funnybone.com/event/noel-miller-live/kansas-city-funny-bone/"
+    },
+    {
+      "id": 180,
       "title": "Dave Hill",
       "venue": "The Comedy Club of Kansas City",
       "category": "comedy",
       "kind": "Stand-up",
-      "startDate": "2027-01-28",
+      "startDate": "2027-01-29",
       "endDate": "2027-01-30",
       "timeText": "",
       "preview": "Comic, musician and This American Life contributor mixing absurd stand-up with shredding guitar bits. Delightfully weird.",
-      "url": "https://www.octopusslover8.com/comedy-club-of-kansas-city"
+      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
-      "id": 82,
+      "id": 161,
+      "title": "Ian Bagg",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-30",
+      "timeText": "Fri 7:00 & 9:45 PM; Sat 6:30 & 9:15 PM",
+      "preview": "World-touring stand-up from Terrace, British Columbia, known for fast, improvised audience interaction, with Tonight Show, Conan and Comedy Central appearances.",
+      "url": "https://disciplesofcomedy.com/club-kansas-city-funny-bone-comedy-club-and-restaurant.html"
+    },
+    {
+      "id": 196,
+      "title": "Bingo Loco",
+      "venue": "Uptown Theater",
+      "category": "comedy",
+      "kind": "Bingo party",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "timeText": "7:30 PM",
+      "preview": "Not quiet bingo: a rave-style bingo party with DJs, confetti, dance-offs and prizes. Loud, participatory and very silly.",
+      "url": "https://www.ticketmaster.com/uptown-theater-tickets-kansas-city/venue/49686"
+    },
+    {
+      "id": 145,
       "title": "Boeing Boeing",
       "venue": "New Theatre & Restaurant",
       "category": "theatre",
@@ -396,10 +552,10 @@
       "endDate": "2027-04-11",
       "timeText": "",
       "preview": "Classic 1960s farce with dinner: a Paris bachelor juggles three flight-attendant fiancees until faster jets and bad weather wreck his perfect timetable. Doors slam and identities swap.",
-      "url": "http://www.newtheatre.com/"
+      "url": "https://www.newtheatre.com/shows"
     },
     {
-      "id": 65,
+      "id": 126,
       "title": "Job",
       "venue": "Unicorn Theatre",
       "category": "theatre",
@@ -407,11 +563,59 @@
       "startDate": "2027-02-03",
       "endDate": "2027-02-14",
       "timeText": "",
-      "preview": "Tense two-person thriller: a crisis-hotline worker unravels during a job interview that turns into an interrogation. Short, intense and twisty, it keeps you guessing to the end.",
+      "preview": "Tense thriller: Jane, a tech employee put on leave after a viral video, arrives at crisis therapist Loyd's office, where therapy turns into an interrogation about accountability and redemption.",
       "url": "https://unicorntheatre.org/now-playing/"
     },
     {
-      "id": 117,
+      "id": 181,
+      "title": "Joe List",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-02-04",
+      "endDate": "2027-02-06",
+      "timeText": "",
+      "preview": "Stand-up comedian, writer and actor whose movie 'Fourth of July', which he co-wrote and starred in, played in theatres across North America, per the venue.",
+      "url": "https://www.thecomedyclubkc.com/shows/371615"
+    },
+    {
+      "id": 162,
+      "title": "Desi Banks",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-07",
+      "timeText": "",
+      "preview": "Actor, stand-up comedian and entrepreneur with over 15 million followers across social media, bringing his Elevation Tour with razor-sharp wit, per kansas-city-theater.com.",
+      "url": "https://www.kansas-city-theater.com/venues/funny-bone-comedy-club"
+    },
+    {
+      "id": 204,
+      "title": "Bianca Del Rio",
+      "venue": "The Midland Theatre",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-02-11",
+      "endDate": "2027-02-11",
+      "timeText": "8:00 PM",
+      "preview": "Bianca Del Rio tours with a stand-up show built around blithe put-downs, described as the 'Queen of the blithe put-down' taking to the stage again on tour.",
+      "url": "https://www.axs.com/venues/124780"
+    },
+    {
+      "id": 182,
+      "title": "Dustin Nickerson",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-02-11",
+      "endDate": "2027-02-13",
+      "timeText": "",
+      "preview": "A Seattle native now in Southern California, an in-demand comic whose debut special 'Overwhelmed' is one of the highest rated specials on Amazon Prime Video, per the venue.",
+      "url": "https://www.thecomedyclubkc.com/shows/371621"
+    },
+    {
+      "id": 197,
       "title": "Nephew Tommy",
       "venue": "Uptown Theater",
       "category": "comedy",
@@ -420,10 +624,10 @@
       "endDate": "2027-02-13",
       "timeText": "7:30 PM",
       "preview": "Steve Harvey Morning Show co-host Thomas Miles doing big-character stand-up with the prank-call energy he is famous for, live on stage.",
-      "url": "https://www.ticketmaster.com/uptown-theater-tickets-kansas-city/venue/341181"
+      "url": "https://www.ticketmaster.com/uptown-theater-tickets-kansas-city/venue/49686"
     },
     {
-      "id": 69,
+      "id": 130,
       "title": "Fannie: The Music and Life of Fannie Lou Hamer",
       "venue": "KC Rep",
       "category": "theatre",
@@ -435,7 +639,7 @@
       "url": "https://kcrep.org/2026-27-season/"
     },
     {
-      "id": 77,
+      "id": 138,
       "title": "The Outsiders",
       "venue": "Kansas City Music Hall",
       "category": "theatre",
@@ -445,6 +649,30 @@
       "timeText": "",
       "preview": "Musical of S.E. Hinton's novel: Ponyboy and the Greasers face off with the Socs in 1960s Tulsa, a story about loyalty, class and staying gold. Winner of the Tony for Best Musical.",
       "url": "http://am.ticketmaster.com/atguildkc/2627seasonem?spReportId=MjU2MDE1Mjk3NAS2"
+    },
+    {
+      "id": 183,
+      "title": "Caitlin Peluffo",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-02-18",
+      "endDate": "2027-02-20",
+      "timeText": "",
+      "preview": "A stand-up headlining run at The Comedy Club of Kansas City, per club-calendar listings.",
+      "url": "https://www.thecomedyclubkc.com/events"
+    },
+    {
+      "id": 163,
+      "title": "Sommore",
+      "venue": "Funny Bone Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-20",
+      "timeText": "Fri 7:00 PM; Sat 6:30 & 9:15 PM",
+      "preview": "Sommore reigns as the 'Queen of Comedy' and is widely considered one of America's top female comedic entertainers, per the venue.",
+      "url": "https://kc.funnybone.com/event/sommore-5/kansas-city-funny-bone/"
     }
   ]
 }
