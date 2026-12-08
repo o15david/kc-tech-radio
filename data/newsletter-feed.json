@@ -1,7 +1,55 @@
 {
-  "generatedAt": "2026-12-07T12:43:12.177Z",
+  "generatedAt": "2026-12-08T00:43:07.105Z",
   "source": "kc-tech-radio newsletter processor",
   "items": [
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fsentry.io%2Fresources%2Fclaude-otel-workshop%2F%3Futm_source=tldr%26utm_medium=paid-community%26utm_campaign=agenttracing-fy27q4-anthropicworkshop%26utm_content=newsletter-ai-primary-ondemand-register_header_where_my_tokens%26utm_term=2026-12-07/2/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/p6anzj4sr_czO3bEnCRPB9Q6Vt2pJW4zjFLepLjXPr4=452",
+      "title": "TLDR AI 2026-12-07",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fsentry.io%2Fresources%2Fclaude-otel-workshop%2F%3Futm_source=tldr%26utm_medium=paid-community%26utm_campaign=agenttracing-fy27q4-anthropicworkshop%26utm_content=newsletter-ai-primary-ondemand-register_header_where_my_tokens%26utm_term=2026-12-07/2/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/p6anzj4sr_czO3bEnCRPB9Q6Vt2pJW4zjFLepLjXPr4=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796656428000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flinks.tldrnewsletter.com%2FXgF8bN/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/r_QaiJVSAgEz3UT65S0uQCKQtvXxArg0hpXrnBzt6IY=452",
+      "title": "Headlines & Launches",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Flinks.tldrnewsletter.com%2FXgF8bN/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/r_QaiJVSAgEz3UT65S0uQCKQtvXxArg0hpXrnBzt6IY=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796656428000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fss.ekzhang.com%2Fp%2Finference-routing%3Futm_source=tldrai/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/fcFliBzMoIrgU8_bq4sy9dK4DdBIUYNIzO1fpDtFaD4=452",
+      "title": "Deep Dives & Analysis",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fss.ekzhang.com%2Fp%2Finference-routing%3Futm_source=tldrai/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/fcFliBzMoIrgU8_bq4sy9dK4DdBIUYNIzO1fpDtFaD4=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796656428000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.redwood.com%2Fresource%2Faws-step-functions-sap-orchestration%2F%3Futm_source=tldr%26utm_medium=listing%26utm_campaign=ai_secondary%26sp=h1475RQLg2B2-o2h4Spbri9s/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/C6EsSrvygHvNJwrLZ3mjxh6pos1WH6V0A97jjJ65IrA=452",
+      "title": "Engineering & Research",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Fwww.redwood.com%2Fresource%2Faws-step-functions-sap-orchestration%2F%3Futm_source=tldr%26utm_medium=listing%26utm_campaign=ai_secondary%26sp=h1475RQLg2B2-o2h4Spbri9s/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/C6EsSrvygHvNJwrLZ3mjxh6pos1WH6V0A97jjJ65IrA=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796656428000
+    },
+    {
+      "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftechcrunch.com%2F2026%2F12%2F04%2Fopenai-is-restricting-its-independent-evaluators-apollo-research-exec-says%2F%3Futm_source=tldrai/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/NgQUjMLTwsO3I5hJsiJs34KJ2TZe0N_tnUYuitpkOSo=452",
+      "title": "Miscellaneous",
+      "link": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Ftechcrunch.com%2F2026%2F12%2F04%2Fopenai-is-restricting-its-independent-evaluators-apollo-research-exec-says%2F%3Futm_source=tldrai/1/010001a251117521-9cbd0353-bb62-4c3e-8023-5601d9c88c74-000000/NgQUjMLTwsO3I5hJsiJs34KJ2TZe0N_tnUYuitpkOSo=452",
+      "summary": "",
+      "source": "TLDR Tech",
+      "publishedAt": 1796656428000
+    },
+    {
+      "id": "https://substack.com/app-link/post?publication_id=1317673&post_id=228182707&isFreemail=true&r=9hh1ve&token=eyJ1c2VyX2lkIjo1NzM1NDQ2MzQsInBvc3RfaWQiOjIyODE4MjcwNywiaWF0IjoxNzk2NjUyMjYyLCJleHAiOjE3OTkyNDQyNjIsImlzcyI6InB1Yi0xMzE3NjczIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.0M3YvuLwM_WygB0cc0WQanKHuyGnD_O_-oznaWGwyX8",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "link": "https://substack.com/app-link/post?publication_id=1317673&post_id=228182707&isFreemail=true&r=9hh1ve&token=eyJ1c2VyX2lkIjo1NzM1NDQ2MzQsInBvc3RfaWQiOjIyODE4MjcwNywiaWF0IjoxNzk2NjUyMjYyLCJleHAiOjE3OTkyNDQyNjIsImlzcyI6InB1Yi0xMzE3NjczIiwic3ViIjoicG9zdC1yZWFjdGlvbiJ9.0M3YvuLwM_WygB0cc0WQanKHuyGnD_O_-oznaWGwyX8",
+      "summary": "",
+      "source": "Import AI",
+      "publishedAt": 1796652165000
+    },
     {
       "id": "https://tracking.tldrnewsletter.com/CL0/https:%2F%2Frunmyjobs.redwood.com%2Flp%2Fcloud-workloads%3Fsp=SR_3iaOy19THc1r-8nQnWHMO%26utm_source=tldr%26utm_medium=listing%26utm_campaign=tech_primary%26utm_content=header_ai_strategy_depend%26utm_term=2026-12-07/2/010001a250578dfb-a4967f2b-036f-481b-8017-d900ba492366-000000/e0EZuWvMHuaRsEBa6KKxYKlTR_6vh6e1Qhy7MEHAtrI=452",
       "title": "TLDR 2026-12-07",
@@ -353,54 +401,6 @@
       "summary": "",
       "source": "The Hustle",
       "publishedAt": 1796384465000
-    },
-    {
-      "id": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtvT2-ZW0W7lCdLW6lZ3lkW8Kr2Fp3R9h0xW4nfX4R9gHr9VVxLr-v4sbTFgVYl9-C2c9lX2W3TRhDT8m1QbBW3964Cs38LR6GM8G0lpxw7GmW3CdwtN6wjbbPW6qznT72yXBvdW363Lmv4bP8R-Mph5XBzCH_LW2nw9VV7D1PLTW5cFgMs3L0GY7W4-P2LW2g327FN8NvtGSvH4MFW1nMTPp9kt_h1W3Qs2K446bwvGW1Y04wl8RFtrwW8vm4hx8tvhqKW5N8pFC5D2qrSW197V4b4N-S3lW3kfpCs4Q1S4HVQrbX-3K-FQvW1w3nSs27gCTTdQWT8M04",
-      "title": "THE BIG IDEA",
-      "link": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtvT2-ZW0W7lCdLW6lZ3lkW8Kr2Fp3R9h0xW4nfX4R9gHr9VVxLr-v4sbTFgVYl9-C2c9lX2W3TRhDT8m1QbBW3964Cs38LR6GM8G0lpxw7GmW3CdwtN6wjbbPW6qznT72yXBvdW363Lmv4bP8R-Mph5XBzCH_LW2nw9VV7D1PLTW5cFgMs3L0GY7W4-P2LW2g327FN8NvtGSvH4MFW1nMTPp9kt_h1W3Qs2K446bwvGW1Y04wl8RFtrwW8vm4hx8tvhqKW5N8pFC5D2qrSW197V4b4N-S3lW3kfpCs4Q1S4HVQrbX-3K-FQvW1w3nSs27gCTTdQWT8M04",
-      "summary": "The business of movie bathroom breaks",
-      "source": "The Hustle",
-      "publishedAt": 1796384465000
-    },
-    {
-      "id": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtt-2-ZW0W5BW0B06lZ3pgW7jt-8Z5XhNDZW28qKVx2Ttd1nW4tvxrm13rly8W28hmBT4QwJ1QW7Xcn374-q7rsW1M-d056v0VRrW8Kk7wh1kDzl7W4h_tZX6vCPYrW6CJg041Tl5kmW6rVZ5x3xNrV4N7dkLV37mSPFW6jzRJp6CcJjgW5_Fy__2mDZG3N7d2B2K1wPBpW3FVHkD8g8PbtW3gMFXL6N5lC0W79M_9R2Q1W3CN4RH8xF8-JCmf3kR2ZK04",
-      "title": "HIGHLY RECOMMENDED",
-      "link": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtt-2-ZW0W5BW0B06lZ3pgW7jt-8Z5XhNDZW28qKVx2Ttd1nW4tvxrm13rly8W28hmBT4QwJ1QW7Xcn374-q7rsW1M-d056v0VRrW8Kk7wh1kDzl7W4h_tZX6vCPYrW6CJg041Tl5kmW6rVZ5x3xNrV4N7dkLV37mSPFW6jzRJp6CcJjgW5_Fy__2mDZG3N7d2B2K1wPBpW3FVHkD8g8PbtW3gMFXL6N5lC0W79M_9R2Q1W3CN4RH8xF8-JCmf3kR2ZK04",
-      "summary": "",
-      "source": "The Hustle",
-      "publishedAt": 1796384465000
-    },
-    {
-      "id": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtvz2-ZW0W6N1vHY6lZ3mXN3HHQ8mrtxSPV1Njnq5n5z0DW5FpCQl1T4w5VW3nP8vz4KPYh0W3NPvVT2mh-whW6q-cd85bxX_0W69XW8Y84kWhhV31TcV17Hl3CW9l095g2nZlTMW5jlB7m2CRx0RV7Bp7k5zchyrW6Z8pJL8fk7BVW8_J1kc6JyBvzW2gMtG14SXj8GW9bjZ1S7rmB-6V2G1sc1P46c3W2_1WTH5s0Q8gW52KChK1cgqbyV6wTmb1B8R3MW5YF8ST2NhfcsW6bpLrS5vZQQsVmxM776Pd44Pf48_yw204",
-      "title": "NEWSWORTHY NUMBER",
-      "link": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtvz2-ZW0W6N1vHY6lZ3mXN3HHQ8mrtxSPV1Njnq5n5z0DW5FpCQl1T4w5VW3nP8vz4KPYh0W3NPvVT2mh-whW6q-cd85bxX_0W69XW8Y84kWhhV31TcV17Hl3CW9l095g2nZlTMW5jlB7m2CRx0RV7Bp7k5zchyrW6Z8pJL8fk7BVW8_J1kc6JyBvzW2gMtG14SXj8GW9bjZ1S7rmB-6V2G1sc1P46c3W2_1WTH5s0Q8gW52KChK1cgqbyV6wTmb1B8R3MW5YF8ST2NhfcsW6bpLrS5vZQQsVmxM776Pd44Pf48_yw204",
-      "summary": "How little you could pay for a 20-foot Christmas tree this year, so long as you’re willing to hunt it down yourself. Through Dec. 25, the US Bureau of Land Management is offering discounted Christmas-tree cutting permits , which usually cost ~$5-$20, allowing holders to hike…",
-      "source": "The Hustle",
-      "publishedAt": 1796384465000
-    },
-    {
-      "id": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtt-2-ZW0W5BW0B06lZ3nwW98gZFZ7kR6QTW64bQGS2bFf5lW1rQjQ23kXq98W4ryJSm1L4P1KW4GrkdD1ynbkZN7qWM8VxtcF4W8jJc7X7jKddNVXH3PN204FcrN6PpXD5FmjvmW8yjmkZ4d_Ws1W34s3k667bM0TN10VVH3tNLDGW4PbQWh81BkdqW8t9PsH5Hl79nN1cGvY1C1FQwW5qtDby7Mp4dPW933qNd5DPS1jW6rgN6x3Q-kjYf1nD6ZT04",
-      "title": "AROUND THE WEB",
-      "link": "https://thehustle.co/e3t/Ctc/UB+113/d2q-Vf04/VW3D2r7VHfFtN23Tvpq5QC7PW7gFL9V5Y7w9BN20xtt-2-ZW0W5BW0B06lZ3nwW98gZFZ7kR6QTW64bQGS2bFf5lW1rQjQ23kXq98W4ryJSm1L4P1KW4GrkdD1ynbkZN7qWM8VxtcF4W8jJc7X7jKddNVXH3PN204FcrN6PpXD5FmjvmW8yjmkZ4d_Ws1W34s3k667bM0TN10VVH3tNLDGW4PbQWh81BkdqW8t9PsH5Hl79nN1cGvY1C1FQwW5qtDby7Mp4dPW933qNd5DPS1jW6rgN6x3Q-kjYf1nD6ZT04",
-      "summary": "📅 On this day: In 1996, the Mars Pathfinder was launched to space, landing on the Red Planet seven months later in an event that broke the early internet, with a record 200m+ views in its first week.",
-      "source": "The Hustle",
-      "publishedAt": 1796384465000
-    },
-    {
-      "id": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf_DKThdpaPaB9_aROy42m3-QkrpXFAupeHADtSyezHztzSRqfdI5KA69nA7xk0zTSXEmevCz9Jn_3XGqFo9_wa9heqdjYA7koSefo0645oHtZUTxAXvsPPxgCxH7dLfyFHmklebsyLzfk3Lpntg7ZYvJWhDaAcDKZdbs4PZjOiahdMc6_mnfX2gzpYBj-aXgFgKMcsedO8QYXc7UwEAg5VQ/4wa/n-mv7sfhRxWysyDKHz_Neg/h29/h001.aoyWGzCqUrAykS5sUt_RIJBy5Ypo1PgxWLZfTM8gaeE",
-      "title": "🛠️ Trending AI Tools",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf_DKThdpaPaB9_aROy42m3-QkrpXFAupeHADtSyezHztzSRqfdI5KA69nA7xk0zTSXEmevCz9Jn_3XGqFo9_wa9heqdjYA7koSefo0645oHtZUTxAXvsPPxgCxH7dLfyFHmklebsyLzfk3Lpntg7ZYvJWhDaAcDKZdbs4PZjOiahdMc6_mnfX2gzpYBj-aXgFgKMcsedO8QYXc7UwEAg5VQ/4wa/n-mv7sfhRxWysyDKHz_Neg/h29/h001.aoyWGzCqUrAykS5sUt_RIJBy5Ypo1PgxWLZfTM8gaeE",
-      "summary": "🔒 Incogni - Remove your personal data from the web so scammers and identity thieves can’t access it. Use code RUNDOWN to get 55% off*",
-      "source": "The Rundown AI",
-      "publishedAt": 1796382518000
-    },
-    {
-      "id": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf0gyeM8tESkQ4qmvKtcxeZ9Sf8FWzyiEWE10HHsJrV5cblVac8sPVuUw3gneLIw3rtqW6_4IEyEyGCvBdTH6tfKtx4hRcRZzrew8RfHWk9lJX-ac-343IS3vXuORWpkPjT4fSEAPDvhCnEZHpNmlOTqyck7Jn6XJVSoGXHv1fQxGBwDAXoTy_Gy-ujVDI1lTrUYrkkQ97l6ywhHA3wDyEN8/4wa/n-mv7sfhRxWysyDKHz_Neg/h34/h001._dPGBza3-QxvzKojqo0Iad3v-WfwBiX0JGP0kLsKlvY",
-      "title": "📰 Everything else in AI today",
-      "link": "https://link.mail.beehiiv.com/ss/c/u001.dSnm3kaGd0BkNqLYPjeMf0gyeM8tESkQ4qmvKtcxeZ9Sf8FWzyiEWE10HHsJrV5cblVac8sPVuUw3gneLIw3rtqW6_4IEyEyGCvBdTH6tfKtx4hRcRZzrew8RfHWk9lJX-ac-343IS3vXuORWpkPjT4fSEAPDvhCnEZHpNmlOTqyck7Jn6XJVSoGXHv1fQxGBwDAXoTy_Gy-ujVDI1lTrUYrkkQ97l6ywhHA3wDyEN8/4wa/n-mv7sfhRxWysyDKHz_Neg/h34/h001._dPGBza3-QxvzKojqo0Iad3v-WfwBiX0JGP0kLsKlvY",
-      "summary": "Outset’s new Digital Twins predict human behavior so companies can derisk launches, model consumer preference, and build things people actually want. Get $1,000 in credits to try .*",
-      "source": "The Rundown AI",
-      "publishedAt": 1796382518000
     }
   ]
 }
