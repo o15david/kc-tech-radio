@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T12:58:32.831Z",
+  "generatedAt": "2026-12-11T12:58:02.919Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
@@ -73,18 +73,6 @@
       "timeText": "Thu 6:30 PM; Fri 7:00 & 9:45 PM; Sat 7:00 & 9:45 PM; Sun 6:00 PM",
       "preview": "Big, crowd-working headliner seen on Netflix and Wild 'N Out, on his Big Dog tour. Playful roasts and audience interaction are a big part of the show.",
       "url": "https://kc.funnybone.com/events/category/series/nate-jackson-big-dog-comedy-tour/kansas-city-funny-bone/"
-    },
-    {
-      "id": 170,
-      "title": "Nicole Burch",
-      "venue": "The Comedy Club of Kansas City",
-      "category": "comedy",
-      "kind": "Stand-up",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-10",
-      "timeText": "7:00 PM",
-      "preview": "Storyteller comic known for brutally funny tales about dating disasters and single-mom life. A one-night set.",
-      "url": "https://www.thecomedyclubkc.com/events"
     },
     {
       "id": 189,
