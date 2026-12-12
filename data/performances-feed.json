@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:58:02.919Z",
+  "generatedAt": "2026-12-12T12:57:50.001Z",
   "source": "KC Performances Space (twelve venue calendars, venue-primary per David's rule); converted by scripts/performances-feed-builder.mjs",
   "items": [
     {
@@ -75,18 +75,6 @@
       "url": "https://kc.funnybone.com/events/category/series/nate-jackson-big-dog-comedy-tour/kansas-city-funny-bone/"
     },
     {
-      "id": 189,
-      "title": "Connor Ratliff presents The Acting Class",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Improv comedy",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "timeText": "7:30 PM",
-      "preview": "Connor Ratliff of The Marvelous Mrs. Maisel and The George Lucas Talk Show leads a fake-serious acting class that spirals into improv comedy.",
-      "url": "https://thebirdkc.com/category/shows/"
-    },
-    {
       "id": 171,
       "title": "Jessica Kirson",
       "venue": "The Comedy Club of Kansas City",
@@ -97,18 +85,6 @@
       "timeText": "Fri 6:00 & 8:30 PM; Sat 6:00 & 8:30 PM",
       "preview": "Powerhouse crowd-worker famous for characters, voices and rapid-fire energy. A very interactive show, expect her to talk to the front rows.",
       "url": "https://www.thecomedyclubkc.com/events"
-    },
-    {
-      "id": 190,
-      "title": "The Big Gay Holiday Extravaganza!",
-      "venue": "The Bird Comedy Theater",
-      "category": "comedy",
-      "kind": "Variety comedy",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-11",
-      "timeText": "9:30 PM",
-      "preview": "A queer holiday variety blowout of sketch, improv and music, big festive energy to close out the season.",
-      "url": "https://thebirdkc.com/category/shows/"
     },
     {
       "id": 201,
@@ -649,6 +625,18 @@
       "timeText": "Fri 7:00 PM; Sat 6:30 & 9:15 PM",
       "preview": "Sommore reigns as the 'Queen of Comedy' and is widely considered one of America's top female comedic entertainers, per the venue.",
       "url": "https://kc.funnybone.com/event/sommore-5/kansas-city-funny-bone/"
+    },
+    {
+      "id": 184,
+      "title": "Dave Smith",
+      "venue": "The Comedy Club of Kansas City",
+      "category": "comedy",
+      "kind": "Stand-up",
+      "startDate": "2027-02-25",
+      "endDate": "2027-02-27",
+      "timeText": "",
+      "preview": "A stand-up headlining run at The Comedy Club of Kansas City, per club-calendar listings.",
+      "url": "https://www.thecomedyclubkc.com/events"
     }
   ]
 }
